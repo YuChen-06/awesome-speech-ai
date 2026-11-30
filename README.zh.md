@@ -121,6 +121,7 @@
 - [phonemizer](https://github.com/bootphon/phonemizer) ![stars](https://img.shields.io/github/stars/bootphon/phonemizer.svg?cacheSeconds=86400) - 多语言文本转音素 Python 库，支持 eSpeak、Festival 等后端。
 - [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) ![stars](https://img.shields.io/github/stars/wenet-e2e/WeTextProcessing.svg?cacheSeconds=86400) - 基于 WFST 的文本归一化与逆文本归一化（中文/英文/日文）。
 - [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-text-processing.svg?cacheSeconds=86400) - NVIDIA 基于 WFST 的文本归一化与逆文本归一化工具，服务 ASR 与 TTS。
+- [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - 为 Kokoro TTS 设计的字素转音素工具，提供按语言区分的音素转换。
 
 ## 自动语音识别 ASR
 
@@ -159,6 +160,7 @@
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-onnx.svg?cacheSeconds=86400) - 端侧/离线/流式 ASR+TTS+VAD+增强一体化（ONNX，无需联网）。
 - [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-ncnn.svg?cacheSeconds=86400) - 端侧实时 ASR + VAD + TTS（ncnn，移动端友好，无需联网）。
 - [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - 面向端侧设备优化的 ASR 模型与工具.
+- [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - 原生 C++ 推理运行时，可在本地运行受支持的 Nemotron 和 Parakeet 语音模型。
 
 ### ASR > 多语言
 
@@ -226,6 +228,7 @@
 - [k2](https://github.com/k2-fsa/k2) ![stars](https://img.shields.io/github/stars/k2-fsa/k2.svg?cacheSeconds=86400) - 可微 FSA/FST 算法库（PyTorch 兼容），ASR recipes 基础组件.
 - [icefall](https://github.com/k2-fsa/icefall) ![stars](https://img.shields.io/github/stars/k2-fsa/icefall.svg?cacheSeconds=86400) - 基于 k2 + lhotse 的语音 recipes 集合（含流式 transducer/zipformer 等）。
 - [lhotse](https://github.com/lhotse-speech/lhotse) ![stars](https://img.shields.io/github/stars/lhotse-speech/lhotse.svg?cacheSeconds=86400) - 面向 ASR 训练的语音数据准备工具箱，提供 manifests、CutSet 抽象、dataset recipes 与采样工具。
+- [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Curator.svg?cacheSeconds=86400) - 可扩展的语音训练数据处理工具，支持转写、筛选及生成训练数据清单。
 
 ## 声音克隆 Voice Cloning
 
@@ -276,6 +279,7 @@
 - [Enhanced-RNNoise](https://github.com/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression) ![stars](https://img.shields.io/github/stars/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression.svg?cacheSeconds=86400) - 增强版 RNNoise（反馈抑制+去混响+降噪）。
 - [FastEnhancer](https://github.com/aask1357/fastenhancer) ![stars](https://img.shields.io/github/stars/aask1357/fastenhancer.svg?cacheSeconds=86400) - 速度优化的流式神经语音增强网络。
 - [GTCRN](https://github.com/Xiaobin-Rong/gtcrn) ![stars](https://img.shields.io/github/stars/Xiaobin-Rong/gtcrn.svg?cacheSeconds=86400) - 面向实时降噪的超轻量语音增强模型，在低算力条件下表现强劲。
+- [noisereduce](https://github.com/timsainb/noisereduce) ![stars](https://img.shields.io/github/stars/timsainb/noisereduce.svg?cacheSeconds=86400) - 基于频谱门控的 Python 降噪工具，支持稳态及非稳态降噪，可用于语音和其他音频。
 
 ### 音频增强 > 音乐源分离
 
@@ -303,6 +307,7 @@
 - [NISQA](https://github.com/gabrielmittag/NISQA) ![stars](https://img.shields.io/github/stars/gabrielmittag/NISQA.svg?cacheSeconds=86400) - 非侵入式语音质量评估框架，支持多维质量预测，并提供可复用的训练与微调流程。
 - [torchaudio SQUIM](https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.SQUIM_OBJECTIVE.html) - torchaudio 官方语音质量与可懂度估计工具，覆盖 objective / subjective 两类预测 bundle。
 - [SIG-Challenge](https://github.com/microsoft/SIG-Challenge) ![stars](https://img.shields.io/github/stars/microsoft/SIG-Challenge.svg?cacheSeconds=86400) - 官方实时语音信号改进 benchmark / challenge，提供测试资源与主观评测协议。
+- [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) ![stars](https://img.shields.io/github/stars/vvwangvv/URGENT-MOS.svg?cacheSeconds=86400) - VoiceMOS Challenge 的增强语音质量评估基线，可预测单段语音 MOS 及两段语音的比较评分 CMOS。
 
 ### 音频增强 > AEC 回声消除
 
@@ -465,6 +470,7 @@
 - [CV3-Eval](https://github.com/QwenAudio/CV3-Eval) ![stars](https://img.shields.io/github/stars/QwenAudio/CV3-Eval.svg?cacheSeconds=86400) - 面向真实场景零样本语音合成的开源评测基准与工具包，覆盖多语言、跨语言与情感克隆设置。
 - [Open ASR Leaderboard](https://github.com/huggingface/open_asr_leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open_asr_leaderboard.svg?cacheSeconds=86400) - 可复现 ASR 基准与排行榜，覆盖英语短音频、长音频和多语种赛道，并统一 WER / RTFx 评测。
 - [Open TTS Leaderboard](https://github.com/huggingface/open-tts-leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open-tts-leaderboard.svg?cacheSeconds=86400) - 可复现的 TTS 评测脚本，支持在多个基准数据集上评估可懂度、生成速度和流式延迟。
+- [FA-Bench](https://github.com/olewave/fa-bench) ![stars](https://img.shields.io/github/stars/olewave/fa-bench.svg?cacheSeconds=86400) - 评测干净和含噪语音的词级及音素级时间戳准确度；需自行获取 TIMIT 和 Buckeye 语料。
 - [SCTK](https://github.com/usnistgov/SCTK) ![stars](https://img.shields.io/github/stars/usnistgov/SCTK.svg?cacheSeconds=86400) - NIST 官方评分工具箱，提供 `sclite`、`asclite`、`rover` 等 ASR 假设与参考文本比对评测工具。
 - [JiWER](https://github.com/jitsi/jiwer) ![stars](https://img.shields.io/github/stars/jitsi/jiwer.svg?cacheSeconds=86400) - 轻量级 Python ASR 误差评测工具，覆盖 WER、MER、WIL、WIP 与 CER，并基于快速最小编辑距离计算。
 - [MeetEval](https://github.com/fgnt/meeteval) ![stars](https://img.shields.io/github/stars/fgnt/meeteval.svg?cacheSeconds=86400) - 面向会议转写评测的工具箱，覆盖 cpWER、ORC WER、MIMO WER、时间约束变体与 DER 包装器。
@@ -500,6 +506,7 @@
 - [WSChuan-eval](https://github.com/ASLP-lab/WenetSpeech-Chuan#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - 面向四川话语音处理的综合评测基准，包含 ASR 与 TTS 子集。
 - [WSYue-eval](https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - 粤语综合评测基准，包含 ASR 与零样本 TTS 子集，覆盖代码混说与多样化场景。
 - [WenetSpeech-Wu-Bench](https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench) - 吴语语音处理综合基准，覆盖 ASR、AST、说话人属性、情感识别、TTS 与指令 TTS。
+- [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - 人工标注的多语种 ASR 与语音翻译评测集，覆盖方言、口音及垂直领域语音（数据集为 CC BY 4.0）。
 - [Whisper-RIR-Mega](https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench) - 成对干净/混响语音基准，用于评测 Whisper 类 ASR 在房间声学条件下的鲁棒性。
 - [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - 基于自监督模型的 MOS 预测系统，常用作 TTS 自然度自动指标。
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - 易用的语音 MOS 预测器封装（torch.hub），包括 UTMOS 等。
