@@ -73,6 +73,7 @@
 - [VoxCPM](https://github.com/OpenBMB/VoxCPM) ![stars](https://img.shields.io/github/stars/OpenBMB/VoxCPM.svg?cacheSeconds=86400) - 无 tokenizer TTS：连续空间建模，5 秒语音克隆.
 - [GLM-TTS](https://github.com/zai-org/GLM-TTS) ![stars](https://img.shields.io/github/stars/zai-org/GLM-TTS.svg?cacheSeconds=86400) - 可控/情感表达零样本 TTS（多奖励 RL），支持流式推理.
 - [Sopro](https://github.com/samuel-vitorino/sopro) ![stars](https://img.shields.io/github/stars/samuel-vitorino/sopro.svg?cacheSeconds=86400) - 轻量级实时 TTS + 零样本语音克隆。
+- [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - 支持 23 种语言的 0.6B 零样本 TTS 模型（此版本权重为 Apache-2.0）。
 
 ### TTS > 扩散/流匹配方法
 
@@ -149,6 +150,7 @@
 - [StreamSpeech](https://github.com/ictnlp/StreamSpeech) ![stars](https://img.shields.io/github/stars/ictnlp/StreamSpeech.svg?cacheSeconds=86400) - “All-in-One” 流式模型：ASR+ST+TTS（同声传译方向）。
 - [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeSTT.svg?cacheSeconds=86400) - 低延迟语音转文字库，内置 VAD、唤醒词激活与即时转写。
 - [WhisperLive](https://github.com/collabora/WhisperLive) ![stars](https://img.shields.io/github/stars/collabora/WhisperLive.svg?cacheSeconds=86400) - 近实时 Whisper 转写服务端与客户端，支持 faster-whisper / TensorRT 后端。
+- [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - 支持 13 种语言的原生流式转写模型，解码延迟可配置（权重为 Apache-2.0）。
 
 ### ASR > 端侧优化
 
@@ -179,6 +181,7 @@
 ### ASR > 唤醒词/关键词检测
 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - 开源唤醒词/短语检测框架，提供预训练模型并支持自定义训练。
+- [microWakeWord](https://github.com/kahrendt/microWakeWord) ![stars](https://img.shields.io/github/stars/kahrendt/microWakeWord.svg?cacheSeconds=86400) - 面向资源受限微控制器的端侧唤醒词训练工具，支持与 ESPHome 集成。
 
 ### ASR > 说话人分离与 Diarization
 
@@ -211,6 +214,7 @@
 
 - [Montreal Forced Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) ![stars](https://img.shields.io/github/stars/MontrealCorpusTools/Montreal-Forced-Aligner.svg?cacheSeconds=86400) - 基于 Kaldi 的命令行强制对齐工具，输出词级与音素级时间戳。
 - [ctc-forced-aligner](https://github.com/MahmoudAshraf97/ctc-forced-aligner) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/ctc-forced-aligner.svg?cacheSeconds=86400) - 基于 CTC 强制对齐的文本-语音对齐工具，支持多语言 wav2vec2 / MMS 模型。
+- [easyaligner](https://github.com/kb-labb/easyaligner) ![stars](https://img.shields.io/github/stars/kb-labb/easyaligner.svg?cacheSeconds=86400) - 支持 GPU 加速的语音与转写文本强制对齐，提供 wav2vec2 批量推理及可逆文本规范化（代码为 MIT，权重许可因模型而异）。
 
 ### ASR > 语音翻译
 
@@ -347,6 +351,7 @@
 - [ffmpeg-python](https://github.com/kkroening/ffmpeg-python) ![stars](https://img.shields.io/github/stars/kkroening/ffmpeg-python.svg?cacheSeconds=86400) - FFmpeg Python 绑定，支持复杂滤镜图.
 - [libsndfile](https://github.com/libsndfile/libsndfile) ![stars](https://img.shields.io/github/stars/libsndfile/libsndfile.svg?cacheSeconds=86400) - 跨平台 C 音频 I/O 库（WAV/AIFF/FLAC/OGG 等）。
 - [Symphonia](https://github.com/pdeljanov/Symphonia) ![stars](https://img.shields.io/github/stars/pdeljanov/Symphonia.svg?cacheSeconds=86400) - 纯 Rust 音频解封装/解码库.
+- [TorchCodec](https://github.com/meta-pytorch/torchcodec) ![stars](https://img.shields.io/github/stars/meta-pytorch/torchcodec.svg?cacheSeconds=86400) - PyTorch 音视频读写库，支持将音频解码为张量，也可将音频张量编码成文件。
 
 ### 音频工程 > 重采样与信号处理
 
@@ -459,6 +464,7 @@
 - [UltraEval-Audio](https://github.com/OpenBMB/UltraEval-Audio) ![stars](https://img.shields.io/github/stars/OpenBMB/UltraEval-Audio.svg?cacheSeconds=86400) - 面向语音理解与语音生成模型的统一评测框架，覆盖 34+ 基准任务。
 - [CV3-Eval](https://github.com/QwenAudio/CV3-Eval) ![stars](https://img.shields.io/github/stars/QwenAudio/CV3-Eval.svg?cacheSeconds=86400) - 面向真实场景零样本语音合成的开源评测基准与工具包，覆盖多语言、跨语言与情感克隆设置。
 - [Open ASR Leaderboard](https://github.com/huggingface/open_asr_leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open_asr_leaderboard.svg?cacheSeconds=86400) - 可复现 ASR 基准与排行榜，覆盖英语短音频、长音频和多语种赛道，并统一 WER / RTFx 评测。
+- [Open TTS Leaderboard](https://github.com/huggingface/open-tts-leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open-tts-leaderboard.svg?cacheSeconds=86400) - 可复现的 TTS 评测脚本，支持在多个基准数据集上评估可懂度、生成速度和流式延迟。
 - [SCTK](https://github.com/usnistgov/SCTK) ![stars](https://img.shields.io/github/stars/usnistgov/SCTK.svg?cacheSeconds=86400) - NIST 官方评分工具箱，提供 `sclite`、`asclite`、`rover` 等 ASR 假设与参考文本比对评测工具。
 - [JiWER](https://github.com/jitsi/jiwer) ![stars](https://img.shields.io/github/stars/jitsi/jiwer.svg?cacheSeconds=86400) - 轻量级 Python ASR 误差评测工具，覆盖 WER、MER、WIL、WIP 与 CER，并基于快速最小编辑距离计算。
 - [MeetEval](https://github.com/fgnt/meeteval) ![stars](https://img.shields.io/github/stars/fgnt/meeteval.svg?cacheSeconds=86400) - 面向会议转写评测的工具箱，覆盖 cpWER、ORC WER、MIMO WER、时间约束变体与 DER 包装器。
@@ -537,6 +543,7 @@
 - [J-Moshi](https://github.com/nu-dialogue/j-moshi) ![stars](https://img.shields.io/github/stars/nu-dialogue/j-moshi.svg?cacheSeconds=86400) - 日语全双工语音对话系统。
 - [FLM-Audio](https://github.com/cofe-ai/flm-audio) ![stars](https://img.shields.io/github/stars/cofe-ai/flm-audio.svg?cacheSeconds=86400) - 原生全双工音频-语言模型（同时听/说/内心独白）。
 - [FireRedChat](https://github.com/FireRedTeam/FireRedChat) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedChat.svg?cacheSeconds=86400) - 全双工语音交互自托管方案（含 ASR/TTS/回合管理）。
+- [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) ![stars](https://img.shields.io/github/stars/adventists-ai/sophon-realtime.svg?cacheSeconds=86400) - 可自托管的全双工语音到语音模型系列，支持实时打断，共用 32B 主模型（代码和已发布的系列权重为 Apache-2.0）。
 
 ### 语音大模型 > 实时处理框架
 
