@@ -121,6 +121,7 @@
 - [phonemizer](https://github.com/bootphon/phonemizer) ![stars](https://img.shields.io/github/stars/bootphon/phonemizer.svg?cacheSeconds=86400) - Python text-to-phones converter for many languages using eSpeak, Festival, and other backends.
 - [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) ![stars](https://img.shields.io/github/stars/wenet-e2e/WeTextProcessing.svg?cacheSeconds=86400) - WFST-based text normalization and inverse text normalization for Chinese, English, and Japanese.
 - [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-text-processing.svg?cacheSeconds=86400) - NVIDIA WFST-based text normalization and inverse text normalization for ASR and TTS.
+- [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - Grapheme-to-phoneme engine designed for Kokoro TTS, with language-specific phonemization.
 
 ## Automatic Speech Recognition (ASR)
 
@@ -159,6 +160,7 @@
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-onnx.svg?cacheSeconds=86400) - On-device/offline/streaming ASR+TTS+VAD+enhancement all-in-one (ONNX runtime, no cloud needed).
 - [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-ncnn.svg?cacheSeconds=86400) - On-device real-time ASR + VAD + TTS (ncnn-based, mobile-friendly, no cloud needed).
 - [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - ASR model and tooling optimized for edge devices.
+- [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - Native C++ inference runtime for running supported Nemotron and Parakeet speech models locally.
 
 ### ASR > Multilingual
 
@@ -226,6 +228,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [k2](https://github.com/k2-fsa/k2) ![stars](https://img.shields.io/github/stars/k2-fsa/k2.svg?cacheSeconds=86400) - Differentiable FSA/FST algorithms library (PyTorch-compatible), foundational for ASR recipes.
 - [icefall](https://github.com/k2-fsa/icefall) ![stars](https://img.shields.io/github/stars/k2-fsa/icefall.svg?cacheSeconds=86400) - Speech recipes collection based on k2 + lhotse (streaming transducer/zipformer, etc.).
 - [lhotse](https://github.com/lhotse-speech/lhotse) ![stars](https://img.shields.io/github/stars/lhotse-speech/lhotse.svg?cacheSeconds=86400) - Speech data preparation toolkit with manifests, CutSet abstractions, dataset recipes, and sampling utilities for ASR training.
+- [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Curator.svg?cacheSeconds=86400) - Scalable speech data curation pipelines for transcription, filtering, and preparing training manifests.
 
 ## Voice Cloning
 
@@ -276,6 +279,7 @@ See also [VALL-E X](#tts--zero-shot--few-shot), [OpenVoice](#voice-cloning--zero
 - [Enhanced-RNNoise](https://github.com/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression) ![stars](https://img.shields.io/github/stars/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression.svg?cacheSeconds=86400) - Enhanced RNNoise with feedback suppression + dereverb + denoising.
 - [FastEnhancer](https://github.com/aask1357/fastenhancer) ![stars](https://img.shields.io/github/stars/aask1357/fastenhancer.svg?cacheSeconds=86400) - Speed-optimized streaming neural speech enhancement.
 - [GTCRN](https://github.com/Xiaobin-Rong/gtcrn) ![stars](https://img.shields.io/github/stars/Xiaobin-Rong/gtcrn.svg?cacheSeconds=86400) - Ultra-light speech enhancement model for real-time denoising with strong low-compute performance.
+- [noisereduce](https://github.com/timsainb/noisereduce) ![stars](https://img.shields.io/github/stars/timsainb/noisereduce.svg?cacheSeconds=86400) - Python spectral-gating denoiser with stationary and non-stationary modes for speech and other audio.
 
 ### Audio Enhancement > Music Source Separation
 
@@ -303,6 +307,7 @@ See also [VALL-E X](#tts--zero-shot--few-shot), [OpenVoice](#voice-cloning--zero
 - [NISQA](https://github.com/gabrielmittag/NISQA) ![stars](https://img.shields.io/github/stars/gabrielmittag/NISQA.svg?cacheSeconds=86400) - Non-intrusive speech quality assessment framework with multidimensional quality prediction and reusable training/finetuning pipelines.
 - [torchaudio SQUIM](https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.SQUIM_OBJECTIVE.html) - Official torchaudio speech quality and intelligibility estimators covering objective and subjective prediction bundles.
 - [SIG-Challenge](https://github.com/microsoft/SIG-Challenge) ![stars](https://img.shields.io/github/stars/microsoft/SIG-Challenge.svg?cacheSeconds=86400) - Official benchmark and challenge for real-time speech signal improvement with released assets and subjective evaluation protocols.
+- [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) ![stars](https://img.shields.io/github/stars/vvwangvv/URGENT-MOS.svg?cacheSeconds=86400) - VoiceMOS Challenge baseline for single-recording MOS and pairwise comparative MOS of enhanced speech.
 
 ### Audio Enhancement > AEC (Echo Cancellation)
 
@@ -465,6 +470,7 @@ See also [VALL-E X](#tts--zero-shot--few-shot), [OpenVoice](#voice-cloning--zero
 - [CV3-Eval](https://github.com/QwenAudio/CV3-Eval) ![stars](https://img.shields.io/github/stars/QwenAudio/CV3-Eval.svg?cacheSeconds=86400) - Open benchmark and evaluation toolkit for zero-shot speech synthesis in the wild, covering multilingual, cross-lingual, and emotion cloning settings.
 - [Open ASR Leaderboard](https://github.com/huggingface/open_asr_leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open_asr_leaderboard.svg?cacheSeconds=86400) - Reproducible ASR benchmark and leaderboard covering English short-form, long-form, and multilingual tracks with standardized WER and RTFx evaluation.
 - [Open TTS Leaderboard](https://github.com/huggingface/open-tts-leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open-tts-leaderboard.svg?cacheSeconds=86400) - Reproducible TTS evaluation scripts for intelligibility, generation speed, and streaming latency across benchmark datasets.
+- [FA-Bench](https://github.com/olewave/fa-bench) ![stars](https://img.shields.io/github/stars/olewave/fa-bench.svg?cacheSeconds=86400) - Benchmark for word and phoneme timestamp accuracy in clean and noisy speech; requires separately obtained TIMIT and Buckeye corpora.
 - [SCTK](https://github.com/usnistgov/SCTK) ![stars](https://img.shields.io/github/stars/usnistgov/SCTK.svg?cacheSeconds=86400) - NIST scoring toolkit providing `sclite`, `asclite`, `rover`, and related utilities for ASR hypothesis/reference scoring and comparison.
 - [JiWER](https://github.com/jitsi/jiwer) ![stars](https://img.shields.io/github/stars/jitsi/jiwer.svg?cacheSeconds=86400) - Lightweight Python toolkit for ASR error metrics including WER, MER, WIL, WIP, and CER with fast minimum-edit-distance computation.
 - [MeetEval](https://github.com/fgnt/meeteval) ![stars](https://img.shields.io/github/stars/fgnt/meeteval.svg?cacheSeconds=86400) - Meeting transcription evaluation toolkit covering cpWER, ORC WER, MIMO WER, time-constrained variants, and DER wrappers.
@@ -500,6 +506,7 @@ See also [VALL-E X](#tts--zero-shot--few-shot), [OpenVoice](#voice-cloning--zero
 - [WSChuan-eval](https://github.com/ASLP-lab/WenetSpeech-Chuan#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - Comprehensive Sichuanese benchmark with ASR and TTS subsets for dialectal speech processing.
 - [WSYue-eval](https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - Comprehensive Cantonese benchmark with ASR and zero-shot TTS subsets covering code-switching and diverse domains.
 - [WenetSpeech-Wu-Bench](https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench) - Benchmark for Wu dialect ASR, AST, speaker traits, emotion recognition, TTS, and instruction-following TTS.
+- [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - Human-annotated multilingual ASR and speech translation benchmark covering dialects, accents, and domain-specific speech (CC BY 4.0 dataset).
 - [Whisper-RIR-Mega](https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench) - Paired clean-reverberant benchmark for measuring Whisper-style ASR robustness across room acoustics.
 - [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - SSL-based MOS prediction system widely used as an automatic naturalness metric for TTS.
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - Easy-to-use torch.hub wrappers for speech MOS predictors such as UTMOS.
