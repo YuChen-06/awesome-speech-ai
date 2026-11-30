@@ -63,6 +63,7 @@
 - [Llasa](https://github.com/zhenye234/LLaSA_training) ![stars](https://img.shields.io/github/stars/zhenye234/LLaSA_training.svg?cacheSeconds=86400) - 基于 LLaMA 与单码本 X-Codec2 token 的 TTS，研究训练与推理阶段的计算扩展。
 - [SoulX-Podcast](https://github.com/Soul-AILab/SoulX-Podcast) ![stars](https://img.shields.io/github/stars/Soul-AILab/SoulX-Podcast.svg?cacheSeconds=86400) - 多说话人、多方言的播客式长对话语音生成。
 - [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) ![stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio-EditX.svg?cacheSeconds=86400) - 3B 参数大模型音频编辑模型，可编辑情感、说话风格与副语言特征，并支持零样本 TTS。
+- [Inflect v3](https://github.com/owenawsong/Inflect) ![stars](https://img.shields.io/github/stars/owenawsong/Inflect.svg?cacheSeconds=86400) - 面向本地推理的轻量英语语音合成模型族，提供三种模型规模，Mini 支持 CPU 和 CUDA。
 
 ### TTS > 零样本/少样本
 
@@ -74,6 +75,7 @@
 - [GLM-TTS](https://github.com/zai-org/GLM-TTS) ![stars](https://img.shields.io/github/stars/zai-org/GLM-TTS.svg?cacheSeconds=86400) - 可控/情感表达零样本 TTS（多奖励 RL），支持流式推理.
 - [Sopro](https://github.com/samuel-vitorino/sopro) ![stars](https://img.shields.io/github/stars/samuel-vitorino/sopro.svg?cacheSeconds=86400) - 轻量级实时 TTS + 零样本语音克隆。
 - [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - 支持 23 种语言的 0.6B 零样本 TTS 模型（此版本权重为 Apache-2.0）。
+- [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) ![stars](https://img.shields.io/github/stars/zeroweight-ai/ZeroTTS.svg?cacheSeconds=86400) - 面向越南语的零样本语音合成模型，支持 CPU 上的 ONNX 流式推理。
 
 ### TTS > 扩散/流匹配方法
 
@@ -96,6 +98,7 @@
 - [LLMVoX](https://github.com/mbzuai-oryx/LLMVoX) ![stars](https://img.shields.io/github/stars/mbzuai-oryx/LLMVoX.svg?cacheSeconds=86400) - 面向 LLM 输出的自回归流式 TTS，支持 multi-queue 连续生成，端到端延迟低至 300ms。
 - [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#moss-tts-realtime) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTS.svg?cacheSeconds=86400) - 面向低延迟语音 Agent 的多轮上下文感知实时流式 TTS，采用增量合成，TTFB 约 180ms。
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeTTS.svg?cacheSeconds=86400) - 低延迟流式 TTS 库，封装多种本地与云端引擎。
+- [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - 单音色英语流式语音合成模型，支持本地 CPU、GPU 和浏览器推理。
 
 ### TTS > 服务端与部署
 
@@ -557,7 +560,9 @@
 - [Agent Voice Response (AVR)](https://github.com/agentvoiceresponse/avr-infra) ![stars](https://img.shields.io/github/stars/agentvoiceresponse/avr-infra.svg?cacheSeconds=86400) - 面向 Asterisk AudioSocket 的电话系统优先实时语音 Agent 平台，支持可插拔 ASR、LLM、TTS 与 speech-to-speech 后端。
 - [FastRTC](https://github.com/gradio-app/fastrtc) ![stars](https://img.shields.io/github/stars/gradio-app/fastrtc.svg?cacheSeconds=86400) - 基于 WebRTC/WebSockets 的 Python 实时语音/视频应用框架，内建 turn taking。
 - [Pipecat](https://github.com/pipecat-ai/pipecat) ![stars](https://img.shields.io/github/stars/pipecat-ai/pipecat.svg?cacheSeconds=86400) - 实时语音/多模态 Agent 框架（编排 STT/LLM/TTS）。
+- [StreamCore AI](https://github.com/streamcoreai/streamcore-server) ![stars](https://img.shields.io/github/stars/streamcoreai/streamcore-server.svg?cacheSeconds=86400) - 可自托管的 Go 语音智能体服务，支持 WebRTC、WHIP、SIP 电话桥接及可替换的 STT、LLM 和 TTS 后端。
 - [LiveKit Agents](https://github.com/livekit/agents) ![stars](https://img.shields.io/github/stars/livekit/agents.svg?cacheSeconds=86400) - 实时语音 AI Agent 框架（WebRTC + 多供应商集成）。
+- [Soniqo Speech Core](https://github.com/soniqo/speech-core) ![stars](https://img.shields.io/github/stars/soniqo/speech-core.svg?cacheSeconds=86400) - 端侧 C++ 语音运行时，支持语音活动检测、流式转写、说话人分段和语音合成。
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-framework.svg?cacheSeconds=86400) - 面向实时会话式语音 Agent 的开源框架，支持 RTC/WebSocket 传输、回合检测与语音处理流水线。
 - [Vocode Core](https://github.com/vocodedev/vocode-core) ![stars](https://img.shields.io/github/stars/vocodedev/vocode-core.svg?cacheSeconds=86400) - 语音 Agent 编排库（电话/会议等实时语音应用）。
 - [VoxServe](https://github.com/vox-serve/vox-serve) ![stars](https://img.shields.io/github/stars/vox-serve/vox-serve.svg?cacheSeconds=86400) - 面向 TTS 与 speech-to-speech 模型低延迟、高吞吐推理的流式原生服务引擎。

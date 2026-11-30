@@ -63,6 +63,7 @@
 - [Llasa](https://github.com/zhenye234/LLaSA_training) ![stars](https://img.shields.io/github/stars/zhenye234/LLaSA_training.svg?cacheSeconds=86400) - LLaMA-based TTS on single-codebook X-Codec2 tokens, studying train- and inference-time compute scaling.
 - [SoulX-Podcast](https://github.com/Soul-AILab/SoulX-Podcast) ![stars](https://img.shields.io/github/stars/Soul-AILab/SoulX-Podcast.svg?cacheSeconds=86400) - Multi-speaker, multi-dialect podcast-style long-form dialogue speech generation.
 - [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) ![stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio-EditX.svg?cacheSeconds=86400) - A 3B LLM-based audio editing model for emotion, speaking style, and paralinguistic editing plus zero-shot TTS.
+- [Inflect v3](https://github.com/owenawsong/Inflect) ![stars](https://img.shields.io/github/stars/owenawsong/Inflect.svg?cacheSeconds=86400) - Compact English TTS family for local inference, with three model sizes and CPU and CUDA support for Mini.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -74,6 +75,7 @@
 - [GLM-TTS](https://github.com/zai-org/GLM-TTS) ![stars](https://img.shields.io/github/stars/zai-org/GLM-TTS.svg?cacheSeconds=86400) - Controllable/emotional zero-shot TTS with multi-reward RL, supports streaming.
 - [Sopro](https://github.com/samuel-vitorino/sopro) ![stars](https://img.shields.io/github/stars/samuel-vitorino/sopro.svg?cacheSeconds=86400) - Lightweight real-time TTS with zero-shot voice cloning.
 - [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - Zero-shot TTS model with 0.6B parameters and 23 languages (Apache-2.0 weights for this variant).
+- [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) ![stars](https://img.shields.io/github/stars/zeroweight-ai/ZeroTTS.svg?cacheSeconds=86400) - Vietnamese zero-shot TTS with streaming ONNX inference on CPU.
 
 ### TTS > Diffusion / Flow Matching Methods
 
@@ -96,6 +98,7 @@
 - [LLMVoX](https://github.com/mbzuai-oryx/LLMVoX) ![stars](https://img.shields.io/github/stars/mbzuai-oryx/LLMVoX.svg?cacheSeconds=86400) - Autoregressive streaming TTS for LLM outputs with multi-queue generation and end-to-end latency as low as 300ms.
 - [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#moss-tts-realtime) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTS.svg?cacheSeconds=86400) - Multi-turn context-aware real-time streaming TTS for low-latency voice agents with incremental synthesis and 180 ms TTFB.
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeTTS.svg?cacheSeconds=86400) - Low-latency streaming TTS library wrapping multiple local and cloud engines.
+- [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - Single-voice English streaming TTS with local CPU, GPU, and browser inference.
 
 ### TTS > Server / Deployment
 
@@ -557,7 +560,9 @@ See also [VALL-E X](#tts--zero-shot--few-shot), [OpenVoice](#voice-cloning--zero
 - [Agent Voice Response (AVR)](https://github.com/agentvoiceresponse/avr-infra) ![stars](https://img.shields.io/github/stars/agentvoiceresponse/avr-infra.svg?cacheSeconds=86400) - Telephony-first real-time voice agent platform for Asterisk AudioSocket with pluggable ASR, LLM, TTS, and speech-to-speech backends.
 - [FastRTC](https://github.com/gradio-app/fastrtc) ![stars](https://img.shields.io/github/stars/gradio-app/fastrtc.svg?cacheSeconds=86400) - Python framework for real-time voice/video apps over WebRTC/WebSockets with built-in turn taking.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) ![stars](https://img.shields.io/github/stars/pipecat-ai/pipecat.svg?cacheSeconds=86400) - Open-source framework for building real-time voice/multimodal agents.
+- [StreamCore AI](https://github.com/streamcoreai/streamcore-server) ![stars](https://img.shields.io/github/stars/streamcoreai/streamcore-server.svg?cacheSeconds=86400) - Self-hostable Go voice-agent server with WebRTC and WHIP, SIP bridging, and pluggable STT, LLM, and TTS backends.
 - [LiveKit Agents](https://github.com/livekit/agents) ![stars](https://img.shields.io/github/stars/livekit/agents.svg?cacheSeconds=86400) - Framework for building realtime voice AI agents (WebRTC + multi-provider integrations).
+- [Soniqo Speech Core](https://github.com/soniqo/speech-core) ![stars](https://img.shields.io/github/stars/soniqo/speech-core.svg?cacheSeconds=86400) - On-device C++ speech runtime for voice activity detection, streaming transcription, speaker diarization, and TTS.
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-framework.svg?cacheSeconds=86400) - Open-source framework for real-time conversational voice agents with RTC/WebSocket transport, turn detection, and speech pipelines.
 - [Vocode Core](https://github.com/vocodedev/vocode-core) ![stars](https://img.shields.io/github/stars/vocodedev/vocode-core.svg?cacheSeconds=86400) - Build voice-based LLM agents (telephony/meeting integrations).
 - [VoxServe](https://github.com/vox-serve/vox-serve) ![stars](https://img.shields.io/github/stars/vox-serve/vox-serve.svg?cacheSeconds=86400) - Streaming-native serving engine for low-latency, high-throughput inference of TTS and speech-to-speech models.
