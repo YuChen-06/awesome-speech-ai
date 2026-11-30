@@ -326,6 +326,7 @@
 - [Uformer](https://github.com/felixfuyihui/Uformer) ![stars](https://img.shields.io/github/stars/felixfuyihui/Uformer.svg?cacheSeconds=86400) - UNet + Conformer 用于语音增强与去混响。
 - [RVAE-EM](https://github.com/Audio-WestlakeU/RVAE-EM) ![stars](https://img.shields.io/github/stars/Audio-WestlakeU/RVAE-EM.svg?cacheSeconds=86400) - 基于 RVAE 语音先验与 CTF/EM 推断的生成式单通道语音去混响方法。
 - [Neural-Speech-Dereverberation](https://github.com/DiegoLeon96/Neural-Speech-Dereverberation) ![stars](https://img.shields.io/github/stars/DiegoLeon96/Neural-Speech-Dereverberation.svg?cacheSeconds=86400) - 语音去混响模型集合。
+- [NARA-WPE](https://github.com/fgnt/nara_wpe) ![stars](https://img.shields.io/github/stars/fgnt/nara_wpe.svg?cacheSeconds=86400) - 基于加权预测误差（WPE）的语音去混响工具，支持在线和离线处理。
 
 ## 语音情感识别
 
@@ -365,6 +366,7 @@
 - [zita-resampler](https://kokkinizita.linuxaudio.org/linuxaudio/zita-resampler/resampler.html) - 面向实时处理的高质量 C++ 音频重采样库，提供固定比率与可变比率 SRC API。
 - [libsoxr](https://sourceforge.net/projects/soxr/) - 高质量 SoX 重采样库，面向 PCM 音频提供可配置的固定比率与可变比率采样率转换。
 - [python-soxr](https://github.com/dofuuz/python-soxr) ![stars](https://img.shields.io/github/stars/dofuuz/python-soxr.svg?cacheSeconds=86400) - libsoxr Python 封装（高质量/流式重采样）。
+- [Pedalboard](https://github.com/spotify/pedalboard) ![stars](https://img.shields.io/github/stars/spotify/pedalboard.svg?cacheSeconds=86400) - Python 音频效果库，内置滤波、压缩和噪声门，并支持加载 VST3 与 Audio Unit 插件。
 
 ### 音频工程 > 歌声合成与制作（SVS/Vocal Synth）
 
@@ -390,6 +392,7 @@
 - [torch-audiomentations](https://github.com/iver56/torch-audiomentations) ![stars](https://img.shields.io/github/stars/iver56/torch-audiomentations.svg?cacheSeconds=86400) - PyTorch 音频数据增强库。
 - [AugLy](https://github.com/facebookresearch/AugLy) ![stars](https://img.shields.io/github/stars/facebookresearch/AugLy.svg?cacheSeconds=86400) - Meta 开源的多模态增强库，含专门的音频模块、可组合变换与变换元数据，适合鲁棒性训练与评测。
 - [WavAugment](https://github.com/facebookresearch/WavAugment) ![stars](https://img.shields.io/github/stars/facebookresearch/WavAugment.svg?cacheSeconds=86400) - 已归档的 Meta 时域音频/语音数据增强库，基于 PyTorch 与 libsox。
+- [TorchRIR](https://github.com/taishi-n/torchrir) ![stars](https://img.shields.io/github/stars/taishi-n/torchrir.svg?cacheSeconds=86400) - 基于 PyTorch 的房间脉冲响应仿真工具，支持静态场景、移动声源或移动麦克风（两者不同时移动）。
 
 ### 音频工程 > 降噪插件
 
