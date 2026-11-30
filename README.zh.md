@@ -142,6 +142,7 @@
 - [FireRedASR](https://github.com/FireRedTeam/FireRedASR) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedASR.svg?cacheSeconds=86400) - 工业级普通话、中文方言与英语 ASR 模型（AED 与 LLM 两种结构），并支持歌词识别。
 - [Distil-Whisper](https://github.com/huggingface/distil-whisper) ![stars](https://img.shields.io/github/stars/huggingface/distil-whisper.svg?cacheSeconds=86400) - Whisper 蒸馏版本，速度约快 6 倍、体积减半，WER 差距在 1% 以内。
 - [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) - 2B 参数英语语音识别开放权重模型（Qwen3-ASR 架构，CC BY-NC 4.0），在 Open ASR v1.16.3 上取得 5.52% 平均 WER，提供 BF16、GGUF、ONNX 与 MLX 权重。
+- [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - 支持通过提示词切换带说话人标签的转写或词级时间戳（权重为 Apache-2.0）。
 
 ### ASR > 实时/流式
 
@@ -155,6 +156,7 @@
 - [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeSTT.svg?cacheSeconds=86400) - 低延迟语音转文字库，内置 VAD、唤醒词激活与即时转写。
 - [WhisperLive](https://github.com/collabora/WhisperLive) ![stars](https://img.shields.io/github/stars/collabora/WhisperLive.svg?cacheSeconds=86400) - 近实时 Whisper 转写服务端与客户端，支持 faster-whisper / TensorRT 后端。
 - [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - 支持 13 种语言的原生流式转写模型，解码延迟可配置（权重为 Apache-2.0）。
+- [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - 支持英语流式转写，以及英译日、德、俄和日译英的同声语音到文本翻译。
 
 ### ASR > 端侧优化
 
@@ -176,6 +178,7 @@
 
 多语言 ASR 基础模型请参见上方的 Whisper 与 Vosk。
 - [Dolphin](https://github.com/DataoceanAI/Dolphin) ![stars](https://img.shields.io/github/stars/DataoceanAI/Dolphin.svg?cacheSeconds=86400) - 多语言多任务 ASR 模型，侧重东方语言与中国方言。
+- [GigaAM Multilingual](https://huggingface.co/ai-sage/GigaAM-Multilingual) - 基于 Conformer-CTC 的语音识别模型族，含 220M 与 600M 版本，在俄语、哈萨克语、吉尔吉斯语和乌兹别克语上提供评测（权重为 MIT）。
 
 ### ASR > VAD 与语音活动检测
 
@@ -199,6 +202,7 @@
 - [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?cacheSeconds=86400) - 基于 Whisper 的转写流水线，结合说话人分离输出带说话人标签的转写。
 - [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo 流式说话人分离模型（最多 4 人），使用按到达顺序排列的说话人缓存（CC-BY-4.0）。
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - pyannote.audio 发布的开放权重说话人分离流水线，CC-BY-4.0 许可。
+- [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - 支持流式与离线说话人分段，最多区分 8 位说话人（权重为 OpenMDW-1.1）。
 
 ### ASR > 说话人验证/识别
 

@@ -142,6 +142,7 @@
 - [FireRedASR](https://github.com/FireRedTeam/FireRedASR) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedASR.svg?cacheSeconds=86400) - Industrial-grade Mandarin, Chinese dialect, and English ASR models (AED and LLM variants) with lyrics recognition.
 - [Distil-Whisper](https://github.com/huggingface/distil-whisper) ![stars](https://img.shields.io/github/stars/huggingface/distil-whisper.svg?cacheSeconds=86400) - Distilled Whisper variants that are about 6x faster and 50% smaller within 1% WER.
 - [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) - Open-weight 2B English ASR model (Qwen3-ASR architecture, CC BY-NC 4.0) with 5.52% Open ASR v1.16.3 average WER and BF16, GGUF, ONNX, and MLX weights.
+- [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - Speech recognition model with prompt-selectable speaker-attributed transcription or word-level timestamps (Apache-2.0 weights).
 
 ### ASR > Real-time / Streaming
 
@@ -155,6 +156,7 @@
 - [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeSTT.svg?cacheSeconds=86400) - Low-latency speech-to-text library with VAD, wake-word activation, and instant transcription.
 - [WhisperLive](https://github.com/collabora/WhisperLive) ![stars](https://img.shields.io/github/stars/collabora/WhisperLive.svg?cacheSeconds=86400) - Nearly-live Whisper transcription server and clients with faster-whisper / TensorRT backends.
 - [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - Native streaming transcription model for 13 languages with configurable decoding delay (Apache-2.0 weights).
+- [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - Streaming English transcription and simultaneous speech-to-text translation from English to Japanese, German, or Russian, and from Japanese to English.
 
 ### ASR > On-Device / Edge
 
@@ -176,6 +178,7 @@
 
 For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Dolphin](https://github.com/DataoceanAI/Dolphin) ![stars](https://img.shields.io/github/stars/DataoceanAI/Dolphin.svg?cacheSeconds=86400) - Multilingual multitask ASR model focused on Eastern languages and Chinese dialects.
+- [GigaAM Multilingual](https://huggingface.co/ai-sage/GigaAM-Multilingual) - Conformer-CTC ASR family with 220M and 600M models evaluated on Russian, Kazakh, Kyrgyz, and Uzbek (MIT weights).
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -199,6 +202,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?cacheSeconds=86400) - Whisper-based transcription pipeline combined with speaker diarization for speaker-attributed transcripts.
 - [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo streaming diarization model for up to 4 speakers using an arrival-order speaker cache (CC-BY-4.0).
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - Open-weight pyannote.audio speaker diarization pipeline released under CC-BY-4.0.
+- [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - Streaming and offline speaker diarization with up to eight speakers (OpenMDW-1.1 weights).
 
 ### ASR > Speaker Verification / Recognition
 
