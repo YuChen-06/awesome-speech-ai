@@ -438,15 +438,18 @@ See also [VALL-E X](#tts--zero-shot--few-shot), [OpenVoice](#voice-cloning--zero
 - [Libri-Light](https://github.com/facebookresearch/libri-light) ![stars](https://img.shields.io/github/stars/facebookresearch/libri-light.svg?cacheSeconds=86400) - Large-scale unlabeled English speech dataset for self-supervised learning (Archived).
 - [Common Voice](https://github.com/common-voice/common-voice) ![stars](https://img.shields.io/github/stars/common-voice/common-voice.svg?cacheSeconds=86400) - Community-driven multilingual speech dataset.
 - [FLEURS](https://huggingface.co/datasets/google/fleurs) - Multilingual speech dataset (many languages) for ASR evaluation.
+- [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) - Read, extemporaneous, and conversational speech across 22 Indian languages (CC BY 4.0; access agreement required).
 - [Multilingual LibriSpeech (MLS)](https://www.openslr.org/94) - Large-scale multilingual speech dataset for ASR.
 - [VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) - English multi-speaker speech corpus with 110 speakers, diverse accents, and roughly 400 utterances per speaker, widely used in TTS and voice cloning.
 - [VoxPopuli](https://github.com/facebookresearch/voxpopuli) ![stars](https://img.shields.io/github/stars/facebookresearch/voxpopuli.svg?cacheSeconds=86400) - Multilingual speech corpus from European Parliament recordings for ASR/ST research (Archived).
 - [VoxpopuliTTS](https://voxpopulitts.github.io/) - 30K-hour multilingual TTS-oriented corpus refined from VoxPopuli for zero-shot speech generation and related synthesis tasks.
 - [AISHELL-1](https://www.openslr.org/33) - Mandarin speech corpus for ASR.
+- [Kazakh Speech Corpus (KSC)](https://www.openslr.org/102) - Crowdsourced Kazakh read-speech corpus with about 332 hours of transcribed audio for ASR (CC BY 4.0).
 - [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech.svg?cacheSeconds=86400) - Large-scale English speech corpus for ASR/SLU research.
 - [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) - 100-hour multimodal meeting corpus with close-talk and far-field audio plus rich meeting annotations.
 - [Switchboard-1 Release 2](https://catalog.ldc.upenn.edu/LDC97S62) - Classic English conversational telephone-speech corpus of roughly 260 hours and about 2,400 calls, widely used for ASR and speaker research.
 - [VoxKnesset](https://huggingface.co/datasets/yanirmr/VoxKnesset) - Longitudinal Hebrew parliamentary speech dataset with age and demographic metadata for speaker and speech modeling.
+- [Samrómur Milljón](https://huggingface.co/datasets/language-and-voice-lab/samromur_milljon) - Icelandic read-speech corpus with roughly one million automatically verified utterances (CC BY 4.0).
 - [GigaSpeech2](https://github.com/SpeechColab/GigaSpeech2) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech2.svg?cacheSeconds=86400) - Official large-scale multi-domain ASR corpus for low-resource languages with automated crawling and transcript refinement.
 - [LEMAS](https://lemas-project.github.io/LEMAS-Project/) - 150K-hour multilingual audio suite with word-level timestamps for TTS, speech editing, and related generative speech tasks.
 - [Swivuriso](https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices) - Large-scale multilingual South African speech dataset targeting 3,000 hours across 7 languages for low-resource ASR research.
@@ -520,6 +523,7 @@ See also [VALL-E X](#tts--zero-shot--few-shot), [OpenVoice](#voice-cloning--zero
 - [WSYue-eval](https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - Comprehensive Cantonese benchmark with ASR and zero-shot TTS subsets covering code-switching and diverse domains.
 - [WenetSpeech-Wu-Bench](https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench) - Benchmark for Wu dialect ASR, AST, speaker traits, emotion recognition, TTS, and instruction-following TTS.
 - [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - Human-annotated multilingual ASR and speech translation benchmark covering dialects, accents, and domain-specific speech (CC BY 4.0 dataset).
+- [Puno Quechua ASR benchmark](https://github.com/QuechuaBase/asr-puno-quechua) ![stars](https://img.shields.io/github/stars/QuechuaBase/asr-puno-quechua.svg?cacheSeconds=86400) - Reproducible ASR splits and evaluation for Puno Quechua read and spontaneous speech; Common Voice audio is obtained separately.
 - [Whisper-RIR-Mega](https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench) - Paired clean-reverberant benchmark for measuring Whisper-style ASR robustness across room acoustics.
 - [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - SSL-based MOS prediction system widely used as an automatic naturalness metric for TTS.
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - Easy-to-use torch.hub wrappers for speech MOS predictors such as UTMOS.

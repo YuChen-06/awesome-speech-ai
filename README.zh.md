@@ -438,15 +438,18 @@
 - [Libri-Light](https://github.com/facebookresearch/libri-light) ![stars](https://img.shields.io/github/stars/facebookresearch/libri-light.svg?cacheSeconds=86400) - 大规模未标注英语语音数据集，常用于自监督预训练（已归档）。
 - [Common Voice](https://github.com/common-voice/common-voice) ![stars](https://img.shields.io/github/stars/common-voice/common-voice.svg?cacheSeconds=86400) - 社区驱动的多语种语音数据集。
 - [FLEURS](https://huggingface.co/datasets/google/fleurs) - 多语种语音数据集（覆盖多语言），常用于 ASR 评测.
+- [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) - 覆盖印度 22 种语言的朗读、即兴与对话语音语料（CC BY 4.0，需接受访问协议）。
 - [Multilingual LibriSpeech (MLS)](https://www.openslr.org/94) - 大规模多语种语音数据集（ASR）。
 - [VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) - 经典英语多说话人语音语料，覆盖 110 位不同口音说话人与约 400 句每人录音，常用于 TTS 与语音克隆。
 - [VoxPopuli](https://github.com/facebookresearch/voxpopuli) ![stars](https://img.shields.io/github/stars/facebookresearch/voxpopuli.svg?cacheSeconds=86400) - 多语种语音语料（欧盟议会录音），常用于 ASR/语音翻译研究（已归档）。
 - [VoxpopuliTTS](https://voxpopulitts.github.io/) - 基于 VoxPopuli 精炼得到的 30K 小时多语种 TTS 语料，适用于零样本语音生成及相关合成任务。
 - [AISHELL-1](https://www.openslr.org/33) - 普通话语音识别数据集.
+- [Kazakh Speech Corpus (KSC)](https://www.openslr.org/102) - 面向哈萨克语 ASR 的众包朗读语料，含约 332 小时已转写语音（CC BY 4.0）。
 - [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech.svg?cacheSeconds=86400) - 大规模英语语音语料，用于 ASR/SLU 研究.
 - [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) - 100 小时多模态会议语料，包含近讲与远场音频以及丰富的会议标注。
 - [Switchboard-1 Release 2](https://catalog.ldc.upenn.edu/LDC97S62) - 经典英语电话会话语音语料，约 260 小时、2,400 通双声道通话，广泛用于 ASR 与说话人研究。
 - [VoxKnesset](https://huggingface.co/datasets/yanirmr/VoxKnesset) - 带年龄与人口统计元数据的希伯来语议会纵向语音数据集，适用于说话人与语音建模研究。
+- [Samrómur Milljón](https://huggingface.co/datasets/language-and-voice-lab/samromur_milljon) - 冰岛语朗读语料，含约 100 万条经自动核验的录音（CC BY 4.0）。
 - [GigaSpeech2](https://github.com/SpeechColab/GigaSpeech2) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech2.svg?cacheSeconds=86400) - 面向低资源语言的官方大规模多领域 ASR 语料库，含自动爬取与转写修正流程。
 - [LEMAS](https://lemas-project.github.io/LEMAS-Project/) - 150K 小时多语种音频套件，带词级时间戳，适用于 TTS、语音编辑与生成式语音任务。
 - [Swivuriso](https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices) - 面向 7 种南非语言、目标规模 3,000 小时的大型多语种语音数据集，适合低资源 ASR 研究。
@@ -520,6 +523,7 @@
 - [WSYue-eval](https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - 粤语综合评测基准，包含 ASR 与零样本 TTS 子集，覆盖代码混说与多样化场景。
 - [WenetSpeech-Wu-Bench](https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench) - 吴语语音处理综合基准，覆盖 ASR、AST、说话人属性、情感识别、TTS 与指令 TTS。
 - [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - 人工标注的多语种 ASR 与语音翻译评测集，覆盖方言、口音及垂直领域语音（数据集为 CC BY 4.0）。
+- [Puno Quechua ASR benchmark](https://github.com/QuechuaBase/asr-puno-quechua) ![stars](https://img.shields.io/github/stars/QuechuaBase/asr-puno-quechua.svg?cacheSeconds=86400) - 提供普诺克丘亚语朗读和自发语音的可复现 ASR 数据划分与评测，Common Voice 音频需单独获取。
 - [Whisper-RIR-Mega](https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench) - 成对干净/混响语音基准，用于评测 Whisper 类 ASR 在房间声学条件下的鲁棒性。
 - [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - 基于自监督模型的 MOS 预测系统，常用作 TTS 自然度自动指标。
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - 易用的语音 MOS 预测器封装（torch.hub），包括 UTMOS 等。
