@@ -50,7 +50,7 @@
 - [Parler-TTS](https://github.com/huggingface/parler-tts) ![stars](https://img.shields.io/github/stars/huggingface/parler-tts.svg?cacheSeconds=86400) - 自然语言提示控制的 TTS 实现。
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) ![stars](https://img.shields.io/github/stars/myshell-ai/MeloTTS.svg?cacheSeconds=86400) - 多语言 TTS 库。
 - [Fish Speech](https://github.com/fishaudio/fish-speech) ![stars](https://img.shields.io/github/stars/fishaudio/fish-speech.svg?cacheSeconds=86400) - 多语言/表现力 TTS。
-- [KittenTTS](https://github.com/KittenML/KittenTTS) ![stars](https://img.shields.io/github/stars/KittenML/KittenTTS.svg?cacheSeconds=86400) - 轻量级 ONNX TTS 库，提供适合 CPU 运行的小模型和内置声音。
+- [KittenTTS](https://github.com/KittenML/KittenTTS) ![stars](https://img.shields.io/github/stars/KittenML/KittenTTS.svg?cacheSeconds=86400) - 适合 CPU 运行的 TTS 库，提供 KittenTTS 2 Mini、Nano 和 Pico 多语种 ONNX 模型。
 - [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) ![stars](https://img.shields.io/github/stars/canopyai/orpheus-tts.svg?cacheSeconds=86400) - 基于 Llama-3b 的 TTS，支持情感控制与流式推理.
 - [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTSD.svg?cacheSeconds=86400) - 长时对话语音生成模型，支持多说话人表达式合成与零样本语音克隆。
 - [CSM](https://github.com/SesameAILabs/csm) ![stars](https://img.shields.io/github/stars/SesameAILabs/csm.svg?cacheSeconds=86400) - Sesame 对话式语音生成模型，基于文本与语音上下文，采用 Llama 主干和 Mimi 音频解码器。
@@ -107,7 +107,7 @@
 - [Mimic 3](https://github.com/MycroftAI/mimic3) ![stars](https://img.shields.io/github/stars/MycroftAI/mimic3.svg?cacheSeconds=86400) - Mycroft 生态的本地神经 TTS 引擎（端侧/离线部署友好）。
 - [Piper (维护版)](https://github.com/OHF-Voice/piper1-gpl) ![stars](https://img.shields.io/github/stars/OHF-Voice/piper1-gpl.svg?cacheSeconds=86400) - 快速本地 TTS 引擎。
 - [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) ![stars](https://img.shields.io/github/stars/MrHryhorii/SmartStack.svg?cacheSeconds=86400) - 本地 C#/.NET TTS 服务端，结合 Piper 语音合成与 OpenVoice V2 声音克隆，支持实时流式输出、OpenAI 兼容 API，并可在 Windows 和 Linux 上运行。
-- [VibeVoice](https://github.com/microsoft/VibeVoice) ![stars](https://img.shields.io/github/stars/microsoft/VibeVoice.svg?cacheSeconds=86400) - 长对话 TTS，支持 90 分钟对话与 4 个说话人.
+- [VibeVoice](https://github.com/microsoft/VibeVoice) ![stars](https://img.shields.io/github/stars/microsoft/VibeVoice.svg?cacheSeconds=86400) - 语音研究工具库，Realtime-0.5B 支持流式文本输入；原版长对话多说话人 TTS 代码已移除。
 - [Parler-tts-streaming (SSE)](https://github.com/inferless/Parler-tts-streaming) ![stars](https://img.shields.io/github/stars/inferless/Parler-tts-streaming.svg?cacheSeconds=86400) - Parler-TTS 的 SSE 流式音频输出示例。
 - [Home Assistant Piper Add-on](https://github.com/home-assistant/addons/tree/master/piper) ![stars](https://img.shields.io/github/stars/home-assistant/addons.svg?cacheSeconds=86400) - Home Assistant 官方 Piper 插件。
 - [StyleTTS-WebUI](https://github.com/JarodMica/StyleTTS-WebUI) ![stars](https://img.shields.io/github/stars/JarodMica/StyleTTS-WebUI.svg?cacheSeconds=86400) - StyleTTS2 的 WebUI 封装。
@@ -143,7 +143,7 @@
 - [Kyutai Hibiki](https://github.com/kyutai-labs/hibiki) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki.svg?cacheSeconds=86400) - 流式语音到语音翻译（S2ST）系统.
 - [Hibiki-Zero](https://github.com/kyutai-labs/hibiki-zero) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki-zero.svg?cacheSeconds=86400) - 实时多语种语音翻译（支持 voice transfer，MIT）。
 - [NAST-S2x](https://github.com/ictnlp/NAST-S2x) ![stars](https://img.shields.io/github/stars/ictnlp/NAST-S2x.svg?cacheSeconds=86400) - 非自回归端到端同时同传模型（S2S & S2T）。
-- [whisper_streaming](https://github.com/ufal/whisper_streaming) ![stars](https://img.shields.io/github/stars/ufal/whisper_streaming.svg?cacheSeconds=86400) - Whisper 实时流式识别，支持增量处理.
+- [SimulStreaming](https://github.com/ufal/SimulStreaming) ![stars](https://img.shields.io/github/stars/ufal/SimulStreaming.svg?cacheSeconds=86400) - 基于 Whisper 的增量转写与翻译，可选接入 EuroLLM 翻译；为 [WhisperStreaming](https://github.com/ufal/whisper_streaming) 的后续项目。
 - [sherpa](https://github.com/k2-fsa/sherpa) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa.svg?cacheSeconds=86400) - 流式 ASR 推理/服务框架（PyTorch，部署友好）。
 - [Nemotron Speech ASR (weights)](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b) - 超低延迟流式 ASR 权重。
 - [StreamSpeech](https://github.com/ictnlp/StreamSpeech) ![stars](https://img.shields.io/github/stars/ictnlp/StreamSpeech.svg?cacheSeconds=86400) - “All-in-One” 流式模型：ASR+ST+TTS（同声传译方向）。
