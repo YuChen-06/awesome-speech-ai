@@ -304,7 +304,9 @@
 - [pystoi](https://github.com/mpariente/pystoi) ![stars](https://img.shields.io/github/stars/mpariente/pystoi.svg?cacheSeconds=86400) - STOI（Short-Time Objective Intelligibility）指标的 Python 实现.
 - [PESQ](https://github.com/ludlows/PESQ) ![stars](https://img.shields.io/github/stars/ludlows/PESQ.svg?cacheSeconds=86400) - PESQ（Perceptual Evaluation of Speech Quality）Python 封装.
 - [ViSQOL](https://github.com/google/visqol) ![stars](https://img.shields.io/github/stars/google/visqol.svg?cacheSeconds=86400) - Google 开源的全参考感知语音/音频质量指标，提供 MOS-LQO 评分、speech mode、CLI 与 C++/Python API。
+- [fast_bss_eval](https://github.com/fakufaku/fast_bss_eval) ![stars](https://img.shields.io/github/stars/fakufaku/fast_bss_eval.svg?cacheSeconds=86400) - 基于 NumPy 和 PyTorch 实现 BSS Eval 指标，用参考信号评估源分离结果。
 - [NISQA](https://github.com/gabrielmittag/NISQA) ![stars](https://img.shields.io/github/stars/gabrielmittag/NISQA.svg?cacheSeconds=86400) - 非侵入式语音质量评估框架，支持多维质量预测，并提供可复用的训练与微调流程。
+- [SHEET](https://github.com/unilight/sheet) ![stars](https://img.shields.io/github/stars/unilight/sheet.svg?cacheSeconds=86400) - 用于训练及评估语音 MOS 预测模型的工具箱，提供可复现训练配方和预训练模型。
 - [torchaudio SQUIM](https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.SQUIM_OBJECTIVE.html) - torchaudio 官方语音质量与可懂度估计工具，覆盖 objective / subjective 两类预测 bundle。
 - [SIG-Challenge](https://github.com/microsoft/SIG-Challenge) ![stars](https://img.shields.io/github/stars/microsoft/SIG-Challenge.svg?cacheSeconds=86400) - 官方实时语音信号改进 benchmark / challenge，提供测试资源与主观评测协议。
 - [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) ![stars](https://img.shields.io/github/stars/vvwangvv/URGENT-MOS.svg?cacheSeconds=86400) - VoiceMOS Challenge 的增强语音质量评估基线，可预测单段语音 MOS 及两段语音的比较评分 CMOS。
@@ -383,6 +385,7 @@
 - [Parselmouth](https://github.com/YannickJadoul/Parselmouth) ![stars](https://img.shields.io/github/stars/YannickJadoul/Parselmouth.svg?cacheSeconds=86400) - Praat 的 Python 接口：以 Pythonic 方式调用 Praat 语音分析算法。
 - [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) ![stars](https://img.shields.io/github/stars/sonic-visualiser/sonic-visualiser.svg?cacheSeconds=86400) - 音频（含语音）可视化/分析/标注桌面工具。
 - [AudioLens](https://github.com/SimZhou/vscode-audiolens) ![stars](https://img.shields.io/github/stars/SimZhou/vscode-audiolens.svg?cacheSeconds=86400) - VS Code 音频检查扩展，支持逐声道波形、频谱、原始 PCM 参数及 Remote SSH，适用于语音数据集排障（Apache-2.0）。
+- [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) ![stars](https://img.shields.io/github/stars/csteinmetz1/pyloudnorm.svg?cacheSeconds=86400) - 实现 ITU-R BS.1770-4 综合响度测量和响度归一化的 Python 工具，可用于音频质检。
 
 ### 音频工程 > 数据增强
 
