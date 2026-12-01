@@ -64,6 +64,7 @@
 - [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) ![stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio-EditX.svg?cacheSeconds=86400) - 3B 参数大模型音频编辑模型，可编辑情感、说话风格与副语言特征，并支持零样本 TTS。
 - [Inflect v3](https://github.com/owenawsong/Inflect) ![stars](https://img.shields.io/github/stars/owenawsong/Inflect.svg?cacheSeconds=86400) - 面向本地推理的轻量英语语音合成模型族，提供三种模型规模，Mini 支持 CPU 和 CUDA。
 - [Ninada](https://github.com/hemanth/ninada) ![stars](https://img.shields.io/github/stars/hemanth/ninada.svg?cacheSeconds=86400) - 支持古典梵语、印度英语及另外十种印度语言的本地 ONNX 语音合成模型，提供浏览器、Node.js 和 Python 运行方式。
+- [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) ![stars](https://img.shields.io/github/stars/ekambrar100/Libra-TTS.svg?cacheSeconds=86400) - 基于 Qwen3-TTS 蒸馏，支持 16 种语言和 8 种预设音色，可通过 ONNX、MLX 或 CUDA 本地推理（权重为 Apache-2.0）。
 
 ### TTS > 零样本/少样本
 
@@ -118,6 +119,8 @@
 - [StyleTTS-WebUI](https://github.com/JarodMica/StyleTTS-WebUI) ![stars](https://img.shields.io/github/stars/JarodMica/StyleTTS-WebUI.svg?cacheSeconds=86400) - StyleTTS2 的 WebUI 封装。
 - [StyleTTS2_GUI](https://github.com/effusiveperiscope/StyleTTS2_GUI) ![stars](https://img.shields.io/github/stars/effusiveperiscope/StyleTTS2_GUI.svg?cacheSeconds=86400) - StyleTTS2 的 Windows GUI 打包。
 - [SilentVoice](https://github.com/blaite164/SilentVoice-TTS) ![stars](https://img.shields.io/github/stars/blaite164/SilentVoice-TTS.svg?cacheSeconds=86400) - Windows 实时语音合成桌面应用，集成本地 CPU/GPU 模型、OpenVoice v2 和云端 TTS API，支持本地或云端大模型纠错、游戏内浮层和 OBS 字幕。
+- [any-tts](https://github.com/Rheosoph/any-tts) ![stars](https://img.shields.io/github/stars/Rheosoph/any-tts.svg?cacheSeconds=86400) - 通过统一接口在本地运行 Kokoro、Qwen3-TTS 等模型的 Rust 推理库（模型许可各异）。
+- [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - 支持逐词同步高亮和命令行批量转换的离线桌面朗读工具，使用 Kokoro-82M 模型。
 
 ### TTS > 文本前端（G2P/文本归一化）
 
@@ -127,6 +130,7 @@
 - [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-text-processing.svg?cacheSeconds=86400) - NVIDIA 基于 WFST 的文本归一化与逆文本归一化工具，服务 ASR 与 TTS。
 - [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - 为 Kokoro TTS 设计的字素转音素工具，提供按语言区分的音素转换。
 - [RenikudPlus](https://github.com/maxmelichov/RenikudPlus) ![stars](https://img.shields.io/github/stars/maxmelichov/RenikudPlus.svg?cacheSeconds=86400) - 希伯来语文本前端，支持带重音标记的 IPA 和可选元音符号。
+- [yomi](https://github.com/hdae/yomi) ![stars](https://img.shields.io/github/stars/hdae/yomi.svg?cacheSeconds=86400) - 可在浏览器本地运行的 TypeScript 日语字素转音素前端，可输出音高重音位置和重音短语边界。
 
 ## 自动语音识别 ASR
 
@@ -186,6 +190,8 @@
 - [GigaAM Multilingual v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2) - 覆盖 21 种语言的 776M RNN-T 语音识别模型，支持全上下文和流式识别，可输出原始或格式化转写（权重为 MIT）。
 - [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) ![stars](https://img.shields.io/github/stars/ufakai/ufakzeka-kulak.svg?cacheSeconds=86400) - 小型土耳其语识别模型，支持 CPU 离线推理和 NeMo、ONNX、GGUF、MLX 格式。
 - [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - 日语识别工具和预训练模型，支持 sherpa-onnx、NeMo 和 ESPnet。
+- [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - 基于 Whisper 微调的越南语语音识别模型，训练语音覆盖多种越南语口音。
+- [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - 基于 Whisper Small 微调，使用人工转写语音训练，输出拉丁字母书写的乌兹别克语文本（权重为 Apache-2.0）。
 
 ### ASR > VAD 与语音活动检测
 
@@ -211,6 +217,8 @@
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - 可本地运行的说话人分离流水线，模型权重为 CC BY 4.0；下载前须接受 Hugging Face 的访问条件。
 - [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - 支持流式与离线说话人分段，最多区分 8 位说话人（权重为 OpenMDW-1.1）。
 - [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - 基于 Whisper large-v3 微调，输出带说话人标签和词级时间戳的转写，并标注非语音事件（代码与权重均为 MIT）。
+- [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Transcribe-Diarize.svg?cacheSeconds=86400) - 联合完成长音频多语言转写和说话人分段，并输出时间戳（代码与权重均为 Apache-2.0）。
+- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - 利用外部提供的说话人分段结果转写英语会议音频，按说话人输出带时间戳的文本（权重为 CC BY 4.0）。
 
 ### ASR > 说话人验证/识别
 
@@ -465,6 +473,7 @@
 - [WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Wu-Repo.svg?cacheSeconds=86400) - 面向吴语的多维标注大规模语音语料库，含转写、翻译、情感标签与说话人属性。
 - [WenetSpeech-Yue](https://github.com/ASLP-lab/WenetSpeech-Yue) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - 面向粤语的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 基准资源。
 - [SynParaSpeech](https://github.com/ShawnPi233/SynParaSpeech) - 面向语音生成与理解的副语言语音数据集与合成流程，提供带时间戳的非言语事件标注。
+- [NaijaS2ST](https://huggingface.co/datasets/McGill-NLP/NaijaS2ST) - 多口音平行语音翻译基准，将豪萨语、伊博语、约鲁巴语和尼日利亚皮钦语分别与英语配对。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -535,6 +544,7 @@
 - [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - 基于自监督模型的 MOS 预测系统，常用作 TTS 自然度自动指标。
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - 易用的语音 MOS 预测器封装（torch.hub），包括 UTMOS 等。
 - [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) ![stars](https://img.shields.io/github/stars/sjtuayj/OpenSTBench.svg?cacheSeconds=86400) - 面向离线和流式语音翻译的评测工具，覆盖翻译质量、语音质量和延迟。
+- [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - 评测短音频和长音频的同声语音翻译，重新切分长段输出后衡量翻译质量与延迟。
 
 ## 语音大模型与实时系统
 

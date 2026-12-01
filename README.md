@@ -64,6 +64,7 @@
 - [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) ![stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio-EditX.svg?cacheSeconds=86400) - A 3B LLM-based audio editing model for emotion, speaking style, and paralinguistic editing plus zero-shot TTS.
 - [Inflect v3](https://github.com/owenawsong/Inflect) ![stars](https://img.shields.io/github/stars/owenawsong/Inflect.svg?cacheSeconds=86400) - Compact English TTS family for local inference, with three model sizes and CPU and CUDA support for Mini.
 - [Ninada](https://github.com/hemanth/ninada) ![stars](https://img.shields.io/github/stars/hemanth/ninada.svg?cacheSeconds=86400) - Local ONNX TTS for Classical Sanskrit, Indian English, and ten other Indian languages, with browser, Node.js, and Python runtimes.
+- [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) ![stars](https://img.shields.io/github/stars/ekambrar100/Libra-TTS.svg?cacheSeconds=86400) - Distilled Qwen3-TTS model with 16 languages, eight preset voices, and local inference via ONNX, MLX, or CUDA (Apache-2.0 weights).
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -118,6 +119,8 @@
 - [StyleTTS-WebUI](https://github.com/JarodMica/StyleTTS-WebUI) ![stars](https://img.shields.io/github/stars/JarodMica/StyleTTS-WebUI.svg?cacheSeconds=86400) - WebUI wrapper for StyleTTS2.
 - [StyleTTS2_GUI](https://github.com/effusiveperiscope/StyleTTS2_GUI) ![stars](https://img.shields.io/github/stars/effusiveperiscope/StyleTTS2_GUI.svg?cacheSeconds=86400) - Windows GUI packaging for StyleTTS2.
 - [SilentVoice](https://github.com/blaite164/SilentVoice-TTS) ![stars](https://img.shields.io/github/stars/blaite164/SilentVoice-TTS.svg?cacheSeconds=86400) - Windows real-time TTS desktop app aggregating local CPU/GPU TTS models, OpenVoice v2, and cloud APIs with local/cloud LLM typo correction, game overlay, and OBS subtitles.
+- [any-tts](https://github.com/Rheosoph/any-tts) ![stars](https://img.shields.io/github/stars/Rheosoph/any-tts.svg?cacheSeconds=86400) - Rust inference library with a unified API for local synthesis via Kokoro, Qwen3-TTS, and other model backends (model terms vary).
+- [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - Offline desktop read-aloud app with synchronized word highlighting and batch conversion via a command-line tool, using Kokoro-82M.
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 
@@ -127,6 +130,7 @@
 - [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-text-processing.svg?cacheSeconds=86400) - NVIDIA WFST-based text normalization and inverse text normalization for ASR and TTS.
 - [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - Grapheme-to-phoneme engine designed for Kokoro TTS, with language-specific phonemization.
 - [RenikudPlus](https://github.com/maxmelichov/RenikudPlus) ![stars](https://img.shields.io/github/stars/maxmelichov/RenikudPlus.svg?cacheSeconds=86400) - Hebrew text frontend with stress-marked IPA and optional vowel points.
+- [yomi](https://github.com/hdae/yomi) ![stars](https://img.shields.io/github/stars/hdae/yomi.svg?cacheSeconds=86400) - Browser-local Japanese grapheme-to-phoneme frontend in TypeScript that outputs pitch-accent positions and accent-phrase boundaries.
 
 ## Automatic Speech Recognition (ASR)
 
@@ -186,6 +190,8 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [GigaAM Multilingual v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2) - 776M RNN-T speech recognition model for 21 languages, with full-context and streaming modes and raw or formatted transcripts (MIT weights).
 - [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) ![stars](https://img.shields.io/github/stars/ufakai/ufakzeka-kulak.svg?cacheSeconds=86400) - Compact Turkish speech recognition model for offline CPU inference with NeMo, ONNX, GGUF, and MLX exports.
 - [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - Japanese speech recognition packages and pretrained models for sherpa-onnx, NeMo, and ESPnet.
+- [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - Whisper models fine-tuned for Vietnamese speech recognition using speech from diverse Vietnamese accents.
+- [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - Whisper Small checkpoint for Latin-script Uzbek transcription trained with human-transcribed speech (Apache-2.0 weights).
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -211,6 +217,8 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - Local speaker diarization pipeline with CC BY 4.0 weights; download requires accepting the Hugging Face access conditions.
 - [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - Streaming and offline speaker diarization with up to eight speakers (OpenMDW-1.1 weights).
 - [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - Whisper large-v3 fine-tune for speaker-attributed transcription with word timestamps and non-speech event tags (MIT code and weights).
+- [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Transcribe-Diarize.svg?cacheSeconds=86400) - Joint long-form multilingual transcription and speaker diarization with timestamps (Apache-2.0 code and weights).
+- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - English meeting transcription that uses externally supplied speaker segments to generate timestamped text per speaker (CC BY 4.0 weights).
 
 ### ASR > Speaker Verification / Recognition
 
@@ -465,6 +473,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Wu-Repo.svg?cacheSeconds=86400) - Large-scale Wu dialect speech corpus with multi-dimensional annotations, translations, emotion labels, and speaker metadata.
 - [WenetSpeech-Yue](https://github.com/ASLP-lab/WenetSpeech-Yue) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - Large-scale Cantonese speech corpus with rich annotations and released ASR/TTS benchmark resources.
 - [SynParaSpeech](https://github.com/ShawnPi233/SynParaSpeech) - Paralinguistic speech dataset and synthesis pipeline with timestamped non-verbal event annotations for speech generation and understanding.
+- [NaijaS2ST](https://huggingface.co/datasets/McGill-NLP/NaijaS2ST) - Multi-accent parallel speech translation benchmark pairing Hausa, Igbo, Yorùbá, and Nigerian Pidgin with English.
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -535,6 +544,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - SSL-based MOS prediction system widely used as an automatic naturalness metric for TTS.
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - Easy-to-use torch.hub wrappers for speech MOS predictors such as UTMOS.
 - [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) ![stars](https://img.shields.io/github/stars/sjtuayj/OpenSTBench.svg?cacheSeconds=86400) - Evaluation toolkit for offline and streaming speech translation across translation quality, speech quality, and latency.
+- [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - Evaluates simultaneous speech translation on short and long recordings, resegmenting long outputs to score translation quality and latency.
 
 ## Speech LLM & Real-time Systems
 
