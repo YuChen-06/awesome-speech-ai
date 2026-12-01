@@ -183,6 +183,7 @@
 多语言 ASR 基础模型请参见上方的 Whisper 与 Vosk。
 - [Dolphin](https://github.com/DataoceanAI/Dolphin) ![stars](https://img.shields.io/github/stars/DataoceanAI/Dolphin.svg?cacheSeconds=86400) - 多语言多任务 ASR 模型，侧重东方语言与中国方言。
 - [GigaAM Multilingual](https://huggingface.co/ai-sage/GigaAM-Multilingual) - 基于 Conformer-CTC 的语音识别模型族，含 220M 与 600M 版本，在俄语、哈萨克语、吉尔吉斯语和乌兹别克语上提供评测（权重为 MIT）。
+- [GigaAM Multilingual v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2) - 覆盖 21 种语言的 776M RNN-T 语音识别模型，支持全上下文和流式识别，可输出原始或格式化转写（权重为 MIT）。
 - [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) ![stars](https://img.shields.io/github/stars/ufakai/ufakzeka-kulak.svg?cacheSeconds=86400) - 小型土耳其语识别模型，支持 CPU 离线推理和 NeMo、ONNX、GGUF、MLX 格式。
 - [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - 日语识别工具和预训练模型，支持 sherpa-onnx、NeMo 和 ESPnet。
 
@@ -209,6 +210,7 @@
 - [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo 流式说话人分离模型（最多 4 人），使用按到达顺序排列的说话人缓存（CC-BY-4.0）。
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - 可本地运行的说话人分离流水线，模型权重为 CC BY 4.0；下载前须接受 Hugging Face 的访问条件。
 - [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - 支持流式与离线说话人分段，最多区分 8 位说话人（权重为 OpenMDW-1.1）。
+- [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - 基于 Whisper large-v3 微调，输出带说话人标签和词级时间戳的转写，并标注非语音事件（代码与权重均为 MIT）。
 
 ### ASR > 说话人验证/识别
 
