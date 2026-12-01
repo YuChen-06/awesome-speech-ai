@@ -28,6 +28,8 @@
 - [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Speech.svg?cacheSeconds=86400) - NVIDIA Speech AI 框架（训练+部署：ASR/TTS/说话人等）。
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) ![stars](https://img.shields.io/github/stars/speechbrain/speechbrain.svg?cacheSeconds=86400) - 基于 PyTorch 的语音工具箱（ASR/说话人/增强/分离等）。
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) ![stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleSpeech.svg?cacheSeconds=86400) - 语音工具箱，覆盖 ASR/TTS/说话人/KWS，提供 recipes 与部署工具。
+- [Izwi](https://github.com/izwi-ai/izwi) ![stars](https://img.shields.io/github/stars/izwi-ai/izwi.svg?cacheSeconds=86400) - 本地语音工具箱，支持转写、说话人分段和语音合成，并提供可自托管的 OpenAI 兼容 API。
+- [audio.cpp](https://github.com/0xShug0/audio.cpp) ![stars](https://img.shields.io/github/stars/0xShug0/audio.cpp.svg?cacheSeconds=86400) - 基于 C++ 和 ggml 的本地语音推理框架，支持语音识别、合成和活动检测（代码为 Apache-2.0，模型许可各异）。
 
 ### 自监督预训练
 
@@ -102,6 +104,7 @@
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - 约 760 万参数的单音色土耳其语合成模型，支持本地 CPU 或浏览器推理。
 - [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) ![stars](https://img.shields.io/github/stars/gradium-ai/xn-ptts.svg?cacheSeconds=86400) - 面向 CPU 和浏览器的 Rust 流式英语 TTS 运行时（31M 英语权重为 Apache-2.0）。
 - [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - 使用 ONNX 模型在 CPU 本地合成语音，提供两种美式英语音色，适用于旁白和对话。
+- [Paradee 8M](https://github.com/sahilmahendrakar/paradee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/paradee.svg?cacheSeconds=86400) - 基于 Kokoro-82M 蒸馏的轻量端侧模型，8.5 MB INT8 ONNX 权重支持四种语言和八种预设音色。
 
 ### TTS > 服务端与部署
 
@@ -121,6 +124,7 @@
 - [SilentVoice](https://github.com/blaite164/SilentVoice-TTS) ![stars](https://img.shields.io/github/stars/blaite164/SilentVoice-TTS.svg?cacheSeconds=86400) - Windows 实时语音合成桌面应用，集成本地 CPU/GPU 模型、OpenVoice v2 和云端 TTS API，支持本地或云端大模型纠错、游戏内浮层和 OBS 字幕。
 - [any-tts](https://github.com/Rheosoph/any-tts) ![stars](https://img.shields.io/github/stars/Rheosoph/any-tts.svg?cacheSeconds=86400) - 通过统一接口在本地运行 Kokoro、Qwen3-TTS 等模型的 Rust 推理库（模型许可各异）。
 - [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - 支持逐词同步高亮和命令行批量转换的离线桌面朗读工具，使用 Kokoro-82M 模型。
+- [Inknarrate](https://github.com/NadirWeb-App/Inknarrate-OS) ![stars](https://img.shields.io/github/stars/NadirWeb-App/Inknarrate-OS.svg?cacheSeconds=86400) - 在浏览器本地运行的语音合成工作台，支持逐句编辑、导入文档并导出 WAV、MP3 或字幕。
 
 ### TTS > 文本前端（G2P/文本归一化）
 
@@ -163,6 +167,7 @@
 - [WhisperLive](https://github.com/collabora/WhisperLive) ![stars](https://img.shields.io/github/stars/collabora/WhisperLive.svg?cacheSeconds=86400) - 近实时 Whisper 转写服务端与客户端，支持 faster-whisper / TensorRT 后端。
 - [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - 支持 13 种语言的原生流式转写模型，解码延迟可配置（权重为 Apache-2.0）。
 - [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - 支持英语流式转写，以及英译日、德、俄和日译英的同声语音到文本翻译。
+- [sys2txt](https://github.com/Joe-Heffer/sys2txt) ![stars](https://img.shields.io/github/stars/Joe-Heffer/sys2txt.svg?cacheSeconds=86400) - 通过 PulseAudio 或 PipeWire 捕获 Linux 系统音频并用本地 Whisper 转写的命令行工具，支持一次性或分段转写。
 
 ### ASR > 端侧优化
 
@@ -174,6 +179,7 @@
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - 原生 C++ 推理运行时，可在本地运行受支持的 Nemotron 和 Parakeet 语音模型。
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - 支持 Windows、macOS 和 Linux 的离线桌面听写应用，可将转写结果输入当前文本框。
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - 面向 Apple 设备的 Swift 和 Core ML 工具包，支持端侧转写、语音活动检测和说话人分段。
+- [Myna](https://github.com/canonical/myna) ![stars](https://img.shields.io/github/stars/canonical/myna.svg?cacheSeconds=86400) - Ubuntu 桌面语音听写技术预览，支持快捷键输入和本地 Whisper、Parakeet 或 FunASR 引擎。
 
 ### ASR > 多语言
 
@@ -545,6 +551,7 @@
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - 易用的语音 MOS 预测器封装（torch.hub），包括 UTMOS 等。
 - [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) ![stars](https://img.shields.io/github/stars/sjtuayj/OpenSTBench.svg?cacheSeconds=86400) - 面向离线和流式语音翻译的评测工具，覆盖翻译质量、语音质量和延迟。
 - [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - 评测短音频和长音频的同声语音翻译，重新切分长段输出后衡量翻译质量与延迟。
+- [voicetest](https://github.com/voicetestdev/voicetest) ![stars](https://img.shields.io/github/stars/voicetestdev/voicetest.svg?cacheSeconds=86400) - 通过命令行运行基于场景的语音智能体回归测试，支持导入配置、模拟对话与可选的音频检查。
 
 ## 语音大模型与实时系统
 
