@@ -40,7 +40,7 @@
 ### TTS > Foundation Models
 
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) ![stars](https://img.shields.io/github/stars/resemble-ai/chatterbox.svg?cacheSeconds=86400) - Open-source TTS family by Resemble AI with multilingual support, zero-shot cloning, and paralinguistic tag control.
-- [Coqui TTS](https://github.com/coqui-ai/TTS) ![stars](https://img.shields.io/github/stars/coqui-ai/TTS.svg?cacheSeconds=86400) - Production-ready open-source TTS toolkit with XTTS voice cloning capabilities.
+- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) ![stars](https://img.shields.io/github/stars/idiap/coqui-ai-TTS.svg?cacheSeconds=86400) - Maintained Idiap fork of the Coqui text-to-speech toolkit with training and inference support (MPL-2.0 code; model licenses vary).
 - [Bark](https://github.com/suno-ai/bark) ![stars](https://img.shields.io/github/stars/suno-ai/bark.svg?cacheSeconds=86400) - Text-prompted audio/speech generation model.
 - [StyleTTS 2](https://github.com/yl4579/StyleTTS2) ![stars](https://img.shields.io/github/stars/yl4579/StyleTTS2.svg?cacheSeconds=86400) - TTS implementation based on style diffusion + adversarial training.
 - [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) ![stars](https://img.shields.io/github/stars/neonbjb/tortoise-tts.svg?cacheSeconds=86400) - Multi-speaker TTS reference implementation (slower inference).
@@ -99,6 +99,8 @@
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeTTS.svg?cacheSeconds=86400) - Low-latency streaming TTS library wrapping multiple local and cloud engines.
 - [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - Single-voice English streaming TTS with local CPU, GPU, and browser inference.
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - Single-voice Turkish TTS model with 7.6 million parameters and local CPU or browser inference.
+- [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) ![stars](https://img.shields.io/github/stars/gradium-ai/xn-ptts.svg?cacheSeconds=86400) - Rust runtime for streaming English text-to-speech on CPU and in the browser (31M English weights are Apache-2.0).
+- [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - Local CPU text-to-speech with ONNX models and two US English voices for narration and dialogue.
 
 ### TTS > Server / Deployment
 
@@ -108,7 +110,6 @@
 - [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) ![stars](https://img.shields.io/github/stars/andimarafioti/faster-qwen3-tts.svg?cacheSeconds=86400) - Real-time Qwen3-TTS inference acceleration using CUDA Graph capture.
 - [Wyoming Piper](https://github.com/OHF-Voice/wyoming-piper) ![stars](https://img.shields.io/github/stars/OHF-Voice/wyoming-piper.svg?cacheSeconds=86400) - Wyoming protocol server for Piper (Home Assistant integration).
 - [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) ![stars](https://img.shields.io/github/stars/rsxdalv/TTS-WebUI.svg?cacheSeconds=86400) - Unified WebUI aggregating multiple TTS/VC/Audio models (extensible).
-- [Mimic 3](https://github.com/MycroftAI/mimic3) ![stars](https://img.shields.io/github/stars/MycroftAI/mimic3.svg?cacheSeconds=86400) - Local neural TTS engine for voice assistant ecosystem (edge/offline friendly).
 - [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) ![stars](https://img.shields.io/github/stars/OHF-Voice/piper1-gpl.svg?cacheSeconds=86400) - Fast local neural TTS engine with GPL-3.0-or-later code; check each voice’s terms separately.
 - [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) ![stars](https://img.shields.io/github/stars/MrHryhorii/SmartStack.svg?cacheSeconds=86400) - Local C#/.NET TTS server combining Piper synthesis with OpenVoice V2 voice cloning, real-time streaming, and an OpenAI-compatible API for Windows and Linux.
 - [VibeVoice](https://github.com/microsoft/VibeVoice) ![stars](https://img.shields.io/github/stars/microsoft/VibeVoice.svg?cacheSeconds=86400) - Speech research toolkit with streaming text input in Realtime-0.5B; the original long-form multi-speaker TTS code was removed.
@@ -125,6 +126,7 @@
 - [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) ![stars](https://img.shields.io/github/stars/wenet-e2e/WeTextProcessing.svg?cacheSeconds=86400) - WFST-based text normalization and inverse text normalization for Chinese, English, and Japanese.
 - [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-text-processing.svg?cacheSeconds=86400) - NVIDIA WFST-based text normalization and inverse text normalization for ASR and TTS.
 - [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - Grapheme-to-phoneme engine designed for Kokoro TTS, with language-specific phonemization.
+- [RenikudPlus](https://github.com/maxmelichov/RenikudPlus) ![stars](https://img.shields.io/github/stars/maxmelichov/RenikudPlus.svg?cacheSeconds=86400) - Hebrew text frontend with stress-marked IPA and optional vowel points.
 
 ## Automatic Speech Recognition (ASR)
 
@@ -167,6 +169,7 @@
 - [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - ASR model and tooling optimized for edge devices.
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - Native C++ inference runtime for running supported Nemotron and Parakeet speech models locally.
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - Offline desktop dictation app for Windows, macOS, and Linux that inserts transcribed speech into the active text field.
+- [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - Swift and Core ML toolkit for on-device transcription, voice activity detection, and speaker diarization on Apple devices.
 
 ### ASR > Multilingual
 
@@ -180,6 +183,8 @@
 For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Dolphin](https://github.com/DataoceanAI/Dolphin) ![stars](https://img.shields.io/github/stars/DataoceanAI/Dolphin.svg?cacheSeconds=86400) - Multilingual multitask ASR model focused on Eastern languages and Chinese dialects.
 - [GigaAM Multilingual](https://huggingface.co/ai-sage/GigaAM-Multilingual) - Conformer-CTC ASR family with 220M and 600M models evaluated on Russian, Kazakh, Kyrgyz, and Uzbek (MIT weights).
+- [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) ![stars](https://img.shields.io/github/stars/ufakai/ufakzeka-kulak.svg?cacheSeconds=86400) - Compact Turkish speech recognition model for offline CPU inference with NeMo, ONNX, GGUF, and MLX exports.
+- [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - Japanese speech recognition packages and pretrained models for sherpa-onnx, NeMo, and ESPnet.
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -219,6 +224,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [whisper-websocket-server](https://github.com/rpdrewes/whisper-websocket-server) ![stars](https://img.shields.io/github/stars/rpdrewes/whisper-websocket-server.svg?cacheSeconds=86400) - Whisper WebSocket speech recognition service for end-to-end voice assistants.
 - [whisper-cpp-server](https://github.com/litongjava/whisper-cpp-server) ![stars](https://img.shields.io/github/stars/litongjava/whisper-cpp-server.svg?cacheSeconds=86400) - Server based on whisper.cpp with C++ inference and browser interface.
 - [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) ![stars](https://img.shields.io/github/stars/Vaibhavs10/insanely-fast-whisper.svg?cacheSeconds=86400) - CLI for very fast Whisper transcription with Transformers, batching, and Flash Attention.
+- [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) ![stars](https://img.shields.io/github/stars/QuentinFuxa/WhisperLiveKit.svg?cacheSeconds=86400) - Self-hosted WebSocket server for streaming transcription with optional speaker diarization and translation.
 
 ### ASR > Forced Alignment
 
@@ -261,7 +267,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 
 - [OmniVoice](https://github.com/k2-fsa/OmniVoice) ![stars](https://img.shields.io/github/stars/k2-fsa/OmniVoice.svg?cacheSeconds=86400) - Massively multilingual zero-shot TTS model supporting 600+ languages with voice cloning and omnilingual speech generation.
 - [Spark-TTS](https://github.com/SparkAudio/Spark-TTS) ![stars](https://img.shields.io/github/stars/SparkAudio/Spark-TTS.svg?cacheSeconds=86400) - Zero-shot cross-lingual voice cloning and code-switching speech generation with official voice-cloning demos.
-- [XTTS v2](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) ![stars](https://img.shields.io/github/stars/coqui-ai/TTS.svg?cacheSeconds=86400) - Cross-language voice cloning with 3-second reference audio, 17-language support, and streaming inference.
+- [XTTS v2](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) - Cross-language voice cloning and streaming inference in 17 languages (noncommercial weights under the Coqui Public Model License).
 - [YourTTS](https://github.com/Edresson/YourTTS) ![stars](https://img.shields.io/github/stars/Edresson/YourTTS.svg?cacheSeconds=86400) - Multilingual zero-shot multi-speaker TTS and zero-shot voice conversion with strong low-resource cross-lingual transfer.
 
 See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning--few-shot-fine-tuning) above.
