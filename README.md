@@ -67,6 +67,7 @@
 - [Inflect v3](https://github.com/owenawsong/Inflect) ![stars](https://img.shields.io/github/stars/owenawsong/Inflect.svg?cacheSeconds=86400) - Compact English TTS family for local inference, with three model sizes and CPU and CUDA support for Mini.
 - [Ninada](https://github.com/hemanth/ninada) ![stars](https://img.shields.io/github/stars/hemanth/ninada.svg?cacheSeconds=86400) - Local ONNX TTS for Classical Sanskrit, Indian English, and ten other Indian languages, with browser, Node.js, and Python runtimes.
 - [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) ![stars](https://img.shields.io/github/stars/ekambrar100/Libra-TTS.svg?cacheSeconds=86400) - Distilled Qwen3-TTS model with 16 languages, eight preset voices, and local inference via ONNX, MLX, or CUDA (Apache-2.0 weights).
+- [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) ![stars](https://img.shields.io/github/stars/lowkeytea/scyllasband.svg?cacheSeconds=86400) - Controllable local speech synthesis model with 14 preset voices, multilingual speech, and score-driven English singing.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -105,6 +106,7 @@
 - [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) ![stars](https://img.shields.io/github/stars/gradium-ai/xn-ptts.svg?cacheSeconds=86400) - Rust runtime for streaming English text-to-speech on CPU and in the browser (31M English weights are Apache-2.0).
 - [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - Local CPU text-to-speech with ONNX models and two US English voices for narration and dialogue.
 - [Paradee 8M](https://github.com/sahilmahendrakar/paradee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/paradee.svg?cacheSeconds=86400) - Small CPU-friendly Kokoro-82M distillation with an 8.5 MB INT8 ONNX checkpoint, eight preset voices, and four languages.
+- [sanoTTS](https://github.com/Ampixa/sanoTTS) ![stars](https://img.shields.io/github/stars/Ampixa/sanoTTS.svg?cacheSeconds=86400) - Tiny neural speech synthesis family with offline inference on supported ESP32-S3 configurations and in the browser via WebAssembly.
 
 ### TTS > Server / Deployment
 
@@ -168,6 +170,7 @@
 - [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - Native streaming transcription model for 13 languages with configurable decoding delay (Apache-2.0 weights).
 - [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - Streaming English transcription and simultaneous speech-to-text translation from English to Japanese, German, or Russian, and from Japanese to English.
 - [sys2txt](https://github.com/Joe-Heffer/sys2txt) ![stars](https://img.shields.io/github/stars/Joe-Heffer/sys2txt.svg?cacheSeconds=86400) - Linux CLI for local Whisper transcription of system audio through PulseAudio or PipeWire, in one shot or in chunks.
+- [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - Cache-aware RNN-T streaming recognition for 32 language locales out of the box and eight more with fine-tuning (OpenMDW-1.1 weights).
 
 ### ASR > On-Device / Edge
 
@@ -198,6 +201,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - Japanese speech recognition packages and pretrained models for sherpa-onnx, NeMo, and ESPnet.
 - [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - Whisper models fine-tuned for Vietnamese speech recognition using speech from diverse Vietnamese accents.
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - Whisper Small checkpoint for Latin-script Uzbek transcription trained with human-transcribed speech (Apache-2.0 weights).
+- [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - Separate Whisper large-v3 fine-tunes for 102 FLEURS languages, with training and evaluation code.
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -400,6 +404,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Pedalboard](https://github.com/spotify/pedalboard) ![stars](https://img.shields.io/github/stars/spotify/pedalboard.svg?cacheSeconds=86400) - Python audio effects library with filters, compression, noise gates, and support for VST3 and Audio Unit plugins.
 - [pyroomacoustics](https://github.com/LCAV/pyroomacoustics) ![stars](https://img.shields.io/github/stars/LCAV/pyroomacoustics.svg?cacheSeconds=86400) - Python toolkit for room-acoustic simulation, microphone-array beamforming, and sound-source localization.
 - [Rubato](https://github.com/HEnquist/rubato) ![stars](https://img.shields.io/github/stars/HEnquist/rubato.svg?cacheSeconds=86400) - Rust audio resampling library with adjustable-ratio asynchronous sinc and synchronous FFT resamplers.
+- [Cathar](https://github.com/vbasky/cathar) ![stars](https://img.shields.io/github/stars/vbasky/cathar.svg?cacheSeconds=86400) - Rust CLI and library for audio restoration, including denoising, hum removal, and loudness normalization.
 
 ### Audio Engineering > Singing Voice Synthesis (SVS/Vocal Synth)
 
@@ -552,6 +557,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) ![stars](https://img.shields.io/github/stars/sjtuayj/OpenSTBench.svg?cacheSeconds=86400) - Evaluation toolkit for offline and streaming speech translation across translation quality, speech quality, and latency.
 - [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - Evaluates simultaneous speech translation on short and long recordings, resegmenting long outputs to score translation quality and latency.
 - [voicetest](https://github.com/voicetestdev/voicetest) ![stars](https://img.shields.io/github/stars/voicetestdev/voicetest.svg?cacheSeconds=86400) - CLI for scenario-based voice-agent regression tests with agent imports, simulated conversations, and optional audio checks.
+- [Duplex-MPE](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - Evaluates when full-duplex voice assistants answer, stay silent, or stop talking in paired synthetic English multi-party conversations.
 
 ## Speech LLM & Real-time Systems
 
@@ -583,6 +589,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Mini-Omni](https://github.com/gpt-omni/mini-omni) ![stars](https://img.shields.io/github/stars/gpt-omni/mini-omni.svg?cacheSeconds=86400) - Real-time end-to-end speech LLM that can hear and talk while thinking with streaming audio output.
 - [LLaMA-Omni2](https://github.com/ictnlp/LLaMA-Omni2) ![stars](https://img.shields.io/github/stars/ictnlp/LLaMA-Omni2.svg?cacheSeconds=86400) - Modular LLM-based real-time spoken chatbot with autoregressive streaming speech synthesis; models are research-only.
 - [VITA-Audio](https://github.com/VITA-MLLM/VITA-Audio) ![stars](https://img.shields.io/github/stars/VITA-MLLM/VITA-Audio.svg?cacheSeconds=86400) - Fast interleaved cross-modal token generation for low-latency speech LLMs (NeurIPS 2025).
+- [LFM3-Audio-2B](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - Audio-language model for multilingual transcription, synthesis, and translation; live ASR and conversational voice are English-only (LFM Open License v1.0).
 
 ### Speech LLM > Full-Duplex Dialogue Systems
 
