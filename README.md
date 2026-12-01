@@ -28,6 +28,8 @@
 - [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Speech.svg?cacheSeconds=86400) - NVIDIA speech AI framework (training + deployment for ASR/TTS/speaker).
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) ![stars](https://img.shields.io/github/stars/speechbrain/speechbrain.svg?cacheSeconds=86400) - PyTorch-based speech toolkit (ASR/speaker/enhancement/separation and more).
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) ![stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleSpeech.svg?cacheSeconds=86400) - Speech toolkit covering ASR/TTS/speaker/KWS with recipes and deployment tools.
+- [Izwi](https://github.com/izwi-ai/izwi) ![stars](https://img.shields.io/github/stars/izwi-ai/izwi.svg?cacheSeconds=86400) - Local speech toolkit for transcription, speaker diarization, and synthesis, with a self-hosted OpenAI-compatible API.
+- [audio.cpp](https://github.com/0xShug0/audio.cpp) ![stars](https://img.shields.io/github/stars/0xShug0/audio.cpp.svg?cacheSeconds=86400) - C++ and ggml runtime for local speech recognition, synthesis, and voice activity detection (Apache-2.0 code; model terms vary).
 
 ### Self-supervised Pretraining
 
@@ -102,6 +104,7 @@
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - Single-voice Turkish TTS model with 7.6 million parameters and local CPU or browser inference.
 - [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) ![stars](https://img.shields.io/github/stars/gradium-ai/xn-ptts.svg?cacheSeconds=86400) - Rust runtime for streaming English text-to-speech on CPU and in the browser (31M English weights are Apache-2.0).
 - [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - Local CPU text-to-speech with ONNX models and two US English voices for narration and dialogue.
+- [Paradee 8M](https://github.com/sahilmahendrakar/paradee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/paradee.svg?cacheSeconds=86400) - Small CPU-friendly Kokoro-82M distillation with an 8.5 MB INT8 ONNX checkpoint, eight preset voices, and four languages.
 
 ### TTS > Server / Deployment
 
@@ -121,6 +124,7 @@
 - [SilentVoice](https://github.com/blaite164/SilentVoice-TTS) ![stars](https://img.shields.io/github/stars/blaite164/SilentVoice-TTS.svg?cacheSeconds=86400) - Windows real-time TTS desktop app aggregating local CPU/GPU TTS models, OpenVoice v2, and cloud APIs with local/cloud LLM typo correction, game overlay, and OBS subtitles.
 - [any-tts](https://github.com/Rheosoph/any-tts) ![stars](https://img.shields.io/github/stars/Rheosoph/any-tts.svg?cacheSeconds=86400) - Rust inference library with a unified API for local synthesis via Kokoro, Qwen3-TTS, and other model backends (model terms vary).
 - [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - Offline desktop read-aloud app with synchronized word highlighting and batch conversion via a command-line tool, using Kokoro-82M.
+- [Inknarrate](https://github.com/NadirWeb-App/Inknarrate-OS) ![stars](https://img.shields.io/github/stars/NadirWeb-App/Inknarrate-OS.svg?cacheSeconds=86400) - Browser-local text-to-speech workspace with sentence-level editing, document imports, and WAV, MP3, or subtitle export.
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 
@@ -163,6 +167,7 @@
 - [WhisperLive](https://github.com/collabora/WhisperLive) ![stars](https://img.shields.io/github/stars/collabora/WhisperLive.svg?cacheSeconds=86400) - Nearly-live Whisper transcription server and clients with faster-whisper / TensorRT backends.
 - [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - Native streaming transcription model for 13 languages with configurable decoding delay (Apache-2.0 weights).
 - [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - Streaming English transcription and simultaneous speech-to-text translation from English to Japanese, German, or Russian, and from Japanese to English.
+- [sys2txt](https://github.com/Joe-Heffer/sys2txt) ![stars](https://img.shields.io/github/stars/Joe-Heffer/sys2txt.svg?cacheSeconds=86400) - Linux CLI for local Whisper transcription of system audio through PulseAudio or PipeWire, in one shot or in chunks.
 
 ### ASR > On-Device / Edge
 
@@ -174,6 +179,7 @@
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - Native C++ inference runtime for running supported Nemotron and Parakeet speech models locally.
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - Offline desktop dictation app for Windows, macOS, and Linux that inserts transcribed speech into the active text field.
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - Swift and Core ML toolkit for on-device transcription, voice activity detection, and speaker diarization on Apple devices.
+- [Myna](https://github.com/canonical/myna) ![stars](https://img.shields.io/github/stars/canonical/myna.svg?cacheSeconds=86400) - Ubuntu Desktop dictation technology preview with hotkey input and offline Whisper, Parakeet, or FunASR engines.
 
 ### ASR > Multilingual
 
@@ -545,6 +551,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - Easy-to-use torch.hub wrappers for speech MOS predictors such as UTMOS.
 - [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) ![stars](https://img.shields.io/github/stars/sjtuayj/OpenSTBench.svg?cacheSeconds=86400) - Evaluation toolkit for offline and streaming speech translation across translation quality, speech quality, and latency.
 - [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - Evaluates simultaneous speech translation on short and long recordings, resegmenting long outputs to score translation quality and latency.
+- [voicetest](https://github.com/voicetestdev/voicetest) ![stars](https://img.shields.io/github/stars/voicetestdev/voicetest.svg?cacheSeconds=86400) - CLI for scenario-based voice-agent regression tests with agent imports, simulated conversations, and optional audio checks.
 
 ## Speech LLM & Real-time Systems
 
