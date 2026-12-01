@@ -69,6 +69,7 @@
 - [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) ![stars](https://img.shields.io/github/stars/ekambrar100/Libra-TTS.svg?cacheSeconds=86400) - Distilled Qwen3-TTS model with 16 languages, eight preset voices, and local inference via ONNX, MLX, or CUDA (Apache-2.0 weights).
 - [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) ![stars](https://img.shields.io/github/stars/lowkeytea/scyllasband.svg?cacheSeconds=86400) - Controllable local speech synthesis model with 14 preset voices, multilingual speech, and score-driven English singing.
 - [tiny-voca](https://github.com/n4ze3m/tiny-voca) ![stars](https://img.shields.io/github/stars/n4ze3m/tiny-voca.svg?cacheSeconds=86400) - Compact 4.5M-parameter American English TTS with two synthetic voices, CPU/browser inference, and a published training recipe.
+- [MagpieTTS Multilingual 357M](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) - NVIDIA speech synthesis model with 12 languages, five preset voices, and long-form generation (NVIDIA Open Model License weights).
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -130,6 +131,9 @@
 - [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - Offline desktop read-aloud app with synchronized word highlighting and batch conversion via a command-line tool, using Kokoro-82M.
 - [Inknarrate](https://github.com/NadirWeb-App/Inknarrate-OS) ![stars](https://img.shields.io/github/stars/NadirWeb-App/Inknarrate-OS.svg?cacheSeconds=86400) - Browser-local text-to-speech workspace with sentence-level editing, document imports, and WAV, MP3, or subtitle export.
 - [Abogen](https://github.com/denizsafak/abogen) ![stars](https://img.shields.io/github/stars/denizsafak/abogen.svg?cacheSeconds=86400) - Kokoro-based audiobook converter for EPUBs, PDFs, and text with synchronized subtitles and chaptered M4B export.
+- [Chickadee](https://github.com/sahilmahendrakar/chickadee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/chickadee.svg?cacheSeconds=86400) - Local Chromium read-aloud extension with in-page sentence highlighting, built-in CPU Paradee, and optional WebGPU Kokoro.
+- [RHVoice](https://github.com/RHVoice/RHVoice) ![stars](https://img.shields.io/github/stars/RHVoice/RHVoice.svg?cacheSeconds=86400) - Multilingual speech synthesizer with NVDA, Speech Dispatcher, SAPI5, and Android TTS integration (voice terms vary).
+- [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine) ![stars](https://img.shields.io/github/stars/VOICEVOX/voicevox_engine.svg?cacheSeconds=86400) - Local Japanese text-to-speech HTTP engine for the VOICEVOX editor (LGPL-3.0 code option; voice terms vary).
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 
@@ -140,6 +144,9 @@
 - [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - Grapheme-to-phoneme engine designed for Kokoro TTS, with language-specific phonemization.
 - [RenikudPlus](https://github.com/maxmelichov/RenikudPlus) ![stars](https://img.shields.io/github/stars/maxmelichov/RenikudPlus.svg?cacheSeconds=86400) - Hebrew text frontend with stress-marked IPA and optional vowel points.
 - [yomi](https://github.com/hdae/yomi) ![stars](https://img.shields.io/github/stars/hdae/yomi.svg?cacheSeconds=86400) - Browser-local Japanese grapheme-to-phoneme frontend in TypeScript that outputs pitch-accent positions and accent-phrase boundaries.
+- [dizione](https://github.com/n4ze3m/dizione) ![stars](https://img.shields.io/github/stars/n4ze3m/dizione.svg?cacheSeconds=86400) - English phonemizer combining a pronunciation dictionary, text rules, and a compact model for out-of-vocabulary words.
+- [pyopenjtalk-plus](https://github.com/tsukumijima/pyopenjtalk-plus) ![stars](https://img.shields.io/github/stars/tsukumijima/pyopenjtalk-plus.svg?cacheSeconds=86400) - Python Open JTalk frontend for Japanese phonemization and pitch-accent analysis, with an updated dictionary and prebuilt wheels.
+- [Libtashkeel](https://github.com/mush42/libtashkeel) ![stars](https://img.shields.io/github/stars/mush42/libtashkeel.svg?cacheSeconds=86400) - Rust library and command-line tool for restoring Arabic diacritics, with Python bindings for text preprocessing.
 
 ## Automatic Speech Recognition (ASR)
 
@@ -209,17 +216,22 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - Whisper Small checkpoint for Latin-script Uzbek transcription trained with human-transcribed speech (Apache-2.0 weights).
 - [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - Separate Whisper large-v3 fine-tunes for 102 FLEURS languages, with training and evaluation code.
 - [Klang Pianissimo](https://klang.ai/pianissimo/) - Separate Parakeet v3 fine-tunes for Danish and Swedish speech recognition with word-level timestamps.
+- [Cohere Transcribe](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026) - Cohere Labs speech recognition model for 14 languages (Apache-2.0 weights; Hugging Face access requires agreeing to share account information).
 
 ### ASR > VAD & Voice Activity Detection
 
 - [inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter) ![stars](https://img.shields.io/github/stars/ina-foss/inaSpeechSegmenter.svg?cacheSeconds=86400) - CNN-based speech/music/noise segmentation toolkit suited for voice activity detection and archive-scale media processing.
 - [Silero VAD](https://github.com/snakers4/silero-vad) ![stars](https://img.shields.io/github/stars/snakers4/silero-vad.svg?cacheSeconds=86400) - Lightweight high-quality VAD (PyTorch/ONNX) for streaming audio segmentation.
 - [WebRTC VAD](https://github.com/wiseman/py-webrtcvad) ![stars](https://img.shields.io/github/stars/wiseman/py-webrtcvad.svg?cacheSeconds=86400) - Classic high-performance VAD (WebRTC implementation) for edge/streaming segmentation.
+- [Frame-VAD Multilingual MarbleNet v2.0](https://huggingface.co/nvidia/Frame_VAD_Multilingual_MarbleNet_v2.0) - NVIDIA speech activity model that returns speech probabilities in 20 ms frames, with PyTorch inference and ONNX export (NVIDIA Open Model License weights).
+- [extract-speech](https://github.com/RustedBytes/extract-speech) ![stars](https://img.shields.io/github/stars/RustedBytes/extract-speech.svg?cacheSeconds=86400) - Rust library and optional CLI for detecting speech with multiple VAD models and extracting speech-only audio clips (code license declared as MIT AND Apache-2.0; model terms vary).
+- [Brouhaha](https://huggingface.co/pyannote/brouhaha) - Joint estimator for voice activity, speech-to-noise ratio, and C50 room clarity (gated OpenRAIL weights).
 
 ### ASR > Wake Word / Keyword Spotting
 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - Open-source wake word and phrase detection framework with pretrained and custom-trainable models.
 - [microWakeWord](https://github.com/kahrendt/microWakeWord) ![stars](https://img.shields.io/github/stars/kahrendt/microWakeWord.svg?cacheSeconds=86400) - Wake-word training toolkit for on-device detection on resource-constrained microcontrollers, with ESPHome integration.
+- [Rustpotter](https://github.com/GiviMAD/rustpotter) ![stars](https://img.shields.io/github/stars/GiviMAD/rustpotter.svg?cacheSeconds=86400) - Rust wake-word detector that supports matching recorded reference examples or training a custom neural classifier (Apache-2.0 code).
 
 ### ASR > Speaker Diarization
 
@@ -236,6 +248,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - Whisper large-v3 fine-tune for speaker-attributed transcription with word timestamps and non-speech event tags (MIT code and weights).
 - [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Transcribe-Diarize.svg?cacheSeconds=86400) - Joint long-form multilingual transcription and speaker diarization with timestamps (Apache-2.0 code and weights).
 - [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - English meeting transcription that uses externally supplied speaker segments to generate timestamped text per speaker (CC BY 4.0 weights).
+- [VBx](https://github.com/BUTSpeechFIT/VBx) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/VBx.svg?cacheSeconds=86400) - Reference speaker diarization implementation that clusters speaker x-vectors with a variational Bayesian hidden Markov model (Apache-2.0 code).
 
 ### ASR > Speaker Verification / Recognition
 
@@ -259,6 +272,8 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [ctc-forced-aligner](https://github.com/MahmoudAshraf97/ctc-forced-aligner) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/ctc-forced-aligner.svg?cacheSeconds=86400) - Text-to-speech alignment using CTC forced alignment with multilingual wav2vec2 / MMS models.
 - [easyaligner](https://github.com/kb-labb/easyaligner) ![stars](https://img.shields.io/github/stars/kb-labb/easyaligner.svg?cacheSeconds=86400) - GPU-accelerated forced alignment of speech and transcripts with batched wav2vec2 inference and reversible text normalization (MIT code; checkpoint terms vary).
 - [ctc-segmentation](https://github.com/lumaku/ctc-segmentation) ![stars](https://img.shields.io/github/stars/lumaku/ctc-segmentation.svg?cacheSeconds=86400) - Python library for aligning utterances to long recordings using outputs from a CTC model.
+- [stable-ts](https://github.com/jianfch/stable-ts) ![stars](https://img.shields.io/github/stars/jianfch/stable-ts.svg?cacheSeconds=86400) - Whisper toolkit for aligning supplied text and refining word timestamps against detected non-speech intervals (MIT code).
+- [Batchalign](https://github.com/TalkBank/batchalign) ![stars](https://img.shields.io/github/stars/TalkBank/batchalign.svg?cacheSeconds=86400) - TalkBank pipeline for transcribing recordings and adding word-level forced alignment to CHAT transcripts (BSD-3-Clause).
 
 ### ASR > Speech Translation
 
@@ -323,6 +338,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [GTCRN](https://github.com/Xiaobin-Rong/gtcrn) ![stars](https://img.shields.io/github/stars/Xiaobin-Rong/gtcrn.svg?cacheSeconds=86400) - Ultra-light speech enhancement model for real-time denoising with strong low-compute performance.
 - [noisereduce](https://github.com/timsainb/noisereduce) ![stars](https://img.shields.io/github/stars/timsainb/noisereduce.svg?cacheSeconds=86400) - Python spectral-gating denoiser with stationary and non-stationary modes for speech and other audio.
 - [DPDFNet](https://github.com/ceva-ip/DPDFNet) ![stars](https://img.shields.io/github/stars/ceva-ip/DPDFNet.svg?cacheSeconds=86400) - Streaming speech denoiser with pretrained 8, 16, and 48 kHz models and ONNX/TFLite inference exports.
+- [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) ![stars](https://img.shields.io/github/stars/inworld-ai/voice-isolator.svg?cacheSeconds=86400) - Full-band 48 kHz speech denoiser with separate pretrained checkpoints for offline recordings and live streaming.
 
 ### Audio Enhancement > Music Source Separation
 
@@ -404,6 +420,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [libsndfile](https://github.com/libsndfile/libsndfile) ![stars](https://img.shields.io/github/stars/libsndfile/libsndfile.svg?cacheSeconds=86400) - Cross-platform C audio I/O library (WAV/AIFF/FLAC/OGG etc.).
 - [Symphonia](https://github.com/pdeljanov/Symphonia) ![stars](https://img.shields.io/github/stars/pdeljanov/Symphonia.svg?cacheSeconds=86400) - Pure Rust audio demuxing/decoding library.
 - [TorchCodec](https://github.com/meta-pytorch/torchcodec) ![stars](https://img.shields.io/github/stars/meta-pytorch/torchcodec.svg?cacheSeconds=86400) - PyTorch audio and video I/O library that decodes audio into tensors and encodes audio from tensors.
+- [praatIO](https://github.com/timmahrt/praatIO) ![stars](https://img.shields.io/github/stars/timmahrt/praatIO.svg?cacheSeconds=86400) - Python toolkit for reading and editing Praat TextGrid annotations and their associated audio (MIT code).
+- [miniaudio](https://github.com/mackron/miniaudio) ![stars](https://img.shields.io/github/stars/mackron/miniaudio.svg?cacheSeconds=86400) - Embeddable C library for cross-platform audio playback and capture, with built-in WAV, FLAC, and MP3 decoding.
 
 ### Audio Engineering > Resampling & Signal Processing
 
@@ -416,6 +434,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [pyroomacoustics](https://github.com/LCAV/pyroomacoustics) ![stars](https://img.shields.io/github/stars/LCAV/pyroomacoustics.svg?cacheSeconds=86400) - Python toolkit for room-acoustic simulation, microphone-array beamforming, and sound-source localization.
 - [Rubato](https://github.com/HEnquist/rubato) ![stars](https://img.shields.io/github/stars/HEnquist/rubato.svg?cacheSeconds=86400) - Rust audio resampling library with adjustable-ratio asynchronous sinc and synchronous FFT resamplers.
 - [Cathar](https://github.com/vbasky/cathar) ![stars](https://img.shields.io/github/stars/vbasky/cathar.svg?cacheSeconds=86400) - Rust CLI and library for audio restoration, including denoising, hum removal, and loudness normalization.
+- [Rubber Band Library](https://github.com/breakfastquay/rubberband) ![stars](https://img.shields.io/github/stars/breakfastquay/rubberband.svg?cacheSeconds=86400) - C++ library and command-line tool for independently changing audio tempo and pitch.
 
 ### Audio Engineering > Singing Voice Synthesis (SVS/Vocal Synth)
 
@@ -425,6 +444,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Sinsy](https://github.com/r9y9/sinsy) ![stars](https://img.shields.io/github/stars/r9y9/sinsy.svg?cacheSeconds=86400) - Classic HMM/DNN-based singing voice synthesis system (Sinsy family).
 - [TuneLab](https://github.com/LiuYunPlayer/TuneLab) ![stars](https://img.shields.io/github/stars/LiuYunPlayer/TuneLab.svg?cacheSeconds=86400) - Singing synthesis/tuning editor (engineering software tool for music production).
 - [utaformatix3](https://github.com/sdercolin/utaformatix3) ![stars](https://img.shields.io/github/stars/sdercolin/utaformatix3.svg?cacheSeconds=86400) - Multi-voice-synthesis software project format converter.
+- [vLabeler](https://github.com/sdercolin/vlabeler) ![stars](https://img.shields.io/github/stars/sdercolin/vlabeler.svg?cacheSeconds=86400) - GUI for labeling singing recordings and editing UTAU voicebank timing, with configurable labelers.
+- [Cantor](https://github.com/apothecary103/Cantor) ![stars](https://img.shields.io/github/stars/apothecary103/Cantor.svg?cacheSeconds=86400) - Local Rust singing workstation with a browser piano-roll editor, built-in UTAU resampling, and MIDI, USTX, and MusicXML import.
 
 ### Audio Engineering > Visualization & Data Analysis
 
@@ -435,6 +456,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) ![stars](https://img.shields.io/github/stars/sonic-visualiser/sonic-visualiser.svg?cacheSeconds=86400) - Audio (incl. speech) visualization, analysis, and annotation desktop app.
 - [AudioLens](https://github.com/SimZhou/vscode-audiolens) ![stars](https://img.shields.io/github/stars/SimZhou/vscode-audiolens.svg?cacheSeconds=86400) - VS Code audio inspection extension with per-channel waveforms, spectrograms, raw PCM parameters, and Remote SSH support for speech dataset debugging (Apache-2.0).
 - [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) ![stars](https://img.shields.io/github/stars/csteinmetz1/pyloudnorm.svg?cacheSeconds=86400) - Python implementation of ITU-R BS.1770-4 integrated loudness measurement and loudness normalization for audio quality control.
+- [ELAN](https://archive.mpi.nl/tla/elan) - Desktop annotation tool with multiple time-aligned tiers for transcribing and analyzing audio or video recordings.
+- [REAPER](https://github.com/google/REAPER) ![stars](https://img.shields.io/github/stars/google/REAPER.svg?cacheSeconds=86400) - Speech analysis tool for estimating glottal closure instants, voicing state, and fundamental frequency.
 
 ### Audio Engineering > Data Augmentation
 
@@ -457,6 +480,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [webrtc-audio-processing](https://github.com/alfatraining/webrtc-audio-processing) ![stars](https://img.shields.io/github/stars/alfatraining/webrtc-audio-processing.svg?cacheSeconds=86400) - WebRTC AudioProcessing (AEC/NS/AGC 3A) standalone library.
 - [Lyra](https://github.com/google/lyra) ![stars](https://img.shields.io/github/stars/google/lyra.svg?cacheSeconds=86400) - Google's ultra-low-bitrate speech codec for real-time voice communication and on-device usage.
 - [Opus codec](https://github.com/xiph/opus) ![stars](https://img.shields.io/github/stars/xiph/opus.svg?cacheSeconds=86400) - Low-latency audio codec for VoIP/WebRTC real-time transmission.
+- [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) ![stars](https://img.shields.io/github/stars/tpt-solutions/tpt-dsp.svg?cacheSeconds=86400) - Rust DSP library for real-time audio graphs, with effects, dynamics, and WebAssembly support.
 
 ### Audio Engineering > Watermarking & Anti-Spoofing
 
@@ -496,6 +520,14 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [WenetSpeech-Yue](https://github.com/ASLP-lab/WenetSpeech-Yue) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - Large-scale Cantonese speech corpus with rich annotations and released ASR/TTS benchmark resources.
 - [SynParaSpeech](https://github.com/ShawnPi233/SynParaSpeech) - Paralinguistic speech dataset and synthesis pipeline with timestamped non-verbal event annotations for speech generation and understanding.
 - [NaijaS2ST](https://huggingface.co/datasets/McGill-NLP/NaijaS2ST) - Multi-accent parallel speech translation benchmark pairing Hausa, Igbo, Yorùbá, and Nigerian Pidgin with English.
+- [TamilEOT](https://huggingface.co/datasets/santhosh-005/tamil-eot) - Annotated turn boundaries from Tamil phone conversations for training semantic endpoint detectors (CC BY 4.0).
+- [Google Speech Commands v2](https://huggingface.co/datasets/google/speech_commands) - Crowdsourced one-second English word clips and background noise for keyword spotting; select the v0.02 release (CC BY 4.0).
+- [Multilingual Spoken Words Corpus](https://mlcommons.org/datasets/multilingual-spoken-words/) - Aligned spoken words in 50 languages for keyword spotting and spoken-term search (CC BY 4.0).
+- [Zeroth-Korean](https://www.openslr.org/40) - Transcribed Korean speech with separate train and test sets, a lexicon, and a language model (CC BY 4.0).
+- [VIVOS](https://zenodo.org/records/7068130) - Vietnamese read-speech corpus with separate training and test sets for ASR (CC BY-NC-SA 4.0; academic use).
+- [LibriTTS-R](https://www.openslr.org/141) - Restored 24 kHz audio for the 585-hour multi-speaker English LibriTTS corpus, preserving its original utterances and texts (CC BY 4.0).
+- [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) - Transcribed ASR corpus spanning eight Arabic dialects with dialect and code-switching annotations (CC BY-NC-ND 4.0).
+- [GTSinger](https://huggingface.co/datasets/GTSinger/GTSinger) - Multilingual singing corpus with music scores, paired speech, and phoneme-level labels for six singing techniques (CC BY-NC-SA 4.0).
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -571,6 +603,10 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [voicetest](https://github.com/voicetestdev/voicetest) ![stars](https://img.shields.io/github/stars/voicetestdev/voicetest.svg?cacheSeconds=86400) - CLI for scenario-based voice-agent regression tests with agent imports, simulated conversations, and optional audio checks.
 - [Duplex-MPE](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - Evaluates when full-duplex voice assistants answer, stay silent, or stop talking in paired synthetic English multi-party conversations.
 - [BenchmarkSTT](https://github.com/ebu/benchmarkstt) ![stars](https://img.shields.io/github/stars/ebu/benchmarkstt.svg?cacheSeconds=86400) - EBU command-line toolkit for comparing speech transcripts using configurable normalization, word error rate, and visual diffs.
+- [VoxMem](https://github.com/swagshaw/voxmem) ![stars](https://img.shields.io/github/stars/swagshaw/voxmem.svg?cacheSeconds=86400) - Benchmark for cross-session spoken conversation memory, covering what was said, who spoke, vocal cues, and environmental sounds.
+- [LiveKit eot-bench](https://github.com/livekit/eot-bench) ![stars](https://img.shields.io/github/stars/livekit/eot-bench.svg?cacheSeconds=86400) - Benchmark using real pauses in human–agent conversations across 14 languages to compare endpointing latency and premature cutoffs.
+- [PASQA](https://huggingface.co/ly-corporation/PASQA) - Speech quality prediction model focused on pitch-accent correctness in synthesized Japanese speech.
+- [EdAcc](https://groups.inf.ed.ac.uk/edacc/) - Paired English conversations with a wide range of international accents and accompanying ASR evaluation scripts (CC BY-SA 4.0).
 
 ## Speech LLM & Real-time Systems
 
@@ -628,6 +664,10 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [VoxServe](https://github.com/vox-serve/vox-serve) ![stars](https://img.shields.io/github/stars/vox-serve/vox-serve.svg?cacheSeconds=86400) - Streaming-native serving engine for low-latency, high-throughput inference of TTS and speech-to-speech models.
 - [vLLM-Omni](https://github.com/vllm-project/vllm-omni) ![stars](https://img.shields.io/github/stars/vllm-project/vllm-omni.svg?cacheSeconds=86400) - Framework built on vLLM for efficient inference and serving of omni-modality models, including speech.
 - [SGLang-Omni](https://github.com/sgl-project/sglang-omni) ![stars](https://img.shields.io/github/stars/sgl-project/sglang-omni.svg?cacheSeconds=86400) - SGLang-based high-performance serving for TTS, ASR, and unified multimodal models.
+- [Qwen Audio Agent](https://github.com/QwenAudio/qwen-audio-agent) ![stars](https://img.shields.io/github/stars/QwenAudio/qwen-audio-agent.svg?cacheSeconds=86400) - Voice-agent runtime that keeps a duplex conversation active while tools and delegated tasks run in the background.
+- [vox](https://github.com/mrtozner/vox) ![stars](https://img.shields.io/github/stars/mrtozner/vox.svg?cacheSeconds=86400) - Offline Rust CLI and library for voice dialogue with a local language model, speaker identification, and interruption handling.
+- [OpenLive](https://github.com/katipally/openlive) ![stars](https://img.shields.io/github/stars/katipally/openlive.svg?cacheSeconds=86400) - Desktop voice and vision layer for existing AI agents, with on-device speech processing and an Agent Client Protocol integration.
+- [jambonz](https://github.com/jambonz/jambonz-feature-server) ![stars](https://img.shields.io/github/stars/jambonz/jambonz-feature-server.svg?cacheSeconds=86400) - Self-hosted SIP telephony platform whose core feature server connects phone calls to streaming speech and voice AI services.
 
 ### Speech LLM > Turn-taking & Ecosystem Components
 
@@ -638,6 +678,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Mimi (Kyutai codec)](https://huggingface.co/kyutai/mimi) - Streaming neural audio codec used by Moshi/PersonaPlex (speech tokenizer).
 - [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) ![stars](https://img.shields.io/github/stars/DanielLin94144/Full-Duplex-Bench.svg?cacheSeconds=86400) - Turn-taking/interruption/overlap evaluation benchmark for full-duplex dialogue.
 - [wavekat-turn](https://github.com/wavekat/wavekat-turn) ![stars](https://img.shields.io/github/stars/wavekat/wavekat-turn.svg?cacheSeconds=86400) - Rust end-of-turn detection library with a unified interface for audio and transcript backends.
+- [Easy Turn](https://github.com/ASLP-lab/Easy-Turn) ![stars](https://img.shields.io/github/stars/ASLP-lab/Easy-Turn.svg?cacheSeconds=86400) - Acoustic and linguistic turn detector that distinguishes completed and unfinished turns, backchannels, and requests to wait.
 
 ### Speech LLM > Resource Aggregations
 
