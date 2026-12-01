@@ -67,6 +67,7 @@
 - [Inflect v3](https://github.com/owenawsong/Inflect) ![stars](https://img.shields.io/github/stars/owenawsong/Inflect.svg?cacheSeconds=86400) - 面向本地推理的轻量英语语音合成模型族，提供三种模型规模，Mini 支持 CPU 和 CUDA。
 - [Ninada](https://github.com/hemanth/ninada) ![stars](https://img.shields.io/github/stars/hemanth/ninada.svg?cacheSeconds=86400) - 支持古典梵语、印度英语及另外十种印度语言的本地 ONNX 语音合成模型，提供浏览器、Node.js 和 Python 运行方式。
 - [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) ![stars](https://img.shields.io/github/stars/ekambrar100/Libra-TTS.svg?cacheSeconds=86400) - 基于 Qwen3-TTS 蒸馏，支持 16 种语言和 8 种预设音色，可通过 ONNX、MLX 或 CUDA 本地推理（权重为 Apache-2.0）。
+- [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) ![stars](https://img.shields.io/github/stars/lowkeytea/scyllasband.svg?cacheSeconds=86400) - 本地可控语音合成模型，提供 14 种预设音色，支持多语言朗读和按乐谱合成英语歌唱。
 
 ### TTS > 零样本/少样本
 
@@ -105,6 +106,7 @@
 - [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) ![stars](https://img.shields.io/github/stars/gradium-ai/xn-ptts.svg?cacheSeconds=86400) - 面向 CPU 和浏览器的 Rust 流式英语 TTS 运行时（31M 英语权重为 Apache-2.0）。
 - [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - 使用 ONNX 模型在 CPU 本地合成语音，提供两种美式英语音色，适用于旁白和对话。
 - [Paradee 8M](https://github.com/sahilmahendrakar/paradee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/paradee.svg?cacheSeconds=86400) - 基于 Kokoro-82M 蒸馏的轻量端侧模型，8.5 MB INT8 ONNX 权重支持四种语言和八种预设音色。
+- [sanoTTS](https://github.com/Ampixa/sanoTTS) ![stars](https://img.shields.io/github/stars/Ampixa/sanoTTS.svg?cacheSeconds=86400) - 微型端侧语音合成模型族，可在支持的 ESP32-S3 配置和浏览器 WebAssembly 中离线推理。
 
 ### TTS > 服务端与部署
 
@@ -168,6 +170,7 @@
 - [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - 支持 13 种语言的原生流式转写模型，解码延迟可配置（权重为 Apache-2.0）。
 - [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - 支持英语流式转写，以及英译日、德、俄和日译英的同声语音到文本翻译。
 - [sys2txt](https://github.com/Joe-Heffer/sys2txt) ![stars](https://img.shields.io/github/stars/Joe-Heffer/sys2txt.svg?cacheSeconds=86400) - 通过 PulseAudio 或 PipeWire 捕获 Linux 系统音频并用本地 Whisper 转写的命令行工具，支持一次性或分段转写。
+- [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - 带缓存的 RNN-T 流式语音识别模型，32 个语言区域可直接转写，另有 8 个需微调（权重为 OpenMDW-1.1）。
 
 ### ASR > 端侧优化
 
@@ -198,6 +201,7 @@
 - [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - 日语识别工具和预训练模型，支持 sherpa-onnx、NeMo 和 ESPnet。
 - [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - 基于 Whisper 微调的越南语语音识别模型，训练语音覆盖多种越南语口音。
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - 基于 Whisper Small 微调，使用人工转写语音训练，输出拉丁字母书写的乌兹别克语文本（权重为 Apache-2.0）。
+- [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - 覆盖 FLEURS 102 种语言的 Whisper large-v3 单语微调模型集合，并提供训练与评测代码。
 
 ### ASR > VAD 与语音活动检测
 
@@ -400,6 +404,7 @@
 - [Pedalboard](https://github.com/spotify/pedalboard) ![stars](https://img.shields.io/github/stars/spotify/pedalboard.svg?cacheSeconds=86400) - Python 音频效果库，内置滤波、压缩和噪声门，并支持加载 VST3 与 Audio Unit 插件。
 - [pyroomacoustics](https://github.com/LCAV/pyroomacoustics) ![stars](https://img.shields.io/github/stars/LCAV/pyroomacoustics.svg?cacheSeconds=86400) - 用于房间声学仿真、麦克风阵列波束形成和声源定位的 Python 工具包。
 - [Rubato](https://github.com/HEnquist/rubato) ![stars](https://img.shields.io/github/stars/HEnquist/rubato.svg?cacheSeconds=86400) - 支持可调比例异步 sinc 重采样与同步 FFT 重采样的 Rust 音频库。
+- [Cathar](https://github.com/vbasky/cathar) ![stars](https://img.shields.io/github/stars/vbasky/cathar.svg?cacheSeconds=86400) - 用于音频修复的 Rust 命令行工具与库，支持降噪、消除电源嗡声和响度归一化。
 
 ### 音频工程 > 歌声合成与制作（SVS/Vocal Synth）
 
@@ -552,6 +557,7 @@
 - [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) ![stars](https://img.shields.io/github/stars/sjtuayj/OpenSTBench.svg?cacheSeconds=86400) - 面向离线和流式语音翻译的评测工具，覆盖翻译质量、语音质量和延迟。
 - [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - 评测短音频和长音频的同声语音翻译，重新切分长段输出后衡量翻译质量与延迟。
 - [voicetest](https://github.com/voicetestdev/voicetest) ![stars](https://img.shields.io/github/stars/voicetestdev/voicetest.svg?cacheSeconds=86400) - 通过命令行运行基于场景的语音智能体回归测试，支持导入配置、模拟对话与可选的音频检查。
+- [Duplex-MPE](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - 通过配对的合成英语多人对话，评测全双工语音助手何时回答、保持沉默或停止说话。
 
 ## 语音大模型与实时系统
 
@@ -583,6 +589,7 @@
 - [Mini-Omni](https://github.com/gpt-omni/mini-omni) ![stars](https://img.shields.io/github/stars/gpt-omni/mini-omni.svg?cacheSeconds=86400) - 实时端到端语音大模型，可边思考边说话并流式输出音频。
 - [LLaMA-Omni2](https://github.com/ictnlp/LLaMA-Omni2) ![stars](https://img.shields.io/github/stars/ictnlp/LLaMA-Omni2.svg?cacheSeconds=86400) - 基于大模型的模块化实时语音对话系统，采用自回归流式语音合成；模型仅限学术研究。
 - [VITA-Audio](https://github.com/VITA-MLLM/VITA-Audio) ![stars](https://img.shields.io/github/stars/VITA-MLLM/VITA-Audio.svg?cacheSeconds=86400) - 快速交错跨模态 token 生成，实现低首包延迟的语音大模型（NeurIPS 2025）。
+- [LFM3-Audio-2B](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - 支持多语言转写、合成和翻译的音频语言模型；流式识别和语音对话仅支持英语（LFM Open License v1.0）。
 
 ### 语音大模型 > 全双工对话系统
 
