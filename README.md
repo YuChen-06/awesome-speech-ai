@@ -183,6 +183,7 @@
 For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Dolphin](https://github.com/DataoceanAI/Dolphin) ![stars](https://img.shields.io/github/stars/DataoceanAI/Dolphin.svg?cacheSeconds=86400) - Multilingual multitask ASR model focused on Eastern languages and Chinese dialects.
 - [GigaAM Multilingual](https://huggingface.co/ai-sage/GigaAM-Multilingual) - Conformer-CTC ASR family with 220M and 600M models evaluated on Russian, Kazakh, Kyrgyz, and Uzbek (MIT weights).
+- [GigaAM Multilingual v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2) - 776M RNN-T speech recognition model for 21 languages, with full-context and streaming modes and raw or formatted transcripts (MIT weights).
 - [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) ![stars](https://img.shields.io/github/stars/ufakai/ufakzeka-kulak.svg?cacheSeconds=86400) - Compact Turkish speech recognition model for offline CPU inference with NeMo, ONNX, GGUF, and MLX exports.
 - [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - Japanese speech recognition packages and pretrained models for sherpa-onnx, NeMo, and ESPnet.
 
@@ -209,6 +210,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo streaming diarization model for up to 4 speakers using an arrival-order speaker cache (CC-BY-4.0).
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - Local speaker diarization pipeline with CC BY 4.0 weights; download requires accepting the Hugging Face access conditions.
 - [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - Streaming and offline speaker diarization with up to eight speakers (OpenMDW-1.1 weights).
+- [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - Whisper large-v3 fine-tune for speaker-attributed transcription with word timestamps and non-speech event tags (MIT code and weights).
 
 ### ASR > Speaker Verification / Recognition
 
