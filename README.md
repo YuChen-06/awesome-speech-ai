@@ -68,6 +68,7 @@
 - [Ninada](https://github.com/hemanth/ninada) ![stars](https://img.shields.io/github/stars/hemanth/ninada.svg?cacheSeconds=86400) - Local ONNX TTS for Classical Sanskrit, Indian English, and ten other Indian languages, with browser, Node.js, and Python runtimes.
 - [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) ![stars](https://img.shields.io/github/stars/ekambrar100/Libra-TTS.svg?cacheSeconds=86400) - Distilled Qwen3-TTS model with 16 languages, eight preset voices, and local inference via ONNX, MLX, or CUDA (Apache-2.0 weights).
 - [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) ![stars](https://img.shields.io/github/stars/lowkeytea/scyllasband.svg?cacheSeconds=86400) - Controllable local speech synthesis model with 14 preset voices, multilingual speech, and score-driven English singing.
+- [tiny-voca](https://github.com/n4ze3m/tiny-voca) ![stars](https://img.shields.io/github/stars/n4ze3m/tiny-voca.svg?cacheSeconds=86400) - Compact 4.5M-parameter American English TTS with two synthetic voices, CPU/browser inference, and a published training recipe.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -107,6 +108,7 @@
 - [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - Local CPU text-to-speech with ONNX models and two US English voices for narration and dialogue.
 - [Paradee 8M](https://github.com/sahilmahendrakar/paradee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/paradee.svg?cacheSeconds=86400) - Small CPU-friendly Kokoro-82M distillation with an 8.5 MB INT8 ONNX checkpoint, eight preset voices, and four languages.
 - [sanoTTS](https://github.com/Ampixa/sanoTTS) ![stars](https://img.shields.io/github/stars/Ampixa/sanoTTS.svg?cacheSeconds=86400) - Tiny neural speech synthesis family with offline inference on supported ESP32-S3 configurations and in the browser via WebAssembly.
+- [Maya 2 Native](https://github.com/MayaResearch/maya2-native) ![stars](https://img.shields.io/github/stars/MayaResearch/maya2-native.svg?cacheSeconds=86400) - Streaming TTS for 11 Indian languages and English, with 20 built-in voices and a WebSocket interface.
 
 ### TTS > Server / Deployment
 
@@ -127,6 +129,7 @@
 - [any-tts](https://github.com/Rheosoph/any-tts) ![stars](https://img.shields.io/github/stars/Rheosoph/any-tts.svg?cacheSeconds=86400) - Rust inference library with a unified API for local synthesis via Kokoro, Qwen3-TTS, and other model backends (model terms vary).
 - [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - Offline desktop read-aloud app with synchronized word highlighting and batch conversion via a command-line tool, using Kokoro-82M.
 - [Inknarrate](https://github.com/NadirWeb-App/Inknarrate-OS) ![stars](https://img.shields.io/github/stars/NadirWeb-App/Inknarrate-OS.svg?cacheSeconds=86400) - Browser-local text-to-speech workspace with sentence-level editing, document imports, and WAV, MP3, or subtitle export.
+- [Abogen](https://github.com/denizsafak/abogen) ![stars](https://img.shields.io/github/stars/denizsafak/abogen.svg?cacheSeconds=86400) - Kokoro-based audiobook converter for EPUBs, PDFs, and text with synchronized subtitles and chaptered M4B export.
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 
@@ -183,6 +186,9 @@
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - Offline desktop dictation app for Windows, macOS, and Linux that inserts transcribed speech into the active text field.
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - Swift and Core ML toolkit for on-device transcription, voice activity detection, and speaker diarization on Apple devices.
 - [Myna](https://github.com/canonical/myna) ![stars](https://img.shields.io/github/stars/canonical/myna.svg?cacheSeconds=86400) - Ubuntu Desktop dictation technology preview with hotkey input and offline Whisper, Parakeet, or FunASR engines.
+- [Transcriptor](https://github.com/shimadachi/transcriptor) ![stars](https://img.shields.io/github/stars/shimadachi/transcriptor.svg?cacheSeconds=86400) - Local desktop recorder and transcriber with speaker diarization, word-level timestamps, and local language-model summaries (MIT code).
+- [Hush (khawkins98)](https://github.com/khawkins98/Hush) ![stars](https://img.shields.io/github/stars/khawkins98/Hush.svg?cacheSeconds=86400) - Local push-to-talk dictation and meeting transcription, with simultaneous microphone and system audio capture on macOS (Apache-2.0 code).
+- [OSTT](https://github.com/kristoferlund/ostt) ![stars](https://img.shields.io/github/stars/kristoferlund/ostt.svg?cacheSeconds=86400) - Terminal dictation for Linux and macOS with local Parakeet or Whisper and configurable transcript output.
 
 ### ASR > Multilingual
 
@@ -202,6 +208,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - Whisper models fine-tuned for Vietnamese speech recognition using speech from diverse Vietnamese accents.
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - Whisper Small checkpoint for Latin-script Uzbek transcription trained with human-transcribed speech (Apache-2.0 weights).
 - [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - Separate Whisper large-v3 fine-tunes for 102 FLEURS languages, with training and evaluation code.
+- [Klang Pianissimo](https://klang.ai/pianissimo/) - Separate Parakeet v3 fine-tunes for Danish and Swedish speech recognition with word-level timestamps.
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -251,6 +258,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Montreal Forced Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) ![stars](https://img.shields.io/github/stars/MontrealCorpusTools/Montreal-Forced-Aligner.svg?cacheSeconds=86400) - Kaldi-based command-line forced aligner producing word- and phone-level timestamps.
 - [ctc-forced-aligner](https://github.com/MahmoudAshraf97/ctc-forced-aligner) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/ctc-forced-aligner.svg?cacheSeconds=86400) - Text-to-speech alignment using CTC forced alignment with multilingual wav2vec2 / MMS models.
 - [easyaligner](https://github.com/kb-labb/easyaligner) ![stars](https://img.shields.io/github/stars/kb-labb/easyaligner.svg?cacheSeconds=86400) - GPU-accelerated forced alignment of speech and transcripts with batched wav2vec2 inference and reversible text normalization (MIT code; checkpoint terms vary).
+- [ctc-segmentation](https://github.com/lumaku/ctc-segmentation) ![stars](https://img.shields.io/github/stars/lumaku/ctc-segmentation.svg?cacheSeconds=86400) - Python library for aligning utterances to long recordings using outputs from a CTC model.
 
 ### ASR > Speech Translation
 
@@ -264,6 +272,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [icefall](https://github.com/k2-fsa/icefall) ![stars](https://img.shields.io/github/stars/k2-fsa/icefall.svg?cacheSeconds=86400) - Speech recipes collection based on k2 + lhotse (streaming transducer/zipformer, etc.).
 - [lhotse](https://github.com/lhotse-speech/lhotse) ![stars](https://img.shields.io/github/stars/lhotse-speech/lhotse.svg?cacheSeconds=86400) - Speech data preparation toolkit with manifests, CutSet abstractions, dataset recipes, and sampling utilities for ASR training.
 - [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Curator.svg?cacheSeconds=86400) - Scalable speech data curation pipelines for transcription, filtering, and preparing training manifests.
+- [pyctcdecode](https://github.com/kensho-technologies/pyctcdecode) ![stars](https://img.shields.io/github/stars/kensho-technologies/pyctcdecode.svg?cacheSeconds=86400) - Python CTC beam-search decoder with KenLM integration and hotword boosting.
 
 ## Voice Cloning
 
@@ -313,6 +322,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [FastEnhancer](https://github.com/aask1357/fastenhancer) ![stars](https://img.shields.io/github/stars/aask1357/fastenhancer.svg?cacheSeconds=86400) - Speed-optimized streaming neural speech enhancement.
 - [GTCRN](https://github.com/Xiaobin-Rong/gtcrn) ![stars](https://img.shields.io/github/stars/Xiaobin-Rong/gtcrn.svg?cacheSeconds=86400) - Ultra-light speech enhancement model for real-time denoising with strong low-compute performance.
 - [noisereduce](https://github.com/timsainb/noisereduce) ![stars](https://img.shields.io/github/stars/timsainb/noisereduce.svg?cacheSeconds=86400) - Python spectral-gating denoiser with stationary and non-stationary modes for speech and other audio.
+- [DPDFNet](https://github.com/ceva-ip/DPDFNet) ![stars](https://img.shields.io/github/stars/ceva-ip/DPDFNet.svg?cacheSeconds=86400) - Streaming speech denoiser with pretrained 8, 16, and 48 kHz models and ONNX/TFLite inference exports.
 
 ### Audio Enhancement > Music Source Separation
 
@@ -344,6 +354,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SIG-Challenge](https://github.com/microsoft/SIG-Challenge) ![stars](https://img.shields.io/github/stars/microsoft/SIG-Challenge.svg?cacheSeconds=86400) - Official benchmark and challenge for real-time speech signal improvement with released assets and subjective evaluation protocols.
 - [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) ![stars](https://img.shields.io/github/stars/vvwangvv/URGENT-MOS.svg?cacheSeconds=86400) - VoiceMOS Challenge baseline for single-recording MOS and pairwise comparative MOS of enhanced speech.
 - [P.808 Toolkit](https://github.com/microsoft/P.808) ![stars](https://img.shields.io/github/stars/microsoft/P.808.svg?cacheSeconds=86400) - Toolkit for crowdsourced speech-quality listening tests using ITU-T P.808, with ACR, DCR, and CCR workflows.
+- [VERSA](https://github.com/wavlab-speech/versa) ![stars](https://img.shields.io/github/stars/wavlab-speech/versa.svg?cacheSeconds=86400) - Configurable evaluation toolkit for speech and audio with reference-free, reference-based, and corpus-level scoring.
 
 ### Audio Enhancement > AEC (Echo Cancellation)
 
@@ -498,6 +509,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [URGENT 2026 Track 1](https://huggingface.co/datasets/lichenda/urgent26_track1_universal_se) - Pre-simulated universal speech enhancement training and validation set for the ICASSP 2026 URGENT challenge.
 - [LibriMix](https://github.com/JorisCos/LibriMix) ![stars](https://img.shields.io/github/stars/JorisCos/LibriMix.svg?cacheSeconds=86400) - Open-source speech separation dataset built from LibriSpeech and WHAM noise for noisy two-speaker and three-speaker mixtures.
 - [MUSDB18](https://sigsep.github.io/datasets/musdb.html) - Music source separation benchmark dataset (vocals/accompaniment, etc.).
+- [Treble10-Speech](https://huggingface.co/datasets/treble-technologies/Treble10-Speech) - Far-field speech recordings rendered with simulated room acoustics, available in mono and six-channel versions (CC BY 4.0 audio).
 
 ### Datasets & Benchmarks > Evaluation Metrics
 
@@ -558,6 +570,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - Evaluates simultaneous speech translation on short and long recordings, resegmenting long outputs to score translation quality and latency.
 - [voicetest](https://github.com/voicetestdev/voicetest) ![stars](https://img.shields.io/github/stars/voicetestdev/voicetest.svg?cacheSeconds=86400) - CLI for scenario-based voice-agent regression tests with agent imports, simulated conversations, and optional audio checks.
 - [Duplex-MPE](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - Evaluates when full-duplex voice assistants answer, stay silent, or stop talking in paired synthetic English multi-party conversations.
+- [BenchmarkSTT](https://github.com/ebu/benchmarkstt) ![stars](https://img.shields.io/github/stars/ebu/benchmarkstt.svg?cacheSeconds=86400) - EBU command-line toolkit for comparing speech transcripts using configurable normalization, word error rate, and visual diffs.
 
 ## Speech LLM & Real-time Systems
 
@@ -600,6 +613,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [FLM-Audio](https://github.com/cofe-ai/flm-audio) ![stars](https://img.shields.io/github/stars/cofe-ai/flm-audio.svg?cacheSeconds=86400) - Native full-duplex audio-language model (listen/speak/internal monologue).
 - [FireRedChat](https://github.com/FireRedTeam/FireRedChat) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedChat.svg?cacheSeconds=86400) - Fully self-hosted full-duplex voice interaction stack (ASR/TTS/turn-taking).
 - [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) ![stars](https://img.shields.io/github/stars/adventists-ai/sophon-realtime.svg?cacheSeconds=86400) - Self-hostable full-duplex speech-to-speech model family with real-time interruption and a shared 32B backbone (Apache-2.0 code and released family weights).
+- [Haru-4B](https://github.com/higurashi-ai/Haru) ![stars](https://img.shields.io/github/stars/higurashi-ai/Haru.svg?cacheSeconds=86400) - Multilingual full-duplex research model with PyTorch and MLX inference and a vLLM-Omni serving plugin.
 
 ### Speech LLM > Real-time Processing Frameworks
 
@@ -623,6 +637,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [TEN Turn Detection](https://github.com/TEN-framework/ten-turn-detection) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-turn-detection.svg?cacheSeconds=86400) - Official bilingual semantic turn detector for finished, unfinished, and wait states in full-duplex voice dialogue.
 - [Mimi (Kyutai codec)](https://huggingface.co/kyutai/mimi) - Streaming neural audio codec used by Moshi/PersonaPlex (speech tokenizer).
 - [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) ![stars](https://img.shields.io/github/stars/DanielLin94144/Full-Duplex-Bench.svg?cacheSeconds=86400) - Turn-taking/interruption/overlap evaluation benchmark for full-duplex dialogue.
+- [wavekat-turn](https://github.com/wavekat/wavekat-turn) ![stars](https://img.shields.io/github/stars/wavekat/wavekat-turn.svg?cacheSeconds=86400) - Rust end-of-turn detection library with a unified interface for audio and transcript backends.
 
 ### Speech LLM > Resource Aggregations
 
