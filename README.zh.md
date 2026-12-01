@@ -40,7 +40,7 @@
 ### TTS > 基础模型
 
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) ![stars](https://img.shields.io/github/stars/resemble-ai/chatterbox.svg?cacheSeconds=86400) - Resemble AI 开源的 TTS 模型族，支持多语言、零样本克隆与副语言标签控制。
-- [Coqui TTS](https://github.com/coqui-ai/TTS) ![stars](https://img.shields.io/github/stars/coqui-ai/TTS.svg?cacheSeconds=86400) - 生产级开源 TTS 工具箱，含 XTTS 语音克隆能力。
+- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) ![stars](https://img.shields.io/github/stars/idiap/coqui-ai-TTS.svg?cacheSeconds=86400) - 由 Idiap 维护的 Coqui 语音合成工具分支，支持训练和推理（代码为 MPL-2.0，模型许可证各异）。
 - [Bark](https://github.com/suno-ai/bark) ![stars](https://img.shields.io/github/stars/suno-ai/bark.svg?cacheSeconds=86400) - 文本提示驱动的语音/音频生成模型。
 - [StyleTTS 2](https://github.com/yl4579/StyleTTS2) ![stars](https://img.shields.io/github/stars/yl4579/StyleTTS2.svg?cacheSeconds=86400) - 基于 style diffusion + adversarial training 的 TTS 实现。
 - [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) ![stars](https://img.shields.io/github/stars/neonbjb/tortoise-tts.svg?cacheSeconds=86400) - 多说话人 TTS 参考实现（推理速度相对较慢）。
@@ -99,6 +99,8 @@
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeTTS.svg?cacheSeconds=86400) - 低延迟流式 TTS 库，封装多种本地与云端引擎。
 - [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - 单音色英语流式语音合成模型，支持本地 CPU、GPU 和浏览器推理。
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - 约 760 万参数的单音色土耳其语合成模型，支持本地 CPU 或浏览器推理。
+- [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) ![stars](https://img.shields.io/github/stars/gradium-ai/xn-ptts.svg?cacheSeconds=86400) - 面向 CPU 和浏览器的 Rust 流式英语 TTS 运行时（31M 英语权重为 Apache-2.0）。
+- [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - 使用 ONNX 模型在 CPU 本地合成语音，提供两种美式英语音色，适用于旁白和对话。
 
 ### TTS > 服务端与部署
 
@@ -108,7 +110,6 @@
 - [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) ![stars](https://img.shields.io/github/stars/andimarafioti/faster-qwen3-tts.svg?cacheSeconds=86400) - Qwen3-TTS 的实时推理加速实现（CUDA Graph，MIT）。
 - [Wyoming Piper](https://github.com/OHF-Voice/wyoming-piper) ![stars](https://img.shields.io/github/stars/OHF-Voice/wyoming-piper.svg?cacheSeconds=86400) - Piper 的 Wyoming 协议服务端（Home Assistant 集成）。
 - [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) ![stars](https://img.shields.io/github/stars/rsxdalv/TTS-WebUI.svg?cacheSeconds=86400) - 单一 WebUI 聚合多种 TTS/VC/Audio 模型（扩展式）。
-- [Mimic 3](https://github.com/MycroftAI/mimic3) ![stars](https://img.shields.io/github/stars/MycroftAI/mimic3.svg?cacheSeconds=86400) - Mycroft 生态的本地神经 TTS 引擎（端侧/离线部署友好）。
 - [Piper (维护版)](https://github.com/OHF-Voice/piper1-gpl) ![stars](https://img.shields.io/github/stars/OHF-Voice/piper1-gpl.svg?cacheSeconds=86400) - 快速本地神经语音合成引擎，代码采用 GPL-3.0-or-later；音色模型须分别核对使用条款。
 - [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) ![stars](https://img.shields.io/github/stars/MrHryhorii/SmartStack.svg?cacheSeconds=86400) - 本地 C#/.NET TTS 服务端，结合 Piper 语音合成与 OpenVoice V2 声音克隆，支持实时流式输出、OpenAI 兼容 API，并可在 Windows 和 Linux 上运行。
 - [VibeVoice](https://github.com/microsoft/VibeVoice) ![stars](https://img.shields.io/github/stars/microsoft/VibeVoice.svg?cacheSeconds=86400) - 语音研究工具库，Realtime-0.5B 支持流式文本输入；原版长对话多说话人 TTS 代码已移除。
@@ -125,6 +126,7 @@
 - [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) ![stars](https://img.shields.io/github/stars/wenet-e2e/WeTextProcessing.svg?cacheSeconds=86400) - 基于 WFST 的文本归一化与逆文本归一化（中文/英文/日文）。
 - [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-text-processing.svg?cacheSeconds=86400) - NVIDIA 基于 WFST 的文本归一化与逆文本归一化工具，服务 ASR 与 TTS。
 - [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - 为 Kokoro TTS 设计的字素转音素工具，提供按语言区分的音素转换。
+- [RenikudPlus](https://github.com/maxmelichov/RenikudPlus) ![stars](https://img.shields.io/github/stars/maxmelichov/RenikudPlus.svg?cacheSeconds=86400) - 希伯来语文本前端，支持带重音标记的 IPA 和可选元音符号。
 
 ## 自动语音识别 ASR
 
@@ -167,6 +169,7 @@
 - [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - 面向端侧设备优化的 ASR 模型与工具.
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - 原生 C++ 推理运行时，可在本地运行受支持的 Nemotron 和 Parakeet 语音模型。
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - 支持 Windows、macOS 和 Linux 的离线桌面听写应用，可将转写结果输入当前文本框。
+- [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - 面向 Apple 设备的 Swift 和 Core ML 工具包，支持端侧转写、语音活动检测和说话人分段。
 
 ### ASR > 多语言
 
@@ -180,6 +183,8 @@
 多语言 ASR 基础模型请参见上方的 Whisper 与 Vosk。
 - [Dolphin](https://github.com/DataoceanAI/Dolphin) ![stars](https://img.shields.io/github/stars/DataoceanAI/Dolphin.svg?cacheSeconds=86400) - 多语言多任务 ASR 模型，侧重东方语言与中国方言。
 - [GigaAM Multilingual](https://huggingface.co/ai-sage/GigaAM-Multilingual) - 基于 Conformer-CTC 的语音识别模型族，含 220M 与 600M 版本，在俄语、哈萨克语、吉尔吉斯语和乌兹别克语上提供评测（权重为 MIT）。
+- [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) ![stars](https://img.shields.io/github/stars/ufakai/ufakzeka-kulak.svg?cacheSeconds=86400) - 小型土耳其语识别模型，支持 CPU 离线推理和 NeMo、ONNX、GGUF、MLX 格式。
+- [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - 日语识别工具和预训练模型，支持 sherpa-onnx、NeMo 和 ESPnet。
 
 ### ASR > VAD 与语音活动检测
 
@@ -219,6 +224,7 @@
 - [whisper-websocket-server](https://github.com/rpdrewes/whisper-websocket-server) ![stars](https://img.shields.io/github/stars/rpdrewes/whisper-websocket-server.svg?cacheSeconds=86400) - Whisper WebSocket 语音识别服务，适合端到端语音助手.
 - [whisper-cpp-server](https://github.com/litongjava/whisper-cpp-server) ![stars](https://img.shields.io/github/stars/litongjava/whisper-cpp-server.svg?cacheSeconds=86400) - 基于 whisper.cpp 的服务端（C++推理，浏览器展示）。
 - [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) ![stars](https://img.shields.io/github/stars/Vaibhavs10/insanely-fast-whisper.svg?cacheSeconds=86400) - 基于 Transformers、批处理与 Flash Attention 的高速 Whisper 转写命令行工具。
+- [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) ![stars](https://img.shields.io/github/stars/QuentinFuxa/WhisperLiveKit.svg?cacheSeconds=86400) - 可自托管的 WebSocket 流式转写服务，支持可选的说话人分段和翻译。
 
 ### ASR > 强制对齐
 
@@ -261,7 +267,7 @@
 
 - [OmniVoice](https://github.com/k2-fsa/OmniVoice) ![stars](https://img.shields.io/github/stars/k2-fsa/OmniVoice.svg?cacheSeconds=86400) - 支持 600+ 语言的大规模多语言零样本 TTS 模型，具备语音克隆与跨语种语音生成能力。
 - [Spark-TTS](https://github.com/SparkAudio/Spark-TTS) ![stars](https://img.shields.io/github/stars/SparkAudio/Spark-TTS.svg?cacheSeconds=86400) - 支持零样本跨语言语音克隆与 code-switching 语音生成，并提供官方 voice-cloning demo。
-- [XTTS v2](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) ![stars](https://img.shields.io/github/stars/coqui-ai/TTS.svg?cacheSeconds=86400) - 基于 3 秒参考音频的跨语言语音克隆，支持 17 种语言与流式推理。
+- [XTTS v2](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) - 支持 17 种语言的跨语言语音克隆和流式推理（权重采用限非商业用途的 Coqui Public Model License）。
 - [YourTTS](https://github.com/Edresson/YourTTS) ![stars](https://img.shields.io/github/stars/Edresson/YourTTS.svg?cacheSeconds=86400) - 多语种零样本多说话人 TTS 与零样本语音转换模型，适合低资源跨语言说话人迁移。
 
 更多跨语言语音克隆选项请参见上方的 OpenVoice 与 GPT-SoVITS。

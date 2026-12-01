@@ -4,7 +4,7 @@
 
 ## English
 
-These upstream repositories have been archived and are kept here for historical reference. [Back to the English list](../README.md).
+These upstream projects are archived or no longer maintained and are kept here for historical reference. [Back to the English list](../README.md).
 
 ### Foundation Models & Frameworks
 
@@ -12,6 +12,7 @@ These upstream repositories have been archived and are kept here for historical 
 
 ### Text-to-Speech (TTS)
 
+- [Mimic 3](https://github.com/MycroftAI/mimic3) - Local neural text-to-speech engine that is no longer maintained; upstream recommends Piper.
 - [VALL-E X](https://github.com/Plachtaa/VALL-E-X) - Zero-shot TTS reproduction (unofficial) supporting cross-lingual voice cloning.
 
 ### Voice Cloning
@@ -34,7 +35,7 @@ These upstream repositories have been archived and are kept here for historical 
 
 ## 简体中文
 
-以下上游仓库已归档，仅供历史参考。[返回中文主列表](../README.zh.md)。
+以下上游项目已归档或停止维护，仅供历史参考。[返回中文主列表](../README.zh.md)。
 
 ### 语音基础模型与框架
 
@@ -42,6 +43,7 @@ These upstream repositories have been archived and are kept here for historical 
 
 ### 文本转语音 TTS
 
+- [Mimic 3](https://github.com/MycroftAI/mimic3) - 已停止维护的本地神经语音合成引擎；上游推荐使用 Piper。
 - [VALL-E X](https://github.com/Plachtaa/VALL-E-X) - 零样本 TTS 复现（非官方），支持跨语言语音克隆。
 
 ### 声音克隆
