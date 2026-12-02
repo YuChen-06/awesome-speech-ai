@@ -519,6 +519,7 @@
 - [Swivuriso](https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices) - 面向 7 种南非语言、目标规模 3,000 小时的大型多语种语音数据集，适合低资源 ASR 研究。
 - [WAXAL](https://huggingface.co/datasets/google/WaxalNLP) - 面向 24 种非洲语言的开放多语种语音语料，提供 ASR 与 TTS 子集，适合低资源语音研究。
 - [WenetSpeech-Chuan](https://github.com/ASLP-lab/WenetSpeech-Chuan) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - 面向四川话的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 评测资源。
+- [WenetSpeech-Formal](https://huggingface.co/datasets/TaurenMountain/WenetSpeech-Formal) - 含逐字转写和大语言模型辅助整理的书面语标注，用于中文口语转书面语（数据集为 CC BY 4.0）。
 - [WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Wu-Repo.svg?cacheSeconds=86400) - 面向吴语的多维标注大规模语音语料库，含转写、翻译、情感标签与说话人属性。
 - [WenetSpeech-Yue](https://github.com/ASLP-lab/WenetSpeech-Yue) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - 面向粤语的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 基准资源。
 - [SynParaSpeech](https://github.com/ShawnPi233/SynParaSpeech) - 面向语音生成与理解的副语言语音数据集与合成流程，提供带时间戳的非言语事件标注。
@@ -600,7 +601,7 @@
 - [WSChuan-eval](https://github.com/ASLP-lab/WenetSpeech-Chuan#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - 面向四川话语音处理的综合评测基准，包含 ASR 与 TTS 子集。
 - [WSYue-eval](https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - 粤语综合评测基准，包含 ASR 与零样本 TTS 子集，覆盖代码混说与多样化场景。
 - [WenetSpeech-Wu-Bench](https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench) - 吴语语音处理综合基准，覆盖 ASR、AST、说话人属性、情感识别、TTS 与指令 TTS。
-- [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - 人工标注的多语种 ASR 与语音翻译评测集，覆盖方言、口音及垂直领域语音（数据集为 CC BY 4.0）。
+- [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - 人工标注的多语种语音识别与语音翻译基准，共 54 个测试子集，覆盖方言、口音、垂直领域及老年人与儿童语音（数据集为 CC BY 4.0）。
 - [Puno Quechua ASR benchmark](https://github.com/QuechuaBase/asr-puno-quechua) ![stars](https://img.shields.io/github/stars/QuechuaBase/asr-puno-quechua.svg?cacheSeconds=86400) - 提供普诺克丘亚语朗读和自发语音的可复现 ASR 数据划分与评测，Common Voice 音频需单独获取。
 - [Whisper-RIR-Mega](https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench) - 成对干净/混响语音基准，用于评测 Whisper 类 ASR 在房间声学条件下的鲁棒性。
 - [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - 基于自监督模型的 MOS 预测系统，常用作 TTS 自然度自动指标。
@@ -743,6 +744,7 @@
 
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - 基于 Qwen3-ASR 的流式识别，已提交的转写前缀不被后续更新改写（代码：Apache-2.0；权重另有专门条款）。
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - 分开评估实时听写里的识别、格式、语言处理和音频丢失错误，覆盖耳语和双语测试输入。
+- **FormalASR: End-to-End Spoken Chinese to Formal Text** (2026), Ning et al. [pdf](https://arxiv.org/abs/2605.19266v4) - 微调 0.6B 和 1.7B 的 Qwen3-ASR，把中文口语直接转写成书面语，推理时无需另接大语言模型。
 - **Contextual Earnings-22: A Speech Recognition Benchmark with Custom Vocabulary in the Wild** (2026), Durmus et al. [pdf](https://arxiv.org/abs/2604.07354) - Interspeech 研究，使用英语财报电话会议和贴近实际的词表，对比关键词提示与热词加权。
 - **DiaScriber: A Speech LLM for Joint Diarization and Transcription in Multi-Speaker Scenarios** (2026), Mu et al. [pdf](https://arxiv.org/abs/2608.22796) - 端到端语音大模型，联合预测转写内容、说话人身份与时间戳（谁在何时说了什么）。
 - **The Second MLC-SLM Challenge: Multilingual Conversational Speech Diarization, Recognition, and Understanding** (2026), Mu et al. [pdf](https://arxiv.org/abs/2609.27514) - Interspeech 2026 挑战赛总结，发布真实多语言对话语音数据集、评测协议与基线系统。
