@@ -547,6 +547,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 
 ### Datasets & Benchmarks > Evaluation Metrics
 
+- [LibriSpeech-Real-QA](https://huggingface.co/datasets/light1726/librispeech-realtime-qa) - LibriSpeech-derived benchmark for detecting target words and responding before the audio stream ends (audio and annotations: CC BY 4.0).
+- [HearInContext](https://huggingface.co/datasets/OPPOer/HearInContext) - Mandarin and English ASR benchmark that pairs the same synthetic speech with contexts implying different homophones (new contributions: Apache-2.0; source materials retain their terms).
+- [DAI-ASR-I18N](https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N) - Transcription and speaker diarization benchmark for two-speaker conversations in 21 languages; dual-channel audio requires access approval under a custom data-use agreement.
 - [SUPERB](https://superbbenchmark.github.io/) - Benchmark suite for evaluating self-supervised speech representations across tasks.
 - [HEAR Benchmark](https://hearbenchmark.com/) - Benchmark suite for evaluating audio representations across downstream tasks.
 - [SpeechEval](https://huggingface.co/datasets/Hui519/SpeechEval) - Large-scale multilingual benchmark for interpretable speech quality evaluation, pairwise comparison, improvement suggestion, and deepfake detection.
@@ -735,6 +738,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 
 ### Papers > ASR
 
+- **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - Qwen3-ASR-based streaming recognizer that leaves committed transcript prefixes unchanged (code: Apache-2.0; weights: separate custom terms).
+- **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - Separates recognition, formatting, language handling, and dropped audio in streaming dictation, including whispered and bilingual test inputs.
+- **Contextual Earnings-22: A Speech Recognition Benchmark with Custom Vocabulary in the Wild** (2026), Durmus et al. [pdf](https://arxiv.org/abs/2604.07354) - Interspeech study comparing keyword prompting and boosting on English earnings calls with realistic vocabulary lists.
 - **DiaScriber: A Speech LLM for Joint Diarization and Transcription in Multi-Speaker Scenarios** (2026), Mu et al. [pdf](https://arxiv.org/abs/2608.22796) - End-to-end speech LLM that jointly predicts transcripts, speaker identities, and timestamps (who spoke what and when).
 - **The Second MLC-SLM Challenge: Multilingual Conversational Speech Diarization, Recognition, and Understanding** (2026), Mu et al. [pdf](https://arxiv.org/abs/2609.27514) - Interspeech 2026 challenge summary with a real-world multilingual conversational dataset, evaluation protocols, and baselines.
 - **Speech Language Models for Full-Meeting Speaker Diarization: Capabilities and Limitations** (2026), Li et al. [pdf](https://arxiv.org/abs/2609.23114) - IEEE SLT 2026 study using ESPnet-SpeechLM as a token-based backbone for speaker diarization evaluated independently of ASR.
