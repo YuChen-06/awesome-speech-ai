@@ -6,20 +6,24 @@
 
 上游文档和模型卡最后核验于 **2026-12-02**。本指南没有运行模型或实测成绩。「离线」指先准备好模型和依赖，推理时不把音频或文本发给云端服务。请用你实际选择的版本验证。
 
+<!-- offline-speech-options:begin; edit offline-chinese-speech.options.json -->
+
 ## TTS：用预置音色朗读
 
-| 可先试 | 适用场景 | 代码与模型或音色条款 |
-| --- | --- | --- |
-| [Kokoro](https://github.com/hexgrad/kokoro)、[82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh#usage) | 想用预置音色朗读普通话，可以先试这个版本。明确指定 v1.1-zh，它与 v1.0 的可用音色不同。 | 代码：Apache-2.0。发布者将 v1.1-zh 模型标为 Apache-2.0；另行获取的音色和素材需分别核对。 |
-| [MeloTTS](https://github.com/myshell-ai/MeloTTS)、[MeloTTS-Chinese](https://huggingface.co/myshell-ai/MeloTTS-Chinese) | 句子中夹有英文时，试试 `ZH` 预置音色。模型卡提供了该权重的本地推理示例。 | 代码：MIT。发布者将中文权重标为 MIT，其他权重及第三方素材不沿用此结论。 |
-| [Piper（维护版）](https://github.com/OHF-Voice/piper1-gpl)、[`zh_CN-huayan-medium`](https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/huayan/medium) | 想比较现成的本地引擎，可试这个预置 ONNX 音色。保留配套的 ONNX 模型和配置文件。 | 引擎：[GPL-3.0-or-later](https://pypi.org/project/piper-tts/)。[单音色模型卡](https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD)将训练数据许可标为未知。不能从引擎许可或音色集合的总标签推断可重新分发该音色。 |
+| 可先试 | 语言与适用场景 | 代码、权重及音色条款 | 离线方式与核验 |
+| --- | --- | --- | --- |
+| [Kokoro](https://github.com/hexgrad/kokoro) · [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh#usage) | 普通话 / 英语 · 预置音色. 想用预置音色朗读普通话，可以先试这个版本。明确指定 v1.1-zh，它与 v1.0 的可用音色不同。 | 代码：[Apache-2.0](https://github.com/hexgrad/kokoro). 权重：[Apache-2.0](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh#usage) (发布者标注). 音色：未知. 未单独核验预置音色条款。 | 下载依赖和权重后在本地运行; 已核对上游 2026-12-02; 未本地实测 |
+| [MeloTTS](https://github.com/myshell-ai/MeloTTS) · [MeloTTS-Chinese](https://huggingface.co/myshell-ai/MeloTTS-Chinese) | 普通话 / 英语 · 预置音色. 句子中夹有英文时，试试 `ZH` 预置音色。模型卡提供该权重的本地推理示例。 | 代码：[MIT](https://github.com/myshell-ai/MeloTTS). 权重：[MIT](https://huggingface.co/myshell-ai/MeloTTS-Chinese) (发布者标注). 音色：未知. 未单独核验预置音色条款。 | 下载依赖和权重后在本地运行; 已核对上游 2026-12-02; 未本地实测 |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) · [zh_CN-huayan-medium](https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/huayan/medium) | 普通话 · 预置音色. 使用维护中的 Piper 引擎。保留配套的 ONNX 音色模型和配置文件；不要从引擎许可或集合标签推断音色的分发权限。 | 代码：[GPL-3.0-or-later](https://pypi.org/project/piper-tts/). 权重：未知. 未单独确认该权重的条款。 音色：[未知](https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD). 单音色模型卡将训练数据许可列为未知。 | 下载依赖和权重后在本地运行; 已核对上游 2026-12-02; 未本地实测 |
 
 ## ASR：录音转写或实时字幕
 
-| 可先试 | 适用场景 | 代码与模型条款 |
-| --- | --- | --- |
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp)、转成 GGML 格式的[多语种 Whisper `base`](https://github.com/openai/whisper#available-models-and-languages) | 本地转写录好的音频，先从多语种 `ggml-base.bin` 开始，不要选仅支持英文的 `base.en`。上游麦克风示例按块处理，与按流式方式训练的 transducer 不同。 | whisper.cpp 代码：MIT。OpenAI 将 Whisper 原始代码和权重标为 MIT；转制文件仍要确认具体来源。 |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)、[中英双语流式 Zipformer zh-en，2023-02-20 版](https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20) | 想做中英实时字幕，可先试这个流式模型。tokens、encoder、decoder 和 joiner 都用同一发行包，按[上游流式示例](https://k2-fsa.github.io/sherpa/onnx/pretrained_models/online-transducer/zipformer-transducer-models.html)配置。实测停顿时临时字幕是否稳定，句尾是否正确出最终结果。 | 运行时代码：Apache-2.0。发布者将上述权重标为 Apache-2.0，不代表 sherpa-onnx 支持的其他权重也采用同一许可。 |
+| 可先试 | 语言与适用场景 | 代码、权重及音色条款 | 离线方式与核验 |
+| --- | --- | --- | --- |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) · [Whisper base (multilingual GGML)](https://github.com/openai/whisper#available-models-and-languages) | 普通话 / 英语 · 录音转写. 本地转写录音可从多语种 `ggml-base.bin` 开始，不要选仅支持英文的 `base.en`。上游麦克风示例按块处理，不等同于流式训练的 transducer。 | 代码：[MIT](https://github.com/ggml-org/whisper.cpp). 权重：[MIT](https://github.com/openai/whisper#license). 仅指 OpenAI 原始权重；转制文件仍要核对来源。 | 下载依赖和权重后在本地运行; 已核对上游 2026-12-02; 未本地实测 |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) · [Zipformer zh-en (2023-02-20)](https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20) | 普通话 / 英语 · 流式识别. 中英实时字幕可先试这个流式模型。tokens、encoder、decoder 和 joiner 使用同一发行包；实测停顿时的临时字幕及句尾的最终结果。 | 代码：[Apache-2.0](https://github.com/k2-fsa/sherpa-onnx). 权重：[Apache-2.0](https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20) (发布者标注). 只适用于此导出版本，不代表全部 sherpa-onnx 模型。 | 下载依赖和权重后在本地运行; 已核对上游 2026-12-02; 未本地实测; [上游示例](https://k2-fsa.github.io/sherpa/onnx/pretrained_models/online-transducer/zipformer-transducer-models.html) |
+
+<!-- offline-speech-options:end -->
 
 ## 做一次可复现的小对比
 

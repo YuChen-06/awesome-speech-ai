@@ -17,6 +17,11 @@ const checks = [
     args: ['scripts/check-readme-entries.mjs'],
   },
   {
+    label: 'offline speech guides',
+    command: process.execPath,
+    args: ['scripts/sync-offline-chinese-speech.mjs', '--check'],
+  },
+  {
     label: 'public boundary',
     command: process.execPath,
     args: ['scripts/check-public-boundary.mjs'],
