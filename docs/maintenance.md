@@ -40,18 +40,25 @@ To add a new exclusion, edit the `--exclude` regex in the lychee `args` in `.git
 
 Every run uploads a `link-check-report` artifact (retained 30 days). Review it to identify broken links that need fixing.
 
+## Offline Chinese speech guide
+
+Edit [the options file](offline-chinese-speech.options.json) when changing a recommendation. Keep each existing ID stable and update both language descriptions. Record the exact checkpoint, its project and artifact links, the language focus, offline workflow, and what was actually checked. Code, weight and voice terms are separate: use `unknown` with a null identifier when the terms cannot be verified and `not-applicable` only when no voice is involved. A publisher tag is not independent legal verification. An upstream review is not a local model test.
+
+Run `npm run render:offline-speech` and commit the options file together with both regenerated Markdown views. Edit ordinary guide prose outside the generated markers; do not edit generated rows by hand. `npm run check:offline-speech` checks both generated blocks and confirms each project's existing link appears in both catalogs.
+
 ## CI/CD Pipeline
 
 ### `quality` (on every push and PR)
 
-Runs `node scripts/validate-maintenance.mjs`, which chains four public checks:
+Runs `node scripts/validate-maintenance.mjs`, which chains five public checks:
 
 1. **awesome-lint** -- enforces awesome-list formatting rules on `README.md`.
 2. **README structure** -- verifies `README.md` and `README.zh.md` have identical heading hierarchies and normalized curated-entry URL order (via canonical mapping).
 3. **README entries** -- checks for duplicate entries across sections.
-4. **Public boundary** -- rejects private maintenance paths in tracked or staged files, including local-only tooling and reports.
+4. **Offline speech guides** -- checks the structured options against both catalogs and regenerates the comparison blocks in memory to check for drift.
+5. **Public boundary** -- rejects private maintenance paths in tracked or staged files, including local-only tooling and reports.
 
-All four must pass for the workflow to succeed.
+All five must pass for the workflow to succeed.
 
 ### `link-check` (monthly + manual)
 
