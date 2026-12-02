@@ -46,6 +46,16 @@ Edit [the options file](offline-chinese-speech.options.json) when changing a rec
 
 Run `npm run render:offline-speech` and commit the options file together with both regenerated Markdown views. Edit ordinary guide prose outside the generated markers; do not edit generated rows by hand. `npm run check:offline-speech` checks both generated blocks and confirms each project's existing link appears in both catalogs.
 
+## License labels in the task guide
+
+The [English](catalog-guide.md) and [Chinese](catalog-guide.zh.md) guides label code, weights, and data separately. Use an SPDX identifier only when upstream terms match it. Link to the exact license or artifact card. Record custom terms as custom rather than guessing an identifier, and state any download gate separately. Leave unverified fields unlabeled. Update both guides together and leave the catalog's own license unchanged.
+
+## Branch lifecycle
+
+- Start short-lived changes from current `main` and open a PR. Use a descriptive `docs/`, `curation/`, or `chore/` branch name.
+- After CI and squash merge, confirm the remote branch tip matches the merged PR head and the merge commit is on `main`. The squash merge preserves the change but not the original branch ancestry.
+- Remove a merged branch only if its tip still matches and it is not a protected branch or the base of another PR. Leave active, unmatched, or intentionally long-lived branches alone. Never delete `main`.
+
 ## CI/CD Pipeline
 
 ### `quality` (on every push and PR)
