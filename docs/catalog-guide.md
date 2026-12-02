@@ -7,6 +7,7 @@ Use the catalog by task. The links below take you to the relevant section withou
 | I want to… | Start here | Check before choosing |
 |---|---|---|
 | Transcribe or synthesize Chinese speech locally | [Offline Chinese speech guide](offline-chinese-speech.md) | Specify Mandarin or code-switching, hardware, and the exact model or voice. |
+| Turn spoken Chinese into written prose | [FormalASR](https://arxiv.org/abs/2605.19266v4) and [paired reference dataset](https://huggingface.co/datasets/TaurenMountain/WenetSpeech-Formal) | Label the output as edited. Keep a verbatim transcript when the exact wording matters. |
 | Build live captions | [Streaming recognition](../README.md#asr--real-time--streaming) | Check partial text stability and first/final text latency. Measure errors on the same labeled audio. |
 | Build a voice assistant | [Turn-taking components](../README.md#speech-llm--turn-taking--ecosystem-components) | Test false cutoffs, long pauses, backchannels, and interruptions separately. |
 | Clean a noisy or overlapping recording | [Audio enhancement](../README.md#audio-enhancement) | Separate background noise, reverberation, and competing speakers; they call for different tools. |
