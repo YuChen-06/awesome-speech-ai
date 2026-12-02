@@ -16,10 +16,28 @@ Use the catalog by task. The links below take you to the relevant section withou
 
 Check the license for what you actually plan to reuse. The [catalog's CC0 dedication](../LICENSE) does not cover linked projects. The IDs below use the [SPDX License List](https://spdx.org/licenses/) and link to upstream evidence. `Not labeled` means this table makes no claim about that artifact; it does not mean unavailable or unrestricted. A download gate and a license are separate checks.
 
+### Models and tools
+
 | Resource | Code | Model weights | Data | Scope |
 |---|---|---|---|---|
 | [Earlybird](https://github.com/sahilmahendrakar/earlybird) | [`MIT`](https://github.com/sahilmahendrakar/earlybird/blob/main/LICENSE) | [`MIT`](https://huggingface.co/sahilmahendrakar/Earlybird-29M) | Not labeled | Streaming English word recognition, including partial words. Not a general latency benchmark. |
 | [SAVA](https://github.com/inworld-ai/sava) | [`Apache-2.0`](https://github.com/inworld-ai/sava) (inference) | [`Apache-2.0`](https://huggingface.co/inworld/sava) | Not labeled | Detects speech activity and end of turn from a stream. Upstream does not release the training recipe or training data. |
+| [Whisper](https://github.com/openai/whisper) | [`MIT`](https://github.com/openai/whisper/blob/main/LICENSE) | [`MIT`](https://github.com/openai/whisper#license) | Not labeled | Official OpenAI release only; this does not cover third-party conversions. |
+| [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | [`Apache-2.0`](https://github.com/QwenLM/Qwen3-ASR/blob/main/LICENSE) | [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-0.6B) (0.6B); [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) (1.7B) | Not labeled | Weight tags apply to the two named checkpoints only. |
+| [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) | [`GPL-3.0-or-later`](https://pypi.org/project/piper-tts/) | Not labeled | [Unknown (Huayan medium)](https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD) | The engine license does not cover individual voices. The Huayan medium card says its training data license is unknown. |
+| [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) | Not labeled | [`CC-BY-NC-4.0`](https://huggingface.co/oruk/oruk-fourier-2b) | Not labeled | The publisher separately permits local workplace dictation in Hex and VocaPhone; this is not a general commercial license. |
+
+### Datasets and benchmarks
+
+| Resource | Code | Model weights | Data | Scope |
+|---|---|---|---|---|
 | [MultiTalkBench](https://huggingface.co/datasets/MultiTalk/MultiTalkBench) | [`Apache-2.0`](https://github.com/multitalk-ai/MultiTalk) (evaluation) | Not labeled | [`CC-BY-SA-4.0`](https://huggingface.co/datasets/MultiTalk/MultiTalkBench) | Tests long English and Chinese conversations, including who is being addressed. Does not measure deployment latency. |
+| [FLEURS](https://huggingface.co/datasets/google/fleurs) | Not labeled | Not labeled | [`CC-BY-4.0`](https://huggingface.co/datasets/google/fleurs#licensing-information) | Multilingual ASR evaluation data. |
+| [LibriSpeech](https://www.openslr.org/12) | Not labeled | Not labeled | [`CC-BY-4.0`](https://www.openslr.org/12) | Applies to the English ASR corpus, not downstream models. |
+| [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | Not labeled | Not labeled | [`CC-BY-4.0`](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | 54 test subsets in the current release, including older-adult and child speech. |
+| [VIVOS](https://zenodo.org/records/7068130) | Not labeled | Not labeled | [`CC-BY-NC-SA-4.0`](https://zenodo.org/records/7068130) | Vietnamese ASR corpus; the deposit also states academic use only. |
+| [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) | Not labeled | Not labeled | [`CC-BY-NC-ND-4.0`](https://huggingface.co/datasets/UBC-NLP/Casablanca) | Arabic dialect ASR data. The published license does not permit sharing adapted material. |
+
+`Unknown` means upstream explicitly reports that the terms are unknown. It is distinct from `Not labeled`.
 
 These are upstream license notes, not model tests or rankings.

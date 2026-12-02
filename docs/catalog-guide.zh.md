@@ -16,10 +16,28 @@
 
 准备复用什么，就核对那一项的许可。[本目录的 CC0 声明](../LICENSE)不适用于链接里的第三方项目。下表用 [SPDX 标识符](https://spdx.org/licenses/)，每个标签都链接到上游依据。`未标注`表示本表不对该项作判断，不代表未发布，也不代表可随意使用。能否下载和如何复用是两回事。
 
+### 模型与工具
+
 | 资源 | 代码 | 模型权重 | 数据 | 适用范围 |
 |---|---|---|---|---|
 | [Earlybird](https://github.com/sahilmahendrakar/earlybird) | [`MIT`](https://github.com/sahilmahendrakar/earlybird/blob/main/LICENSE) | [`MIT`](https://huggingface.co/sahilmahendrakar/Earlybird-29M) | 未标注 | 流式识别英语词，包括尚未说完的词；不是通用延迟基准。 |
 | [SAVA](https://github.com/inworld-ai/sava) | [`Apache-2.0`](https://github.com/inworld-ai/sava)（推理） | [`Apache-2.0`](https://huggingface.co/inworld/sava) | 未标注 | 从音频流检测语音活动和回合结束；上游未发布训练流程或训练数据。 |
+| [Whisper](https://github.com/openai/whisper) | [`MIT`](https://github.com/openai/whisper/blob/main/LICENSE) | [`MIT`](https://github.com/openai/whisper#license) | 未标注 | 仅指 OpenAI 原版，不涵盖第三方转换权重。 |
+| [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | [`Apache-2.0`](https://github.com/QwenLM/Qwen3-ASR/blob/main/LICENSE) | [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-0.6B) (0.6B); [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) (1.7B) | 未标注 | 权重标签仅适用于所列的两个版本。 |
+| [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) | [`GPL-3.0-or-later`](https://pypi.org/project/piper-tts/) | 未标注 | [未知（Huayan medium）](https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD) | 引擎许可不代表各音色的许可。Huayan medium 模型卡注明训练数据许可未知。 |
+| [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) | 未标注 | [`CC-BY-NC-4.0`](https://huggingface.co/oruk/oruk-fourier-2b) | 未标注 | 发布者另许在 Hex 和 VocaPhone 内本地用于工作听写，并非通用商业许可。 |
+
+### 数据集与评测
+
+| 资源 | 代码 | 模型权重 | 数据 | 适用范围 |
+|---|---|---|---|---|
 | [MultiTalkBench](https://huggingface.co/datasets/MultiTalk/MultiTalkBench) | [`Apache-2.0`](https://github.com/multitalk-ai/MultiTalk)（评测） | 未标注 | [`CC-BY-SA-4.0`](https://huggingface.co/datasets/MultiTalk/MultiTalkBench) | 评测中英文长对话，包括多人场景中说话者在对谁说话；不衡量部署延迟。 |
+| [FLEURS](https://huggingface.co/datasets/google/fleurs) | 未标注 | 未标注 | [`CC-BY-4.0`](https://huggingface.co/datasets/google/fleurs#licensing-information) | 多语种语音识别评测数据。 |
+| [LibriSpeech](https://www.openslr.org/12) | 未标注 | 未标注 | [`CC-BY-4.0`](https://www.openslr.org/12) | 适用于英语识别语料，不代表下游模型的许可。 |
+| [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | 未标注 | 未标注 | [`CC-BY-4.0`](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | 当前版本有 54 个测试子集，含老年人与儿童语音。 |
+| [VIVOS](https://zenodo.org/records/7068130) | 未标注 | 未标注 | [`CC-BY-NC-SA-4.0`](https://zenodo.org/records/7068130) | 越南语识别语料；发布页另注明仅限学术用途。 |
+| [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) | 未标注 | 未标注 | [`CC-BY-NC-ND-4.0`](https://huggingface.co/datasets/UBC-NLP/Casablanca) | 阿拉伯语方言识别语料；公布的许可不允许分发改编版本。 |
+
+`未知`表示上游明确说不清楚；与本表的`未标注`不同。
 
 这张表只记录上游许可，不代表模型实测或排名。
