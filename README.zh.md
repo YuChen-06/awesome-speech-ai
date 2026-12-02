@@ -4,7 +4,7 @@
 
 > 语音 AI 利用机器学习识别、生成和增强语音。
 
-想在本地试用普通话或中英混说的工具，可以先看[中文离线语音选型入门](docs/offline-chinese-speech.zh.md)。
+按任务选型可看[目录使用指南](docs/catalog-guide.zh.md)；本地跑普通话或中英混说，可直接看[中文离线语音选型入门](docs/offline-chinese-speech.zh.md)。
 
 ## Contents
 
@@ -170,6 +170,7 @@
 
 ### ASR > 实时/流式
 
+- [Earlybird](https://github.com/sahilmahendrakar/earlybird) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/earlybird.svg?cacheSeconds=86400) - 基于截断音频训练的轻量英语流式识别模型，可预测尚未说完的词并给出置信度（代码与权重均为 MIT）。
 - [Kyutai Hibiki](https://github.com/kyutai-labs/hibiki) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki.svg?cacheSeconds=86400) - 流式语音到语音翻译（S2ST）系统.
 - [Hibiki-Zero](https://github.com/kyutai-labs/hibiki-zero) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki-zero.svg?cacheSeconds=86400) - 将法语、西班牙语、葡萄牙语和德语实时译为英语，支持音色迁移并输出文本（代码为 MIT，模型权重为 CC BY-NC-SA 4.0）。
 - [NAST-S2x](https://github.com/ictnlp/NAST-S2x) ![stars](https://img.shields.io/github/stars/ictnlp/NAST-S2x.svg?cacheSeconds=86400) - 非自回归端到端同时同传模型（S2S & S2T）。
@@ -547,6 +548,7 @@
 
 ### 数据集与评测 > 评测基准与指标
 
+- [MultiTalkBench](https://huggingface.co/datasets/MultiTalk/MultiTalkBench) - 评测中英文长语音对话，包含多人场景的受话者选择与轮次交接（数据为 CC BY-SA 4.0）。
 - [LibriSpeech-Real-QA](https://huggingface.co/datasets/light1726/librispeech-realtime-qa) - 基于 LibriSpeech 的流式评测，检查模型能否在音频流结束前识别目标词并作答（音频与标注：CC BY 4.0）。
 - [HearInContext](https://huggingface.co/datasets/OPPOer/HearInContext) - 用同一条合成语音配对不同语境，考查普通话及英语 ASR 的同音词消歧能力（新增内容：Apache-2.0；源材料沿用各自条款）。
 - [DAI-ASR-I18N](https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N) - 面向 21 种语言双人对话的转写与说话人分段评测；双声道音频需按专门的数据使用协议申请。
@@ -676,6 +678,7 @@
 
 ### 语音大模型 > 回合管理与生态组件
 
+- [SAVA](https://github.com/inworld-ai/sava) ![stars](https://img.shields.io/github/stars/inworld-ai/sava.svg?cacheSeconds=86400) - 从同一路流式音频检测语音活动和回合结束，支持本地 CPU 推理（推理代码和权重均为 Apache-2.0）。
 - [LiveKit Adaptive Interruption Handling](https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling) - 用于区分真实打断与 backchannel 的自适应 interruption handling 组件。
 - [Smart Turn (Pipecat)](https://github.com/pipecat-ai/smart-turn) ![stars](https://img.shields.io/github/stars/pipecat-ai/smart-turn.svg?cacheSeconds=86400) - 端到端语义 VAD，用于回合结束检测（低误打断）。
 - [TEN VAD](https://github.com/TEN-framework/ten-vad) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-vad.svg?cacheSeconds=86400) - 面向会话式语音 AI 的低延迟流式语音活动检测器（许可证基于 Apache-2.0，并对与 Agora 竞争等用途作出额外限制）。

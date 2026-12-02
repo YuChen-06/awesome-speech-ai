@@ -4,7 +4,7 @@
 
 > Speech AI uses machine learning to recognize, generate, and enhance spoken audio.
 
-For a practical starting point, see [Getting started with offline Chinese speech](docs/offline-chinese-speech.md).
+Start with the [task guide](docs/catalog-guide.md), or go straight to [offline Chinese speech](docs/offline-chinese-speech.md).
 
 ## Contents
 
@@ -170,6 +170,7 @@ For a practical starting point, see [Getting started with offline Chinese speech
 
 ### ASR > Real-time / Streaming
 
+- [Earlybird](https://github.com/sahilmahendrakar/earlybird) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/earlybird.svg?cacheSeconds=86400) - Compact English streaming recognizer trained on truncated audio to predict unfinished words with confidence estimates (MIT code and weights).
 - [Kyutai Hibiki](https://github.com/kyutai-labs/hibiki) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki.svg?cacheSeconds=86400) - Streaming speech-to-speech translation (S2ST) system.
 - [Hibiki-Zero](https://github.com/kyutai-labs/hibiki-zero) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki-zero.svg?cacheSeconds=86400) - Simultaneous translation from French, Spanish, Portuguese, and German to English, with voice transfer and text output (MIT code; CC BY-NC-SA 4.0 checkpoint).
 - [NAST-S2x](https://github.com/ictnlp/NAST-S2x) ![stars](https://img.shields.io/github/stars/ictnlp/NAST-S2x.svg?cacheSeconds=86400) - Non-autoregressive end-to-end simultaneous speech-to-any translation (S2S & S2T).
@@ -547,6 +548,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 
 ### Datasets & Benchmarks > Evaluation Metrics
 
+- [MultiTalkBench](https://huggingface.co/datasets/MultiTalk/MultiTalkBench) - Benchmark for long English and Chinese spoken conversations, including addressee selection and turn-taking in multi-party settings (CC BY-SA 4.0 data).
 - [LibriSpeech-Real-QA](https://huggingface.co/datasets/light1726/librispeech-realtime-qa) - LibriSpeech-derived benchmark for detecting target words and responding before the audio stream ends (audio and annotations: CC BY 4.0).
 - [HearInContext](https://huggingface.co/datasets/OPPOer/HearInContext) - Mandarin and English ASR benchmark that pairs the same synthetic speech with contexts implying different homophones (new contributions: Apache-2.0; source materials retain their terms).
 - [DAI-ASR-I18N](https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N) - Transcription and speaker diarization benchmark for two-speaker conversations in 21 languages; dual-channel audio requires access approval under a custom data-use agreement.
@@ -676,6 +678,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 
 ### Speech LLM > Turn-taking & Ecosystem Components
 
+- [SAVA](https://github.com/inworld-ai/sava) ![stars](https://img.shields.io/github/stars/inworld-ai/sava.svg?cacheSeconds=86400) - Streaming model that detects voice activity and end of turn from the same audio input, with local CPU inference (Apache-2.0 inference code and weights).
 - [LiveKit Adaptive Interruption Handling](https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling) - Adaptive interruption handling for distinguishing real barge-ins from backchannels in voice agents.
 - [Smart Turn (Pipecat)](https://github.com/pipecat-ai/smart-turn) ![stars](https://img.shields.io/github/stars/pipecat-ai/smart-turn.svg?cacheSeconds=86400) - End-to-end semantic VAD for turn-end detection (low false interruption).
 - [TEN VAD](https://github.com/TEN-framework/ten-vad) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-vad.svg?cacheSeconds=86400) - Low-latency streaming voice activity detector for conversational AI (Apache-2.0-based license with additional restrictions, including on competing with Agora).
