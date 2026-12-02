@@ -4,6 +4,8 @@
 
 > Speech AI uses machine learning to recognize, generate, and enhance spoken audio.
 
+For a practical starting point, see [Getting started with offline Chinese speech](docs/offline-chinese-speech.md).
+
 ## Contents
 
 - [Foundation Models & Frameworks](#foundation-models--frameworks)
