@@ -27,6 +27,14 @@ Upstream docs and model cards checked **2026-12-02**. Models were not run or ben
 
 ## A small comparison you can repeat
 
+Use the same inputs on your target device before choosing a model.
+
+<details>
+
+<summary>Show the setup, sample and timing checklist</summary>
+
 1. **Fix the setup.** Record OS, device (including CPU/GPU), runtime version, exact model revision and voice or quantization. Use assets from the linked maintainers, stage them locally, then disconnect to confirm inference still works. Use public or consented audio; don't upload private recordings to a demo.
 2. **Try the same inputs.** For TTS, include a Mandarin sentence with a date, a name and a number, plus a Mandarin–English sentence. Listen for pronunciation, numbers, pauses and clipped words. For ASR, prepare short clean, noisy and mixed-language clips with hand-checked transcripts. For Mandarin, report character error rate (CER) and state how you handle punctuation and simplified/traditional variants; report English word error rate (WER) separately where appropriate. Review mixed-language errors separately.
 3. **Measure on your target device.** For files, record wall-clock time and audio duration. For live recognition, record time to first partial result and time from the end of speech to the final result separately. Mark cold and warm runs; no upstream latency claim substitutes for your numbers.
+
+</details>

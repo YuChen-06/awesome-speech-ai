@@ -547,6 +547,9 @@
 
 ### 数据集与评测 > 评测基准与指标
 
+- [LibriSpeech-Real-QA](https://huggingface.co/datasets/light1726/librispeech-realtime-qa) - 基于 LibriSpeech 的流式评测，检查模型能否在音频流结束前识别目标词并作答（音频与标注：CC BY 4.0）。
+- [HearInContext](https://huggingface.co/datasets/OPPOer/HearInContext) - 用同一条合成语音配对不同语境，考查普通话及英语 ASR 的同音词消歧能力（新增内容：Apache-2.0；源材料沿用各自条款）。
+- [DAI-ASR-I18N](https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N) - 面向 21 种语言双人对话的转写与说话人分段评测；双声道音频需按专门的数据使用协议申请。
 - [SUPERB](https://superbbenchmark.github.io/) - 自监督语音表征评测基准套件，覆盖多任务.
 - [HEAR Benchmark](https://hearbenchmark.com/) - 音频表征评测基准套件，覆盖多种下游任务.
 - [SpeechEval](https://huggingface.co/datasets/Hui519/SpeechEval) - 大规模多语种可解释语音质量评测基准，覆盖质量评估、成对比较、改进建议与深伪检测。
@@ -735,6 +738,9 @@
 
 ### Papers > ASR
 
+- **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - 基于 Qwen3-ASR 的流式识别，已提交的转写前缀不被后续更新改写（代码：Apache-2.0；权重另有专门条款）。
+- **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - 分开评估实时听写里的识别、格式、语言处理和音频丢失错误，覆盖耳语和双语测试输入。
+- **Contextual Earnings-22: A Speech Recognition Benchmark with Custom Vocabulary in the Wild** (2026), Durmus et al. [pdf](https://arxiv.org/abs/2604.07354) - Interspeech 研究，使用英语财报电话会议和贴近实际的词表，对比关键词提示与热词加权。
 - **DiaScriber: A Speech LLM for Joint Diarization and Transcription in Multi-Speaker Scenarios** (2026), Mu et al. [pdf](https://arxiv.org/abs/2608.22796) - 端到端语音大模型，联合预测转写内容、说话人身份与时间戳（谁在何时说了什么）。
 - **The Second MLC-SLM Challenge: Multilingual Conversational Speech Diarization, Recognition, and Understanding** (2026), Mu et al. [pdf](https://arxiv.org/abs/2609.27514) - Interspeech 2026 挑战赛总结，发布真实多语言对话语音数据集、评测协议与基线系统。
 - **Speech Language Models for Full-Meeting Speaker Diarization: Capabilities and Limitations** (2026), Li et al. [pdf](https://arxiv.org/abs/2609.23114) - IEEE SLT 2026 研究，以 ESPnet-SpeechLM 作为基于 token 的说话人分离骨干，并独立于 ASR 评测分离性能。
