@@ -27,6 +27,9 @@
 | [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | [`Apache-2.0`](https://github.com/QwenLM/Qwen3-ASR/blob/main/LICENSE) | [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-0.6B) (0.6B); [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) (1.7B) | 未标注 | 权重标签仅适用于所列的两个版本。 |
 | [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) | [`GPL-3.0-or-later`](https://pypi.org/project/piper-tts/) | 未标注 | [未知（Huayan medium）](https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD) | 引擎许可不代表各音色的许可。Huayan medium 模型卡注明训练数据许可未知。 |
 | [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) | 未标注 | [`CC-BY-NC-4.0`](https://huggingface.co/oruk/oruk-fourier-2b) | 未标注 | 发布者另许在 Hex 和 VocaPhone 内本地用于工作听写，并非通用商业许可。 |
+| [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) | 未标注 | [`Apache-2.0`](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) | 未标注 | 仅指 W500 权重，不涵盖训练数据。 |
+| [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) | [`Apache-2.0`](https://github.com/timekettle/Babelfish-SimulST/blob/main/LICENSE) | [`Apache-2.0`](https://github.com/timekettle/Babelfish-SimulST#license) | 未标注 | 发布的是语音到文本的同传模型；演示中的语音合成依赖外部 TTS，不在本次发布范围内。 |
+| [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) | [`Apache-2.0`](https://github.com/Tencent-Hunyuan/Hy-SimulMT/blob/main/LICENSE-Hy-SimulMT.txt)（公开推理代码） | [`Apache-2.0`](https://huggingface.co/tencent/Hy-SimulMT-30B-A3B) | 未标注 | 权重列只指所链 BF16 权重；第三方组件仍按各自条款。 |
 
 ### 数据集与评测
 
@@ -38,6 +41,8 @@
 | [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | 未标注 | 未标注 | [`CC-BY-4.0`](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | 当前版本有 54 个测试子集，含老年人与儿童语音。 |
 | [VIVOS](https://zenodo.org/records/7068130) | 未标注 | 未标注 | [`CC-BY-NC-SA-4.0`](https://zenodo.org/records/7068130) | 越南语识别语料；发布页另注明仅限学术用途。 |
 | [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) | 未标注 | 未标注 | [`CC-BY-NC-ND-4.0`](https://huggingface.co/datasets/UBC-NLP/Casablanca) | 阿拉伯语方言识别语料；公布的许可不允许分发改编版本。 |
+| [ASCEND](https://huggingface.co/datasets/CAiRE/ASCEND) | 未标注 | 未标注 | [`CC-BY-SA-4.0`](https://huggingface.co/datasets/CAiRE/ASCEND#licensing-information) | 中英对话数据，包含中英混说。 |
+| [CS-Dialogue](https://huggingface.co/datasets/BAAI/CS-Dialogue) | 未标注 | 未标注 | [`CC-BY-NC-SA-4.0`](https://huggingface.co/datasets/BAAI/CS-Dialogue) | 公开可下载不等于允许商业使用。 |
 
 `未知`表示上游明确说不清楚；与本表的`未标注`不同。
 

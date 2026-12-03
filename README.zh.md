@@ -202,6 +202,7 @@
 
 ### ASR > 多语言
 
+- [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) - 粤语语音识别微调权重，论文分别报告了朗读和自发对话结果（权重：Apache-2.0）。
 - [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) ![stars](https://img.shields.io/github/stars/facebookresearch/omnilingual-asr.svg?cacheSeconds=86400) - 面向 1600+ 语种的开源多语言 ASR 框架，提供 CTC/LLM-ASR 模型与推理工具。
 - [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) - 面向 25 种欧洲语言的官方多语种语音转文本模型，支持自动语种识别与时间戳输出。
 - [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-ASR.svg?cacheSeconds=86400) - 面向 52 种语言与方言的开源多语言 ASR 模型，支持语种识别、强制对齐，以及流式与离线统一推理。
@@ -282,7 +283,8 @@
 
 - [VideoLingo](https://github.com/Huanshere/VideoLingo) ![stars](https://img.shields.io/github/stars/Huanshere/VideoLingo.svg?cacheSeconds=86400) - 自动化视频字幕切分、翻译、对齐与配音流水线。
 - [pyvideotrans](https://github.com/jianchang512/pyvideotrans) ![stars](https://img.shields.io/github/stars/jianchang512/pyvideotrans.svg?cacheSeconds=86400) - 视频翻译工具，可完成语音识别、翻译、配音并嵌入字幕（GPL-3.0）。
-- [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) ![stars](https://img.shields.io/github/stars/timekettle/Babelfish-SimulST.svg?cacheSeconds=86400) - 支持中英双向的端到端同声语音到文本翻译。
+- [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) ![stars](https://img.shields.io/github/stars/timekettle/Babelfish-SimulST.svg?cacheSeconds=86400) - 中英双向同声语音翻译，输出只追加的译文；支持 vLLM 与打补丁的 llama.cpp（代码及权重：Apache-2.0）。
+- [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) ![stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-SimulMT.svg?cacheSeconds=86400) - 中英同声语音翻译；SGLang-Omni 的 BF16 路径输出译文，语音需另接 TTS（公开推理代码及权重：Apache-2.0）。
 
 ### ASR > 训练与配方
 
@@ -508,6 +510,8 @@
 - [VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) - 经典英语多说话人语音语料，覆盖 110 位不同口音说话人与约 400 句每人录音，常用于 TTS 与语音克隆。
 - [VoxpopuliTTS](https://voxpopulitts.github.io/) - 基于 VoxPopuli 精炼得到的 30K 小时多语种 TTS 语料，适用于零样本语音生成及相关合成任务。
 - [AISHELL-1](https://www.openslr.org/33) - 普通话语音识别数据集.
+- [ASCEND](https://huggingface.co/datasets/CAiRE/ASCEND) - 在香港采集的中英对话语料，总计 10.62 小时，包含中英混说（数据：CC BY-SA 4.0）。
+- [CS-Dialogue](https://huggingface.co/datasets/BAAI/CS-Dialogue) - 104 小时自发中英对话，提供整段音频和转写（数据：CC BY-NC-SA 4.0）。
 - [Kazakh Speech Corpus (KSC)](https://www.openslr.org/102) - 面向哈萨克语 ASR 的众包朗读语料，含约 332 小时已转写语音（CC BY 4.0）。
 - [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech.svg?cacheSeconds=86400) - 大规模英语语音语料，用于 ASR/SLU 研究.
 - [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) - 100 小时多模态会议语料，包含近讲与远场音频以及丰富的会议标注。
@@ -745,6 +749,8 @@
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - 基于 Qwen3-ASR 的流式识别，已提交的转写前缀不被后续更新改写（代码：Apache-2.0；权重另有专门条款）。
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - 分开评估实时听写里的识别、格式、语言处理和音频丢失错误，覆盖耳语和双语测试输入。
 - **FormalASR: End-to-End Spoken Chinese to Formal Text** (2026), Ning et al. [pdf](https://arxiv.org/abs/2605.19266v4) - 微调 0.6B 和 1.7B 的 Qwen3-ASR，把中文口语直接转写成书面语，推理时无需另接大语言模型。
+- **When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR** (2026), Cheung et al. [pdf](https://arxiv.org/abs/2611.41510v1) - 比较粤语朗读和自发对话的字错率；在所测 Qwen3-ASR 微调方案中，两者的变化方向相反。
+- **X2Streaming-ASR: Wait When Uncertain, Emit When Ready for Streaming ASR** (2026), Lin et al. [pdf](https://arxiv.org/abs/2609.08672v4) [code](https://github.com/X-Square-Robot/X2Streaming-ASR) - 学习何时提交流式识别文本；文中延迟以对齐后的语音边界为起点，不是从麦克风到字幕显示的延迟。
 - **Contextual Earnings-22: A Speech Recognition Benchmark with Custom Vocabulary in the Wild** (2026), Durmus et al. [pdf](https://arxiv.org/abs/2604.07354) - Interspeech 研究，使用英语财报电话会议和贴近实际的词表，对比关键词提示与热词加权。
 - **DiaScriber: A Speech LLM for Joint Diarization and Transcription in Multi-Speaker Scenarios** (2026), Mu et al. [pdf](https://arxiv.org/abs/2608.22796) - 端到端语音大模型，联合预测转写内容、说话人身份与时间戳（谁在何时说了什么）。
 - **The Second MLC-SLM Challenge: Multilingual Conversational Speech Diarization, Recognition, and Understanding** (2026), Mu et al. [pdf](https://arxiv.org/abs/2609.27514) - Interspeech 2026 挑战赛总结，发布真实多语言对话语音数据集、评测协议与基线系统。
