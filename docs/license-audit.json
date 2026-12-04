@@ -14958,6 +14958,386 @@
           "note": "The dataset card expressly names the agreement; evaluate its stated limitations separately from other Krutrim materials or third-party model grants."
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/qqjz/VoxEval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "dreamtheater123/VoxEval evaluation implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/dreamtheater123/VoxEval/blob/main/README.md",
+            "https://github.com/dreamtheater123/VoxEval"
+          ],
+          "note": "The README license sentence names the dataset, not the released evaluation code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "qqjz/VoxEval publisher dataset release",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/qqjz/VoxEval#license",
+            "https://github.com/dreamtheater123/VoxEval/blob/main/README.md"
+          ],
+          "note": "Dataset-specific statement; no separate model grant inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/tencent/WildSpeech-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Tencent/WildSpeech-Bench evaluation code",
+          "terms": null,
+          "sources": [
+            "https://github.com/Tencent/WildSpeech-Bench/blob/main/README.md",
+            "https://github.com/Tencent/WildSpeech-Bench/blob/main/License.txt"
+          ],
+          "note": "The repository links a notice that grants terms for the benchmark dataset and names third-party components, not a distinct grant for the evaluation code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WildSpeech-Bench dataset portion covered by Tencent's grant",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/tencent/WildSpeech-Bench/blob/main/License.txt",
+            "https://github.com/Tencent/WildSpeech-Bench/blob/main/License.txt"
+          ],
+          "sourceBlob": "62ebf122f40595d94109716d5ea8bb0fa33070ac",
+          "note": "Named third-party material is excluded from this scope."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WildChat database information as identified by the Tencent distribution notice",
+          "terms": "ODC-By-1.0",
+          "sources": [
+            "https://huggingface.co/datasets/tencent/WildSpeech-Bench/blob/main/License.txt",
+            "https://huggingface.co/datasets/allenai/WildChat"
+          ],
+          "note": "Not a blanket grant for each original conversation or other named components."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/AIDC-AI/Marco_Longspeech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ATH-MaaS/Marco_Longspeech publisher dataset deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/AIDC-AI/Marco_Longspeech",
+            "https://huggingface.co/datasets/ATH-MaaS/Marco_Longspeech"
+          ],
+          "note": "The catalog's earlier AIDC-AI namespace redirects to the same publisher deposit. This records the card's dataset declaration, not independent third-party audio rights."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/FreedomIntelligence/MTalk-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FreedomIntelligence MTalk-Bench GitHub implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/FreedomIntelligence/MTalk-Bench/blob/main/LICENSE",
+            "https://github.com/FreedomIntelligence/MTalk-Bench/blob/main/README.md"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "note": "The project distinguishes its dataset terms from software."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "FreedomIntelligence MTalk-Bench dataset audio, transcriptions and testing prompts",
+          "terms": "Publisher-stated research-only license",
+          "sources": [
+            "https://huggingface.co/datasets/FreedomIntelligence/MTalk-Bench",
+            "https://github.com/FreedomIntelligence/MTalk-Bench/blob/main/README.md"
+          ],
+          "note": "No specific SPDX identifier, unrestricted commercial grant, or fuller agreement inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/hlt-cuhksz/EchoMind",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "hlt-cuhksz/EchoMind publisher dataset deposit",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/hlt-cuhksz/EchoMind",
+            "https://huggingface.co/datasets/hlt-cuhksz/EchoMind/raw/main/README.md"
+          ],
+          "note": "The publisher card declares this for the named deposit, not for separately hosted evaluator code, weights or upstream assets."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/MohammadJRanjbar/PARSA-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "PARSA-Bench evaluation code linked by the data publisher",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/MohammadJRanjbar/PARSA-Bench"
+          ],
+          "note": "The publisher card links evaluation code, but the linked repository did not resolve in the checked public sources. No code grant established; dataset terms do not extend to code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "PARSA-Bench named publisher dataset",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/MohammadJRanjbar/PARSA-Bench#licence-and-ethics"
+          ],
+          "note": "Publisher describes non-commercial research use and names additional terms for some constituent sources."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "tinystories_reading_comprehension configuration's TinyStories-Farsi source",
+          "terms": "CDLA-Sharing-1.0 in addition to benchmark scope",
+          "sources": [
+            "https://huggingface.co/datasets/MohammadJRanjbar/PARSA-Bench#licence-and-ethics"
+          ],
+          "note": "Only the extra source condition stated by the publisher for this configuration."
+        }
+      ]
+    },
+    {
+      "url": "https://speechparaling-bench.github.io/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Northern-byte-bit SpeechParaling-Bench evaluation implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://speechparaling-bench.github.io/",
+            "https://github.com/Northern-byte-bit/SpeechParaling-Bench/blob/main/README.md"
+          ],
+          "note": "The code project's README declares this separately from the website template and dataset."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Ruohan2/SpeechParaling-Bench named bilingual dataset deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://speechparaling-bench.github.io/",
+            "https://huggingface.co/datasets/Ruohan2/SpeechParaling-Bench/raw/main/README.md"
+          ],
+          "note": "Publisher's dataset-card metadata, not a statement for the separate baseline deposit or third-party samples."
+        }
+      ]
+    },
+    {
+      "url": "https://aslp-lab.github.io/HumDial-Challenge/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "HumDial-EIBench and HumDial-FDBench evaluation implementations",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/HumDial-EIBench/blob/main/README.md",
+            "https://github.com/ASLP-lab/HumDial-FDBench/blob/main/README.md"
+          ],
+          "note": "Each named implementation's authors explicitly declare the code grant; not applied to all challenge packages."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ASLP-lab/HumDial-FDBench named dataset deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://aslp-lab.github.io/HumDial-Challenge/",
+            "https://huggingface.co/datasets/ASLP-lab/HumDial-FDBench"
+          ],
+          "note": "The dataset card names this license, separately from the associated code."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "HumDial-EIBench recorded dialogue release",
+          "terms": null,
+          "sources": [
+            "https://aslp-lab.github.io/HumDial-Challenge/",
+            "https://huggingface.co/datasets/ASLP-lab/HumDial-EIBench",
+            "https://huggingface.co/datasets/ASLP-lab/HumDial-EIBench/raw/main/README.md"
+          ],
+          "note": "The EIBench card specifies code terms but did not establish a separate grant for its recordings."
+        }
+      ]
+    },
+    {
+      "url": "https://daniellin94144.github.io/FDB-v3-demo/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Full-Duplex-Bench v3 benchmark repository code",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://daniellin94144.github.io/FDB-v3-demo/",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/README.md"
+          ],
+          "sourceBlob": "c657cab45c850057a63b3605897f5195f3c4ac02",
+          "note": "README expressly scopes the repository license to its code and own data."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Full-Duplex-Bench v3 publisher-owned benchmark data",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://daniellin94144.github.io/FDB-v3-demo/",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/v3/README.md",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/README.md"
+          ],
+          "note": "The publisher's license does not extend to third-party data or grant rights in earlier CANDOR subsets."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/WearVox",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "WearVox evaluation implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/facebookresearch/WearVox/blob/main/README.md",
+            "https://github.com/facebookresearch/WearVox/blob/main/LICENSE"
+          ],
+          "note": "README explicitly names data; no separately expressed code-specific grant was established."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "WearVox released egocentric benchmark dataset",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/facebookresearch/WearVox/blob/main/README.md",
+            "https://github.com/facebookresearch/WearVox/blob/main/LICENSE"
+          ],
+          "sourceBlob": "c657cab45c850057a63b3605897f5195f3c4ac02",
+          "note": "Publisher additionally describes the release as intended for benchmarking only."
+        }
+      ]
     }
   ]
 }
