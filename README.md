@@ -202,6 +202,7 @@ Start with the [task guide](docs/catalog-guide.md), or go straight to [offline C
 
 ### ASR > Multilingual
 
+- [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) - Cantonese ASR checkpoint with separate scripted and spontaneous speech results (weights: Apache-2.0).
 - [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) ![stars](https://img.shields.io/github/stars/facebookresearch/omnilingual-asr.svg?cacheSeconds=86400) - Open multilingual ASR framework for 1600+ languages with CTC/LLM-ASR models and inference tooling.
 - [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) - Official multilingual speech-to-text model for 25 European languages with automatic language detection and timestamps.
 - [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-ASR.svg?cacheSeconds=86400) - Open multilingual ASR models for 52 languages and dialects, with LID, alignment, and unified streaming/offline inference.
@@ -282,7 +283,8 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 
 - [VideoLingo](https://github.com/Huanshere/VideoLingo) ![stars](https://img.shields.io/github/stars/Huanshere/VideoLingo.svg?cacheSeconds=86400) - Automated video subtitle segmentation, translation, alignment, and dubbing pipeline.
 - [pyvideotrans](https://github.com/jianchang512/pyvideotrans) ![stars](https://img.shields.io/github/stars/jianchang512/pyvideotrans.svg?cacheSeconds=86400) - Video translation tool that transcribes, translates, and re-dubs videos with embedded subtitles (GPL-3.0).
-- [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) ![stars](https://img.shields.io/github/stars/timekettle/Babelfish-SimulST.svg?cacheSeconds=86400) - End-to-end simultaneous speech-to-text translation between Chinese and English.
+- [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) ![stars](https://img.shields.io/github/stars/timekettle/Babelfish-SimulST.svg?cacheSeconds=86400) - Bidirectional Chinese–English simultaneous speech translation with append-only text, using vLLM or patched llama.cpp (code and weights: Apache-2.0).
+- [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) ![stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-SimulMT.svg?cacheSeconds=86400) - Chinese–English simultaneous speech translation; the BF16 SGLang-Omni path outputs translated text and needs separate TTS for audio (released inference code and weights: Apache-2.0).
 
 ### ASR > Training / Recipes
 
@@ -508,6 +510,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) - English multi-speaker speech corpus with 110 speakers, diverse accents, and roughly 400 utterances per speaker, widely used in TTS and voice cloning.
 - [VoxpopuliTTS](https://voxpopulitts.github.io/) - 30K-hour multilingual TTS-oriented corpus refined from VoxPopuli for zero-shot speech generation and related synthesis tasks.
 - [AISHELL-1](https://www.openslr.org/33) - Mandarin speech corpus for ASR.
+- [ASCEND](https://huggingface.co/datasets/CAiRE/ASCEND) - Chinese–English conversational speech collected in Hong Kong, with 10.62 hours total including code-switching (data: CC BY-SA 4.0).
+- [CS-Dialogue](https://huggingface.co/datasets/BAAI/CS-Dialogue) - 104 hours of spontaneous Mandarin–English conversations with full-length audio and transcripts (data: CC BY-NC-SA 4.0).
 - [Kazakh Speech Corpus (KSC)](https://www.openslr.org/102) - Crowdsourced Kazakh read-speech corpus with about 332 hours of transcribed audio for ASR (CC BY 4.0).
 - [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech.svg?cacheSeconds=86400) - Large-scale English speech corpus for ASR/SLU research.
 - [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) - 100-hour multimodal meeting corpus with close-talk and far-field audio plus rich meeting annotations.
@@ -745,6 +749,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - Qwen3-ASR-based streaming recognizer that leaves committed transcript prefixes unchanged (code: Apache-2.0; weights: separate custom terms).
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - Separates recognition, formatting, language handling, and dropped audio in streaming dictation, including whispered and bilingual test inputs.
 - **FormalASR: End-to-End Spoken Chinese to Formal Text** (2026), Ning et al. [pdf](https://arxiv.org/abs/2605.19266v4) - Fine-tunes 0.6B and 1.7B Qwen3-ASR models to turn spoken Chinese into formal written text without a separate inference-time LLM.
+- **When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR** (2026), Cheung et al. [pdf](https://arxiv.org/abs/2611.41510v1) - Compares scripted and spontaneous Cantonese CER, showing opposite effects under the tested Qwen3-ASR fine-tuning recipe.
+- **X2Streaming-ASR: Wait When Uncertain, Emit When Ready for Streaming ASR** (2026), Lin et al. [pdf](https://arxiv.org/abs/2609.08672v4) [code](https://github.com/X-Square-Robot/X2Streaming-ASR) - Learns when to commit streaming ASR text; reported commit lag is measured from aligned speech endpoints, not microphone-to-display latency.
 - **Contextual Earnings-22: A Speech Recognition Benchmark with Custom Vocabulary in the Wild** (2026), Durmus et al. [pdf](https://arxiv.org/abs/2604.07354) - Interspeech study comparing keyword prompting and boosting on English earnings calls with realistic vocabulary lists.
 - **DiaScriber: A Speech LLM for Joint Diarization and Transcription in Multi-Speaker Scenarios** (2026), Mu et al. [pdf](https://arxiv.org/abs/2608.22796) - End-to-end speech LLM that jointly predicts transcripts, speaker identities, and timestamps (who spoke what and when).
 - **The Second MLC-SLM Challenge: Multilingual Conversational Speech Diarization, Recognition, and Understanding** (2026), Mu et al. [pdf](https://arxiv.org/abs/2609.27514) - Interspeech 2026 challenge summary with a real-world multilingual conversational dataset, evaluation protocols, and baselines.

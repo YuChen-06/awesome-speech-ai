@@ -27,6 +27,9 @@ Check the license for what you actually plan to reuse. The [catalog's CC0 dedica
 | [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | [`Apache-2.0`](https://github.com/QwenLM/Qwen3-ASR/blob/main/LICENSE) | [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-0.6B) (0.6B); [`Apache-2.0`](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) (1.7B) | Not labeled | Weight tags apply to the two named checkpoints only. |
 | [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) | [`GPL-3.0-or-later`](https://pypi.org/project/piper-tts/) | Not labeled | [Unknown (Huayan medium)](https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD) | The engine license does not cover individual voices. The Huayan medium card says its training data license is unknown. |
 | [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) | Not labeled | [`CC-BY-NC-4.0`](https://huggingface.co/oruk/oruk-fourier-2b) | Not labeled | The publisher separately permits local workplace dictation in Hex and VocaPhone; this is not a general commercial license. |
+| [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) | Not labeled | [`Apache-2.0`](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) | Not labeled | W500 weights only; this label does not cover the training data. |
+| [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) | [`Apache-2.0`](https://github.com/timekettle/Babelfish-SimulST/blob/main/LICENSE) | [`Apache-2.0`](https://github.com/timekettle/Babelfish-SimulST#license) | Not labeled | The release is speech-to-text; the demo uses separate speech synthesis. |
+| [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) | [`Apache-2.0`](https://github.com/Tencent-Hunyuan/Hy-SimulMT/blob/main/LICENSE-Hy-SimulMT.txt) (released inference code) | [`Apache-2.0`](https://huggingface.co/tencent/Hy-SimulMT-30B-A3B) | Not labeled | The weights column covers only the linked BF16 checkpoint; third-party components retain their own terms. |
 
 ### Datasets and benchmarks
 
@@ -38,6 +41,8 @@ Check the license for what you actually plan to reuse. The [catalog's CC0 dedica
 | [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | Not labeled | Not labeled | [`CC-BY-4.0`](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) | 54 test subsets in the current release, including older-adult and child speech. |
 | [VIVOS](https://zenodo.org/records/7068130) | Not labeled | Not labeled | [`CC-BY-NC-SA-4.0`](https://zenodo.org/records/7068130) | Vietnamese ASR corpus; the deposit also states academic use only. |
 | [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) | Not labeled | Not labeled | [`CC-BY-NC-ND-4.0`](https://huggingface.co/datasets/UBC-NLP/Casablanca) | Arabic dialect ASR data. The published license does not permit sharing adapted material. |
+| [ASCEND](https://huggingface.co/datasets/CAiRE/ASCEND) | Not labeled | Not labeled | [`CC-BY-SA-4.0`](https://huggingface.co/datasets/CAiRE/ASCEND#licensing-information) | Chinese–English dialogue, including code-switching. |
+| [CS-Dialogue](https://huggingface.co/datasets/BAAI/CS-Dialogue) | Not labeled | Not labeled | [`CC-BY-NC-SA-4.0`](https://huggingface.co/datasets/BAAI/CS-Dialogue) | Public download does not grant commercial use. |
 
 `Unknown` means upstream explicitly reports that the terms are unknown. It is distinct from `Not labeled`.
 
