@@ -7691,6 +7691,356 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/OHF-Voice/wyoming-piper",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Wyoming Piper server and its repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/OHF-Voice/wyoming-piper/blob/main/LICENSE.md",
+            "https://github.com/OHF-Voice/wyoming-piper/blob/main/README.md"
+          ],
+          "note": "The server installs Piper separately and can load multiple voice packages and optional backends; no grant inferred for them.",
+          "sourceBlob": "0875822b3559d402b36f100d0e3068f0deaa925a"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No general terms verified for external checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/rsxdalv/TTS-WebUI",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "TTS-WebUI repository implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/rsxdalv/TTS-WebUI/blob/main/LICENSE",
+            "https://github.com/rsxdalv/TTS-WebUI/blob/main/README.md"
+          ],
+          "note": "External extensions, dependencies, and downloaded weights carry their own terms; no blanket grant inferred from the interface.",
+          "sourceBlob": "ad9d2cf268532d167eb7b190c22452aad1c3838c"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No general terms verified for external checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "SmartStack ONNX_Runner source under the subtree license",
+          "terms": "GNU GPL v3",
+          "sources": [
+            "https://github.com/MrHryhorii/SmartStack/blob/main/ONNX_Runner/LICENSE"
+          ],
+          "note": "Subtree contains GPL v3 text. This is not verification of licenses for separately packaged runtime dependencies, voice checkpoints, or other SmartStack directories.",
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No general terms verified for external checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/VibeVoice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Microsoft VibeVoice repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/VibeVoice/blob/main/LICENSE",
+            "https://github.com/microsoft/VibeVoice/blob/main/README.md"
+          ],
+          "note": "Checkpoint and service terms are distinct from the root source license.",
+          "sourceBlob": "269a8973689dbb250d355f516f8a30c1cc66b8e4"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Microsoft VibeVoice-Realtime-0.5B model deposit",
+          "terms": "MIT declaration with publisher-stated model use limitations",
+          "sources": [
+            "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B#use-limitations"
+          ],
+          "note": "The publisher card declares MIT and separately states uses it does not intend or license. This does not characterize the 1.5B, ASR, or separately packaged checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/inferless/Parler-tts-streaming",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Inferless Parler TTS streaming example code",
+          "terms": null,
+          "sources": [
+            "https://github.com/inferless/parler-tts-streaming/blob/main/README.md",
+            "https://github.com/inferless/parler-tts-streaming/blob/main/app.py",
+            "https://github.com/inferless/parler-tts-streaming/blob/main/parler.py"
+          ],
+          "note": "No source license was verified from the public project README or standard root license filenames; do not reuse the upstream model grant as a code license."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher Parler-TTS Mini v0.1 model referenced by the example",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/inferless/parler-tts-streaming/blob/main/parler.py",
+            "https://huggingface.co/parler-tts/parler_tts_mini_v0.1#license"
+          ],
+          "note": "Scoped to that exact deposit, not the wrapper or other variants."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/home-assistant/app-piper",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Home Assistant Piper add-on repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/home-assistant/app-piper/blob/main/LICENSE",
+            "https://github.com/home-assistant/app-piper/blob/main/README.md"
+          ],
+          "note": "Not a blanket grant for the packaged Wyoming implementation, engine, voices, or full container distribution.",
+          "sourceBlob": "ff6f65d61dec7f172e7d4ed91becd905121e76db"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Separately installed Wyoming Piper server dependency",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/home-assistant/app-piper/blob/main/piper/Dockerfile",
+            "https://github.com/OHF-Voice/wyoming-piper/blob/main/LICENSE.md",
+            "https://github.com/OHF-Voice/wyoming-piper/blob/main/pyproject.toml"
+          ],
+          "note": "The Dockerfile points to the Wyoming source release; this record is not a full image audit."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No general terms verified for external checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/JarodMica/StyleTTS-WebUI",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "StyleTTS-WebUI repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/JarodMica/StyleTTS-WebUI/blob/master/LICENSE",
+            "https://github.com/JarodMica/StyleTTS-WebUI/blob/master/README.md"
+          ],
+          "note": "Repository source grant does not apply to the linked pretrained model.",
+          "sourceBlob": "b667ee4be29ab2baf54e675570304a393251f3ce"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Original StyleTTS2 pretrained model linked by the WebUI",
+          "terms": "StyleTTS2 publisher's pretrained-model disclosure and voice permission conditions",
+          "sources": [
+            "https://github.com/JarodMica/StyleTTS-WebUI/blob/master/README.md",
+            "https://github.com/yl4579/StyleTTS2#license",
+            "https://huggingface.co/yl4579/StyleTTS2-LibriTTS"
+          ],
+          "note": "The code grant is distinct; consult the publisher's pretrained-model conditions and training-set scope notes."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/effusiveperiscope/StyleTTS2_GUI",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "StyleTTS2_GUI wrapper code",
+          "terms": null,
+          "sources": [
+            "https://github.com/effusiveperiscope/StyleTTS2_GUI/blob/main/README.md",
+            "https://github.com/effusiveperiscope/StyleTTS2_GUI"
+          ],
+          "note": "No wrapper grant verified from the project README or standard root license filenames."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Separate StyleTTS2_GUI model bundles named by the wrapper",
+          "terms": null,
+          "sources": [
+            "https://github.com/effusiveperiscope/StyleTTS2_GUI/blob/main/README.md",
+            "https://huggingface.co/therealvul/StyleTTS2_GUI_models"
+          ],
+          "note": "No terms verified for this deposit; upstream StyleTTS2 terms alone do not establish redistribution rights for the bundled variants."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/blaite164/SilentVoice-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "SilentVoice-TTS repository implementation",
+          "terms": "GNU GPL v3",
+          "sources": [
+            "https://github.com/blaite164/SilentVoice-TTS/blob/main/LICENSE",
+            "https://github.com/blaite164/SilentVoice-TTS/blob/main/README.md"
+          ],
+          "note": "Publisher identifies GPL version 3; separate backends and calls to downloaded weights are not licensed by this record.",
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No general terms verified for external checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Rheosoph/any-tts",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "any-tts Rust crate source",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/Rheosoph/any-tts/blob/main/Cargo.toml",
+            "https://github.com/Rheosoph/any-tts/blob/main/README.md"
+          ],
+          "note": "Embedded pronunciation assets and dependencies retain their own terms.",
+          "sourceBlob": "19ff97323a66083af897d1788d98edbc6a6a9ed4"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Voxtral-4B-TTS-2603 supported external checkpoint",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/Rheosoph/any-tts/blob/main/README.md",
+            "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603#license"
+          ],
+          "note": "Publisher specifies noncommercial terms for this checkpoint. This is not a shared grant for the other supported model families."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Dataset, voice-reference, and training-corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
