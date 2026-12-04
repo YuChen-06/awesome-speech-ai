@@ -5442,6 +5442,356 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/fluxions-ai/whisperdrz",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WhisperDRZ GitHub inference source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fluxions-ai/whisperdrz/blob/main/LICENSE"
+          ],
+          "sourceBlob": "dccac8543d4681da83c6ad8a6b477e114f7c6bff",
+          "note": "Separate model release checked independently."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "WhisperDRZ large-v3 checkpoint published by Fluxions",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/fluxions/whisperdrz#license"
+          ],
+          "note": "The publisher's model card separately states MIT; other checkpoints are not covered by this check."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OpenMOSS/MOSS-Transcribe-Diarize",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenMOSS GitHub package and example code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenMOSS/MOSS-Transcribe-Diarize/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "note": "Does not establish terms for hosted endpoints."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "OpenMOSS-Team MOSS-Transcribe-Diarize 0.9B model",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize#license"
+          ],
+          "note": "The model card expressly scopes this grant to the 0.9B release; Pro and service terms were not reviewed."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/BUTSpeechFIT/Pandemonium",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Pandemonium GitHub implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/BUTSpeechFIT/Pandemonium/blob/main/LICENSE"
+          ],
+          "sourceBlob": "041236476d7437b28f92ee7935075c866ffe02eb",
+          "note": "The separately published YODAS-2-MT recipe is not covered by this code record."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "BUT-FIT/Pandemonium published model",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/BUT-FIT/Pandemonium#license"
+          ],
+          "note": "Scope only to the linked model release, not downstream dependencies or source recordings."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "YODAS-2-MT recipe scripts on Hugging Face",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/BUT-FIT/YODAS-2-MT#license"
+          ],
+          "note": "The publisher's grant for recipe files does not license audio."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "YODAS-2-MT release statistics and sample list",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/BUT-FIT/YODAS-2-MT#license"
+          ],
+          "note": "This deposit excludes audio and transcript labels. The publisher says rights in underlying recordings remain with their owners."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/BUTSpeechFIT/VBx",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VBx implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/BUTSpeechFIT/VBx/blob/master/README.md#license"
+          ],
+          "sourceBlob": "e59e9630472b95e8a9363961006e0fcb53fe0b0e",
+          "note": "Publisher's README explicitly states the source license."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Pretrained x-vector extractors referenced in VBx README",
+          "terms": null,
+          "sources": [
+            "https://github.com/BUTSpeechFIT/VBx/blob/master/README.md#usage",
+            "https://github.com/BUTSpeechFIT/VBx/blob/master/README.md#license"
+          ],
+          "note": "The README identifies bundled extractors and states the software license, but a separate checkpoint grant was not identified."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/wenet-e2e/wespeaker",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WeSpeaker repository source and recipes",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/wenet-e2e/wespeaker/blob/master/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "note": "The root license is not a checkpoint-wide grant."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "WeSpeaker pretrained models on VoxCeleb, as described by the publisher",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/wenet-e2e/wespeaker/blob/master/docs/pretrained.md#model-license"
+          ],
+          "note": "Official documentation explicitly names VoxCeleb-based pretrained models and says other checkpoints follow their corresponding dataset terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/resemble-ai/Resemblyzer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Resemblyzer repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/resemble-ai/Resemblyzer/blob/master/LICENSE"
+          ],
+          "sourceBlob": "e54071648606617e8f1ec77f02e66336e2b8d65a",
+          "note": "The root license covers source; the packaged encoder is recorded separately."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Bundled Resemblyzer pretrained.pt voice encoder",
+          "terms": null,
+          "sources": [
+            "https://github.com/resemble-ai/Resemblyzer/blob/master/README.md",
+            "https://github.com/resemble-ai/Resemblyzer/blob/master/setup.py"
+          ],
+          "note": "The README and package manifest identify the bundled checkpoint; no separate checkpoint terms were established by these sources."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Montreal Forced Aligner source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner/blob/main/LICENSE"
+          ],
+          "sourceBlob": "fa25c34bb13a9a29dbc357aba03aa34911e4a6d5",
+          "note": "Root MIT license is for the software; model and dictionary terms have separate listings."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "English MFA acoustic model v3.1.0 only",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://mfa-models.readthedocs.io/en/latest/acoustic/English/English%20MFA%20acoustic%20model%20v3_1_0.html"
+          ],
+          "note": "The official model record states this license for this version; do not generalize across the catalog."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MahmoudAshraf97/ctc-forced-aligner",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ctc-forced-aligner source",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/MahmoudAshraf97/ctc-forced-aligner/blob/main/LICENSE"
+          ],
+          "sourceBlob": "4bd67cbdd5972681bce1ede532df5d261b2ec8c5",
+          "note": "Publisher documents separate terms for the default checkpoint."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "MahmoudAshraf/mms-300m-1130-forced-aligner default weights",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/MahmoudAshraf97/ctc-forced-aligner/blob/main/README.md#license",
+            "https://huggingface.co/MahmoudAshraf/mms-300m-1130-forced-aligner/raw/main/README.md"
+          ],
+          "note": "Both the package documentation and linked model card declare noncommercial terms; no grant assessed for alternative models."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kb-labb/easyaligner",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "easyaligner repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kb-labb/easyaligner/blob/main/LICENSE"
+          ],
+          "sourceBlob": "37cc37d201f800754ab75027114c912f4358d00b",
+          "note": "The sample workflow consumes separately supplied models and audio; this record does not grant their use."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "External example checkpoint not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/lumaku/ctc-segmentation",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ctc-segmentation library source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/lumaku/ctc-segmentation/blob/master/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "note": "The documented alignment example consumes outputs from an external Wav2Vec2 model; scope stays with library source."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Externally supplied CTC model not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data not reviewed in this pass",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
