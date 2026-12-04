@@ -12930,6 +12930,394 @@
           "note": "The catalog URL redirects to the current publisher deposit. The card is public; the files are gated."
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/language-and-voice-lab/samromur_milljon",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Reykjavik University LVL Samromur Milljon dataset deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/language-and-voice-lab/samromur_milljon#licensing-information"
+          ],
+          "note": "The publisher expressly names this grant for Samromur Milljon; do not extend it to similarly named Icelandic corpora."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SpeechColab/GigaSpeech2",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeechColab GigaSpeech2 repository tooling",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/SpeechColab/GigaSpeech2/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Thai Zipformer and Vietnamese pseudo-label checkpoint deposits linked by the project",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/SpeechColab/GigaSpeech2/blob/main/README.md",
+            "https://huggingface.co/yfyeung/icefall-asr-gigaspeech2-th-zipformer-2024-06-20",
+            "https://huggingface.co/zzasdf/viet_iter3_pseudo_label"
+          ],
+          "note": "Both named model cards declare Apache-2.0; this establishes neither a corpus grant nor terms for other deposits."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "SpeechColab GigaSpeech2 deposited audio",
+          "terms": "SpeechColab GigaSpeech 2 Terms of Access",
+          "sources": [
+            "https://huggingface.co/datasets/speechcolab/gigaspeech2#terms-of-access",
+            "https://huggingface.co/datasets/speechcolab/gigaspeech2#licensing-information"
+          ],
+          "note": "Publisher limits corpus access to noncommercial research and education and does not own audio copyright. No separate commercial clearance follows from the tooling or model licenses."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "GigaSpeech2 files on Hugging Face",
+          "terms": "Authenticated access and assent to posted terms",
+          "sources": [
+            "https://huggingface.co/datasets/speechcolab/gigaspeech2"
+          ],
+          "note": "Public card does not imply ungated access or terms for mirrors."
+        }
+      ]
+    },
+    {
+      "url": "https://lemas-project.github.io/LEMAS-Project/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Implementation in the linked LEMAS-TTS repository",
+          "terms": null,
+          "sources": [
+            "https://lemas-project.github.io/LEMAS-Project/",
+            "https://github.com/LEMAS-Project/LEMAS-TTS",
+            "https://github.com/LEMAS-Project/LEMAS-TTS/tree/main"
+          ],
+          "note": "The project links source, but no separate implementation grant was established from the reviewed root listing; do not inherit the model card license."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "LEMAS-Project/LEMAS-TTS publisher model deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/LEMAS-Project/LEMAS-TTS"
+          ],
+          "note": "The named model card declares these terms; other LEMAS models are not included in this scope."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "LEMAS Dataset train and evaluation publisher deposits",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/LEMAS-Project/LEMAS-Dataset-train",
+            "https://huggingface.co/datasets/LEMAS-Project/LEMAS-Dataset-eval"
+          ],
+          "note": "Both cards declare CC BY 4.0. Independent source-media permissions are not assessed."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Swivuriso South African Next Voices dataset deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices#license"
+          ],
+          "note": "Publisher card declares this license; separate access conditions are recorded below rather than presented as part of the CC license."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Swivuriso deposit file access and publisher use undertaking",
+          "terms": "Hugging Face assent including a prohibition on training voice-generation models",
+          "sources": [
+            "https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices"
+          ],
+          "note": "The gate requires login and assent to a separate restriction against using the corpus to create TTS, voice cloning, synthesis, or other voice-replication models."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/WaxalNLP",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WAXAL ASR and TTS subsets attributed to the University of Ghana",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/google/WaxalNLP#asr-dataset",
+            "https://huggingface.co/datasets/google/WaxalNLP#tts-dataset"
+          ],
+          "note": "Use the card's provider and language mapping, not the language name alone, when selecting a subset."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WAXAL ASR/TTS subsets attributed to Makerere University, Digital Umuganda, Media Trust, Loud and Clear, or AIMS Senegal where listed",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/google/WaxalNLP#asr-dataset",
+            "https://huggingface.co/datasets/google/WaxalNLP#tts-dataset"
+          ],
+          "note": "Only the rows attributed to those providers in the applicable ASR/TTS table are in scope; this is not a single license for the umbrella dataset."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/WenetSpeech-Chuan",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Chuan-Pipe source in the WenetSpeech-Chuan GitHub repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/ASLP-lab/WenetSpeech-Chuan/blob/main/readme.md",
+            "https://github.com/ASLP-lab/WenetSpeech-Chuan/tree/main"
+          ],
+          "note": "The checked repository names Chuan-Pipe but does not establish a separate root source grant; avoid borrowing the publisher dataset or model card labels."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "ASLP-lab WSChuan-ASR and WSChuan-TTS model deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/WSChuan-ASR",
+            "https://huggingface.co/ASLP-lab/WSChuan-TTS"
+          ],
+          "note": "The publisher labels both named deposits; no terms inferred for other checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ASLP-lab WSC-Train and WSC-Eval deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/WSC-Train",
+            "https://huggingface.co/datasets/ASLP-lab/WSC-Eval"
+          ],
+          "note": "These official cards declare Apache-2.0 for the named deposits; this does not cover mirrors or all constituent recordings."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/WenetSpeech-Wu-Repo",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WenetSpeech-Wu GitHub repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/WenetSpeech-Wu-Repo/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "WenetSpeech-Wu Speech Understanding and Speech Generation publisher model deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/WenetSpeech-Wu-Speech-Understanding",
+            "https://huggingface.co/ASLP-lab/WenetSpeech-Wu-Speech-Generation"
+          ],
+          "note": "Both named model cards declare Apache-2.0; independent third-party components remain outside this scope."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ASLP-lab/WenetSpeech-Wu dataset-card declaration",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu",
+            "https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu/tree/main"
+          ],
+          "note": "The card labels the deposit; this pass does not verify availability or terms of all corpus files, mirrors or the separately catalogued benchmark."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/WenetSpeech-Yue",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WenetSpeech-Yue GitHub repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/WenetSpeech-Yue/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "WSYue-ASR and WSYue-TTS publisher model deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/WSYue-ASR",
+            "https://huggingface.co/ASLP-lab/WSYue-TTS"
+          ],
+          "note": "Publisher labels both named model deposits; other checkpoints or assets are not covered by this finding."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "ASLP-lab/WenetSpeech-Yue primary Cantonese corpus deposit",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Yue"
+          ],
+          "note": "Publisher card declares noncommercial data terms distinct from the GitHub code and linked model deposits. Evaluation sets are separate."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ShawnPi233/SynParaSpeech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "SynParaSpeech synthesis and annotation pipeline",
+          "terms": null,
+          "sources": [
+            "https://github.com/ShawnPi233/SynParaSpeech/blob/main/README.md",
+            "https://github.com/ShawnPi233/SynParaSpeech/tree/main"
+          ],
+          "note": "The README names the dataset license; a separate source grant was not verified in the reviewed repository."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "SynParaSpeech corpus as deposited by shawnpi",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/shawnpi/SynParaSpeech#license--usage-guidelines"
+          ],
+          "note": "The card expressly identifies the corpus grant and describes its attribution, noncommercial and share-alike conditions. This is not a grant for the pipeline."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "SynParaSpeech files on Hugging Face",
+          "terms": "Hugging Face gate and publisher assent",
+          "sources": [
+            "https://huggingface.co/datasets/shawnpi/SynParaSpeech"
+          ],
+          "note": "The public card requires sign-in, agreeing to conditions, and sharing Hugging Face information for file access."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/McGill-NLP/NaijaS2ST",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "McGill-NLP NaijaS2ST published benchmark where not otherwise stated",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/McGill-NLP/NaijaS2ST#licensing"
+          ],
+          "note": "The card expressly preserves exceptions. This record does not override separately stated source or component terms."
+        }
+      ]
     }
   ]
 }
