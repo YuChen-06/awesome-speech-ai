@@ -18793,6 +18793,418 @@
           "note": "Both cards declare terms for the named datasets separately from model and source. This is not an independent determination of rights in original inputs."
         }
       ]
+    },
+    {
+      "url": "https://github.com/TEN-framework/ten-vad",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "TEN VAD first-party repository software",
+          "terms": "Apache License 2.0 with TEN VAD additional deployment conditions",
+          "sources": [
+            "https://github.com/TEN-framework/ten-vad/blob/main/LICENSE",
+            "https://github.com/TEN-framework/ten-vad/blob/main/README.md"
+          ],
+          "note": "The terms limit deployment scope and competitive uses involving Agora, and retain restrictions for derivatives. Not unmodified Apache-2.0.",
+          "sourceBlob": "c77d14c3e4c172f737587b3a29b5f0cc2b5dcdfb"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LPCNet-derived lpcnet_enc.c identified in TEN VAD NOTICES",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/TEN-framework/ten-vad/blob/main/NOTICES"
+          ],
+          "note": "Not a grant for the entire TEN repository or ONNX model.",
+          "sourceBlob": "ab0f1dd84d916a35beb90e7f30726985092a1139"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Separate LPCNet-derived portion associated with BSD-3-Clause by TEN VAD NOTICES",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/TEN-framework/ten-vad/blob/main/NOTICES",
+            "https://github.com/TEN-framework/ten-vad/blob/main/README.md"
+          ],
+          "note": "The upstream notices and README identify portions separately from first-party code.",
+          "sourceBlob": "ab0f1dd84d916a35beb90e7f30726985092a1139"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "TEN-framework/ten-vad named Hugging Face ONNX model release",
+          "terms": "Apache License 2.0 with TEN VAD additional deployment conditions",
+          "sources": [
+            "https://huggingface.co/TEN-framework/ten-vad/raw/main/LICENSE",
+            "https://huggingface.co/TEN-framework/ten-vad/raw/main/README.md"
+          ],
+          "note": "The model deposit carries its own license file repeating the TEN VAD terms; no independent terms for third-party conversions or bundled binaries inferred."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "TEN VAD annotated evaluation audio assembled from several source corpora",
+          "terms": null,
+          "sources": [
+            "https://github.com/TEN-framework/ten-vad/blob/main/README.md",
+            "https://huggingface.co/TEN-framework/ten-vad/raw/main/README.md"
+          ],
+          "note": "Publisher names sources including LibriSpeech, GigaSpeech and DNS Challenge; no uniform release and permission for the assembled evaluation set established."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/TEN-framework/ten-turn-detection",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "TEN Turn Detection GitHub repository software",
+          "terms": "Apache License 2.0 with TEN Turn Detection additional deployment conditions",
+          "sources": [
+            "https://github.com/TEN-framework/ten-turn-detection/blob/main/LICENSE",
+            "https://github.com/TEN-framework/ten-turn-detection/blob/main/README.md"
+          ],
+          "note": "Prohibits hosting on end-user devices and specified competing deployment, limits deployment scope, and applies to derivatives; not unmodified Apache-2.0.",
+          "sourceBlob": "3a4b68ae4acb27ad034a89dc5952c667e33f39f5"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "TEN-framework/TEN_Turn_Detection named Hugging Face model release",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/TEN-framework/TEN_Turn_Detection/raw/main/README.md",
+            "https://huggingface.co/TEN-framework/TEN_Turn_Detection/tree/main",
+            "https://github.com/TEN-framework/ten-turn-detection/blob/main/LICENSE",
+            "https://github.com/TEN-framework/ten-turn-detection/blob/main/README.md"
+          ],
+          "note": "The exact card labels its project Apache-2.0 and links the GitHub project that explicitly adds restrictions; the checked model deposit does not establish a standalone weight license file or allocation of the additional restrictions. Do not assume a blanket Apache-only grant."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "TEN-Turn-TestSet bilingual evaluation files in the GitHub repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/TEN-framework/ten-turn-detection/tree/main/TEN-Turn-TestSet",
+            "https://github.com/TEN-framework/ten-turn-detection/blob/main/README.md"
+          ],
+          "note": "The README describes the released evaluation text files but a separate data-specific grant was not established. Neither the model card label nor the public directory is treated as independent data permission."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/kyutai/mimi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Moshi Python implementation and web client linked from the Mimi model card",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/kyutai/mimi/raw/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/LICENSE-MIT"
+          ],
+          "note": "Moshi expressly scopes Python and web code separately from Rust, weights, and unrelated integrations.",
+          "sourceBlob": "31aa79387f27e730e33d871925e152e35e428031"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Moshi Rust backend for the Mimi codec",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/kyutai/mimi/raw/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/LICENSE-APACHE"
+          ],
+          "note": "Not the license of the Mimi weight deposit.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "kyutai/mimi named codec checkpoint",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/mimi/raw/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md"
+          ],
+          "note": "Exact publisher card declaration, not a blanket license for upstream voice data or other conversions."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training mixture described by the Mimi model card and technical report",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/kyutai/mimi/raw/main/README.md",
+            "https://arxiv.org/abs/2410.00037"
+          ],
+          "note": "A description of training does not establish a reusable deposit for the whole mixture."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/DanielLin94144/Full-Duplex-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Full-Duplex-Bench repository author's own original benchmark software",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/README.md"
+          ],
+          "note": "Authors scope the root license to their own code and own data, not independently sourced recordings, provider services, or outside model releases.",
+          "sourceBlob": "c657cab45c850057a63b3605897f5195f3c4ac02"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separately obtained model checkpoints used by benchmark integrations not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Original v1.0 synthetic subsets and v1.5 author-generated synthetic data",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/v1_v1.5/dataset/README.md",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/README.md"
+          ],
+          "note": "The scoped dataset README explicitly names MIT for these synthetic sets. The root uses CC BY-NC 4.0 for author-owned material generally; do not extend the scoped MIT statement to other data, versions or files.",
+          "sourceBlob": "f1cb15d2aafb916ff670d65e7f48555f41e23729"
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "CANDOR pause-handling and smooth-turn-taking subsets hosted by BetterUp",
+          "terms": "CANDOR Corpus License, Version 2.2",
+          "sources": [
+            "https://huggingface.co/datasets/betterup/candor-full-duplex-bench",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/v1_v1.5/dataset/README.md"
+          ],
+          "note": "Publisher specifies restrictions including redistribution, participant identification and certain other uses. CANDOR clips are outside the benchmark authors' license."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "BetterUp CANDOR subset file access",
+          "terms": "Hugging Face login, access form, and agreement to CANDOR Corpus License",
+          "sources": [
+            "https://huggingface.co/datasets/betterup/candor-full-duplex-bench",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/v1_v1.5/dataset/README.md"
+          ],
+          "note": "The original benchmark points to the publisher gate; no terms accepted and no files requested."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Original v1.0 ICC backchannel subset",
+          "terms": null,
+          "sources": [
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/v1_v1.5/dataset/README.md",
+            "https://aclanthology.org/2024.findings-emnlp.909.pdf"
+          ],
+          "note": "The benchmark directs readers to original ICC terms, which were not verified for these clips. The paper's own publication license does not govern underlying audio."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/wavekat/wavekat-turn",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "wavekat-turn first-party source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/wavekat/wavekat-turn/blob/main/LICENSE",
+            "https://github.com/wavekat/wavekat-turn/blob/main/README.md"
+          ],
+          "note": "Separate backend models do not inherit the application license.",
+          "sourceBlob": "dcf04c0882e7c8fd155792899bf3b1416c92bb6d"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "WaveKat Smart Turn named Mandarin ONNX deposit and specified Pipecat base weights",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://huggingface.co/wavekat/smart-turn-ONNX/raw/main/README.md",
+            "https://huggingface.co/pipecat-ai/smart-turn-v3",
+            "https://github.com/wavekat/wavekat-turn/blob/main/README.md"
+          ],
+          "note": "Named model sources only, not LiveKit or other backends."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Optional earlier LiveKit Turn Detector named backend",
+          "terms": "LiveKit Model License Agreement",
+          "sources": [
+            "https://huggingface.co/livekit/turn-detector/blob/main/LICENSE",
+            "https://github.com/wavekat/wavekat-turn/blob/main/README.md"
+          ],
+          "note": "Separate earlier backend agreement; no inference for WaveKat weights or a newer managed model."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No separately scoped WaveKat training or evaluation data grant reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/Easy-Turn",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Easy Turn repository implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/Easy-Turn/blob/main/LICENSE",
+            "https://github.com/ASLP-lab/Easy-Turn/blob/main/README.md"
+          ],
+          "note": "Not a grant for all dependencies or source recordings.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "ASLP-lab/Easy-Turn named released checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/Easy-Turn/raw/main/README.md",
+            "https://github.com/ASLP-lab/Easy-Turn/blob/main/README.md"
+          ],
+          "note": "Publisher card applies to the named released checkpoint, not all separate bases."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Exact Easy-Turn-Trainset and Easy-Turn-Testset deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/Easy-Turn-Trainset/raw/main/README.md",
+            "https://huggingface.co/datasets/ASLP-lab/Easy-Turn-Testset/raw/main/README.md",
+            "https://github.com/ASLP-lab/Easy-Turn/blob/main/README.md"
+          ],
+          "note": "Each named card declares Apache-2.0. This deposit-level statement does not independently establish rights to underlying recordings, voices, Emilia or CosyVoice components."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ddlBoJack/Awesome-Speech-Language-Model",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Awesome Speech Language Model curated list text and repository material",
+          "terms": null,
+          "sources": [
+            "https://github.com/ddlBoJack/Awesome-Speech-Language-Model",
+            "https://github.com/ddlBoJack/Awesome-Speech-Language-Model/blob/main/README.md"
+          ],
+          "note": "Public repository and README checked; no separate explicit grant established in conventional root license paths. Linked papers, tools, and model releases have their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Not a model deposit; individual linked weights were not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not a dataset deposit; individual linked datasets were not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/tleyden/awesome-llm-speech-to-speech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Awesome LLM Speech-to-Speech list and repository material",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/tleyden/awesome-llm-speech-to-speech/blob/main/LICENSE"
+          ],
+          "note": "Applies to the list repository's own material, not linked frameworks, papers, demos, datasets or weights.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Not a model deposit; individual linked weights were not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not a dataset deposit; individual linked datasets were not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Ruiqi-Yan/Awesome-Full-Duplex-SDM",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Awesome Full-Duplex SDM curated list text and repository material",
+          "terms": null,
+          "sources": [
+            "https://github.com/Ruiqi-Yan/Awesome-Full-Duplex-SDM",
+            "https://github.com/Ruiqi-Yan/Awesome-Full-Duplex-SDM/blob/main/README.md"
+          ],
+          "note": "Public repository and README checked; no explicit list grant established in conventional root license paths. Linked resources have their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Not a model deposit; individual linked weights were not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not a dataset deposit; individual linked datasets were not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
