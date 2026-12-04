@@ -159,7 +159,7 @@ Start with the [task guide](docs/catalog-guide.md), or go straight to [offline C
 - [SenseVoice](https://github.com/QwenAudio/SenseVoice) ![stars](https://img.shields.io/github/stars/QwenAudio/SenseVoice.svg?cacheSeconds=86400) - Speech foundation model for multilingual ASR, spoken language identification, emotion recognition, and audio event detection with low-latency inference.
 - [Kaldi](https://github.com/kaldi-asr/kaldi) ![stars](https://img.shields.io/github/stars/kaldi-asr/kaldi.svg?cacheSeconds=86400) - Classic ASR toolkit with rich research/production ecosystem.
 - [WeNet](https://github.com/wenet-e2e/wenet) ![stars](https://img.shields.io/github/stars/wenet-e2e/wenet.svg?cacheSeconds=86400) - Production-oriented end-to-end ASR toolkit with streaming/offline recipes.
-- [Vosk](https://github.com/alphacep/vosk-api) ![stars](https://img.shields.io/github/stars/alphacep/vosk-api.svg?cacheSeconds=86400) - Offline ASR API with multilingual support, small models, and streaming capabilities.
+- [Vosk](https://github.com/alphacep/vosk-api) ![stars](https://img.shields.io/github/stars/alphacep/vosk-api.svg?cacheSeconds=86400) - Offline ASR API with multilingual models and streaming support (API code: Apache-2.0; model terms vary).
 - [Voxtral Mini 3B](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - Mistral's open audio-language model for multilingual transcription, translation, long-form audio understanding, and voice-driven function calling.
 - [VibeVoice-ASR](https://huggingface.co/microsoft/VibeVoice-ASR) - Microsoft's long-form speech recognition model for structured who/when/what transcription with multilingual and custom-context support.
 - [FireRedASR2S](https://github.com/FireRedTeam/FireRedASR2S) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedASR2S.svg?cacheSeconds=86400) - All-in-one ASR system with released ASR, VAD, language-identification, and punctuation modules, downloadable weights, and broad Chinese dialect coverage.
@@ -219,7 +219,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - Whisper models fine-tuned for Vietnamese speech recognition using speech from diverse Vietnamese accents.
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - Whisper Small checkpoint for Latin-script Uzbek transcription trained with human-transcribed speech (Apache-2.0 weights).
 - [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - Separate Whisper large-v3 fine-tunes for 102 FLEURS languages, with training and evaluation code.
-- [Klang Pianissimo](https://klang.ai/pianissimo/) - Separate Parakeet v3 fine-tunes for Danish and Swedish speech recognition with word-level timestamps.
+- [Klang Pianissimo](https://klang.ai/pianissimo/) - Parakeet v3 fine-tunes for Swedish, Danish, and Norwegian (Bokmål and Nynorsk), with word-level timestamps (named weights: CC BY 4.0).
 - [Cohere Transcribe](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026) - Cohere Labs speech recognition model for 14 languages (Apache-2.0 weights; Hugging Face access requires agreeing to share account information).
 
 ### ASR > VAD & Voice Activity Detection
@@ -233,7 +233,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 
 ### ASR > Wake Word / Keyword Spotting
 
-- [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - Open-source wake word and phrase detection framework with pretrained and custom-trainable models.
+- [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - Wake-word and phrase detection framework with pretrained and custom-trainable models (code: Apache-2.0; included weights: CC BY-NC-SA 4.0).
 - [microWakeWord](https://github.com/kahrendt/microWakeWord) ![stars](https://img.shields.io/github/stars/kahrendt/microWakeWord.svg?cacheSeconds=86400) - Wake-word training toolkit for on-device detection on resource-constrained microcontrollers, with ESPHome integration.
 - [Rustpotter](https://github.com/GiviMAD/rustpotter) ![stars](https://img.shields.io/github/stars/GiviMAD/rustpotter.svg?cacheSeconds=86400) - Rust wake-word detector that supports matching recorded reference examples or training a custom neural classifier (Apache-2.0 code).
 

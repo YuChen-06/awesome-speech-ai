@@ -159,7 +159,7 @@
 - [SenseVoice](https://github.com/QwenAudio/SenseVoice) ![stars](https://img.shields.io/github/stars/QwenAudio/SenseVoice.svg?cacheSeconds=86400) - 语音基础模型，支持多语言 ASR、语种识别、情感识别与音频事件检测，并强调低延迟推理。
 - [Kaldi](https://github.com/kaldi-asr/kaldi) ![stars](https://img.shields.io/github/stars/kaldi-asr/kaldi.svg?cacheSeconds=86400) - 经典 ASR 工具箱，学术/工业生态丰富.
 - [WeNet](https://github.com/wenet-e2e/wenet) ![stars](https://img.shields.io/github/stars/wenet-e2e/wenet.svg?cacheSeconds=86400) - 面向生产的端到端 ASR 工具箱，覆盖流式/非流式配方.
-- [Vosk](https://github.com/alphacep/vosk-api) ![stars](https://img.shields.io/github/stars/alphacep/vosk-api.svg?cacheSeconds=86400) - 离线 ASR API，多语言，小模型，支持流式.
+- [Vosk](https://github.com/alphacep/vosk-api) ![stars](https://img.shields.io/github/stars/alphacep/vosk-api.svg?cacheSeconds=86400) - 支持多语模型和流式识别的离线 ASR 接口（接口代码：Apache-2.0；模型条款各不相同）。
 - [Voxtral Mini 3B](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - Mistral 开源音频语言模型，支持多语言转写、翻译、长音频理解与语音驱动的 function calling。
 - [VibeVoice-ASR](https://huggingface.co/microsoft/VibeVoice-ASR) - Microsoft 长音频语音识别模型，支持结构化的 Who/When/What 转写、多语言和自定义上下文。
 - [FireRedASR2S](https://github.com/FireRedTeam/FireRedASR2S) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedASR2S.svg?cacheSeconds=86400) - 一体化 ASR 系统，公开 ASR、VAD、语种识别与标点模块，提供可下载权重并覆盖多种中文方言/口音。
@@ -219,7 +219,7 @@
 - [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - 基于 Whisper 微调的越南语语音识别模型，训练语音覆盖多种越南语口音。
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - 基于 Whisper Small 微调，使用人工转写语音训练，输出拉丁字母书写的乌兹别克语文本（权重为 Apache-2.0）。
 - [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - 覆盖 FLEURS 102 种语言的 Whisper large-v3 单语微调模型集合，并提供训练与评测代码。
-- [Klang Pianissimo](https://klang.ai/pianissimo/) - 分别面向丹麦语和瑞典语的 Parakeet v3 微调模型，支持词级时间戳。
+- [Klang Pianissimo](https://klang.ai/pianissimo/) - 面向瑞典语、丹麦语和挪威语（书面挪威语与新挪威语）的 Parakeet v3 微调模型，支持词级时间戳（所列权重：CC BY 4.0）。
 - [Cohere Transcribe](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026) - Cohere Labs 发布的 14 语言语音识别模型（权重为 Apache-2.0；通过 Hugging Face 下载需同意分享账户信息）。
 
 ### ASR > VAD 与语音活动检测
@@ -233,7 +233,7 @@
 
 ### ASR > 唤醒词/关键词检测
 
-- [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - 开源唤醒词/短语检测框架，提供预训练模型并支持自定义训练。
+- [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - 唤醒词与短语检测框架，提供预训练模型并支持自定义训练（代码：Apache-2.0；随附权重：CC BY-NC-SA 4.0）。
 - [microWakeWord](https://github.com/kahrendt/microWakeWord) ![stars](https://img.shields.io/github/stars/kahrendt/microWakeWord.svg?cacheSeconds=86400) - 面向资源受限微控制器的端侧唤醒词训练工具，支持与 ESPHome 集成。
 - [Rustpotter](https://github.com/GiviMAD/rustpotter) ![stars](https://img.shields.io/github/stars/GiviMAD/rustpotter.svg?cacheSeconds=86400) - Rust 唤醒词检测库，支持与参考录音匹配，也可训练自定义神经网络分类器（代码为 Apache-2.0）。
 
