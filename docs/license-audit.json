@@ -3926,6 +3926,822 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/SimZhou/vscode-audiolens",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "terms": null,
+          "scope": "AudioLens repository code and Marketplace extension",
+          "sources": [
+            "https://github.com/SimZhou/vscode-audiolens/blob/main/LICENSE",
+            "https://github.com/SimZhou/vscode-audiolens/blob/main/README.md",
+            "https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens"
+          ],
+          "sourceBlob": "ae4ed4d3982264d324959c06ee5f6c4650d63384",
+          "note": "Root LICENSE is Apache-2.0; README/Marketplace also display an all-rights-reserved notice. Separate package rights not confirmed."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/audeering/opensmile",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "terms": "audEERING Research License Agreement",
+          "scope": "Public openSMILE toolkit",
+          "sources": [
+            "https://github.com/audeering/opensmile/blob/master/LICENSE",
+            "https://audeering.github.io/opensmile/about.html"
+          ],
+          "sourceBlob": "fa2d2bbd553481e57e400ad02d460fda7824e9e5",
+          "note": "Allows defined research uses including qualified commercial research; other commercial/product use requires separate terms or approval."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://ffmpeg.org/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "terms": "Build-dependent LGPL/GPL; check flags and components",
+          "scope": "FFmpeg source and release build licensing",
+          "sources": [
+            "https://github.com/FFmpeg/FFmpeg/blob/master/LICENSE.md",
+            "https://ffmpeg.org/legal.html"
+          ],
+          "sourceBlob": "0e75dd3030844784ae339fb51300bd1a3b1e6207",
+          "note": "Default LGPL-2.1-or-later, GPL-enabled builds GPL-2.0-or-later before version-3 options; nonfree builds are unredistributable per upstream. No concrete bundle inspected."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/breakfastquay/rubberband",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "terms": "GPL-2.0-or-later; separate commercial licensing available",
+          "scope": "Rubber Band Library source",
+          "sources": [
+            "https://github.com/breakfastquay/rubberband/blob/default/COPYING",
+            "https://breakfastquay.com/rubberband/license.html"
+          ],
+          "sourceBlob": "9b4cfd7f63bfd118e0da1832d9279a9c6cf3e2c9",
+          "note": "COPYING carries GPL v2 text and the publisher clarifies the or-later option."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/spotify/pedalboard",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "terms": "GNU GPL v3",
+          "scope": "Spotify's Pedalboard release",
+          "sources": [
+            "https://github.com/spotify/pedalboard/blob/master/LICENSE",
+            "https://github.com/spotify/pedalboard#license"
+          ],
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "note": "Separate dependencies retain their published terms; no inference of or-later scope."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/meta-pytorch/torchcodec",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "BSD-3-Clause",
+          "scope": "TorchCodec source",
+          "sources": [
+            "https://github.com/meta-pytorch/torchcodec/blob/main/LICENSE",
+            "https://github.com/meta-pytorch/torchcodec"
+          ],
+          "sourceBlob": "bc559a98b9382b58a32932d11bf3185f9d4cfe89",
+          "note": "Uses separately installed FFmpeg; concrete binary terms follow the chosen FFmpeg build."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/bastibe/python-soundfile",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream code",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/bastibe/python-soundfile/blob/master/LICENSE",
+            "https://github.com/bastibe/python-soundfile"
+          ],
+          "sourceBlob": "5d91fd72404ac73b066e4b34a2ebf2ac8f889e2b",
+          "note": "Python SoundFile wrapper; native libsndfile retains separate LGPL terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not evaluated",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pytorch/audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream code",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/pytorch/audio/blob/main/LICENSE",
+            "https://github.com/pytorch/audio#disclaimer"
+          ],
+          "sourceBlob": "1bec23eaf1dd562ae3d3216420b1b1bbfbd39cbc",
+          "note": "Audio library code only; upstream explicitly says exported datasets and pretrained models may carry different terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not evaluated",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kkroening/ffmpeg-python",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/kkroening/ffmpeg-python/blob/master/LICENSE",
+            "https://github.com/kkroening/ffmpeg-python"
+          ],
+          "sourceBlob": "ef2f1d07f6f1b9c7c8bebb2c49432bf25c58b6fe",
+          "note": "Python wrapper code only; separately installed FFmpeg license depends on the build."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not evaluated",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/libsndfile/libsndfile",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream code",
+          "terms": "LGPL-2.1-or-later",
+          "sources": [
+            "https://github.com/libsndfile/libsndfile/blob/master/COPYING",
+            "https://libsndfile.github.io/libsndfile/",
+            "https://github.com/libsndfile/libsndfile/blob/master/src/sndfile.c"
+          ],
+          "sourceBlob": "c396169eea80f1b63a8029b12a61cee06154761e",
+          "note": "Core libsndfile code; files and optional codec dependencies need their own terms reviewed for a concrete build."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not evaluated",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pdeljanov/Symphonia",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream code",
+          "terms": "MPL-2.0",
+          "sources": [
+            "https://github.com/pdeljanov/Symphonia/blob/main/LICENSE"
+          ],
+          "sourceBlob": "f4bbcd200ad42bbb2fe2faf67e87e8619fafc17a",
+          "note": "Upstream project code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not evaluated",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/timmahrt/praatIO",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/timmahrt/praatIO/blob/main/LICENSE"
+          ],
+          "sourceBlob": "3c14b71ec51563c741ced3383763a3eccb6cd435",
+          "note": "Upstream project code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not evaluated",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mackron/miniaudio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream code",
+          "terms": "Unlicense OR MIT-0",
+          "sources": [
+            "https://github.com/mackron/miniaudio/blob/master/LICENSE"
+          ],
+          "sourceBlob": "2f9423addfe68aa01449ba885d56d832f04b5e8e",
+          "note": "Upstream license explicitly offers a choice, not both terms at once."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not evaluated",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/bmcfee/resampy",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "ISC",
+          "scope": "Resampy library source",
+          "sources": [
+            "https://github.com/bmcfee/resampy/blob/main/LICENSE.md"
+          ],
+          "sourceBlob": "cf341f6cd5d5732eb5caa043a05de8ca973fb506",
+          "note": "No inference about separate data or dependencies."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/libsndfile/libsamplerate",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "BSD-2-Clause",
+          "scope": "libsamplerate source",
+          "sources": [
+            "https://github.com/libsndfile/libsamplerate/blob/master/COPYING"
+          ],
+          "sourceBlob": "9f82626e6371ceeb76f8d2c9968748ec1584e10f"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://kokkinizita.linuxaudio.org/linuxaudio/zita-resampler/resampler.html",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "terms": "GNU GPL v3",
+          "scope": "Upstream zita-resampler 1.11.2 source release",
+          "sources": [
+            "https://kokkinizita.linuxaudio.org/linuxaudio/downloads/index.html"
+          ],
+          "note": "Publisher's download table labels this source release GPL3; no additional version-option conclusion from that table."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/soxr/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "LGPL-2.1-or-later",
+          "scope": "Standalone libsoxr 0.1.3 source",
+          "sources": [
+            "https://sourceforge.net/p/soxr/code/ci/0.1.3/tree/",
+            "https://sourceforge.net/p/soxr/code/ci/master/tree/LICENCE"
+          ],
+          "note": "Core library terms; the upstream notice points to separate terms for optional pffft.c."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/dofuuz/python-soxr",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "LGPL-2.1-or-later",
+          "scope": "Python-SoXR wrapper source",
+          "sources": [
+            "https://github.com/dofuuz/python-soxr/blob/main/LICENSE.txt"
+          ],
+          "sourceBlob": "5352afe334aa6ca288f2251f7ff2591dd27bd09a",
+          "note": "Source license does not alone establish terms of dependencies in a particular wheel."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/LCAV/pyroomacoustics",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "MIT",
+          "scope": "pyroomacoustics repository code",
+          "sources": [
+            "https://github.com/LCAV/pyroomacoustics/blob/master/LICENSE"
+          ],
+          "sourceBlob": "faa9d4ecdd27b2138955f73d1167853e99605b38",
+          "note": "No data or example recording rights inferred."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/HEnquist/rubato",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "Apache-2.0 OR MIT",
+          "scope": "Rubato source",
+          "sources": [
+            "https://github.com/HEnquist/rubato/blob/master/LICENSE.txt"
+          ],
+          "sourceBlob": "41c71728ca989561c618d941aab7f2206eea1e34",
+          "note": "The license notice explicitly lets users choose either grant."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/vbasky/cathar",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "MIT OR Apache-2.0",
+          "scope": "Cathar Rust workspace code",
+          "sources": [
+            "https://github.com/vbasky/cathar/blob/main/Cargo.toml",
+            "https://github.com/vbasky/cathar/blob/main/LICENSE-MIT",
+            "https://github.com/vbasky/cathar/blob/main/LICENSE-APACHE"
+          ],
+          "sourceBlob": "a7567320c4f237c39eb8e36ac6e612e74f14aa63",
+          "note": "The workspace provides a choice of code licenses; no grant inferred for an optional learned-denoiser checkpoint."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/librosa/librosa",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "ISC",
+          "scope": "librosa library code",
+          "sources": [
+            "https://github.com/librosa/librosa/blob/main/LICENSE.md"
+          ],
+          "sourceBlob": "22233a208b8776abdab2efcfb5ee34af616cb1ef",
+          "note": "Example audio rights are separate and not reviewed here."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/csteinmetz1/pyloudnorm",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "MIT",
+          "scope": "pyloudnorm library source",
+          "sources": [
+            "https://github.com/csteinmetz1/pyloudnorm/blob/master/LICENSE"
+          ],
+          "sourceBlob": "2684041cb9e484ece9a351f9098c00cccc5003f9"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google/REAPER",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "Apache-2.0",
+          "scope": "Google REAPER pitch-tracking code",
+          "sources": [
+            "https://github.com/google/REAPER/blob/master/LICENSE"
+          ],
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/iver56/audiomentations",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "MIT",
+          "scope": "Audiomentations library code",
+          "sources": [
+            "https://github.com/iver56/audiomentations/blob/main/LICENSE"
+          ],
+          "sourceBlob": "7e122677b15bc8a89aeb170a2eed349c89f457e3",
+          "note": "The source license does not cover separate sound collections supplied to augmentations."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/iver56/torch-audiomentations",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "MIT",
+          "scope": "torch-audiomentations library code",
+          "sources": [
+            "https://github.com/iver56/torch-audiomentations/blob/main/LICENSE"
+          ],
+          "sourceBlob": "44d24f4ba682082031c0b34bf0e4a7c205c2f25b",
+          "note": "No terms inferred for user-provided impulse responses or background audio."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
