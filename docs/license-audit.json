@@ -13751,6 +13751,457 @@
           "note": "The speech card reports MIT for its RIR input; the current RIRmega card treats v1 audio and NC v2 metadata separately. The broad benchmark README uses NC wording for RIR-Mega datasets. Do not infer a common grant for all versions."
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/lichenda/urgent26_track1_universal_se",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "URGENT 2026 Track 1 simulation and evaluation repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/urgent-challenge/urgent2026_challenge_track1/blob/main/LICENSE.txt",
+            "https://github.com/urgent-challenge/urgent2026_challenge_track1"
+          ],
+          "note": "The repository grant covers code, not corpus inputs.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Named public Track 1 pre-simulated training and validation deposit",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/lichenda/urgent26_track1_universal_se",
+            "https://github.com/urgent-challenge/urgent2026_challenge_track1"
+          ],
+          "note": "The card declares noncommercial terms. Audio derived from ESD is excluded for licensing reasons; this does not grant rights to ESD or other tracks."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/JorisCos/LibriMix",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LibriMix source and mixture-generation recipes",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/JorisCos/LibriMix/blob/master/LICENSE",
+            "https://github.com/JorisCos/LibriMix"
+          ],
+          "note": "Root MIT license covers software, not all generated audio.",
+          "sourceBlob": "a5b66c95a7a33b4bcc9cce2ab79dc36d64504dad"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Original OpenSLR LibriSpeech clean speech input",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/JorisCos/LibriMix",
+            "https://www.openslr.org/12/"
+          ],
+          "note": "Original source speech only."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Original WHAM! noise input for noisy mixture variants",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/JorisCos/LibriMix",
+            "https://wham.whisper.ai/",
+            "https://huggingface.co/datasets/s3prl/superb"
+          ],
+          "note": "Not a blanket grant for generated mixtures; check recipe and source notices."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Generated LibriMix mixtures as an umbrella release",
+          "terms": null,
+          "sources": [
+            "https://github.com/JorisCos/LibriMix",
+            "https://huggingface.co/datasets/s3prl/superb"
+          ],
+          "note": "Inputs differ by mixture type; no independent release grant that covers all generated mixtures and mirrors was verified."
+        }
+      ]
+    },
+    {
+      "url": "https://sigsep.github.io/datasets/musdb.html",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "MUSDB18 tracks from MedleyDB identified by SigSep",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://sigsep.github.io/datasets/musdb.html",
+            "https://zenodo.org/records/1117372"
+          ],
+          "note": "Track-specific scope only."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Two tracks from the Easton Ellises remix competition identified by SigSep",
+          "terms": "CC-BY-NC-SA-3.0",
+          "sources": [
+            "https://sigsep.github.io/datasets/musdb.html",
+            "https://zenodo.org/records/1117372"
+          ],
+          "note": "Different license version from the MedleyDB subset."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "DSD100 and Native Instruments tracks in MUSDB18",
+          "terms": null,
+          "sources": [
+            "https://sigsep.github.io/datasets/musdb.html",
+            "https://zenodo.org/records/1117372"
+          ],
+          "note": "The publisher identifies these separately and does not give them the MedleyDB grant; exact per-track grants were not reviewed."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Official standard Zenodo MUSDB18 deposit",
+          "terms": "Publisher download-request process and educational-use conditions",
+          "sources": [
+            "https://sigsep.github.io/datasets/musdb.html",
+            "https://zenodo.org/records/1117372"
+          ],
+          "note": "SigSep describes manual approval and the deposit says commercial use requires copyright-holder permission; separate track terms apply."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/treble-technologies/Treble10-Speech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Dry and convolved speech recordings in the named Treble10-Speech deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/treble-technologies/Treble10-Speech",
+            "https://www.openslr.org/12/"
+          ],
+          "note": "The publisher declares this for dry and wet speech while identifying LibriSpeech as the dry input. Not independent clearance of derivative rights."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Underlying Treble10-RIR responses and associated acoustical metadata",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/treble-technologies/Treble10-Speech",
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          ],
+          "note": "The publisher keeps these components under separate terms from its speech outputs."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/light1726/librispeech-realtime-qa",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Published LibriSpeech-Real-QA annotations",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/light1726/librispeech-realtime-qa#license-and-attribution"
+          ],
+          "note": "The publisher states a separate derivative annotation grant. Some test negatives are withheld."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Separately obtained LibriSpeech audio referenced by the annotations",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/light1726/librispeech-realtime-qa#license-and-attribution",
+            "https://www.openslr.org/12/"
+          ],
+          "note": "The annotation deposit does not include the audio."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/OPPOer/HearInContext",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Publisher's original contributions in HearInContext",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/OPPOer/HearInContext#acknowledgements--license"
+          ],
+          "note": "The publisher expressly scopes the grant to its original contributions."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Third-party source and reference materials named in HearInContext",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/OPPOer/HearInContext#data-construction",
+            "https://huggingface.co/datasets/OPPOer/HearInContext#acknowledgements--license"
+          ],
+          "note": "The card names AISHELL-3 and VCTK 0.92 references and says the original reference recordings are not distributed; no Apache grant inferred for those materials."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "David AI scoring harness and evaluation implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/withdavid-ai/dai-asr-i18n/blob/main/LICENSE",
+            "https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N#access-and-licensing"
+          ],
+          "note": "The grant does not cover benchmark recordings.",
+          "sourceBlob": "21f14de4093917eb8bd06e30b2cf6888c2cd9858"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Named dual-channel benchmark dataset",
+          "terms": "DAI-ASR-I18N Data Use Agreement v1.1",
+          "sources": [
+            "https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N#access-and-licensing"
+          ],
+          "note": "The agreement permits model evaluation including commercial models and noncommercial research; training and redistribution are prohibited, and privacy and withdrawal conditions apply."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "DAI-ASR-I18N deposit download",
+          "terms": "Hugging Face gate and required agreement review",
+          "sources": [
+            "https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N",
+            "https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N#access-and-licensing"
+          ],
+          "note": "Requesting Hub access does not replace the required agreement and review process."
+        }
+      ]
+    },
+    {
+      "url": "https://superbbenchmark.github.io/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Majority of the S3PRL implementation used by SUPERB",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/s3prl/s3prl/blob/main/LICENSE",
+            "https://github.com/s3prl/s3prl/blob/main/README.md",
+            "https://github.com/s3prl/s3prl/blob/main/s3prl/downstream/docs/superb.md"
+          ],
+          "note": "The maintainer explicitly splits out separately identified Facebook-authored files.",
+          "sourceBlob": "43704e18c4d631d1d5ae3909cec591e85639888e"
+        },
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Explicitly identified Facebook-authored S3PRL files",
+          "terms": "CC BY-NC (publisher wording; version not specified)",
+          "sources": [
+            "https://github.com/s3prl/s3prl/blob/main/README.md"
+          ],
+          "note": "This applies only to files named by the project and corresponding copyright notices."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "SUPERB constituent tasks as a suite",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/s3prl/superb",
+            "https://github.com/s3prl/s3prl/blob/main/s3prl/downstream/docs/superb.md"
+          ],
+          "note": "Task sources list separate grants and unknown terms; no uniform suite-wide data grant verified."
+        }
+      ]
+    },
+    {
+      "url": "https://hearbenchmark.com/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "HEAR evaluation kit and hear-preprocess project code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/hearbenchmark/hear-eval-kit/blob/main/LICENSE",
+            "https://github.com/hearbenchmark/hear-preprocess/blob/main/LICENSE",
+            "https://hearbenchmark.com/hear-code.html"
+          ],
+          "note": "Both repositories publish Apache-2.0 for code, not the task audio or submitted models.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "HEAR submitted models as a collection",
+          "terms": null,
+          "sources": [
+            "https://github.com/hearbenchmark/hear2021-submitted-models",
+            "https://hearbenchmark.com/hear-api.html"
+          ],
+          "note": "Licenses are model-specific. The competition's suggestions do not establish a uniform grant."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "HEAR benchmark task archives as a collection",
+          "terms": null,
+          "sources": [
+            "https://hearbenchmark.com/hear-tasks.html",
+            "https://zenodo.org/records/6332517"
+          ],
+          "note": "Benchmark and publisher deposit point to separate per-task LICENSE.txt terms; archive-wide metadata does not grant identical rights to every task."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/Hui519/SpeechEval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Linked SpeechLLM-as-Judges implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/NKU-HLT/SpeechLLM-as-Judges",
+            "https://huggingface.co/datasets/Hui519/SpeechEval"
+          ],
+          "note": "No explicit independent code grant was verified; dataset terms do not establish code rights."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Named SpeechEval Hugging Face benchmark deposit",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Hui519/SpeechEval"
+          ],
+          "note": "Scope follows the publisher declaration; it does not settle upstream recording or separately published model terms."
+        }
+      ]
     }
   ]
 }
