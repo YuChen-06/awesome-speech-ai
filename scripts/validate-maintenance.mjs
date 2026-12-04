@@ -27,7 +27,7 @@ const checks = [
     args: ['scripts/check-license-audit.mjs'],
   },
   {
-    label: 'license audit date regressions',
+    label: 'license audit regression tests',
     command: process.execPath,
     args: ['--test', 'scripts/test-license-audit.mjs'],
   },

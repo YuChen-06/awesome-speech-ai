@@ -10,8 +10,8 @@ const checker = fileURLToPath(new URL('./check-license-audit.mjs', import.meta.u
 const zones = ['UTC', 'Asia/Taipei', 'America/Los_Angeles', 'Pacific/Kiritimati'];
 const slug = 'https://example.test/resource-';
 
-async function fixture(t, dates) {
-  const cwd = await mkdtemp(join(tmpdir(), 'speech-audit-date-'));
+async function fixture(t, dates, catalogCount = dates.length) {
+  const cwd = await mkdtemp(join(tmpdir(), 'speech-audit-test-'));
   t.after(() => rm(cwd, { recursive: true, force: true }));
   await mkdir(join(cwd, 'docs'));
   const entries = dates.map((checkedOn, index) => ({
@@ -28,7 +28,7 @@ async function fixture(t, dates) {
     ],
   }));
   const readme = '# Catalog\n\n## Fixture\n\n' +
-    entries.map(({ url }, i) => `- [Item ${i}](${url})`).join('\n') + '\n';
+    Array.from({ length: catalogCount }, (_, i) => `- [Item ${i}](${slug}${i})`).join('\n') + '\n';
   await Promise.all([
     writeFile(join(cwd, 'README.md'), readme),
     writeFile(join(cwd, 'README.zh.md'), readme),
@@ -37,8 +37,8 @@ async function fixture(t, dates) {
   return cwd;
 }
 
-function validate(cwd, tz) {
-  const result = spawnSync(process.execPath, [checker], {
+function validate(cwd, tz, args = []) {
+  const result = spawnSync(process.execPath, [checker, ...args], {
     cwd, env: { ...process.env, TZ: tz }, encoding: 'utf8', timeout: 5000,
   });
   assert.ifError(result.error);
@@ -72,3 +72,23 @@ for (const date of [
     }
   });
 }
+
+test('fails validation when a catalog URL has no ledger record', async t => {
+  const cwd = await fixture(t, ['2026-12-04'], 2);
+  const result = validate(cwd, 'UTC');
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /License audit incomplete: 1\/2 entries recorded\./);
+  assert.ok(result.stderr.includes('Fixture\t' + slug + '1'));
+  assert.equal(result.stdout, '');
+});
+
+test('--remaining still lists missing records in catalog order', async t => {
+  const cwd = await fixture(t, ['2026-12-04'], 3);
+  const result = validate(cwd, 'UTC', ['--remaining']);
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(result.stdout, [
+    'Fixture\tItem 1\t' + slug + '1',
+    'Fixture\tItem 2\t' + slug + '2',
+    '',
+  ].join('\n'));
+});
