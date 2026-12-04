@@ -12196,6 +12196,355 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/olilarkin/IPlugRNNoise",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "IPlugRNNoise plugin glue source",
+          "terms": null,
+          "sources": [
+            "https://github.com/olilarkin/IPlugRNNoise",
+            "https://github.com/olilarkin/IPlugRNNoise/blob/master/RNNoise.cpp"
+          ],
+          "note": "The visible repository and checked glue source did not provide an explicit grant for the plugin itself. Do not inherit grants from dependencies."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Linked rnnoise-nu dependency source",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/olilarkin/IPlugRNNoise/blob/master/.gitmodules",
+            "https://github.com/GregorR/rnnoise-nu/blob/master/COPYING"
+          ],
+          "sourceBlob": "01ea4b1a2ac025fd9daa73a031b06c01fc57ed81",
+          "note": "The dependency repository publishes the BSD text; the plugin package and exact bundled revision were not inspected."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate exports and checkpoints not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mumble-voip/ReNameNoise",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ReNameNoise repository source under the root grant",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/mumble-voip/ReNameNoise/blob/master/COPYING"
+          ],
+          "sourceBlob": "f9e60702afdea0e5657572de4ea2efbf5b0f143b",
+          "note": "A separately packaged plugin or checkpoint is not included in this scope."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "In-tree model parameter source file src/rnn_data.c",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/mumble-voip/ReNameNoise/blob/master/src/rnn_data.c"
+          ],
+          "sourceBlob": "81ae6b817c4dbbfc8bab7636947e49757f2f3181",
+          "note": "Scoped to this file's two-clause notice; not a grant for external weights or the training audio."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/jatinchowdhury18/RTNeural",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RTNeural repository inference library",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/jatinchowdhury18/RTNeural/blob/main/LICENSE",
+            "https://github.com/jatinchowdhury18/RTNeural/blob/main/README.md"
+          ],
+          "sourceBlob": "872610cbe51070aa0f8560ac1e5a838eb10d0d80",
+          "note": "The library consumes separately supplied models; the code grant does not license their weights."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate exports and checkpoints not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Neutone/neutone_sdk",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Neutone Python SDK source",
+          "terms": "GNU LGPL v2.1",
+          "sources": [
+            "https://github.com/Neutone/neutone_sdk/blob/main/LICENSE",
+            "https://github.com/Neutone/neutone_sdk/blob/main/README.md",
+            "https://github.com/Neutone/neutone_sdk/blob/main/pyproject.toml"
+          ],
+          "sourceBlob": "8000a6faacf471c537530805ab29523c7732e11a",
+          "note": "The SDK identifies LGPL 2.1; no or-later grant or grant covering the separately distributed host plugin was verified."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate exports and checkpoints not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/alfatraining/webrtc-audio-processing",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Standalone port source and vendored WebRTC code under its checked notices",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/alfatraining/webrtc-audio-processing/blob/master/COPYING",
+            "https://github.com/alfatraining/webrtc-audio-processing/blob/master/webrtc/LICENSE",
+            "https://github.com/alfatraining/webrtc-audio-processing/blob/master/webrtc/PATENTS"
+          ],
+          "sourceBlob": "da40b336cddccc2f682f94d98b0556a9d5187aa1",
+          "note": "A separate WebRTC patent grant addresses qualifying Google claims; unrelated third-party components and distributions were not reviewed."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate exports and checkpoints not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google/lyra",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Google Lyra repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google/lyra/blob/main/LICENSE",
+            "https://github.com/google/lyra/blob/main/README.md#license"
+          ],
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "note": "The publisher's README expressly names its source code, not a blanket grant for model weights."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Lyra model assets described in the linked repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/google/lyra/blob/main/README.md"
+          ],
+          "note": "The source documentation refers to model weights; no distinct weight grant was verified."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/xiph/opus",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Opus reference implementation source under root COPYING",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/xiph/opus/blob/main/COPYING",
+            "https://opus-codec.org/license/"
+          ],
+          "sourceBlob": "75711467a3eb220f35f72afdb55a4734ee5cdb47",
+          "note": "The official licensing page documents separate patent terms; this is a source-code record, not a blanket patent clearance or a claim about separately supplied model assets."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate exports and checkpoints not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/tpt-solutions/tpt-dsp",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream tpt-dsp source under its dual grant",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/tpt-solutions/tpt-dsp/blob/master/README.md#license",
+            "https://github.com/tpt-solutions/tpt-dsp/blob/master/LICENSE-MIT",
+            "https://github.com/tpt-solutions/tpt-dsp/blob/master/LICENSE-APACHE"
+          ],
+          "sourceBlob": "e2a31f731642b684b7deb54b3ae819e749a1a091",
+          "note": "Both license texts are published; optional wrappers and their third-party dependencies retain their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate exports and checkpoints not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/audioseal",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AudioSeal repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/facebookresearch/audioseal/blob/main/LICENSE",
+            "https://github.com/facebookresearch/audioseal/blob/main/README.md"
+          ],
+          "sourceBlob": "b93be90515ccd0b9daedaa589e42bf5929693f1f",
+          "note": "Model deposits are recorded separately."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Meta AudioSeal model checkpoints on the linked facebook/audioseal deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/facebookresearch/audioseal/blob/main/README.md",
+            "https://huggingface.co/facebook/audioseal"
+          ],
+          "note": "The upstream release note expressly includes model weights in its MIT release; this does not cover other checkpoints or training data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/wavmark/wavmark",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WavMark Python repository source (publisher-declared)",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/wavmark/wavmark/blob/main/LICENSE",
+            "https://github.com/wavmark/wavmark/blob/main/pyproject.toml",
+            "https://pypi.org/project/wavmark/"
+          ],
+          "sourceBlob": "8aa26455d23acf904be3ed9dfb3a3efe3e49245a",
+          "note": "Publisher project metadata declares MIT and the root file reproduces MIT text, but the copyright line retains year and holder placeholders."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "M4869/WavMark model-card deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/M4869/WavMark",
+            "https://huggingface.co/M4869/WavMark/tree/main"
+          ],
+          "note": "The model card declares MIT for this named deposit; no inference about mirrors or separately published conversions."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data and training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
