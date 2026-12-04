@@ -17542,6 +17542,467 @@
           "note": "No uniform redistribution grant for the training mixture inferred from checkpoint publication."
         }
       ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/audio-flamingo",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NVIDIA Audio Flamingo repository software",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/NVIDIA/audio-flamingo/blob/main/README.md"
+          ],
+          "note": "README declaration; not the checkpoint agreement or third-party branch inclusions."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "NVIDIA audio-flamingo-2 and audio-flamingo-3-hf exact deposits",
+          "terms": "NVIDIA OneWay Noncommercial License",
+          "sources": [
+            "https://huggingface.co/nvidia/audio-flamingo-2/raw/main/README.md",
+            "https://huggingface.co/nvidia/audio-flamingo-3-hf/raw/main/README.md",
+            "https://github.com/NVIDIA/audio-flamingo/blob/main/README.md"
+          ],
+          "note": "Publisher limits these checkpoints to noncommercial use and identifies separately applicable upstream and data-generation terms. Does not settle other versions or conversions."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "NVIDIA AudioSkills-XL and LongAudio-XL deposits",
+          "terms": "NVIDIA OneWay Noncommercial License",
+          "sources": [
+            "https://huggingface.co/datasets/nvidia/AudioSkills/raw/main/README.md",
+            "https://huggingface.co/datasets/nvidia/LongAudio/raw/main/README.md"
+          ],
+          "note": "Exact cards additionally distinguish underlying audio licenses and synthesis-provider terms. Not a grant for every original recording or unexamined corpus."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gpt-omni/mini-omni",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Mini-Omni original repository software",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/gpt-omni/mini-omni/blob/main/LICENSE"
+          ],
+          "note": "Does not cover separately sourced corpora, dependencies or inference services.",
+          "sourceBlob": "d2a97f3fe0a1c3bc13a57333bc46897407cf2010"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "gpt-omni/mini-omni exact published parameters",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/gpt-omni/mini-omni/raw/main/README.md",
+            "https://github.com/gpt-omni/mini-omni/blob/main/README.md"
+          ],
+          "note": "Publisher card declaration for Mini-Omni only, not Mini-Omni2 or unrelated dependencies."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "gpt-omni/VoiceAssistant-400K exact deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K/raw/main/README.md",
+            "https://github.com/gpt-omni/mini-omni/blob/main/README.md"
+          ],
+          "note": "Publisher card assertion, not a determination of rights in individual sourced or generated items."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Complete Mini-Omni training and alignment mixture",
+          "terms": null,
+          "sources": [
+            "https://github.com/gpt-omni/mini-omni/blob/main/README.md"
+          ],
+          "note": "Project references other training sources including OpenOrca and MOSS; no uniform underlying grant established."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ictnlp/LLaMA-Omni2",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LLaMA-Omni2 source as identified by the publisher",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ictnlp/LLaMA-Omni2/blob/main/README.md"
+          ],
+          "note": "Explicit README statement, not a grant for run-time dependencies or for model weights."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "LLaMA-Omni2 original author model series and checked 0.5B card",
+          "terms": "Academic research only; noncommercial publisher terms",
+          "sources": [
+            "https://github.com/ictnlp/LLaMA-Omni2/blob/main/README.md",
+            "https://huggingface.co/ICTNLP/LLaMA-Omni2-0.5B/raw/main/README.md"
+          ],
+          "note": "The README's model section names the restriction and the exact 0.5B card repeats it. No rights inferred for separately sourced bases or third-party conversions."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "ICTNLP/InstructS2S-200K deposit linked by LLaMA-Omni2",
+          "terms": "CC-BY-NC-4.0; publisher states academic research only",
+          "sources": [
+            "https://huggingface.co/datasets/ICTNLP/InstructS2S-200K/blob/main/README.md",
+            "https://github.com/ictnlp/LLaMA-Omni2/blob/main/README.md"
+          ],
+          "note": "Applies to the exact publisher deposit reached by the prior Multiturn-Speech-Conversations URL; no grant for other corpora assumed."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/VITA-MLLM/VITA-Audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "VITA1.5 first-party section reproduced in VITA-Audio repository",
+          "terms": "Custom VITA1.5 terms: academic, research or education; no commercial or production use",
+          "sources": [
+            "https://github.com/VITA-MLLM/VITA-Audio/blob/main/LICENSE"
+          ],
+          "note": "Permission clauses resemble MIT but the same section expressly adds noncommercial and no-production limits. Exact mapping to all repository files was not established.",
+          "sourceBlob": "cace75aba228fec1c93d954057d6edcb607c6102"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Named Apache-2.0 components in VITA-Audio root notices",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/VITA-MLLM/VITA-Audio/blob/main/LICENSE"
+          ],
+          "note": "Only separately identified portions; the notice also has other third-party terms.",
+          "sourceBlob": "cace75aba228fec1c93d954057d6edcb607c6102"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Exact VITA-Audio Boost, Balance, Plus Vanilla and Plus Boost publisher cards",
+          "terms": "Apache-2.0 card label subject to publisher Acceptable Use Policy",
+          "sources": [
+            "https://huggingface.co/VITA-MLLM/VITA-Audio-Boost/blob/main/README.md",
+            "https://huggingface.co/VITA-MLLM/VITA-Audio-Balance",
+            "https://huggingface.co/VITA-MLLM/VITA-Audio-Plus-Vanilla",
+            "https://huggingface.co/VITA-MLLM/VITA-Audio-Plus-Boost"
+          ],
+          "note": "Publisher cards condition their license on the policy. Separate Qwen/GLM components and the VITA1.5 source notice are not treated as equivalent."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "VITA-Audio-Data and underlying referenced corpora",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/VITA-MLLM/VITA-Audio-Data",
+            "https://github.com/VITA-MLLM/VITA-Audio/blob/main/README.md"
+          ],
+          "note": "The deposit and training instructions do not establish a uniform grant for the package and constituent recordings."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "LFM3-Audio-2B implementation and external inference runtimes",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/tree/main",
+            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/blob/main/README.md"
+          ],
+          "note": "The checkpoint deposit names supported runtimes; the model license is not a blanket license for their source code. A separately scoped grant for the complete model implementation was not verified."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "LiquidAI/LFM3-Audio-2B exact checkpoint deposit",
+          "terms": "LFM Open License v1.0 (Section 5 commercial-use revenue threshold)",
+          "sources": [
+            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/blob/main/LICENSE",
+            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/blob/main/README.md"
+          ],
+          "note": "The file defines the threshold as annual revenue of US$10 million or more. Check its actual conditions before use; not an Apache grant or blanket noncommercial-only label."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Complete LFM3-Audio-2B training mixture",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/blob/main/README.md"
+          ],
+          "note": "Model documentation and benchmark descriptions do not establish a separately released complete corpus or uniform reuse terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kyutai-labs/moshi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Moshi Python and web-client portions",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/LICENSE-MIT"
+          ],
+          "note": "Project README explicitly separates the Rust backend and model terms.",
+          "sourceBlob": "31aa79387f27e730e33d871925e152e35e428031"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Moshi Rust backend",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/LICENSE-APACHE"
+          ],
+          "note": "Repository distinguishes this from the MIT Python and web portions."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Checked Moshiko and Moshika PyTorch bf16 deposits",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/moshiko-pytorch-bf16/raw/main/README.md",
+            "https://huggingface.co/kyutai/moshika-pytorch-bf16/raw/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md"
+          ],
+          "note": "Exact publisher cards and project README align; separately released components and third-party conversions remain distinct."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Moshi full speech pretraining and fine-tuning mixture",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/kyutai/moshiko-pytorch-bf16/raw/main/README.md",
+            "https://arxiv.org/abs/2410.00037"
+          ],
+          "note": "Raw corpus access and reuse terms cannot be inferred from the checkpoint or paper."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/bytedance/SALMONN/tree/ELLSA",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ELLSA branch source under bytedance/SALMONN",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/bytedance/SALMONN/blob/ELLSA/LICENSE",
+            "https://github.com/bytedance/SALMONN/blob/ELLSA/README.md"
+          ],
+          "note": "Exact branch; not a grant for upstream model components.",
+          "sourceBlob": "072886e0f53ca38fd8d6aa192a67b4720498941a"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "tsinghua-ee/ELLSA exact publisher parameters",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/tsinghua-ee/ELLSA/raw/main/README.md",
+            "https://github.com/bytedance/SALMONN/blob/ELLSA/README.md"
+          ],
+          "note": "Publisher card declaration does not supersede the separate Llama, Emu3, tokenizer, or other upstream terms."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ELLSA_test_data exact deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/tsinghua-ee/ELLSA_test_data",
+            "https://github.com/bytedance/SALMONN/blob/ELLSA/README.md"
+          ],
+          "note": "The test-card declaration does not supply terms for the training or upstream datasets."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "ELLSA_train_data exact deposit and complete training mixture",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/tsinghua-ee/ELLSA_train_data",
+            "https://github.com/bytedance/SALMONN/blob/ELLSA/README.md"
+          ],
+          "note": "A public dataset page and a repository badge do not establish a separate clear grant for these training files or their sources."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/personaplex",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NVIDIA PersonaPlex repository implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/NVIDIA/personaplex/blob/main/README.md"
+          ],
+          "note": "Source declaration only; separate model terms and access conditions."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NVIDIA PersonaPlex-7b-v1 exact parameters",
+          "terms": "NVIDIA Open Model License",
+          "sources": [
+            "https://huggingface.co/nvidia/personaplex-7b-v1",
+            "https://github.com/NVIDIA/personaplex/blob/main/README.md"
+          ],
+          "note": "Use the model-specific agreement; not the repository MIT license or Moshi's own weight license."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "PersonaPlex-7b-v1 official Hugging Face files",
+          "terms": "Hugging Face login and model-license acceptance",
+          "sources": [
+            "https://huggingface.co/nvidia/personaplex-7b-v1",
+            "https://github.com/NVIDIA/personaplex/blob/main/README.md"
+          ],
+          "note": "Publisher describes gate requirements; no acceptance or file access performed."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Complete NVIDIA PersonaPlex training mixture",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/nvidia/personaplex-7b-v1",
+            "https://arxiv.org/abs/2602.06053"
+          ],
+          "note": "Card reports data categories, not a single released corpus with scoped permissions."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nu-dialogue/j-moshi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "J-Moshi repository source and inherited Moshi software",
+          "terms": null,
+          "sources": [
+            "https://github.com/nu-dialogue/j-moshi/blob/main/LICENSE",
+            "https://github.com/nu-dialogue/j-moshi/blob/main/README-en.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md"
+          ],
+          "note": "The J-Moshi root CC-BY-NC text and README model statement do not clearly allocate J-Moshi code versus upstream code; Kyutai's own software terms are separately stated."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "nu-dialogue/j-moshi and nu-dialogue/j-moshi-ext exact deposits",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/nu-dialogue/j-moshi/raw/main/README.md",
+            "https://huggingface.co/nu-dialogue/j-moshi-ext/raw/main/README.md",
+            "https://github.com/nu-dialogue/j-moshi/blob/main/README-en.md"
+          ],
+          "note": "The original publisher additionally describes research intent; the base checkpoint's CC BY terms do not erase the NC condition."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Japanese spoken dialogue corpora and extension's synthesized mixture",
+          "terms": null,
+          "sources": [
+            "https://github.com/nu-dialogue/j-moshi/blob/main/README-en.md",
+            "https://arxiv.org/abs/2506.02979"
+          ],
+          "note": "Named training sources are not established as a single data release or subject to the model's NC terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cofe-ai/flm-audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FLM-Audio source covered by the root grant",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/cofe-ai/flm-audio/blob/main/LICENSE",
+            "https://github.com/cofe-ai/flm-audio/blob/main/README.md"
+          ],
+          "note": "The project describes research intent and an exception for vendored Moshi Python. This source statement does not settle the model or voice rights.",
+          "sourceBlob": "f49a4e16e68b128803cc2dcea614603632b04eac"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Python code under third_party/moshi",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/cofe-ai/flm-audio/blob/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/LICENSE-MIT"
+          ],
+          "note": "Maintainer assigns these vendored Python portions separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "CofeAI/FLM-Audio exact checkpoint",
+          "terms": "Publisher states research use only; commercial use by separate inquiry",
+          "sources": [
+            "https://huggingface.co/CofeAI/FLM-Audio",
+            "https://github.com/cofe-ai/flm-audio/blob/main/README.md"
+          ],
+          "note": "The exact deposit states its research boundary; the GitHub source Apache declaration is not treated as an unconditional model grant."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "FLM-Audio training materials and default voice timbre",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/CofeAI/FLM-Audio",
+            "https://github.com/cofe-ai/flm-audio/blob/main/README.md",
+            "https://arxiv.org/abs/2509.02521"
+          ],
+          "note": "Complete data reuse terms were not established. The publisher explicitly retains the original voice owner's rights, separately from code and parameters."
+        }
+      ]
     }
   ]
 }
