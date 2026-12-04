@@ -455,7 +455,7 @@
 ### 音频工程 > 可视化与数据分析
 
 - [librosa](https://github.com/librosa/librosa) ![stars](https://img.shields.io/github/stars/librosa/librosa.svg?cacheSeconds=86400) - 音频/音乐分析库（特征提取/可视化/工具集）。
-- [openSMILE](https://github.com/audeering/opensmile) ![stars](https://img.shields.io/github/stars/audeering/opensmile.svg?cacheSeconds=86400) - 面向离线与实时处理的开源语音/音频特征提取与分析工具箱，适用于副语言分析与机器学习流程。
+- [openSMILE](https://github.com/audeering/opensmile) ![stars](https://img.shields.io/github/stars/audeering/opensmile.svg?cacheSeconds=86400) - 从录音或实时音频提取声学特征。audEERING 研究许可对商业使用有限制。
 - [Praat](https://github.com/praat/praat) ![stars](https://img.shields.io/github/stars/praat/praat.svg?cacheSeconds=86400) - 语音学“做语音分析的工具箱”，支持语音分析/标注/可视化。
 - [Parselmouth](https://github.com/YannickJadoul/Parselmouth) ![stars](https://img.shields.io/github/stars/YannickJadoul/Parselmouth.svg?cacheSeconds=86400) - Praat 的 Python 接口：以 Pythonic 方式调用 Praat 语音分析算法。
 - [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) ![stars](https://img.shields.io/github/stars/sonic-visualiser/sonic-visualiser.svg?cacheSeconds=86400) - 音频（含语音）可视化/分析/标注桌面工具。
@@ -645,7 +645,7 @@
 - [Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-Omni.svg?cacheSeconds=86400) - Qwen 端到端多语言全模态模型，支持文本、音频、图像和视频输入，以及实时文本与语音输出。
 - [MiniCPM-o 4.5](https://huggingface.co/openbmb/MiniCPM-o-4_5) - OpenBMB 高效全模态模型，支持实时流式音视频交互以及文本和语音输出。
 - [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio) ![stars](https://img.shields.io/github/stars/MoonshotAI/Kimi-Audio.svg?cacheSeconds=86400) - 开源音频基础模型，覆盖音频理解、生成与语音对话。
-- [Qwen2-Audio](https://github.com/QwenLM/Qwen2-Audio) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen2-Audio.svg?cacheSeconds=86400) - 大型音频语言模型，支持语音聊天与音频分析（模型权重 Apache-2.0）。
+- [Qwen2-Audio](https://github.com/QwenLM/Qwen2-Audio) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen2-Audio.svg?cacheSeconds=86400) - 可分析音频、接收语音指令，以文字作答。7B 和 7B-Instruct 权重采用 Apache-2.0。
 - [Audio Flamingo](https://github.com/NVIDIA/audio-flamingo) ![stars](https://img.shields.io/github/stars/NVIDIA/audio-flamingo.svg?cacheSeconds=86400) - NVIDIA 音频理解大模型系列，覆盖语音、声音与音乐；权重仅限非商业用途。
 - [Mini-Omni](https://github.com/gpt-omni/mini-omni) ![stars](https://img.shields.io/github/stars/gpt-omni/mini-omni.svg?cacheSeconds=86400) - 实时端到端语音大模型，可边思考边说话并流式输出音频。
 - [LLaMA-Omni2](https://github.com/ictnlp/LLaMA-Omni2) ![stars](https://img.shields.io/github/stars/ictnlp/LLaMA-Omni2.svg?cacheSeconds=86400) - 基于大模型的模块化实时语音对话系统，采用自回归流式语音合成；模型仅限学术研究。
