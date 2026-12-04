@@ -15066,8 +15066,7 @@
           "terms": "Apache-2.0",
           "sources": [
             "https://huggingface.co/datasets/AIDC-AI/Marco_Longspeech",
-            "https://huggingface.co/datasets/ATH-MaaS/Marco_Longspeech",
-            "https://huggingface.co/datasets/ATH-MaaS/Marco_Longspeech/raw/main/README.md"
+            "https://huggingface.co/datasets/ATH-MaaS/Marco_Longspeech"
           ],
           "note": "The catalog's earlier AIDC-AI namespace redirects to the same publisher deposit. This records the card's dataset declaration, not independent third-party audio rights."
         }
@@ -15150,10 +15149,9 @@
           "scope": "PARSA-Bench evaluation code linked by the data publisher",
           "terms": null,
           "sources": [
-            "https://huggingface.co/datasets/MohammadJRanjbar/PARSA-Bench",
-            "https://github.com/MohammadJRanjbar/PARSA-Bench-A-Comprehensive-Persian-Audio-Language-Model-Benchmark"
+            "https://huggingface.co/datasets/MohammadJRanjbar/PARSA-Bench"
           ],
-          "note": "The checked public card describes evaluation code but does not establish its license; the dataset terms do not extend to it."
+          "note": "The publisher card links evaluation code, but the linked repository did not resolve in the checked public sources. No code grant established; dataset terms do not extend to code."
         },
         {
           "kind": "weights",
@@ -15277,7 +15275,8 @@
           "terms": "CC-BY-NC-4.0",
           "sources": [
             "https://daniellin94144.github.io/FDB-v3-demo/",
-            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE"
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/README.md"
           ],
           "sourceBlob": "c657cab45c850057a63b3605897f5195f3c4ac02",
           "note": "README expressly scopes the repository license to its code and own data."
@@ -15296,8 +15295,9 @@
           "terms": "CC-BY-NC-4.0",
           "sources": [
             "https://daniellin94144.github.io/FDB-v3-demo/",
-            "https://daniellin94144.github.io/FDB-v3-demo//blob/main/v3/README.md",
-            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE"
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/v3/README.md",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/LICENSE",
+            "https://github.com/DanielLin94144/Full-Duplex-Bench/blob/main/README.md"
           ],
           "note": "The publisher's license does not extend to third-party data or grant rights in earlier CANDOR subsets."
         }
