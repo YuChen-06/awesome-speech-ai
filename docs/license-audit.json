@@ -17080,6 +17080,468 @@
           "note": "The README distinguishes sampled public corpora, in-house speech and third-party ASR/translation services, not a uniform redistribution grant."
         }
       ]
+    },
+    {
+      "url": "https://github.com/espnet/espnet/tree/master/egs2/TEMPLATE/speechlm1",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ESPnet SpeechLM recipe and toolkit source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/espnet/espnet/blob/master/LICENSE",
+            "https://github.com/espnet/espnet/tree/master/egs2/TEMPLATE/speechlm1"
+          ],
+          "note": "ESPnet root terms for source, not for separately published datasets or checkpoints.",
+          "sourceBlob": "6afea95e3feee6ed39ecd4840662576c1f513173"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "espnet/speechlm_tts_ls_giga_mlsen_amuse_speech_multiscale deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/espnet/speechlm_tts_ls_giga_mlsen_amuse_speech_multiscale"
+          ],
+          "note": "Exact publisher card declaration for the named checkpoint."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "ESPnet Bagpiper base checkpoint",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/espnet/bagpiper/raw/main/README.md"
+          ],
+          "note": "Its own model card explicitly says no blanket model-weight license is declared; do not infer a grant from ESPnet source or a separate SpeechLM checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Bagpiper fine-tuning source mixture and recipe materials",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/espnet/Bagpiper_SFT_Data",
+            "https://espnet.github.io/espnet/recipe/speechlm1.html"
+          ],
+          "note": "The deposit documents heterogeneous source licensing; neither recipe availability nor conversion gives a uniform data grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/humeai/tada",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Hume TADA source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/humeai/tada/blob/main/LICENSE_CODE",
+            "https://github.com/humeai/tada/blob/main/README.md"
+          ],
+          "note": "README assigns the separate root LICENSE to model terms, not the code grant.",
+          "sourceBlob": "f1c6a08c6c8c3b2d427cd2f7cfc2ba94c52c72cd"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "TADA-1B and TADA-3B-ML model deposits",
+          "terms": "Llama 3.2 Community License Agreement",
+          "sources": [
+            "https://github.com/humeai/tada/blob/main/LICENSE",
+            "https://huggingface.co/HumeAI/tada-1b/raw/main/README.md",
+            "https://huggingface.co/HumeAI/tada-3b-ml/raw/main/README.md"
+          ],
+          "note": "Exact model cards point to Llama terms, with applicable terms and policy independent of TADA code."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "TADA codec checkpoint",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/HumeAI/tada-codec/raw/main/README.md"
+          ],
+          "note": "Distinct named codec deposit declares MIT; not the Llama-based speech generator."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Llama 3.2 upstream base download for documented setup",
+          "terms": "User must request access and accept the corresponding base model terms",
+          "sources": [
+            "https://github.com/humeai/tada/blob/main/README.md",
+            "https://huggingface.co/meta-llama/Llama-3.2-1B",
+            "https://huggingface.co/meta-llama/Llama-3.2-3B"
+          ],
+          "note": "This records the README's upstream requirement, not an assertion that the Hume model cards themselves are gated."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "TADA training corpora and final training mixture",
+          "terms": null,
+          "sources": [
+            "https://arxiv.org/abs/2602.23068",
+            "https://github.com/humeai/tada/blob/main/README.md"
+          ],
+          "note": "No complete public training mixture plus reusable data terms was established."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Hugging Face speech-to-speech pipeline source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/huggingface/speech-to-speech/blob/main/LICENSE",
+            "https://github.com/huggingface/speech-to-speech/blob/main/pyproject.toml"
+          ],
+          "note": "No grant for remote providers, optional backends, or model releases.",
+          "sourceBlob": "48999a3db93e53341e398c38ce60775614e7972c"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Documented NVIDIA Parakeet TDT 0.6B v3 backend checkpoint",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md",
+            "https://github.com/huggingface/speech-to-speech/blob/main/README.md"
+          ],
+          "note": "Publisher terms for the named default STT checkpoint only; other STT, LLM, and TTS backends have separate terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No pipeline-wide data release reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pipecat-ai/nemotron-january-2026",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Pipecat January 2026 NVIDIA voice-agent example package",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/pipecat-ai/nemotron-january-2026/blob/main/pyproject.toml"
+          ],
+          "note": "The project manifest declares MIT for this example; no standalone root LICENSE was established and model terms are separate.",
+          "sourceBlob": "52cc0915ec7ff04de3649f4e80283b562ee93481"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NVIDIA January 2026 Nemotron Speech ASR checkpoint",
+          "terms": "NVIDIA Open Model License",
+          "sources": [
+            "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/nemotron-speech-streaming-jan2026/README.md",
+            "https://github.com/pipecat-ai/nemotron-january-2026/blob/main/README.md"
+          ],
+          "note": "Producer pins the contemporaneous January branch; the example README lists the repository name, not a guarantee of that revision on current auto-download."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NVIDIA Nemotron-3-Nano-30B-A3B BF16 backend",
+          "terms": "NVIDIA Nemotron Open Model License",
+          "sources": [
+            "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/raw/main/README.md",
+            "https://github.com/pipecat-ai/nemotron-january-2026/blob/main/README.md"
+          ],
+          "note": "Exact publisher deposit names its own agreement; separate GGUF conversion terms not verified."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NVIDIA Magpie TTS multilingual 357M current publisher deposit",
+          "terms": "NVIDIA Open Model License",
+          "sources": [
+            "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md",
+            "https://github.com/pipecat-ai/nemotron-january-2026/blob/main/README.md"
+          ],
+          "note": "Scope is current card, not an independent finding for the historical preview or separate codec."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No example-wide dataset grant reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fixie-ai/ultravox",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Fixie Ultravox repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fixie-ai/ultravox/blob/main/LICENSE"
+          ],
+          "note": "Does not by itself determine model, training data, or hosted service terms.",
+          "sourceBlob": "87448da981915e6d26eaac01a0b40b6d1e9d56a4"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Ultravox v0.7 GLM 4.6 and v0.6 Llama 3.1 8B deposits",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/fixie-ai/ultravox-v0_7-glm-4_6/raw/main/README.md",
+            "https://huggingface.co/fixie-ai/ultravox-v0_6-llama-3_1-8b/raw/main/README.md"
+          ],
+          "note": "Exact card declarations only; separate GLM, Llama, and Whisper backbone terms are not superseded, and no other variants are included."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Ultravox mixed training corpus and linked Common Voice derivative",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/fixie-ai/ultravox-v0_7-glm-4_6/raw/main/README.md",
+            "https://huggingface.co/datasets/fixie-ai/common_voice_17_0",
+            "https://github.com/fixie-ai/ultravox/blob/main/README.md"
+          ],
+          "note": "Linked deposit is not the complete training mixture; checked derivative card did not establish a standalone aggregate grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zai-org/GLM-4-Voice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Zhipu GLM-4-Voice repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/zai-org/GLM-4-Voice/blob/main/LICENSE",
+            "https://github.com/zai-org/GLM-4-Voice/blob/main/README.md"
+          ],
+          "note": "Repository expressly distinguishes model-weight terms.",
+          "sourceBlob": "ec8f5895574bc1e0c78b3ca95cefeeb484f10106"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Zhipu GLM-4-Voice-9B chat-model parameters",
+          "terms": "GLM-4-Voice License; commercial use requires registration",
+          "sources": [
+            "https://huggingface.co/zai-org/glm-4-voice-9b/raw/main/LICENSE",
+            "https://github.com/zai-org/GLM-4-Voice/blob/main/README.md"
+          ],
+          "note": "The parameter grant and its conditions are not the repository Apache terms; no registration or other acceptance performed."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "GLM-4-Voice tokenizer and decoder deposits",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/zai-org/glm-4-voice-tokenizer",
+            "https://huggingface.co/zai-org/glm-4-voice-decoder",
+            "https://github.com/zai-org/GLM-4-Voice/blob/main/README.md"
+          ],
+          "note": "These distinct deposits were not verified to declare their own reuse terms; the chat checkpoint license is not automatically copied to them."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "GLM-4-Voice full training data",
+          "terms": null,
+          "sources": [
+            "https://arxiv.org/abs/2412.02612"
+          ],
+          "note": "No complete independently downloadable corpus and scoped reuse grant established."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-Omni",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Qwen3-Omni source repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenLM/Qwen3-Omni/blob/main/LICENSE"
+          ],
+          "note": "Code terms do not supply data permissions.",
+          "sourceBlob": "9b1dd49441cd594560125cc7d79e886d0816cd8f"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Qwen3-Omni 30B-A3B Instruct, Thinking, and Captioner deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct",
+            "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Thinking",
+            "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Captioner"
+          ],
+          "note": "Each named card uses an `other` category with explicit `license_name: apache-2.0`; not the hosted Realtime service or unnamed conversions."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Qwen3-Omni full training mixture and evaluation input rights",
+          "terms": null,
+          "sources": [
+            "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md"
+          ],
+          "note": "Cookbooks and benchmark reports do not establish a uniform permission for their underlying data."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-4_5",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenBMB MiniCPM-V repository code linked by MiniCPM-o 4.5",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenBMB/MiniCPM-V/blob/main/LICENSE",
+            "https://github.com/OpenBMB/MiniCPM-V/blob/main/docs/minicpm_o4dot5_en.md"
+          ],
+          "note": "Shared source repository only; third-party runtimes and companion artifacts are outside this statement.",
+          "sourceBlob": "fd1db70df19bee4b35447d34fad265783c3bcf17"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "MiniCPM-o 4.5 exact publisher deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+          ],
+          "note": "Named release declaration; no inference about prior MiniCPM releases, hosted usage, or the full training data."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "MiniCPM-o 4.5 complete training corpus",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md",
+            "https://huggingface.co/papers/2604.27393"
+          ],
+          "note": "Release materials document the model but did not establish a blanket source-data grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MoonshotAI/Kimi-Audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Kimi-Audio first-party inference source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/MoonshotAI/Kimi-Audio/blob/master/README.md",
+            "https://github.com/MoonshotAI/Kimi-Audio/blob/master/pyproject.toml"
+          ],
+          "note": "README explicitly distinguishes upstream-derived code; package MIT does not override that scope."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Kimi-Audio Qwen2.5-derived code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/MoonshotAI/Kimi-Audio/blob/master/README.md"
+          ],
+          "note": "Author attribution for the named derivative code only."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Kimi-Audio-7B and Kimi-Audio-7B-Instruct deposits",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/moonshotai/Kimi-Audio-7B/raw/main/README.md",
+            "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct/raw/main/README.md"
+          ],
+          "note": "Publisher's exact model declarations; independently obtained base components may carry separate terms."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Kimi-Audio-GenTest evaluation dataset",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/moonshotai/Kimi-Audio-GenTest",
+            "https://github.com/MoonshotAI/Kimi-Audio/blob/master/README.md"
+          ],
+          "note": "Dataset card declaration for this evaluation deposit, not the training corpus or all audio upstream rights."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen2-Audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Qwen2-Audio demonstration and repository source",
+          "terms": null,
+          "sources": [
+            "https://github.com/QwenLM/Qwen2-Audio/blob/main/README.md",
+            "https://github.com/QwenLM/Qwen2-Audio"
+          ],
+          "note": "Root README directs readers to per-model licenses; conventional root license paths checked did not establish a separate repository-code grant."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Qwen2-Audio-7B and Qwen2-Audio-7B-Instruct exact releases",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen2-Audio-7B/raw/main/README.md",
+            "https://huggingface.co/Qwen/Qwen2-Audio-7B-Instruct/raw/main/README.md"
+          ],
+          "note": "Publisher model card declarations only; neither repository-wide code nor deployment services are covered."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Qwen2-Audio complete underlying training mixture",
+          "terms": null,
+          "sources": [
+            "https://github.com/QwenLM/Qwen2-Audio/blob/main/README.md",
+            "https://arxiv.org/abs/2407.10759"
+          ],
+          "note": "No uniform redistribution grant for the training mixture inferred from checkpoint publication."
+        }
+      ]
     }
   ]
 }
