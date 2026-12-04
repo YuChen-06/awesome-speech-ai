@@ -8850,6 +8850,370 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/k2-fsa/ZipVoice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ZipVoice repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/k2-fsa/ZipVoice/blob/master/LICENSE",
+            "https://github.com/k2-fsa/ZipVoice/blob/master/README.md"
+          ],
+          "note": "Not a grant for the separate model deposits or data.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Official k2-fsa/ZipVoice model deposit",
+          "terms": "CC BY-NC (publisher wording; version not specified in the card)",
+          "sources": [
+            "https://huggingface.co/k2-fsa/ZipVoice#4-license"
+          ],
+          "note": "The card separates noncommercial weights from Apache-2.0 code. This entry does not extend to the separate dialogue deposits."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Original Emilia corpus named by the publisher",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset"
+          ],
+          "note": "The data publisher distinguishes original Emilia from Emilia-YODAS and retains a separate access process. This scope does not imply rights to the source recordings or other training inputs."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gooofy/zerovox",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ZeroVOX repository code under its root license",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/gooofy/zerovox/blob/main/LICENSE",
+            "https://github.com/gooofy/zerovox/blob/main/README.md"
+          ],
+          "note": "The README identifies reused implementation components and pronunciation resources separately.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FastSpeech2, StyleTTS, HiFi-GAN and other borrowed code identified by the ZeroVOX README",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/gooofy/zerovox/blob/main/README.md"
+          ],
+          "note": "Limited to the borrowed implementation components the maintainer identifies; not a grant for models or dictionaries."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "ZeroVOX trained model or demo-backed model weights",
+          "terms": null,
+          "sources": [
+            "https://github.com/gooofy/zerovox/blob/main/README.md"
+          ],
+          "note": "The upstream repository discusses the model and links a demo, but no separate checkpoint grant was verified from those materials."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/RVC-Boss/GPT-SoVITS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "GPT-SoVITS repository implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/LICENSE",
+            "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md"
+          ],
+          "note": "The root license does not settle terms for distinct pretrained dependencies or packaged runtimes.",
+          "sourceBlob": "f1d3206c3b40e0bcdc73384635ab8c59d377c997"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Pretrained models in the developer-linked lj1995/GPT-SoVITS deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md",
+            "https://huggingface.co/lj1995/GPT-SoVITS/blob/main/README.md"
+          ],
+          "note": "The depositor declares MIT for the linked model repository. Do not infer the same terms for externally sourced components, checkpoint copies or the Windows bundle."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/metavoiceio/metavoice-src",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MetaVoice research-code repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/metavoiceio/metavoice-src/blob/main/LICENSE",
+            "https://github.com/metavoiceio/metavoice-src/blob/main/README.md"
+          ],
+          "note": "Scope does not cover voice fixtures, training corpora or bundled dependencies separately.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "metavoiceio/metavoice-1B-v0.1 checkpoint deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/metavoiceio/metavoice-1B-v0.1/blob/main/README.md",
+            "https://github.com/metavoiceio/metavoice-src/blob/main/README.md"
+          ],
+          "note": "Both publisher README and model card expressly identify the model's release terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MOSS-TTS-Nano GitHub repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/LICENSE",
+            "https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/README.md"
+          ],
+          "note": "The repository now has its own Apache-2.0 license file; do not extrapolate it to a separate model deposit.",
+          "sourceBlob": "f95ac2d6ec3449e33a18b54792e733a1701d6482"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "OpenMOSS-Team/MOSS-TTS-Nano-100M model deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M#license",
+            "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M/tree/main",
+            "https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/README.md"
+          ],
+          "note": "The publisher card is labeled Apache-2.0 but directs readers to a root LICENSE and warns against redistribution before it is present; the checked model file listing did not show one. No blanket grant inferred from the separate GitHub code license or ONNX labels."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/openbmb/VoxCPM2",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Official VoxCPM implementation linked to this model",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenBMB/VoxCPM/blob/main/LICENSE",
+            "https://github.com/OpenBMB/VoxCPM/blob/main/README.md"
+          ],
+          "note": "This is the official linked implementation, not a grant for third-party variants or wrappers.",
+          "sourceBlob": "abd7fd66f359b65b3f65c9b495f24a5120e9b98e"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official openbmb/VoxCPM2 model deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/openbmb/VoxCPM2#license",
+            "https://github.com/OpenBMB/VoxCPM/blob/main/README.md"
+          ],
+          "note": "Both upstream release statements identify Apache-2.0; unofficial conversions and bundled components are outside this scope."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/k2-fsa/OmniVoice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OmniVoice repository implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/k2-fsa/OmniVoice/blob/master/LICENSE",
+            "https://github.com/k2-fsa/OmniVoice/blob/master/README.md"
+          ],
+          "note": "Publisher distinguishes the model's license from the implementation.",
+          "sourceBlob": "6a14dc526599d33c3862155af5a2efe807ddf581"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Official k2-fsa/OmniVoice pretrained deposit",
+          "terms": "CC BY-NC (publisher wording; version not specified in the card)",
+          "sources": [
+            "https://huggingface.co/k2-fsa/OmniVoice#license"
+          ],
+          "note": "Applies to the identified model release, not an inference from its source license."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Original Emilia corpus named by the publisher",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset"
+          ],
+          "note": "The data publisher distinguishes original Emilia from Emilia-YODAS and retains a separate access process. This scope does not imply rights to the source recordings or other training inputs."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SparkAudio/Spark-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Spark-TTS repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/SparkAudio/Spark-TTS/blob/main/LICENSE",
+            "https://github.com/SparkAudio/Spark-TTS/blob/main/README.md"
+          ],
+          "note": "This is separate from the model terms updated by the publisher.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "SparkAudio/Spark-TTS-0.5B model deposit",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/SparkAudio/Spark-TTS-0.5B#-license-update"
+          ],
+          "note": "The card expressly supersedes the prior model Apache-2.0 notice with noncommercial ShareAlike terms. This does not change the scope of the GitHub source record."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://coqui-tts.readthedocs.io/en/latest/models/xtts.html",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Coqui TTS implementation and third-party code terms not reviewed for this documentation entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "coqui/XTTS-v2 model deposit",
+          "terms": "Coqui Public Model License 1.0.0",
+          "sources": [
+            "https://coqui-tts.readthedocs.io/en/latest/models/xtts.html#license",
+            "https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt"
+          ],
+          "note": "The posted terms limit use of both the model and outputs to defined noncommercial purposes; this is not a software license for the TTS library."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Edresson/YourTTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate Coqui TTS implementation and dependencies are not reviewed under this entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Research checkpoints listed in the YourTTS repository",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://github.com/Edresson/YourTTS/blob/main/README.md#checkpoints",
+            "https://github.com/Edresson/YourTTS/blob/main/LICENSE"
+          ],
+          "note": "The authors expressly assign these terms to their listed checkpoints, not every downstream model bundle or framework.",
+          "sourceBlob": "9badf7abf51e412ff7bbe1ce7b66c5b05145138c"
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent corpus and reference-voice terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
