@@ -18411,6 +18411,388 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/vocodedev/vocode-core",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Vocode Core repository software",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/vocodedev/vocode-core/blob/main/LICENSE"
+          ],
+          "note": "Does not determine third-party telephony, speech recognition, synthesis or hosted provider terms.",
+          "sourceBlob": "ba12de1bb1c623a1ffbd6f9c8a5f93890b1fdc52"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed under this entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/vox-serve/vox-serve",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoxServe serving-engine source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/vox-serve/vox-serve/blob/main/LICENSE"
+          ],
+          "note": "No grant inferred for checkpoints loaded by its integrations.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "ResembleAI Chatterbox deposit linked by VoxServe",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/vox-serve/vox-serve/blob/main/README.md",
+            "https://huggingface.co/ResembleAI/chatterbox"
+          ],
+          "note": "Exact publisher card declaration, not other supported models or hosted usage."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "FunAudioLLM CosyVoice2-0.5B deposit linked by VoxServe",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/vox-serve/vox-serve/blob/main/README.md",
+            "https://huggingface.co/FunAudioLLM/CosyVoice2-0.5B"
+          ],
+          "note": "Exact publisher card declaration; no source-recording rights inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm-omni",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "vLLM-Omni serving-framework source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/vllm-project/vllm-omni/blob/main/LICENSE"
+          ],
+          "note": "Repository terms do not cover separately loaded models or third-party components.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed under this entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang-omni",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SGLang-Omni framework source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sgl-project/sglang-omni/blob/main/LICENSE"
+          ],
+          "note": "Examples and integrations do not transfer upstream model or provider terms to this framework grant.",
+          "sourceBlob": "f848c2f1ebdd80f8820d8d03b54a47d6c784aff3"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed under this entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenAudio/qwen-audio-agent",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Qwen Audio Agent repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenAudio/qwen-audio-agent/blob/main/LICENSE"
+          ],
+          "note": "Does not cover the hosted voice service or separately sourced synthesis engines and models.",
+          "sourceBlob": "bb979fd0a25752a46e37b9b19e41bb1aa3205edb"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Named Qwen Realtime service and separately integrated models",
+          "terms": null,
+          "sources": [
+            "https://github.com/QwenAudio/qwen-audio-agent/blob/main/README.md"
+          ],
+          "note": "README distinguishes configurable endpoints and the default hosted model identifier; it does not identify a reusable checkpoint grant for that hosted endpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Documented hosted Model Studio provider configuration",
+          "terms": "Service credentials required for the documented Model Studio route",
+          "sources": [
+            "https://github.com/QwenAudio/qwen-audio-agent/blob/main/README.md"
+          ],
+          "note": "Separate from the local frontend and other integrations in the README."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mrtozner/vox",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "vox first-party Rust source",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/mrtozner/vox/blob/main/Cargo.toml",
+            "https://github.com/mrtozner/vox/blob/main/LICENSE-MIT",
+            "https://github.com/mrtozner/vox/blob/main/LICENSE-APACHE"
+          ],
+          "note": "Vendored dependencies may have separate terms; prebuilt release binaries are not distributed under these source terms."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Publisher prebuilt vox release binaries as a whole",
+          "terms": "GPL-3.0-only",
+          "sources": [
+            "https://github.com/mrtozner/vox/blob/main/NOTICE",
+            "https://github.com/mrtozner/vox/blob/main/LICENSE-GPL-3.0",
+            "https://github.com/mrtozner/vox/releases"
+          ],
+          "note": "The NOTICE attributes the whole-binary license to eSpeak-derived phonemizers and separately identifies source terms; this does not cover model downloads."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Separately downloaded vox runtime models",
+          "terms": null,
+          "sources": [
+            "https://github.com/mrtozner/vox/blob/main/NOTICE",
+            "https://github.com/mrtozner/vox/blob/main/README.md"
+          ],
+          "note": "The publisher distinguishes separately downloaded models and their respective licenses; no uniform model grant inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/katipally/openlive",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenLive desktop application source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/katipally/openlive/blob/main/LICENSE"
+          ],
+          "note": "Does not convey user audio, voice likeness rights or separate model terms.",
+          "sourceBlob": "57bc88a15a0ee8266c259b2667e64608d3f7e292"
+        },
+        {
+          "kind": "weights",
+          "status": "explicit-unknown",
+          "scope": "Optional ZipVoice weights described by OpenLive",
+          "terms": null,
+          "sources": [
+            "https://github.com/katipally/openlive/blob/main/README.md"
+          ],
+          "note": "The README says optional weights lack a stated license and are trained on noncommercial data; this records the application maintainer warning only, not a grant for the weights or a statement for every ZipVoice release."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/jambonz/jambonz-feature-server",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "jambonz feature-server software",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/jambonz/jambonz-feature-server/blob/main/LICENSE"
+          ],
+          "note": "Separately distributed components, provider services and provider credentials are outside this grant.",
+          "sourceBlob": "fe011cb130f6fa5165f9fc4781d68cacbe49bad5"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed under this entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LiveKit Agents framework and client-side integration only",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/livekit/agents/blob/main/LICENSE",
+            "https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling/"
+          ],
+          "note": "Not a grant for managed inference code or model."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Managed LiveKit adaptive-interruption model",
+          "terms": null,
+          "sources": [
+            "https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling/",
+            "https://docs.livekit.io/agents/models/inference/"
+          ],
+          "note": "Feature documentation says inference runs on LiveKit Cloud; it does not identify a downloadable checkpoint and grant. Do not substitute the earlier turn-detector terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training, evaluation or user data not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Adaptive-interruption inference for deployed, local and self-hosted agents",
+          "terms": "LiveKit Cloud credentials and deployment/plan conditions",
+          "sources": [
+            "https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling/",
+            "https://docs.livekit.io/agents/models/inference/"
+          ],
+          "note": "Self-hosted orchestration does not make inference local; service conditions are distinct from source and model terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pipecat-ai/smart-turn",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Smart Turn source",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/pipecat-ai/smart-turn/blob/main/LICENSE"
+          ],
+          "note": "Does not establish rights in separate datasets or unrelated backends.",
+          "sourceBlob": "976aa72fe9f55ae933da2bc1b07878bc71aa3171"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Pipecat Smart Turn v3 publisher model deposit",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://huggingface.co/pipecat-ai/smart-turn-v3",
+            "https://huggingface.co/pipecat-ai/smart-turn-v3/tree/main",
+            "https://github.com/pipecat-ai/smart-turn/blob/main/README.md"
+          ],
+          "note": "Exact card, named files and project declaration, not all conversions or backbones."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Named Smart Turn v3.1 train and test deposits",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/pipecat-ai/smart-turn-data-v3.1-train",
+            "https://huggingface.co/datasets/pipecat-ai/smart-turn-data-v3.1-test"
+          ],
+          "note": "Both cards declare terms for the named datasets separately from model and source. This is not an independent determination of rights in original inputs."
+        }
+      ]
     }
   ]
 }
