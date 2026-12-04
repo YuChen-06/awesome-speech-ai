@@ -6150,6 +6150,366 @@
           "note": "The release card limits the CC grant to the publisher's modifications and additions; don't apply it to original Llama components."
         }
       ]
+    },
+    {
+      "url": "https://github.com/zhenye234/LLaSA_training",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "LLaSA training source in the linked repository",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/zhenye234/LLaSA_training/blob/main/LICENSE",
+            "https://github.com/zhenye234/LLaSA_training/blob/main/README.md"
+          ],
+          "note": "Root LICENSE uses a noncommercial CC grant; other packages and assets have their own terms.",
+          "sourceBlob": "18ab1b33919800f71ae7acbbcd9a77646eb06f40"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "HKUSTAudio/Llasa-1B model deposit",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/HKUSTAudio/Llasa-1B",
+            "https://creativecommons.org/licenses/by-nc/4.0/"
+          ],
+          "note": "The publisher states noncommercial scope for this checkpoint; no blanket grant for all Llasa sizes, derivatives, or the linked codec."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "HKUSTAudio tokenized speech dataset deposit",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/HKUSTAudio/Llasa_opensource_speech_data_160k_hours_tokenized",
+            "https://github.com/zhenye234/LLaSA_training/blob/main/README.md"
+          ],
+          "note": "The publisher declares this for the tokenized deposit. It does not replace constituent corpus terms or cover unreleased internal data."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Soul-AILab/SoulX-Podcast",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SoulX-Podcast source in the linked GitHub repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Soul-AILab/SoulX-Podcast/blob/main/LICENSE"
+          ],
+          "note": "No blanket grant inferred for demos, voices, recordings, or service access.",
+          "sourceBlob": "23101abd5398935bd1527fd9fe804fe30be1171b"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "SoulX-Podcast-1.7B model publisher deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Soul-AILab/SoulX-Podcast-1.7B/raw/main/README.md"
+          ],
+          "note": "Model card text expressly names both code and the model weights. This scope is the linked 1.7B deposit."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and independent dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/stepfun-ai/Step-Audio-EditX",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Step-Audio-EditX code in the linked GitHub repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/stepfun-ai/Step-Audio-EditX/blob/main/LICENSE",
+            "https://github.com/stepfun-ai/Step-Audio-EditX/blob/main/README.md"
+          ],
+          "note": "Project License Agreement limits its express grant to code.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Step-Audio-EditX model checkpoint",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/stepfun-ai/Step-Audio-EditX#license-agreement",
+            "https://huggingface.co/stepfun-ai/Step-Audio-EditX/tree/main"
+          ],
+          "note": "No separate grant verified for this checkpoint; the model card points to Apache-2.0 for code, not the weights. Do not extend that grant to the tokenizer or quantized checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and independent dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/owenawsong/Inflect",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Inflect-owned code in the linked release repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/owenawsong/Inflect/blob/main/LICENSE",
+            "https://github.com/owenawsong/Inflect/blob/main/README.md"
+          ],
+          "note": "Third-party components and assets retain their terms.",
+          "sourceBlob": "d383d725fedb97bbaac172987b5c9049cd3b4b66"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Identified Inflect-owned Mini v3 and Micro v3 model components",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/owensong/Inflect-Mini-v3",
+            "https://huggingface.co/owensong/Inflect-Micro-v3"
+          ],
+          "note": "Both cards reference component-scope notices. This does not cover upstream assets, separately downloaded encoders, Atom variants, or older gated previews."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and independent dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/hemanth/ninada",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Ninada runtime and repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/hemanth/ninada/blob/main/LICENSE",
+            "https://github.com/hemanth/ninada/blob/main/README.md"
+          ],
+          "sourceBlob": "0ac06d77a36b30e88033709f082eed3ea688e1b3"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "gnumanth/ninada model deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/gnumanth/ninada?hardware=mi60"
+          ],
+          "note": "The publisher's Attribution & Licensing section declares CC BY 4.0 for the linked weights; this does not cover other gnumanth model deposits."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Ninada Sanskrit/Indic dataset manifest deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/gnumanth/ninada-sanskrit-indic/tree/main",
+            "https://huggingface.co/gnumanth/ninada?hardware=mi60"
+          ],
+          "note": "This declaration covers the listed manifest deposit; separate source audio, assets and upstream dataset copies retain their own terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ekambrar100/Libra-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Libra-TTS linked source and implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ekambrar100/Libra-TTS/blob/main/LICENSE",
+            "https://github.com/ekambrar100/Libra-TTS/blob/main/README.md"
+          ],
+          "note": "The model deposit is evaluated separately.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Ekam/Libra-TTS published model deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Ekam/Libra-TTS#license"
+          ],
+          "note": "The model card explicitly declares Apache-2.0; this does not establish rights to source recordings or samples."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and independent dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/lowkeytea/scyllasband",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Scylla's Band linked runtime source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/lowkeytea/scyllasband/blob/main/LICENSE",
+            "https://github.com/lowkeytea/scyllasband/blob/main/README.md"
+          ],
+          "note": "Repository does not contain training data, checkpoints or export tooling.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "spybyscript/scyllasband published release bundles",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/spybyscript/scyllasband#license-and-acknowledgments",
+            "https://github.com/lowkeytea/scyllasband/blob/main/README.md"
+          ],
+          "note": "Publisher's card declares Apache-2.0 and names third-party components and separate notices. No inference about unlisted revisions or training checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and independent dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/n4ze3m/tiny-voca",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "tiny-voca repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/n4ze3m/tiny-voca/blob/main/LICENSE",
+            "https://github.com/n4ze3m/tiny-voca/blob/main/README.md"
+          ],
+          "note": "Phonemizer-derived files carry separate notices.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "n4ze3m/tiny-voca published model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/n4ze3m/tiny-voca#license"
+          ],
+          "note": "Weights named explicitly; unrelated fine-tunes and voice packages not covered."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "n4ze3m/tiny-voca synthetic speech dataset deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/n4ze3m/tiny-voca#license"
+          ],
+          "note": "The dataset card names source-text licenses and credits; not a grant for other datasets or model weights."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/magpie_tts_multilingual_357m",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation release not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NVIDIA MagpieTTS Multilingual 357M model deposit",
+          "terms": "NVIDIA Open Model License Agreement",
+          "sources": [
+            "https://huggingface.co/nvidia/magpie_tts_multilingual_357m#license--terms-of-use",
+            "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/"
+          ],
+          "note": "Publisher links its governing agreement. NVIDIA's specific terms apply, not a generic SPDX license or a license for the data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and independent dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Qwen3-TTS GitHub implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenLM/Qwen3-TTS/blob/main/LICENSE",
+            "https://github.com/QwenLM/Qwen3-TTS/blob/main/README.md"
+          ],
+          "note": "Cloud services, separate model deposits, and data are outside this source scope.",
+          "sourceBlob": "c347eb5ec781d2702623e8e2b5923fa1a766a64d"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Qwen3-TTS-12Hz 0.6B Base and 1.7B CustomVoice official model deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/raw/main/README.md",
+            "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+          ],
+          "note": "Declared in both of these model-specific cards, not inherited from GitHub source. Other variants and tokenizers were not checked here."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and independent dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
