@@ -12545,6 +12545,391 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/sony/silentcipher",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SilentCipher GitHub source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sony/silentcipher/blob/master/LICENSE"
+          ],
+          "sourceBlob": "0ea89b1e3b1b756f25d9a9995a9b5a137647ebf4"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Sony/SilentCipher publisher checkpoint deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/Sony/SilentCipher#license",
+            "https://huggingface.co/Sony/SilentCipher/tree/main"
+          ],
+          "note": "The model card expressly licenses code under MIT; it does not give a distinct grant for the named checkpoint files. No transfer from the source grant inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent audio, training-corpus, and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/resemble-ai/Perth",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Perth repository implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/resemble-ai/Perth/blob/master/LICENSE"
+          ],
+          "sourceBlob": "4dfc4991c7c565ea00520f520238b8018dcd4715"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Pretrained watermarker assets referenced by the Perth project",
+          "terms": null,
+          "sources": [
+            "https://github.com/resemble-ai/Perth/blob/master/README.md",
+            "https://github.com/resemble-ai/Perth/blob/master/LICENSE"
+          ],
+          "note": "A project MIT statement and software license are shown; no distinct weight grant was verified."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent audio, training-corpus, and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/clovaai/aasist",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AASIST implementation in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/clovaai/aasist/blob/main/LICENSE"
+          ],
+          "sourceBlob": "2a142540b467da0d960b618ffc4cda4a77991b91"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Named AASIST and AASIST-L pretrained releases",
+          "terms": null,
+          "sources": [
+            "https://github.com/clovaai/aasist/blob/main/README.md#pre-trained-models",
+            "https://github.com/clovaai/aasist/blob/main/LICENSE"
+          ],
+          "note": "Release and software grant are visible; no separate terms for the named checkpoints were verified."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Referenced ASVspoof 2019 logical access corpus",
+          "terms": null,
+          "sources": [
+            "https://datashare.ed.ac.uk/handle/10283/3336",
+            "https://www.asvspoof.org/index2019.html"
+          ],
+          "note": "Publisher and deposit were identified; exact grant for the linked 2019 corpus was not established from inspected pages."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/TakHemlata/SSL_Anti-spoofing",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SSL_Anti-spoofing repository implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/TakHemlata/SSL_Anti-spoofing/blob/main/LICENSE"
+          ],
+          "sourceBlob": "24853134ee78c4a7d7c21398fd5546193b8ffb43"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Publisher-linked LA and DF checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/TakHemlata/SSL_Anti-spoofing/blob/main/README.md"
+          ],
+          "note": "The README links checkpoint files without identifying their terms. The upstream XLSR model is a separate project."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Referenced ASVspoof evaluation data",
+          "terms": null,
+          "sources": [
+            "https://datashare.ed.ac.uk/handle/10283/3336",
+            "https://www.asvspoof.org/index2021.html",
+            "https://zenodo.org/records/4835108"
+          ],
+          "note": "The ASVspoof 2021 site uses Open Data Commons Attribution wording but the exact DF Zenodo deposit lists ODbL 1.0. Neither statement resolves other tracks, the 2019 corpus or rights in individual recordings."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/piotrkawa/deepfake-whisper-features",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "deepfake-whisper-features repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/piotrkawa/deepfake-whisper-features/blob/main/LICENSE"
+          ],
+          "sourceBlob": "cc541dce72d1e0f961ec29cd124d51330572ff81"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Pretrained detectors in the linked project",
+          "terms": null,
+          "sources": [
+            "https://github.com/piotrkawa/deepfake-whisper-features/blob/main/README.md#pretrained-models"
+          ],
+          "note": "The repository references checkpoint files; no distinct terms for detector weights were verified."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Referenced ASVspoof 2021 DF corpus",
+          "terms": null,
+          "sources": [
+            "https://github.com/piotrkawa/deepfake-whisper-features/blob/main/README.md#datasets",
+            "https://zenodo.org/records/4835108",
+            "https://www.asvspoof.org/index2021.html"
+          ],
+          "note": "The exact Zenodo deposit lists ODbL 1.0; the challenge site refers to Open Data Commons Attribution. Do not extend either to individual recordings, other tracks or the separate In-The-Wild dataset."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/common-voice/common-voice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Common Voice web-platform repository implementation",
+          "terms": "MPL-2.0",
+          "sources": [
+            "https://github.com/common-voice/common-voice/blob/main/LICENSE"
+          ],
+          "sourceBlob": "d0a1fa1482eea82e19510e7920cbe3a03e41f691"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Mozilla Common Voice language corpora, including Scripted Speech 27.0 English",
+          "terms": "CC0-1.0",
+          "sources": [
+            "https://common-voice.github.io/common-voice-docs/en/datasets/",
+            "https://commonvoice.mozilla.org/en/terms",
+            "https://commonvoice.mozilla.org/oc/datasets"
+          ],
+          "note": "The publisher describes CC0 by default with release-specific exceptions; domain-specific and other listed datasets may carry different terms."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Common Voice 23.0 and newer downloads",
+          "terms": "Distribution through Mozilla Data Collective",
+          "sources": [
+            "https://common-voice.github.io/common-voice-docs/en/datasets/",
+            "https://commonvoice.mozilla.org/en/terms"
+          ],
+          "note": "The publisher directs downloads through Mozilla Data Collective. This distribution requirement is separate from each release's license."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/ai4bharat/IndicVoices",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "AI4Bharat curated IndicVoices Hugging Face dataset deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ai4bharat/IndicVoices#license"
+          ],
+          "note": "Card expressly identifies CC BY 4.0. This entry does not establish a separate original-audio archive grant."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "AI4Bharat IndicVoices files distributed on Hugging Face",
+          "terms": "Hugging Face gate and assent to access conditions",
+          "sources": [
+            "https://huggingface.co/datasets/ai4bharat/IndicVoices"
+          ],
+          "note": "Public card; access to files requires an account and acceptance of the stated conditions."
+        }
+      ]
+    },
+    {
+      "url": "https://voxpopulitts.github.io/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "VoxpopuliTTS refined three-language speech corpus",
+          "terms": null,
+          "sources": [
+            "https://voxpopulitts.github.io/",
+            "https://aclanthology.org/2025.coling-main.685/",
+            "https://github.com/facebookresearch/voxpopuli#license"
+          ],
+          "note": "Authors describe a derived corpus. A distinct corpus grant or released package was not established from the project page or paper, and the original VoxPopuli corpus statement is not a separate VoxpopuliTTS release grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SpeechColab/GigaSpeech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "GigaSpeech repository tooling",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/SpeechColab/GigaSpeech/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "SpeechColab GigaSpeech deposit distributed through Hugging Face",
+          "terms": "SpeechColab GigaSpeech Terms of Access",
+          "sources": [
+            "https://huggingface.co/datasets/speechcolab/gigaspeech/tree/main",
+            "https://github.com/SpeechColab/GigaSpeech/blob/main/README.md#download"
+          ],
+          "note": "The deposit limits use to noncommercial research and education. SpeechColab disclaims ownership of the source audio; repository Apache-2.0 does not apply to that audio."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "SpeechColab GigaSpeech Hugging Face files",
+          "terms": "Hugging Face gate, terms acceptance, and separate request form",
+          "sources": [
+            "https://huggingface.co/datasets/speechcolab/gigaspeech/tree/main"
+          ],
+          "note": "The publisher requires authenticated access and directs applicants to a separate form; no approval is inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/yanirmr/VoxKnesset",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "VoxKnesset deposit now hosted under ivrit-ai",
+          "terms": "ivrit.ai license v2 (CC BY 4.0 with additional restrictions)",
+          "sources": [
+            "https://huggingface.co/datasets/ivrit-ai/VoxKnesset/blob/main/LICENSE",
+            "https://huggingface.co/datasets/ivrit-ai/VoxKnesset"
+          ],
+          "note": "The attached text limits use, modification and distribution to AI training or academic research and adds likeness-simulation and export-related restrictions. Do not relabel this as unqualified CC BY 4.0."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "VoxKnesset files on Hugging Face",
+          "terms": "Hugging Face gate and acceptance of the publisher's conditions",
+          "sources": [
+            "https://huggingface.co/datasets/ivrit-ai/VoxKnesset"
+          ],
+          "note": "The catalog URL redirects to the current publisher deposit. The card is public; the files are gated."
+        }
+      ]
     }
   ]
 }
