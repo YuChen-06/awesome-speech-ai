@@ -13,4 +13,4 @@
 
 ## Before reusing a release
 
-Look up the exact code, weights, voice or dataset in the [license audit](license-audit.md). Read the linked terms, including any download requirements. For example, Piper's engine license does not establish the terms for the Huayan voice or its training data. The [catalog's CC0 dedication](../LICENSE) does not apply to linked projects.
+Check the exact release in the [license audit](license-audit.md). Code, weights, voices and training data can have different terms.

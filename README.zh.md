@@ -4,7 +4,7 @@
 
 > 收录语音转写、语音合成和音频修复工具，也整理相关模型、数据集与论文。
 
-不确定从哪找？先看[按任务选工具](docs/catalog-guide.zh.md)。要离线处理普通话或中英混说，直接看[中文离线语音指南](docs/offline-chinese-speech.zh.md)。
+[按任务选工具](docs/catalog-guide.zh.md) · [中文离线语音](docs/offline-chinese-speech.zh.md) · [第三方许可核对](docs/license-audit.md)
 
 ## Contents
 
@@ -701,7 +701,13 @@
 
 ## 论文 Papers
 
+按主题展开论文列表。搜索具体标题前，先展开对应主题。
+
 ### Papers > 基础模型
+
+<details>
+
+<summary>展开基础模型论文</summary>
 
 - **OWSM v4: Improving Open Whisper-Style Speech Models via Data Scaling and Cleaning** (2025), Peng et al. [pdf](https://arxiv.org/abs/2506.00338) - 开源 Whisper 风格语音基础模型，通过数据扩展与清洗将公开语料扩展到 75 种语言、16.6 万小时，并在多语种基准上逼近或超过 Whisper/MMS。
 - **FAMA: The First Large-Scale Open-Science Speech Foundation Model for English and Italian** (2025), Papi et al. [pdf](https://arxiv.org/abs/2505.22759) - 首个面向英语和意大利语的大规模 open-science 语音基础模型家族，基于 15 万+ 小时开放语音数据训练，并完整发布数据、代码与模型。
@@ -715,7 +721,13 @@
 - **HuBERT** (2021), Hsu et al. [pdf](https://arxiv.org/abs/2106.07447) [code](https://github.com/facebookresearch/fairseq) - 自监督语音预训练（离散伪标签）经典方法.
 - **wav2vec 2.0** (2020), Baevski et al. [pdf](https://arxiv.org/abs/2006.11477) [code](https://github.com/facebookresearch/fairseq) - 自监督语音预训练基线，用于表征学习.
 
+</details>
+
 ### Papers > TTS
+
+<details>
+
+<summary>展开 TTS论文</summary>
 
 - **LEMAS** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.04233) - 150K 小时多语种音频套件，含词级时间戳，并给出零样本 TTS 与语音编辑生成模型基线。
 - **NV-Bench** (2026), Ni et al. [pdf](https://arxiv.org/abs/2603.15352) - 首个面向表达型 TTS 非言语发声合成的基准，提供配对真人参考音频与双维度可控性/逼真度指标。
@@ -744,7 +756,13 @@
 - **FastSpeech 2** (2020), Ren et al. [pdf](https://arxiv.org/abs/2006.04558) - 非自回归TTS（速度快，可控因素更多）。
 - **Tacotron 2** (2017), Shen et al. [pdf](https://arxiv.org/abs/1712.05884) - 经典神经TTS（文本到梅尔+神经声码器）。
 
+</details>
+
 ### Papers > ASR
+
+<details>
+
+<summary>展开 ASR论文</summary>
 
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - 基于 Qwen3-ASR 的流式识别，已提交的转写前缀不被后续更新改写（代码：Apache-2.0；权重另有专门条款）。
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - 分开评估实时听写里的识别、格式、语言处理和音频丢失错误，覆盖耳语和双语测试输入。
@@ -789,7 +807,13 @@
 - **Conformer** (2020), Gulati et al. [pdf](https://arxiv.org/abs/2005.08100) - 卷积增强的 Transformer ASR 架构.
 - **Emformer** (2020), Shi et al. [pdf](https://arxiv.org/abs/2010.10759) - 低延迟流式 ASR 的高效记忆 Transformer.
 
+</details>
+
 ### Papers > 语音翻译
+
+<details>
+
+<summary>展开语音翻译论文</summary>
 
 - **Learning When to Commit from Partial Speech for End-to-End Simultaneous Speech Translation** (2026), Hoang et al. [pdf](https://arxiv.org/abs/2610.02612) - 利用模型自身生成的前缀监督，将整句语音语言模型改造为同传语音翻译模型，无需转写或人工译文。
 - **DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation** (2026), Deng et al. [pdf](https://arxiv.org/abs/2609.33742) - EMNLP 2026，时长对齐的语音到语音翻译，借助思维链与强化学习进行时长规划，适用于视频配音等场景。
@@ -801,7 +825,13 @@
 - **StreamSpeech: Simultaneous Speech-to-Speech Translation with Multi-task Learning** (2024), Zhang et al. [pdf](https://arxiv.org/abs/2406.03049) [code](https://github.com/ictnlp/StreamSpeech) - ACL 2024，基于多任务学习的直接同传语音到语音翻译模型。
 - **Seamless: Multilingual Expressive and Streaming Speech Translation** (2023), Meta AI [pdf](https://arxiv.org/abs/2312.05187) [code](https://github.com/facebookresearch/seamless_communication) - SeamlessM4T v2 以及富表现力和流式翻译模型，面向多语言语音翻译。
 
+</details>
+
 ### Papers > Voice Cloning
+
+<details>
+
+<summary>展开Voice Cloning论文</summary>
 
 - **X-VC: Zero-shot Streaming Voice Conversion in Codec Space** (2026), Zheng et al. [pdf](https://arxiv.org/abs/2604.12456) - 基于 codec space 的零样本流式语音转换方法，采用一步式转换，在同语种与跨语言场景下都强调说话人相似度与低时延推理。
 - **PFluxTTS** (2026), ICASSP, [pdf](https://arxiv.org/abs/2602.04160) - 面向稳健跨语言语音克隆的混合 Flow-Matching TTS，并支持推理时模型融合。
@@ -813,7 +843,13 @@
 - **ClonEval** (2025), Cai et al. [pdf](https://arxiv.org/abs/2504.20581) [code](https://github.com/amu-cai/cloneval) - voice cloning 系统评测基准.
 - **OpenVoice** (2023), MyShell AI [pdf](https://arxiv.org/abs/2312.01479) [code](https://github.com/myshell-ai/OpenVoice) - 灵活风格控制的即时语音克隆.
 
+</details>
+
 ### Papers > 音频增强
+
+<details>
+
+<summary>展开音频增强论文</summary>
 
 - **RIR-Mega-Speech** (2026), Goswami [pdf](https://arxiv.org/abs/2601.19949) - 带详细声学元数据与可复现实验流程的混响语音语料库，用于稳健 ASR 与去混响研究。
 - **ICASSP 2026 URGENT Speech Enhancement Challenge** (2026), Li et al. [pdf](https://arxiv.org/abs/2601.13531) - 面向通用语音增强的挑战赛总览，覆盖多类失真、评测赛道、基线系统与结果分析。
@@ -826,7 +862,13 @@
 - **DNSMOS Pro** (2024), Cumlin et al. [pdf](https://www.isca-archive.org/interspeech_2024/cumlin24_interspeech.pdf) - 改进版 DNSMOS 语音增强评估指标.
 - **DNSMOS** (2020), Reddy et al. [pdf](https://arxiv.org/pdf/2010.15258) - 无参考语音质量评价指标（噪声抑制常用）。
 
+</details>
+
 ### Papers > 语音大模型
+
+<details>
+
+<summary>展开语音大模型论文</summary>
 
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - 基于真人多轮对话的音频语言模型情感智能评测基准。
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - 面向真实口吃与多步工具调用场景的全双工语音 Agent 基准。
@@ -861,7 +903,13 @@
 - **AudioLM** (2022), Borsos et al. [pdf](https://arxiv.org/abs/2209.03143) - 音频 token + LM 生成式音频框架（无文本语音生成）。
 - **SpeechT5** (2022), Ao et al. [pdf](https://arxiv.org/abs/2110.07205) [code](https://github.com/microsoft/SpeechT5) - 统一语音/文本多任务预训练.
 
+</details>
+
 ### Papers > 水印与防伪
+
+<details>
+
+<summary>展开水印与防伪论文</summary>
 
 - **The Vulnerability of Neural Audio Watermarks under Speech Enhancement** (2026), Zhong et al. [pdf](https://arxiv.org/abs/2609.29040) - 表明加噪后再经语音增强模型处理，可去除 AudioSeal、WavMark、SilentCipher 等六种神经水印。
 - **SPADE: A Multilingual Dataset for Speech Partial Deepfake Detection and Localization** (2026), Tseng et al. [pdf](https://arxiv.org/abs/2609.25197) - SLT 2026 多语言数据集，用于检测并定位部分篡改的语音。
@@ -876,7 +924,13 @@
 - **Automatic speaker verification spoofing and deepfake detection using wav2vec 2.0 and data augmentation** (2022), Tak et al. [pdf](https://arxiv.org/abs/2202.12233) [code](https://github.com/TakHemlata/SSL_Anti-spoofing) - Odyssey 2022 论文，将 wav2vec 2.0 特征与 AASIST 结合用于防伪检测。
 - **AASIST: Audio Anti-Spoofing using Integrated Spectro-Temporal Graph Attention Networks** (2021), Jung et al. [pdf](https://arxiv.org/abs/2110.01200) [code](https://github.com/clovaai/aasist) - ICASSP 2022 图注意力防伪检测模型。
 
+</details>
+
 ### Papers > 综述
+
+<details>
+
+<summary>展开综述论文</summary>
 
 - **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), [pdf](https://arxiv.org/abs/2510.12827) - 现代 ASR 的综述，覆盖架构、训练流程、评测实践与开放挑战。
 - **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), [pdf](https://arxiv.org/abs/2511.01299) - 大规模多模态听觉模型综述，覆盖 machine listening、speaking 与音视频理解。
@@ -886,13 +940,13 @@
 - **Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey** (2025), EMNLP, [pdf](https://aclanthology.org/2025.emnlp-main.40.pdf) - 可控TTS综述（LLM/扩散/自然语言控制）。
 - **A Survey on Speech Large Language Models for Understanding** (2025), IEEE JSTSP, [pdf](https://doi.org/10.1109/JSTSP.2025.3640535) - Speech LLM（语音理解）综述与体系化分类。
 
+</details>
+
 ---
 
 ## 贡献指南
 
-[第三方许可核对](docs/license-audit.md)分开记录代码、权重、数据和访问条件。只统计正式目录条目，不含论文和归档。已记录不代表所有用途均获许可，也不代表本地实测。
-
-欢迎贡献！请阅读 [贡献指南](CONTRIBUTING.md) 了解如何提交条目。
+新增或修改条目前，请看[贡献指南](CONTRIBUTING.md)。
 
 ## Footnotes
 
