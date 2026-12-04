@@ -9563,6 +9563,372 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Enhanced-RNNoise repository code",
+          "terms": null,
+          "sources": [
+            "https://github.com/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression/blob/main/LICENSE",
+            "https://github.com/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression/blob/main/README.md#license"
+          ],
+          "note": "The root license text is Apache-2.0 but the README names MIT for the project. No single unambiguous code grant established.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model artifacts not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/aask1357/fastenhancer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FastEnhancer repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/aask1357/fastenhancer/blob/main/LICENSE"
+          ],
+          "note": "The source license does not by itself establish terms for release attachments.",
+          "sourceBlob": "b6b95f5fe47f2434bee81ca77f947b601973671c"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "FastEnhancer PyTorch checkpoints attached to GitHub releases",
+          "terms": null,
+          "sources": [
+            "https://github.com/aask1357/fastenhancer/blob/main/README.md",
+            "https://github.com/aask1357/fastenhancer/releases"
+          ],
+          "note": "The upstream README and release descriptions identify checkpoint downloads; a distinct release-weight grant was not established."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Xiaobin-Rong/gtcrn",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "GTCRN repository implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Xiaobin-Rong/gtcrn/blob/main/LICENSE"
+          ],
+          "note": "The repository code license does not establish terms for separate datasets or every model package.",
+          "sourceBlob": "39f9700cbb8e4e8a26de5f7cb6fafd12ac62d246"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "GTCRN pretrained checkpoints named in the README",
+          "terms": null,
+          "sources": [
+            "https://github.com/Xiaobin-Rong/gtcrn/blob/main/README.md",
+            "https://github.com/Xiaobin-Rong/gtcrn/tree/main/checkpoints"
+          ],
+          "note": "The README identifies DNS3 and VCTK-DEMAND checkpoints but does not independently specify their license; do not infer it from the source license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/timsainb/noisereduce",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "noisereduce Python package source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/timsainb/noisereduce/blob/master/LICENSE"
+          ],
+          "note": "Scope is the code; algorithm examples and input recordings are not independently licensed by this record.",
+          "sourceBlob": "f3d669b9f77da82b0a64c42ce9e4e8b8a0578713"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate model weights reviewed for this spectral-gating package",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ceva-ip/DPDFNet",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DPDFNet implementation in the GitHub repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ceva-ip/DPDFNet/blob/main/LICENSE"
+          ],
+          "note": "The linked model and evaluation-set deposits have their own records below.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Ceva-IP/DPDFNet published PyTorch, ONNX and TFLite model deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Ceva-IP/DPDFNet#license"
+          ],
+          "note": "The publisher's model card lists these forms and explicitly states Apache-2.0 for this deposit."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Ceva-IP DPDFNet_EvalSet published Hugging Face deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/Ceva-IP/DPDFNet_EvalSet",
+            "https://github.com/ceva-ip/DPDFNet/blob/main/README.md"
+          ],
+          "note": "Apache-2.0 is the dataset publisher's declaration for the named deposit; no independent grant for upstream material, training corpora, or other copies is inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/inworld-ai/voice-isolator",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Inworld Voice Isolator GitHub implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/inworld-ai/voice-isolator/blob/main/LICENSE"
+          ],
+          "note": "Upstream separately points to third-party notices.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Inworld Voice Isolator v1 offline and realtime checkpoints in the publisher deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/inworld-ai/voice-isolator/blob/main/README.md#license",
+            "https://huggingface.co/inworld/voice-isolator#license"
+          ],
+          "note": "The upstream README and model card expressly name both code and weights; other artifacts are not included."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Ultimate Vocal Remover GUI code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Anjok07/ultimatevocalremovergui/blob/master/README.md#license"
+          ],
+          "note": "The publisher's README explicitly states MIT for GUI code; a separate root license blob was not verified."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "UVR-supported models and third-party model collection",
+          "terms": null,
+          "sources": [
+            "https://github.com/Anjok07/ultimatevocalremovergui/blob/master/README.md#license",
+            "https://github.com/Anjok07/ultimatevocalremovergui/blob/master/README.md#credits"
+          ],
+          "note": "Upstream asks downstream users of its own models to honor MIT, but the GUI supports models from different contributors; the claim is not mapped to every checkpoint or a blanket model-family grant."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/adefossez/demucs",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Demucs implementation at the listed project",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/adefossez/demucs/blob/main/LICENSE"
+          ],
+          "note": "The publisher explicitly separates the code grant from weight terms.",
+          "sourceBlob": "a45a376fb0fcd4a3de06b6c096e62028929a2dcb"
+        },
+        {
+          "kind": "weights",
+          "status": "explicit-unknown",
+          "scope": "Demucs pretrained model collection",
+          "terms": null,
+          "sources": [
+            "https://github.com/adefossez/demucs/blob/main/README.md#license"
+          ],
+          "note": "Upstream expressly says the weights' license is not clear and does not grant one. Its tentative statement about the six-source variant is not a confirmed license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Constituent MUSDB and Meta internal recordings not independently reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sigsep/open-unmix-pytorch",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Open-Unmix PyTorch implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sigsep/open-unmix-pytorch/blob/master/LICENSE"
+          ],
+          "note": "Named model deposits are scoped separately.",
+          "sourceBlob": "4267b01da7a50980c2ce7393245000e283d3ab7d"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Named default Open-Unmix umxl weight deposit",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://github.com/sigsep/open-unmix-pytorch/blob/master/README.md",
+            "https://zenodo.org/records/5069601"
+          ],
+          "note": "The repository and Zenodo weight deposit both state noncommercial ShareAlike for umxl."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Open-Unmix umx and umxhq named Zenodo checkpoint deposits",
+          "terms": "MIT",
+          "sources": [
+            "https://zenodo.org/records/3370486",
+            "https://zenodo.org/records/3370489",
+            "https://github.com/sigsep/open-unmix-pytorch/blob/master/README.md"
+          ],
+          "note": "MIT is the published license on these two specific deposits, not for all model variants or their training data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "MUSDB18 and other variant-specific training datasets not reviewed as grants",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/asteroid-team/asteroid",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Asteroid PyTorch separation toolkit code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/asteroid-team/asteroid/blob/master/LICENSE"
+          ],
+          "note": "Repository code terms are distinct from model deposits.",
+          "sourceBlob": "0708f118d816bb6536f0a6c434070ea2ba36cd62"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Joris Cosentino ConvTasNet_LibriMix_sep_clean Zenodo weight deposit",
+          "terms": "CC-BY-SA-3.0",
+          "sources": [
+            "https://zenodo.org/records/3873572"
+          ],
+          "note": "The deposit expressly licenses this checkpoint and identifies the upstream corpus separately."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Asteroid model collection beyond the specifically checked deposit",
+          "terms": null,
+          "sources": [
+            "https://github.com/asteroid-team/asteroid/blob/master/docs/source/readmes/pretrained_models.md",
+            "https://huggingface.co/JorisCos/ConvTasNet_Libri1Mix_enhsingle_16k"
+          ],
+          "note": "General docs mention CC BY-SA 3.0 with noncommercial training-data caveats, while another linked-family publisher card lists CC BY-SA 4.0. Verify each exact model rather than extending the Zenodo grant."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
