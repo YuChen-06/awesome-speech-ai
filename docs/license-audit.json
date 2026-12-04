@@ -14603,6 +14603,361 @@
           "note": "Publisher states account assent and individual or laboratory licensing arrangements. FA-Bench does not supply corpus audio."
         }
       ]
+    },
+    {
+      "url": "https://github.com/usnistgov/SCTK",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NIST-developed SCTK software described in the repository notice",
+          "terms": "NIST Licensing Statement; U.S. public domain for software developed by NIST employees",
+          "sources": [
+            "https://github.com/usnistgov/SCTK/blob/master/LICENSE.md",
+            "https://github.com/usnistgov/SCTK/blob/master/DISCLAIMER",
+            "https://www.nist.gov/open/license"
+          ],
+          "note": "The notice addresses keeping the notice intact, attribution and marking modifications. The U.S. government-work statement is not a blanket grant for third-party materials or other jurisdictions.",
+          "sourceBlob": "8d4782947be5176113c8691e1d3e44b683cca06c"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate evaluation datasets and recording rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/jitsi/jiwer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "JiWER source in the linked repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/jitsi/jiwer/blob/master/LICENSE"
+          ],
+          "note": "The repository grant does not establish rights to external datasets, models, or bundled dependencies.",
+          "sourceBlob": "178a176b12271669585c7f46dd70ec90615a4e18"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate evaluation datasets and recording rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fgnt/meeteval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MeetEval source in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fgnt/meeteval/blob/main/LICENSE"
+          ],
+          "note": "External DER scorers and meeting corpora have separate terms.",
+          "sourceBlob": "fdd9c489404e6800e8d375dd2ac142e29687edca"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate evaluation datasets and recording rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pyannote/pyannote-metrics",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "pyannote.metrics source in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/pyannote/pyannote-metrics/blob/main/LICENSE"
+          ],
+          "note": "Not a license for separate pyannote model or dataset deposits.",
+          "sourceBlob": "95b7d2212d64147d3d064ff4961a9d976562700f"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate evaluation datasets and recording rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://dihardchallenge.github.io/dihard3/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "dscore repository code linked as a scorer in the DIHARD III evaluation plan",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://catalog.ldc.upenn.edu/docs/LDC2022S14/third_dihard_eval_plan_v1.2.pdf",
+            "https://github.com/nryant/dscore/blob/master/LICENSE"
+          ],
+          "note": "This is the linked scorer's repository grant, not a grant for other challenge software or dependencies.",
+          "sourceBlob": "1ba4497266665de07bfd0818f020464a807125dc"
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "LDC's Third DIHARD Challenge Development and Evaluation deposits",
+          "terms": "LDC User Agreement for Non-Members",
+          "sources": [
+            "https://catalog.ldc.upenn.edu/LDC2022S12",
+            "https://catalog.ldc.upenn.edu/LDC2022S14",
+            "https://catalog.ldc.upenn.edu/license/ldc-non-members-agreement.pdf"
+          ],
+          "note": "The listings link this agreement, which limits use and redistribution; no claim about member-specific terms or other DIHARD editions."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Access to these DIHARD III deposits through LDC",
+          "terms": "LDC licensing, account and fee process",
+          "sources": [
+            "https://catalog.ldc.upenn.edu/LDC2022S12",
+            "https://catalog.ldc.upenn.edu/LDC2022S14",
+            "https://dihardchallenge.github.io/dihard3/faq.html"
+          ],
+          "note": "The former challenge distribution route has closed; the LDC catalog provides the current licensing route and requires login to see applicable fees."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SJTU-OmniAgent/VocalBench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VocalBench source in the linked GitHub repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/SJTU-OmniAgent/VocalBench/blob/main/LICENSE"
+          ],
+          "note": "The repository grant does not establish rights to external datasets, models, or bundled dependencies.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VocalNet/VocalBench evaluation dataset deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/VocalNet/VocalBench",
+            "https://github.com/SJTU-OmniAgent/VocalBench/blob/main/README.md"
+          ],
+          "note": "The publisher's card labels this deposit, not VocalBench-zh, VocalNet weights, or third-party source material."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/ddwang2000/MMSU",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "MMSU's separately linked GitHub evaluation implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/dingdongwang/MMSU",
+            "https://huggingface.co/datasets/ddwang2000/MMSU"
+          ],
+          "note": "No separate implementation grant verified; do not apply the dataset card's field to the code."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ddwang2000/MMSU benchmark deposit as labeled by its publisher",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/ddwang2000/MMSU",
+            "https://arxiv.org/abs/2506.04779"
+          ],
+          "note": "Records the deposit declaration only; constituent audio datasets and source recordings are not cleared by this check."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MatthewCYM/VoiceBench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoiceBench source in the linked GitHub repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/MatthewCYM/VoiceBench/blob/main/LICENSE"
+          ],
+          "note": "The repository grant does not establish rights to external datasets, models, or bundled dependencies.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "hlt-lab/voicebench evaluation dataset deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/hlt-lab/voicebench#license",
+            "https://github.com/MatthewCYM/VoiceBench/blob/main/README.md"
+          ],
+          "note": "The model card states the release's dataset license expressly; independent source material and external models were not cleared."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mathllm/VoiceAssistant-Eval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "VoiceAssistant-Eval source in the catalogued GitHub repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/mathllm/VoiceAssistant-Eval",
+            "https://github.com/mathllm/VoiceAssistant-Eval/blob/main/README.md"
+          ],
+          "note": "The README links a separately hosted dataset, but no standalone code license was verified for this repository. The dataset tag is not a code grant."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MathLLMs/VoiceAssistant-Eval benchmark dataset deposit labeled by its publisher",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/MathLLMs/VoiceAssistant-Eval",
+            "https://github.com/mathllm/VoiceAssistant-Eval/blob/main/README.md"
+          ],
+          "note": "Publisher card metadata is scoped to this deposited benchmark; no finding about separately supplied recording or image rights."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "ola-krutrim/VoiceAgentBench GitHub evaluation code",
+          "terms": "Krutrim Community License Agreement Version 1.0",
+          "sources": [
+            "https://github.com/ola-krutrim/VoiceAgentBench/blob/main/LICENSE.md",
+            "https://github.com/ola-krutrim/VoiceAgentBench/blob/main/README.md"
+          ],
+          "note": "Publisher identifies the agreement for this code; it contains commercial-use, distribution, modification and attribution conditions; no SPDX equivalence is inferred.",
+          "sourceBlob": "598ebcc62b5381d7903269a9447ccf3ac842a383"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Named VoiceAgentBench evaluator checkpoint, if any",
+          "terms": null,
+          "sources": [
+            "https://github.com/ola-krutrim/VoiceAgentBench/blob/main/README.md",
+            "https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench"
+          ],
+          "note": "The repository's general wording also names model weights but no individual checkpoint grant was verified in this audit."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "krutrim-ai-labs/VoiceAgentBench benchmark deposit",
+          "terms": "Krutrim Community License Agreement Version 1.0",
+          "sources": [
+            "https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench",
+            "https://github.com/ola-krutrim/VoiceAgentBench/blob/main/LICENSE.md"
+          ],
+          "note": "The dataset card expressly names the agreement; evaluate its stated limitations separately from other Krutrim materials or third-party model grants."
+        }
+      ]
     }
   ]
 }
