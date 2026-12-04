@@ -5083,6 +5083,365 @@
           "note": "The release paper identifies v0.02 and states CC BY 4.0 for the dataset. The card separately asks users not to identify speakers."
         }
       ]
+    },
+    {
+      "url": "https://github.com/pyannote/pyannote-audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "pyannote.audio library source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/pyannote/pyannote-audio/blob/main/LICENSE"
+          ],
+          "sourceBlob": "9712e8a75f3b007849124dfb5653863925fdaaf9",
+          "note": "Pretrained pipelines are separate releases."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Toolkit-wide checkpoint terms not audited; Community-1 has its own ledger entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/juanmc2005/diart",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "diart repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/juanmc2005/diart/blob/main/LICENSE"
+          ],
+          "sourceBlob": "c450d2275f8a670092b49df44429c2b34336e204",
+          "note": "Does not license dependency model files."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "pyannote segmentation-3.0 checkpoint only",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/pyannote/segmentation-3.0"
+          ],
+          "note": "The separate model card expressly identifies MIT. No blanket grant is inferred for other checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Default pyannote model download paths documented by diart",
+          "terms": "Hugging Face gated access; accept each model's terms",
+          "sources": [
+            "https://github.com/juanmc2005/diart/blob/main/README.md",
+            "https://huggingface.co/pyannote/segmentation",
+            "https://huggingface.co/pyannote/segmentation-3.0",
+            "https://huggingface.co/pyannote/embedding"
+          ],
+          "note": "Model downloads require signed-in acceptance; this is separate from access to diart's source."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cvqluu/simple_diarizer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "simple_diarizer repository source",
+          "terms": "GNU GPL v3",
+          "sources": [
+            "https://github.com/cvqluu/simple_diarizer/blob/main/LICENSE"
+          ],
+          "sourceBlob": "5896cb1be2adfe65a5f70baaffc394dcbf5a8bac",
+          "note": "The root text is GPL version 3; no additional or-later grant is inferred."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Linked SpeechBrain and other dependency checkpoints not audited",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/notch-up/diarize",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "diarize repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/notch-up/diarize/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "note": "This is notch-up/diarize, not juanmc2005/diart."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Silero and WeSpeaker dependency checkpoint files and package-specific terms not independently audited",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/modelscope/3D-Speaker",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "3D-Speaker repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/modelscope/3D-Speaker/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "note": "The repository license is not a blanket grant for separately hosted checkpoints or the corpus."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Default grants for the separately hosted CAM++/ERes2Net model family",
+          "terms": null,
+          "sources": [
+            "https://github.com/modelscope/3D-Speaker/blob/main/README.md",
+            "https://modelscope.cn/models/damo/speech_campplus_sv_zh-cn_3dspeaker_16k/summary"
+          ],
+          "note": "The project directs users to separate model releases. No single license for the family was verified."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Published 3D-Speaker metadata only",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://3dspeaker.github.io/"
+          ],
+          "note": "The project page expressly limits this grant to metadata."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "3D-Speaker train/test audio archives",
+          "terms": null,
+          "sources": [
+            "https://3dspeaker.github.io/"
+          ],
+          "note": "Audio archives are linked, but the public statement naming CC BY-SA 4.0 specifies metadata; do not extend the grant to audio."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/BUTSpeechFIT/DiariZen",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DiariZen repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/BUTSpeechFIT/DiariZen/blob/main/LICENSE"
+          ],
+          "sourceBlob": "2973191f812438a7a24d0cb26c140437bf7fb84b",
+          "note": "Pretrained weights have their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Released DiariZen pretrained model weights",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/BUTSpeechFIT/DiariZen/blob/main/MODEL_LICENSE",
+            "https://github.com/BUTSpeechFIT/DiariZen/blob/main/README.md",
+            "https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md"
+          ],
+          "sourceBlob": "4d656c8c5feee70c1fff2f653d3203763939b639",
+          "note": "Upstream expressly states non-commercial terms and discusses differing terms in the training mixture. This is not a verification of rights to the underlying training data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MahmoudAshraf97/whisper-diarization",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "whisper-diarization repository source",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/MahmoudAshraf97/whisper-diarization/blob/main/LICENSE"
+          ],
+          "sourceBlob": "aa8b77dfe313e3e025974c19a7d6563d49979098",
+          "note": "Dependencies such as Whisper, NeMo and Demucs have their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Dependency models and checkpoints not audited under this repository entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "NeMo framework and related implementations not audited under this model entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NVIDIA Streaming Sortformer 4-speaker v2 release",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2#licence",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "note": "The publisher's model card separately states these terms; not applied to other Sortformer releases."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "pyannote.audio library is reviewed under its separate catalog entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Published Community-1 pipeline",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/pyannote/speaker-diarization-community-1",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "note": "The model card states the pipeline terms; this does not remove the file download gate."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Community-1 file downloads on Hugging Face",
+          "terms": "Hugging Face gated access conditions",
+          "sources": [
+            "https://huggingface.co/pyannote/speaker-diarization-community-1"
+          ],
+          "note": "The publisher requires sign-in, acceptance and sharing Hugging Face user information before access to files."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Nemotron-3-Diarization",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "NeMo and other separately distributed implementations not audited under this model entry",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Distributed Nemotron 3 Diarization model release",
+          "terms": "OpenMDW-1.1",
+          "sources": [
+            "https://huggingface.co/nvidia/Nemotron-3-Diarization#licenseterms-of-use",
+            "https://openmdw.ai/license/1-1/"
+          ],
+          "note": "The model card links to this agreement, which requires retaining applicable notices and the license with redistribution. Not the CC-BY-4.0 Sortformer release."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training and evaluation data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
