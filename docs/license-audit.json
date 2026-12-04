@@ -10744,6 +10744,383 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/thewh1teagle/aec",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "aec-rs Rust library source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/thewh1teagle/aec/blob/main/LICENSE"
+          ],
+          "note": "The wrapper grant does not replace the license for native components.",
+          "sourceBlob": "e9f09c0360f9bdaf4f3ea4d3bb30af71d949a701"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Upstream SpeexDSP code referenced by aec-rs",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/thewh1teagle/aec/blob/main/README.md",
+            "https://github.com/xiph/speexdsp/blob/master/COPYING"
+          ],
+          "note": "The source is scoped to SpeexDSP; not an audit of all dependencies in any compiled build."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model assets not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Sample and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ennuicastr/webrtcaec3.js",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Project's JavaScript and WebAssembly glue code",
+          "terms": "0BSD",
+          "sources": [
+            "https://github.com/ennuicastr/webrtcaec3.js/blob/master/README.md"
+          ],
+          "note": "README expressly names 0-clause BSD for its original glue."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WebRTC portions of the compiled port",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/ennuicastr/webrtcaec3.js/blob/master/README.md",
+            "https://github.com/ennuicastr/webrtcaec3.js/blob/master/package.json",
+            "https://webrtc.googlesource.com/src/+/refs/heads/main/LICENSE"
+          ],
+          "note": "Do not read the package's BSD metadata as a grant covering all third-party components."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Apache-licensed library components of WebRTC named by the README",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ennuicastr/webrtcaec3.js/blob/master/README.md"
+          ],
+          "note": "Publisher names Apache 2 for additional components but this check does not identify every bundled dependency."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model assets not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/RubyBit/aec3-rs",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "New Rust implementation contributions in aec3-rs",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/RubyBit/aec3-rs/blob/main/LICENSE"
+          ],
+          "note": "The project expressly separates new contributions and derived WebRTC elements.",
+          "sourceBlob": "0b1252403dfda33b4739d10b131ef12ddc637b64"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WebRTC-derived portions of aec3-rs",
+          "terms": "BSD-3-Clause with separate upstream WebRTC patent grant",
+          "sources": [
+            "https://github.com/RubyBit/aec3-rs/blob/main/LICENSE",
+            "https://webrtc.googlesource.com/src/+/refs/heads/main/LICENSE",
+            "https://webrtc.googlesource.com/src/+/refs/heads/main/PATENTS"
+          ],
+          "note": "The repository separates the derived portions; consult upstream patent grant terms independently.",
+          "sourceBlob": "0b1252403dfda33b4739d10b131ef12ddc637b64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model assets not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fjiang9/NKF-AEC",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "NKF-AEC published inference implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/fjiang9/NKF-AEC/blob/gh-pages/README.md",
+            "https://github.com/fjiang9/NKF-AEC/tree/gh-pages/src"
+          ],
+          "note": "Publisher links the released inference implementation but no explicit code grant was verified in the checked repository or release locations."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "NKF-AEC pretrained checkpoint on the gh-pages source branch",
+          "terms": null,
+          "sources": [
+            "https://github.com/fjiang9/NKF-AEC/blob/gh-pages/README.md",
+            "https://github.com/fjiang9/NKF-AEC/tree/gh-pages/src"
+          ],
+          "note": "Publisher links the checkpoint separately, but availability does not itself grant reuse."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "The referenced AEC challenge corpus and the exact training subset were not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/modelscope/ClearerVoice-Studio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ClearerVoice-Studio GitHub source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/modelscope/ClearerVoice-Studio/blob/main/LICENSE"
+          ],
+          "note": "Do not apply the source-file grant to separately hosted models or corpora.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "ClearerVoice-Studio separately hosted releases, including MossFormer2_SE_48K",
+          "terms": null,
+          "sources": [
+            "https://github.com/modelscope/ClearerVoice-Studio/blob/main/README.md",
+            "https://huggingface.co/alibabasglab/MossFormer2_SE_48K"
+          ],
+          "note": "The checked model listing describes the release and training sources, but a distinct weight grant was not verified."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "ClearerVoice LJSpeech-1.1-48kHz upscaled dataset deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/alibabasglab/LJSpeech-1.1-48kHz#license",
+            "https://keithito.com/LJ-Speech-Dataset/#license"
+          ],
+          "note": "The derivative deposit calls its terms the same as the original but describes academic and noncommercial, attributed use; the original declares U.S. public domain. Do not assume a uniform grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sp-uhh/storm",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "StoRM research implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sp-uhh/storm/blob/master/LICENSE"
+          ],
+          "note": "Repository source only.",
+          "sourceBlob": "44f44000468b7389f9230f3f5aff564466c68b05"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "StoRM externally hosted pretrained checkpoint collection",
+          "terms": null,
+          "sources": [
+            "https://github.com/sp-uhh/storm/blob/master/README.md"
+          ],
+          "note": "The publisher lists several externally hosted training variants but does not declare a distinct weight license in the checked repository material."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and their mixture terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sp-uhh/sgmse",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SGMSE research implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sp-uhh/sgmse/blob/main/LICENSE"
+          ],
+          "note": "This is the source license, not a blanket license for separately published checkpoints.",
+          "sourceBlob": "44f44000468b7389f9230f3f5aff564466c68b05"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "SGMSE separately published checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/sp-uhh/sgmse/blob/main/README.md",
+            "https://www2.informatik.uni-hamburg.de/sp/audio/publications/icassp2025_gense/checkpoints/"
+          ],
+          "note": "Publisher lists multiple model families and releases; the materials checked did not establish shared checkpoint terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora, mixtures and tracks not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/felixfuyihui/Uformer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Uformer speech-enhancement implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/felixfuyihui/Uformer",
+            "https://github.com/felixfuyihui/Uformer/blob/main/README.md"
+          ],
+          "note": "No root license was found among the common license paths checked and the README requests citation without stating a code license."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate pretrained weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate dataset license not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Audio-WestlakeU/RVAE-EM",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RVAE-EM implementation in the GitHub repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Audio-WestlakeU/RVAE-EM/blob/main/LICENSE"
+          ],
+          "note": "Does not license externally hosted checkpoints or corpus copies.",
+          "sourceBlob": "c61f66bb99f31bf3ede680a95029e05c44715d7f"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "RVAE-EM checkpoint references in the repository documentation",
+          "terms": null,
+          "sources": [
+            "https://github.com/Audio-WestlakeU/RVAE-EM/blob/main/README.md"
+          ],
+          "note": "Checked documentation mentions checkpoint paths and externally linked checkpoints without an express license grant for them."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and processed dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/DiegoLeon96/Neural-Speech-Dereverberation",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Neural-Speech-Dereverberation repository code under the root license",
+          "terms": "GNU GPL v3",
+          "sources": [
+            "https://github.com/DiegoLeon96/Neural-Speech-Dereverberation/blob/main/LICENSE"
+          ],
+          "note": "No or-later grant inferred for the collection; separately referenced sources retain their own terms.",
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Distinct pretrained weight terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "External room impulse response and speech datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
