@@ -14202,6 +14202,407 @@
           "note": "Scope follows the publisher declaration; it does not settle upstream recording or separately published model terms."
         }
       ]
+    },
+    {
+      "url": "https://github.com/xuanxixi/Multilingual-Source-Tracing",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Published MCL-MLAAD baseline implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/xuanxixi/Multilingual-Source-Tracing/blob/main/LICENSE"
+          ],
+          "note": "Repository license does not independently establish underlying recording rights.",
+          "sourceBlob": "27d9ead716efcb6eca10a94bdafb148b86e66405"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Published xxuan-speech/MCL-MLAAD deposit declaration",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/xxuan-speech/MCL-MLAAD"
+          ],
+          "note": "Publisher card lists MIT; this does not independently resolve the original MLAAD v5 or other source recording terms."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Original records reused under the archival benchmark protocol",
+          "terms": null,
+          "sources": [
+            "https://arxiv.org/abs/2508.04143",
+            "https://huggingface.co/datasets/mueller91/MLAAD"
+          ],
+          "note": "Paper describes a refinement of MLAAD v5; the upstream card distinguishes later releases without resolving all phase-specific rights for these clips."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/vdivyas/IndicSynth",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Separate grant for IndicSynth scripts or benchmarks apart from the corpus",
+          "terms": null,
+          "sources": [
+            "https://github.com/vdivyas/IndicSynth/blob/main/LICENSE",
+            "https://github.com/vdivyas/IndicSynth/blob/main/README.md"
+          ],
+          "note": "Root CC BY-NC text is described as the IndicSynth release license; no different standalone software grant was established."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Publisher's IndicSynth synthetic corpus release",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/vdivyasharma/IndicSynth",
+            "https://github.com/vdivyas/IndicSynth/blob/main/LICENSE",
+            "https://github.com/vdivyas/IndicSynth/blob/main/README.md"
+          ],
+          "note": "Upstream IndicSUPERB bona fide references have separate terms and are outside this declaration.",
+          "sourceBlob": "c657cab45c850057a63b3605897f5195f3c4ac02"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ristea/xmad-bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "XMAD-Bench repository source grant",
+          "terms": null,
+          "sources": [
+            "https://github.com/ristea/xmad-bench/blob/main/LICENSE",
+            "https://github.com/ristea/xmad-bench/blob/main/README.md"
+          ],
+          "note": "Root Apache-2.0 text conflicts with README explicitly naming CC BY-NC-SA 4.0 for source code; no single grant inferred."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "XMAD-Bench models expressly named by project README",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://github.com/ristea/xmad-bench/blob/main/README.md"
+          ],
+          "note": "Applies to the authors' stated model grant, not third-party generators, and does not resolve the separate source-code discrepancy."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Linked XMAD-Bench audio and dataset materials",
+          "terms": null,
+          "sources": [
+            "https://github.com/ristea/xmad-bench/blob/main/README.md"
+          ],
+          "note": "The README's express license statement names source and models, not the complete benchmark corpus."
+        }
+      ]
+    },
+    {
+      "url": "https://www.asvspoof.org/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Separately published baseline implementations",
+          "terms": null,
+          "sources": [
+            "https://github.com/asvspoof-challenge/asvspoof5",
+            "https://www.asvspoof.org/"
+          ],
+          "note": "No common software grant was established across editions or distinct baselines."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Official ASVspoof 5 database version v0.1 on Zenodo",
+          "terms": "ODC-By-1.0",
+          "sources": [
+            "https://zenodo.org/records/14498691",
+            "https://www.asvspoof.org/"
+          ],
+          "note": "Database license for this edition, not a standalone clearance of individual recordings or of other rounds."
+        }
+      ]
+    },
+    {
+      "url": "https://tidyvoice2026.github.io/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate software implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "TidyVoiceX_ASV train/development and TidyVoiceX2_ASV evaluation deposits, platform designation",
+          "terms": "CC0-1.0",
+          "sources": [
+            "https://mozilladatacollective.com/datasets/cmihtsewu023so207xot1iqqw",
+            "https://mozilladatacollective.com/datasets/cmkv32i5e02tumg07j79d3c35",
+            "https://tidyvoice2026.github.io/2_dataset_download/"
+          ],
+          "note": "Both deposit pages label these releases CC0, while separately stating usage conditions."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Publisher-stated TidyVoiceX_ASV and TidyVoiceX2_ASV use and challenge participation conditions",
+          "terms": "Speaker-verification-only terms; no speaker identification or identity recovery",
+          "sources": [
+            "https://mozilladatacollective.com/datasets/cmihtsewu023so207xot1iqqw",
+            "https://mozilladatacollective.com/datasets/cmkv32i5e02tumg07j79d3c35",
+            "https://tidyvoice2026.github.io/"
+          ],
+          "note": "The data-card statements are separate from the CC0 designation. Challenge protocol also restricts which Common Voice subsets are eligible for submission."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OpenBMB/UltraEval-Audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "UltraEval-Audio evaluation toolkit source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenBMB/UltraEval-Audio/blob/main/LICENSE"
+          ],
+          "note": "The implementation grant does not cover benchmark inputs it references.",
+          "sourceBlob": "90753541c36df18f83e7067104f2256ca09708cf"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate benchmark and upstream corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenAudio/CV3-Eval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "CV3-Eval repository evaluation implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenAudio/CV3-Eval/blob/main/LICENSE"
+          ],
+          "note": "Source grant does not cover the benchmark recordings automatically.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "CV3-Eval collected reference and benchmark audio",
+          "terms": null,
+          "sources": [
+            "https://github.com/QwenAudio/CV3-Eval/blob/main/readme.md",
+            "https://github.com/huggingface/open-tts-leaderboard/blob/main/README.md"
+          ],
+          "note": "Official authors name multiple upstream sources without a separate blanket audio grant in their README; the leaderboard also states it cannot redistribute CV3 data."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/huggingface/open_asr_leaderboard",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Open ASR Leaderboard code and evaluation harness",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/huggingface/open_asr_leaderboard/blob/main/LICENSE"
+          ],
+          "note": "Not a grant for models, private test sets, or compute service access.",
+          "sourceBlob": "4559bd5de58d3aa4f9a356267528eba76611cc5b"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "LibriSpeech component in the publisher's English short-form evaluation card",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/hf-audio/open-asr-leaderboard",
+            "https://www.openslr.org/12/"
+          ],
+          "note": "Named corpus only; the evaluation card lists different licenses for other corpora."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Common Voice English v9 and VoxPopuli English components in the leaderboard short-form card",
+          "terms": "CC0-1.0",
+          "sources": [
+            "https://huggingface.co/datasets/hf-audio/open-asr-leaderboard"
+          ],
+          "note": "Named versions/components as documented, not all collections or uploads."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/huggingface/open-tts-leaderboard",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Open TTS Leaderboard code and evaluation harness",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/huggingface/open-tts-leaderboard/blob/main/LICENSE"
+          ],
+          "note": "Separate benchmark, model and compute terms remain applicable.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MiniMax Multilingual Test Set named in Open TTS Leaderboard",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/MiniMaxAI/TTS-Multilingual-Test-Set",
+            "https://github.com/huggingface/open-tts-leaderboard/blob/main/README.md"
+          ],
+          "note": "Named test-set deposit only."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Neyshekar dataset used for the Persian track",
+          "terms": "CC0-1.0",
+          "sources": [
+            "https://huggingface.co/datasets/shekar-ai/Neyshekar",
+            "https://github.com/huggingface/open-tts-leaderboard/blob/main/README.md"
+          ],
+          "note": "Named publisher release only."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/olewave/fa-bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FA-Bench source as published from v2.0.0",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/olewave/fa-bench/blob/main/LICENSE"
+          ],
+          "note": "Vendored files retain independent notices and earlier versions not assessed.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "LDC93S1 TIMIT corpus separately required by FA-Bench",
+          "terms": "LDC User Agreement for Non-Members",
+          "sources": [
+            "https://catalog.ldc.upenn.edu/products/LDC93S1",
+            "https://github.com/olewave/fa-bench/blob/main/README.md"
+          ],
+          "note": "LDC lists this agreement for TIMIT; no data grant follows from FA-Bench source."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Ohio State Buckeye Corpus used by FA-Bench",
+          "terms": "Buckeye account and Terms and Conditions of Use assent",
+          "sources": [
+            "https://buckeyecorpus.osu.edu/faq",
+            "https://github.com/olewave/fa-bench/blob/main/README.md"
+          ],
+          "note": "Publisher states account assent and individual or laboratory licensing arrangements. FA-Bench does not supply corpus audio."
+        }
+      ]
     }
   ]
 }
