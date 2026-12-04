@@ -52,7 +52,7 @@ Start with the [task guide](docs/catalog-guide.md), or go straight to [offline C
 - [CosyVoice](https://github.com/QwenAudio/CosyVoice) ![stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice.svg?cacheSeconds=86400) - LLM-based multilingual/streaming TTS full-stack with training/inference/deployment.
 - [Parler-TTS](https://github.com/huggingface/parler-tts) ![stars](https://img.shields.io/github/stars/huggingface/parler-tts.svg?cacheSeconds=86400) - High-quality TTS with natural language prompting.
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) ![stars](https://img.shields.io/github/stars/myshell-ai/MeloTTS.svg?cacheSeconds=86400) - Multilingual TTS library.
-- [Fish Speech](https://github.com/fishaudio/fish-speech) ![stars](https://img.shields.io/github/stars/fishaudio/fish-speech.svg?cacheSeconds=86400) - Multilingual expressive TTS.
+- [Fish Speech](https://github.com/fishaudio/fish-speech) ![stars](https://img.shields.io/github/stars/fishaudio/fish-speech.svg?cacheSeconds=86400) - Multilingual expressive TTS; current code and Drama 3 license files use custom community terms, while S2-Pro weights use a separate research license.
 - [KittenTTS](https://github.com/KittenML/KittenTTS) ![stars](https://img.shields.io/github/stars/KittenML/KittenTTS.svg?cacheSeconds=86400) - CPU-friendly TTS library with multilingual KittenTTS 2 Mini, Nano, and Pico ONNX models.
 - [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) ![stars](https://img.shields.io/github/stars/canopyai/orpheus-tts.svg?cacheSeconds=86400) - Llama-3b based TTS with emotion control and streaming inference.
 - [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTSD.svg?cacheSeconds=86400) - Long-form spoken dialogue generation model for expressive multi-speaker synthesis and zero-shot voice cloning.
@@ -86,7 +86,7 @@ Start with the [task guide](docs/catalog-guide.md), or go straight to [offline C
 
 ### TTS > Diffusion / Flow Matching Methods
 
-- [F5-TTS](https://github.com/SWivid/F5-TTS) ![stars](https://img.shields.io/github/stars/SWivid/F5-TTS.svg?cacheSeconds=86400) - Flow matching-based TTS implementation.
+- [F5-TTS](https://github.com/SWivid/F5-TTS) ![stars](https://img.shields.io/github/stars/SWivid/F5-TTS.svg?cacheSeconds=86400) - Flow-matching TTS (code: MIT; official pretrained weights: CC BY-NC 4.0).
 - [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) ![stars](https://img.shields.io/github/stars/shivammehta25/Matcha-TTS.svg?cacheSeconds=86400) - Fast non-autoregressive TTS with conditional flow matching (official ICASSP 2024 code).
 - [Grad-TTS](https://github.com/WelkinYang/GradTTS) ![stars](https://img.shields.io/github/stars/WelkinYang/GradTTS.svg?cacheSeconds=86400) - PyTorch implementation of Grad-TTS (diffusion probabilistic model for TTS).
 - [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) ![stars](https://img.shields.io/github/stars/naver-ai/RapFlow-TTS.svg?cacheSeconds=86400) - Official Interspeech 2025 TTS implementation using improved consistency flow matching for rapid high-fidelity synthesis with fewer steps.
@@ -191,18 +191,18 @@ Start with the [task guide](docs/catalog-guide.md), or go straight to [offline C
 - [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) ![stars](https://img.shields.io/github/stars/argmaxinc/argmax-oss-swift.svg?cacheSeconds=86400) - On-device speech AI toolkit for Apple Silicon with WhisperKit transcription, local streaming, and CoreML-based deployment.
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-onnx.svg?cacheSeconds=86400) - On-device/offline/streaming ASR+TTS+VAD+enhancement all-in-one (ONNX runtime, no cloud needed).
 - [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-ncnn.svg?cacheSeconds=86400) - On-device real-time ASR + VAD + TTS (ncnn-based, mobile-friendly, no cloud needed).
-- [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - ASR model and tooling optimized for edge devices.
+- [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - Edge ASR models and tooling (MIT by default for ASR code and weights, with exceptions for certain legacy non-English non-streaming weights).
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - Native C++ inference runtime for running supported Nemotron and Parakeet speech models locally.
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - Offline desktop dictation app for Windows, macOS, and Linux that inserts transcribed speech into the active text field.
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - Swift and Core ML toolkit for on-device transcription, voice activity detection, and speaker diarization on Apple devices.
 - [Myna](https://github.com/canonical/myna) ![stars](https://img.shields.io/github/stars/canonical/myna.svg?cacheSeconds=86400) - Ubuntu Desktop dictation technology preview with hotkey input and offline Whisper, Parakeet, or FunASR engines.
 - [Transcriptor](https://github.com/shimadachi/transcriptor) ![stars](https://img.shields.io/github/stars/shimadachi/transcriptor.svg?cacheSeconds=86400) - Local desktop recorder and transcriber with speaker diarization, word-level timestamps, and local language-model summaries (MIT code).
-- [Hush (khawkins98)](https://github.com/khawkins98/Hush) ![stars](https://img.shields.io/github/stars/khawkins98/Hush.svg?cacheSeconds=86400) - Local push-to-talk dictation and meeting transcription, with simultaneous microphone and system audio capture on macOS (Apache-2.0 code).
+- [Hush (khawkins98)](https://github.com/khawkins98/Hush) ![stars](https://img.shields.io/github/stars/khawkins98/Hush.svg?cacheSeconds=86400) - Local push-to-talk dictation and meeting transcription with simultaneous microphone and system audio on macOS (upstream Apache-2.0 notice is provisional).
 - [OSTT](https://github.com/kristoferlund/ostt) ![stars](https://img.shields.io/github/stars/kristoferlund/ostt.svg?cacheSeconds=86400) - Terminal dictation for Linux and macOS with local Parakeet or Whisper and configurable transcript output.
 
 ### ASR > Multilingual
 
-- [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) - Cantonese ASR checkpoint with separate scripted and spontaneous speech results (weights: Apache-2.0).
+- [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) - Cantonese ASR checkpoint with separate scripted and spontaneous speech results (weights: Apache-2.0; download gated on Hugging Face).
 - [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) ![stars](https://img.shields.io/github/stars/facebookresearch/omnilingual-asr.svg?cacheSeconds=86400) - Open multilingual ASR framework for 1600+ languages with CTC/LLM-ASR models and inference tooling.
 - [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) - Official multilingual speech-to-text model for 25 European languages with automatic language detection and timestamps.
 - [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-ASR.svg?cacheSeconds=86400) - Open multilingual ASR models for 52 languages and dialects, with LID, alignment, and unified streaming/offline inference.

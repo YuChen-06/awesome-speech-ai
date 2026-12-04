@@ -13,6 +13,7 @@
     "check:public-boundary": "node scripts/check-public-boundary.mjs",
     "render:offline-speech": "node scripts/sync-offline-chinese-speech.mjs --write",
     "check:offline-speech": "node scripts/sync-offline-chinese-speech.mjs --check",
+    "check:license-audit": "node scripts/check-license-audit.mjs",
     "validate": "node scripts/validate-maintenance.mjs"
   },
   "devDependencies": {

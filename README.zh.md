@@ -52,7 +52,7 @@
 - [CosyVoice](https://github.com/QwenAudio/CosyVoice) ![stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice.svg?cacheSeconds=86400) - 基于 LLM 的多语言/流式 TTS 全栈（训练/推理/部署）。
 - [Parler-TTS](https://github.com/huggingface/parler-tts) ![stars](https://img.shields.io/github/stars/huggingface/parler-tts.svg?cacheSeconds=86400) - 自然语言提示控制的 TTS 实现。
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) ![stars](https://img.shields.io/github/stars/myshell-ai/MeloTTS.svg?cacheSeconds=86400) - 多语言 TTS 库。
-- [Fish Speech](https://github.com/fishaudio/fish-speech) ![stars](https://img.shields.io/github/stars/fishaudio/fish-speech.svg?cacheSeconds=86400) - 多语言/表现力 TTS。
+- [Fish Speech](https://github.com/fishaudio/fish-speech) ![stars](https://img.shields.io/github/stars/fishaudio/fish-speech.svg?cacheSeconds=86400) - 多语言表现力语音合成工具；当前代码和 Drama 3 权重的许可文件是自定义社区协议，S2-Pro 权重另用研究协议。
 - [KittenTTS](https://github.com/KittenML/KittenTTS) ![stars](https://img.shields.io/github/stars/KittenML/KittenTTS.svg?cacheSeconds=86400) - 适合 CPU 运行的 TTS 库，提供 KittenTTS 2 Mini、Nano 和 Pico 多语种 ONNX 模型。
 - [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) ![stars](https://img.shields.io/github/stars/canopyai/orpheus-tts.svg?cacheSeconds=86400) - 基于 Llama-3b 的 TTS，支持情感控制与流式推理.
 - [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTSD.svg?cacheSeconds=86400) - 长时对话语音生成模型，支持多说话人表达式合成与零样本语音克隆。
@@ -86,7 +86,7 @@
 
 ### TTS > 扩散/流匹配方法
 
-- [F5-TTS](https://github.com/SWivid/F5-TTS) ![stars](https://img.shields.io/github/stars/SWivid/F5-TTS.svg?cacheSeconds=86400) - 基于 flow matching 的 TTS 实现。
+- [F5-TTS](https://github.com/SWivid/F5-TTS) ![stars](https://img.shields.io/github/stars/SWivid/F5-TTS.svg?cacheSeconds=86400) - 基于流匹配的语音合成（代码：MIT；官方预训练权重：CC BY-NC 4.0）。
 - [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) ![stars](https://img.shields.io/github/stars/shivammehta25/Matcha-TTS.svg?cacheSeconds=86400) - Conditional flow matching TTS（ICASSP 2024 官方实现）。
 - [Grad-TTS](https://github.com/WelkinYang/GradTTS) ![stars](https://img.shields.io/github/stars/WelkinYang/GradTTS.svg?cacheSeconds=86400) - 扩散式 TTS（Grad-TTS）PyTorch 实现.
 - [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) ![stars](https://img.shields.io/github/stars/naver-ai/RapFlow-TTS.svg?cacheSeconds=86400) - Interspeech 2025 官方 TTS 实现，采用改进的一致性 flow matching，以更少步数实现快速高保真合成。
@@ -191,18 +191,18 @@
 - [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) ![stars](https://img.shields.io/github/stars/argmaxinc/argmax-oss-swift.svg?cacheSeconds=86400) - 面向 Apple Silicon 的端侧语音 AI 工具栈，提供 WhisperKit 转写、本地流式推理与基于 CoreML 的部署能力。
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-onnx.svg?cacheSeconds=86400) - 端侧/离线/流式 ASR+TTS+VAD+增强一体化（ONNX，无需联网）。
 - [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-ncnn.svg?cacheSeconds=86400) - 端侧实时 ASR + VAD + TTS（ncnn，移动端友好，无需联网）。
-- [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - 面向端侧设备优化的 ASR 模型与工具.
+- [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - 面向端侧设备优化的语音识别模型与工具（识别代码与权重默认 MIT；部分旧版非英语非流式权重另有限制）。
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - 原生 C++ 推理运行时，可在本地运行受支持的 Nemotron 和 Parakeet 语音模型。
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - 支持 Windows、macOS 和 Linux 的离线桌面听写应用，可将转写结果输入当前文本框。
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - 面向 Apple 设备的 Swift 和 Core ML 工具包，支持端侧转写、语音活动检测和说话人分段。
 - [Myna](https://github.com/canonical/myna) ![stars](https://img.shields.io/github/stars/canonical/myna.svg?cacheSeconds=86400) - Ubuntu 桌面语音听写技术预览，支持快捷键输入和本地 Whisper、Parakeet 或 FunASR 引擎。
 - [Transcriptor](https://github.com/shimadachi/transcriptor) ![stars](https://img.shields.io/github/stars/shimadachi/transcriptor.svg?cacheSeconds=86400) - 本地桌面录音与转写工具，支持说话人分段、词级时间戳和本地语言模型摘要（代码为 MIT）。
-- [Hush (khawkins98)](https://github.com/khawkins98/Hush) ![stars](https://img.shields.io/github/stars/khawkins98/Hush.svg?cacheSeconds=86400) - 本地按键听写与会议转写工具，macOS 可同时采集麦克风和系统音频（代码为 Apache-2.0）。
+- [Hush (khawkins98)](https://github.com/khawkins98/Hush) ![stars](https://img.shields.io/github/stars/khawkins98/Hush.svg?cacheSeconds=86400) - 本地按键听写与会议转写工具，macOS 可同时采集麦克风和系统音频（上游称 Apache-2.0 许可仍待最终确认）。
 - [OSTT](https://github.com/kristoferlund/ostt) ![stars](https://img.shields.io/github/stars/kristoferlund/ostt.svg?cacheSeconds=86400) - 面向 Linux 和 macOS 的终端听写工具，支持本地 Parakeet 或 Whisper，并可配置转写结果的输出位置。
 
 ### ASR > 多语言
 
-- [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) - 粤语语音识别微调权重，论文分别报告了朗读和自发对话结果（权重：Apache-2.0）。
+- [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) - 粤语语音识别微调权重，论文分别报告朗读和自发对话结果（权重：Apache-2.0；下载需经 Hugging Face 授权流程）。
 - [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) ![stars](https://img.shields.io/github/stars/facebookresearch/omnilingual-asr.svg?cacheSeconds=86400) - 面向 1600+ 语种的开源多语言 ASR 框架，提供 CTC/LLM-ASR 模型与推理工具。
 - [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) - 面向 25 种欧洲语言的官方多语种语音转文本模型，支持自动语种识别与时间戳输出。
 - [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-ASR.svg?cacheSeconds=86400) - 面向 52 种语言与方言的开源多语言 ASR 模型，支持语种识别、强制对齐，以及流式与离线统一推理。

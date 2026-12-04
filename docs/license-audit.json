@@ -1,0 +1,2162 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "url": "https://github.com/espnet/espnet",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ESPnet toolkit repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/espnet/espnet/blob/master/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "6afea95e3feee6ed39ecd4840662576c1f513173"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/modelscope/FunASR",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FunASR toolkit repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/modelscope/FunASR/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "26b5e09e91ef525769c209eabcf58a6e2448ddce"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA-NeMo/Speech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NVIDIA NeMo Speech code repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NVIDIA-NeMo/Speech/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/speechbrain/speechbrain",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeechBrain toolkit code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/speechbrain/speechbrain/blob/develop/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/PaddlePaddle/PaddleSpeech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "PaddleSpeech toolkit code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/izwi-ai/izwi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Izwi runtime code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/izwi-ai/izwi/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "audio.cpp runtime code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/0xShug0/audio.cpp/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "4e81240c513f45f03d26e5ce69587da1873ba3d2"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/s3prl/s3prl",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "S3PRL repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/s3prl/s3prl/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of checkpoints, datasets, or dependencies.",
+          "sourceBlob": "43704e18c4d631d1d5ae3909cec591e85639888e"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/UniSpeech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "UniSpeech repository as declared",
+          "terms": "CC-BY-SA-3.0",
+          "sources": [
+            "https://github.com/microsoft/UniSpeech/blob/main/LICENSE",
+            "https://github.com/microsoft/UniSpeech#license"
+          ],
+          "sourceBlob": "72fba99b608704e7c5f0dc5b38087c1af76ec733"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Microsoft unispeech-large-1500h-cv card's linked license",
+          "terms": "CC-BY-SA-3.0",
+          "sources": [
+            "https://huggingface.co/microsoft/unispeech-large-1500h-cv#license",
+            "https://github.com/microsoft/UniSpeech/blob/main/LICENSE"
+          ],
+          "note": "Named checkpoint card links the license; do not extrapolate to other model files."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/unilm/tree/master/wavlm",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "UniLM repository top-level code license",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/unilm/blob/master/LICENSE"
+          ],
+          "note": "Code-level evidence, not a blanket model-weight label.",
+          "sourceBlob": "ae241a567f3de21656c00c7b341a6f8701e405b3"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Microsoft wavlm-base-plus card's linked license",
+          "terms": "CC-BY-SA-3.0",
+          "sources": [
+            "https://huggingface.co/microsoft/wavlm-base-plus#license",
+            "https://github.com/microsoft/UniSpeech/blob/main/LICENSE"
+          ],
+          "note": "The official card links the UniSpeech license, not the top-level UniLM MIT file. Other checkpoints not reviewed."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/resemble-ai/chatterbox/blob/master/LICENSE"
+          ],
+          "sourceBlob": "c1e82fe06523f528c975719352c223a82c8f28ce"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official ResembleAI/chatterbox checkpoint only",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ResembleAI/chatterbox"
+          ],
+          "note": "Does not audit Nano, Turbo or multilingual variants."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/idiap/coqui-ai-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Idiap-maintained Coqui TTS toolkit",
+          "terms": "MPL-2.0",
+          "sources": [
+            "https://github.com/idiap/coqui-ai-TTS/blob/dev/LICENSE.txt"
+          ],
+          "sourceBlob": "a612ad9813b006ce81d1ee438dd784da99a54007"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Official coqui/XTTS-v2 checkpoint",
+          "terms": "Coqui Public Model License",
+          "sources": [
+            "https://huggingface.co/coqui/XTTS-v2#license",
+            "https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt"
+          ],
+          "note": "Separate model license; other Coqui checkpoints may differ."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/suno-ai/bark",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/suno-ai/bark/blob/main/LICENSE"
+          ],
+          "sourceBlob": "11aac3a9d4e5b3e8f6c8251b275895142190a40e"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Published Suno Bark checkpoint",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/suno/bark"
+          ],
+          "note": "Does not determine training data terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fishaudio/fish-speech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Current Fish Speech code",
+          "terms": "Fish Audio Community License Agreement v1.0",
+          "sources": [
+            "https://github.com/fishaudio/fish-speech/blob/main/LICENSE"
+          ],
+          "note": "Commercial permissions are conditional; hosted service requires a separate written agreement.",
+          "sourceBlob": "3109ed8be76ee63f8b79e8752deef2bce2886675"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Fish Audio Drama 3 release",
+          "terms": "Fish Audio Community License Agreement v1.0",
+          "sources": [
+            "https://huggingface.co/fishaudio/drama-3/blob/main/LICENSE",
+            "https://huggingface.co/fishaudio/drama-3#license",
+            "https://github.com/fishaudio/fish-speech#license"
+          ],
+          "note": "Full license file and card text say Community License; the Hugging Face metadata badge instead says Research License. Check release terms with publisher before relying on commercial scope."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Fish Audio S2-Pro release",
+          "terms": "Fish Audio Research License",
+          "sources": [
+            "https://huggingface.co/fishaudio/s2-pro#license"
+          ],
+          "note": "Separate license; publisher states commercial use requires separate permission."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SWivid/F5-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/SWivid/F5-TTS/blob/main/LICENSE"
+          ],
+          "sourceBlob": "98230507a05c8577744b5e6445895712fe285eff"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Official SWivid/F5-TTS pretrained weights",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/SWivid/F5-TTS",
+            "https://github.com/SWivid/F5-TTS#license"
+          ],
+          "note": "This is not the code's MIT license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OHF-Voice/piper1-gpl",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Maintained Piper engine",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/OHF-Voice/piper1-gpl/blob/main/COPYING",
+            "https://pypi.org/project/piper-tts/"
+          ],
+          "note": "The publisher states the or-later choice on the package page; voice terms are separate.",
+          "sourceBlob": "10926e87f113fb026c366866d6fa466061562870"
+        },
+        {
+          "kind": "data",
+          "status": "explicit-unknown",
+          "scope": "Huayan medium training data",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD"
+          ],
+          "note": "The voice card explicitly labels the dataset license unknown."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/openai/whisper",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/openai/whisper/blob/main/LICENSE"
+          ],
+          "sourceBlob": "d25552598bb9c5400612159ed4bab92ce12a5ce5"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Original OpenAI Whisper weights",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/openai/whisper#license",
+            "https://huggingface.co/openai/whisper-large-v3"
+          ],
+          "note": "Project README’s general declaration. The separately published openai/whisper-large-v3 card instead shows Apache-2.0; check the exact distribution. This row does not cover third-party conversions."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/oruk/oruk-fourier-2b",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Oruk Fourier 2B released checkpoint",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/oruk/oruk-fourier-2b#license"
+          ],
+          "note": "Publisher requires a separate commercial license for hosted/API use and other commercial use outside the app-specific allowances."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hex and VocaPhone workplace use",
+          "terms": "Publisher's app-specific local workplace dictation allowances",
+          "sources": [
+            "https://huggingface.co/oruk/oruk-fourier-2b#license"
+          ],
+          "note": "Not a general commercial or hosted serving permission."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sahilmahendrakar/earlybird",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sahilmahendrakar/earlybird/blob/main/LICENSE"
+          ],
+          "sourceBlob": "a2fe090730cc525d9799040caf687211d5d49789"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Earlybird-29M release",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/sahilmahendrakar/Earlybird-29M#license-and-credit"
+          ],
+          "note": "Does not license training data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kyutai-labs/hibiki",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Python and web client",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kyutai-labs/hibiki/blob/main/LICENSE-MIT",
+            "https://github.com/kyutai-labs/hibiki#license"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Rust backend",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/kyutai-labs/hibiki/blob/main/LICENSE-APACHE",
+            "https://github.com/kyutai-labs/hibiki#license"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Hibiki 2B PyTorch BF16 checkpoint",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/hibiki-2b-pytorch-bf16"
+          ],
+          "note": "Hibiki-Zero has separate restrictions."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kyutai-labs/hibiki-zero",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kyutai-labs/hibiki-zero/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Hibiki-Zero 3B PyTorch BF16 checkpoint",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/hibiki-zero-3b-pytorch-bf16"
+          ],
+          "note": "Noncommercial and share-alike."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ictnlp/NAST-S2x",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Repository code",
+          "terms": null,
+          "sources": [
+            "https://github.com/ictnlp/NAST-S2x"
+          ],
+          "note": "No code LICENSE was established from root or README; do not infer it from the model card."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NAST-S2X upstream model repository card label",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ICTNLP/NAST-S2X"
+          ],
+          "note": "Weights collection as labeled; not a separate training-data or dependency grant."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ufal/SimulStreaming",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ufal/SimulStreaming/blob/main/LICENCE.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Optional EuroLLM-9B-Instruct checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/utter-project/EuroLLM-9B-Instruct"
+          ],
+          "note": "Whisper and other selectable backends are separate."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/k2-fsa/sherpa",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/k2-fsa/sherpa/blob/master/LICENSE"
+          ],
+          "note": "Framework, not an umbrella license for downloadable models."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Nemotron Speech Streaming English 0.6B checkpoint",
+          "terms": "NVIDIA Open Model License",
+          "sources": [
+            "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+          ],
+          "note": "Do not apply the Nemotron 3.5 OpenMDW label to this checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ictnlp/StreamSpeech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ictnlp/StreamSpeech/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Linked StreamSpeech_Models checkpoint collection",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/ICTNLP/StreamSpeech_Models"
+          ],
+          "note": "No explicit weight license established; repository code terms not inherited."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/KoljaB/RealtimeSTT",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Current source Apache-2.0; releases through 1.1.2 MIT",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/KoljaB/RealtimeSTT/blob/master/LICENSE",
+            "https://github.com/KoljaB/RealtimeSTT#license"
+          ],
+          "note": "Backends keep their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/collabora/WhisperLive",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/collabora/WhisperLive/blob/main/LICENSE"
+          ],
+          "note": "No assumption about the model exports used by its multiple backends."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Mistral Voxtral Mini 4B Realtime 2602 published checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sbintuitions/hikari",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sbintuitions/hikari/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Joe-Heffer/sys2txt",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Joe-Heffer/sys2txt/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Optional weights not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Nemotron 3.5 ASR Streaming 0.6B checkpoint",
+          "terms": "OpenMDW-1.1",
+          "sources": [
+            "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+          ],
+          "note": "Scope is the exact distribution named on this card."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/dataset terms not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "whisper.cpp repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official ggerganov/whisper.cpp converted Whisper weight collection",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ggerganov/whisper.cpp"
+          ],
+          "note": "Does not cover the optional downloads from other publishers."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/argmaxinc/argmax-oss-swift",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Argmax OSS Swift repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/argmaxinc/argmax-oss-swift/blob/main/LICENSE",
+            "https://github.com/argmaxinc/argmax-oss-swift#license"
+          ],
+          "note": "Third-party software has its own notices."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Argmax WhisperKit Core ML artifact collection",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/argmaxinc/whisperkit-coreml"
+          ],
+          "note": "Does not cover other Argmax model collections."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/k2-fsa/sherpa-onnx",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "sherpa-onnx runtime code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/k2-fsa/sherpa-onnx/blob/master/LICENSE",
+            "https://k2-fsa.github.io/sherpa/onnx/pretrained_models/index.html"
+          ],
+          "note": "Runtime license does not cover the project's catalog of models."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Exact supported model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/k2-fsa/sherpa-ncnn",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "sherpa-ncnn runtime code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/k2-fsa/sherpa-ncnn/blob/master/LICENSE",
+            "https://github.com/k2-fsa/sherpa-ncnn/releases/tag/models"
+          ],
+          "note": "Runtime license does not cover separate release assets."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Exact supported model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/moonshine-ai/moonshine",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Moonshine repository code excluding core/third-party",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/moonshine-ai/moonshine/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Streaming speech-to-text and English speech-to-text; other STT weights except the listed legacy releases",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/moonshine-ai/moonshine/blob/main/LICENSE"
+          ],
+          "note": "TTS and grapheme-to-phoneme resources have separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Enumerated legacy non-streaming non-English checkpoints, including legacy Mandarin Tiny/Base",
+          "terms": "Moonshine Community License",
+          "sources": [
+            "https://github.com/moonshine-ai/moonshine/blob/main/LICENSE"
+          ],
+          "note": "Header describes non-commercial terms and lists the affected releases; section III also describes limited qualifying commercial uses. Read the full agreement rather than extrapolating MIT or blanket non-commercial terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/NeMo-Speech.cpp",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NVIDIA-authored runtime code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/LICENSE",
+            "https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/THIRD_PARTY_NOTICES.md"
+          ],
+          "note": "Third-party components retain their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NVIDIA Parakeet TDT 0.6B v3 upstream checkpoint only",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+          ],
+          "note": "Other Nemotron, Parakeet and downstream artifacts require individual checks."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cjpais/Handy",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Handy application code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/cjpais/Handy/blob/main/LICENSE",
+            "https://github.com/cjpais/Handy#license"
+          ],
+          "note": "README excludes Handy name, logo, icon, and brand assets."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Handy-distributed Parakeet Unified EN 0.6B GGUF pack only",
+          "terms": "NVIDIA Open Model License",
+          "sources": [
+            "https://huggingface.co/handy-computer/parakeet-unified-en-0.6b-gguf"
+          ],
+          "note": "Custom licensed checkpoint; not MIT and not a label for other Handy engines."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/FluidInference/FluidAudio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FluidAudio Swift toolkit code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/FluidInference/FluidAudio/blob/main/LICENSE",
+            "https://github.com/FluidInference/FluidAudio/blob/main/Documentation/Models.md"
+          ],
+          "note": "The model catalog lists multiple originating checkpoints; this code license does not cover their conversions."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Exact supported model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/canonical/myna",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Myna project code (or-later per upstream README)",
+          "terms": "AGPL-3.0-or-later",
+          "sources": [
+            "https://github.com/canonical/myna/blob/main/LICENSE",
+            "https://github.com/canonical/myna#license"
+          ],
+          "note": "No inference about individual Whisper, Parakeet, or FunASR distributions."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Exact supported model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/shimadachi/transcriptor",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Transcriptor application source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/shimadachi/transcriptor/blob/main/LICENSE",
+            "https://github.com/shimadachi/transcriptor#license"
+          ],
+          "note": "README lists distinct terms for bundled third-party components."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Exact supported model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/khawkins98/Hush",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Hush repository code; provisional upstream note",
+          "terms": null,
+          "sources": [
+            "https://github.com/khawkins98/Hush/blob/main/LICENSE",
+            "https://github.com/khawkins98/Hush#license"
+          ],
+          "note": "README says Apache 2.0 and LICENSE applies Apache-2.0 but also says the final license decision is pending; verify exact release terms before relying on it."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Exact supported model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kristoferlund/ostt",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OSTT application code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kristoferlund/ostt/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "KlangAI Pianissimo Swedish upstream model only",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/KlangAI/pianissimo-sv"
+          ],
+          "note": "This does not cover all OSTT models, converted assets, or hosted API terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "W500 published checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive#model-license"
+          ],
+          "note": "Does not determine training data terms."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face W500 files",
+          "terms": "Hugging Face login and publisher conditions",
+          "sources": [
+            "https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive"
+          ],
+          "note": "Access requirements are separate from the weight license."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-ASR",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenLM/Qwen3-ASR/blob/main/LICENSE"
+          ],
+          "sourceBlob": "c347eb5ec781d2702623e8e2b5923fa1a766a64d"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Qwen3-ASR-0.6B checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Qwen3-ASR-1.7B checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/m-bain/whisperX",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project’s upstream source",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/m-bain/whisperX/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Optional pyannote community-1 diarization pipeline",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/pyannote/speaker-diarization-community-1"
+          ],
+          "note": "Alignment and ASR models have separate terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Optional pyannote community-1 model files",
+          "terms": "Hugging Face gated agreement",
+          "sources": [
+            "https://huggingface.co/pyannote/speaker-diarization-community-1"
+          ],
+          "note": "Publisher requires contact-information sharing; this is not an added CC-BY use restriction."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/linto-ai/whisper-timestamped",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Cataloged project’s upstream source",
+          "terms": null,
+          "sources": [
+            "https://github.com/linto-ai/whisper-timestamped/blob/master/LICENSE",
+            "https://github.com/linto-ai/whisper-timestamped/blob/master/whisper_timestamped/transcribe.py",
+            "https://github.com/linto-ai/whisper-timestamped/blob/master/setup.py"
+          ],
+          "note": "Root LICENSE is AGPL v3 text, but transcribe.py declares GPLv3 and setup.py uses that metadata. Do not assume one code-scope or or-later label without upstream clarification."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project’s upstream source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Systran CTranslate2 faster-whisper-large-v3 conversion, publisher card label",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/Systran/faster-whisper-large-v3"
+          ],
+          "note": "This card does not establish the terms of other conversions."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/speaches-ai/speaches",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project’s upstream source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/speaches-ai/speaches/blob/master/LICENSE",
+            "https://github.com/speaches-ai/speaches#features"
+          ],
+          "note": "Serves multiple selectable ASR/TTS weights; repository license is for the server code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/rpdrewes/whisper-websocket-server",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project’s upstream source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/rpdrewes/whisper-websocket-server/blob/main/LICENSE"
+          ],
+          "note": "The server license is not a grant for upstream recognizer weights."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/litongjava/whisper-cpp-server",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project’s upstream source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/litongjava/whisper-cpp-server/blob/main/LICENSE"
+          ],
+          "note": "The server license is not a grant for separately downloaded models."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional model artifacts not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Vaibhavs10/insanely-fast-whisper",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project’s upstream source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Vaibhavs10/insanely-fast-whisper/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Upstream openai/whisper-large-v3, named as CLI checkpoint",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/openai/whisper-large-v3",
+            "https://github.com/openai/whisper#license"
+          ],
+          "note": "Hugging Face card metadata says Apache-2.0; OpenAI Whisper GitHub README states MIT for its code and weights. Preserve both source declarations; do not resolve without exact distribution clarification."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QuentinFuxa/WhisperLiveKit",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project’s upstream source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QuentinFuxa/WhisperLiveKit/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "qfuxa/qwen3-asr-0.6b-streaming published audio tower only",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/qfuxa/qwen3-asr-0.6b-streaming"
+          ],
+          "note": "Other supported engines, translation and diarization checkpoints are outside this row."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets not reviewed in this batch",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/timekettle/Babelfish-SimulST",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/timekettle/Babelfish-SimulST/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher's released Babelfish weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/timekettle/Babelfish-SimulST#license"
+          ],
+          "note": "Speech-to-text weights; separate demo ASR/TTS are outside this release."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Tencent-Hunyuan/Hy-SimulMT",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Tencent's released inference-enabling code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Tencent-Hunyuan/Hy-SimulMT/blob/main/LICENSE-Hy-SimulMT.txt"
+          ],
+          "note": "Third-party components retain their own terms.",
+          "sourceBlob": "df9a99bc97810e3a6066f8b49fd84d1526c88f8e"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official Hy-SimulMT-30B-A3B BF16 checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/tencent/Hy-SimulMT-30B-A3B"
+          ],
+          "note": "Scope excludes other separately distributed variants."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/12",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "OpenSLR LibriSpeech release",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://www.openslr.org/12"
+          ],
+          "note": "Does not determine terms of models trained on this corpus."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/fleurs",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Google FLEURS dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/google/fleurs#licensing-information"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/CAiRE/ASCEND",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ASCEND dataset release",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/CAiRE/ASCEND#licensing-information"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/BAAI/CS-Dialogue",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "CS-Dialogue dataset release",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/BAAI/CS-Dialogue"
+          ],
+          "note": "Noncommercial terms apply even though the dataset can be downloaded."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/TaurenMountain/WenetSpeech-Formal",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WenetSpeech-Formal labeled dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/TaurenMountain/WenetSpeech-Formal#license"
+          ],
+          "note": "Label covers the dataset release, not downstream model weights."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://zenodo.org/records/7068130",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Zenodo VIVOS deposit",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://zenodo.org/records/7068130"
+          ],
+          "note": "The deposit also states academic use only; retain the upstream wording rather than flattening the terms."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/UBC-NLP/Casablanca",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Casablanca dataset release",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/UBC-NLP/Casablanca"
+          ],
+          "note": "Do not treat this as permission to distribute adapted material."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/MultiTalk/MultiTalkBench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Linked evaluation repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/multitalk-ai/MultiTalk/blob/main/LICENSE"
+          ],
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MultiTalkBench data release",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/MultiTalk/MultiTalkBench"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/speechcolab/GigaSpeechBench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "GigaSpeechBench dataset as published",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/speechcolab/GigaSpeechBench"
+          ],
+          "note": "Do not infer terms of associated corpora or external artifacts."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/inworld-ai/sava",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Released inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/inworld-ai/sava/blob/main/LICENSE"
+          ],
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher SAVA checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/inworld/sava#license"
+          ],
+          "note": "The published terms do not establish any training data or recipe license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
