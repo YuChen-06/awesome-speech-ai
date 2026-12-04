@@ -11482,6 +11482,348 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/hubertsiuzdak/snac",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SNAC GitHub implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/hubertsiuzdak/snac/blob/main/LICENSE"
+          ],
+          "note": "Repository source only.",
+          "sourceBlob": "5b02ad54f3b9bf9ebfc6ada15c330e07e5176ae7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "hubertsiuzdak SNAC 24, 32 and 44 kHz publisher deposits",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/hubertsiuzdak/snac_24khz",
+            "https://huggingface.co/hubertsiuzdak/snac_32khz",
+            "https://huggingface.co/hubertsiuzdak/snac_44khz"
+          ],
+          "note": "Each linked publisher deposit declares MIT independently of the code; no grant inferred for conversion mirrors or input audio."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/jishengpeng/WavTokenizer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WavTokenizer GitHub implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/jishengpeng/WavTokenizer/blob/main/LICENSE"
+          ],
+          "note": "The repository license does not automatically cover third-party checkpoints or corpora.",
+          "sourceBlob": "49335bb6e0fa7bf3a354e890975a725a897a4eb3"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "novateur WavTokenizer and WavTokenizer-large-speech-75token publisher deposits",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/novateur/WavTokenizer",
+            "https://huggingface.co/novateur/WavTokenizer-large-speech-75token"
+          ],
+          "note": "Both deposits declare MIT. Other releases, derivatives and underlying recordings were not checked."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zhenye234/X-Codec-2.0",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "X-Codec-2.0 GitHub implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/zhenye234/X-Codec-2.0/blob/main/LICENSE"
+          ],
+          "note": "No grant inferred for separately hosted checkpoints.",
+          "sourceBlob": "ec2d7a448d3294011ea7cab32ec5aa100d1041c0"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "HKUSTAudio/xcodec2 and Transformers-native HKUSTAudio/xcodec2-hf deposits",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/HKUSTAudio/xcodec2",
+            "https://huggingface.co/HKUSTAudio/xcodec2-hf"
+          ],
+          "note": "Both publisher model pages declare noncommercial terms. Does not cover other X-Codec versions, separately hosted checkpoints, or training audio."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Stability-AI/stable-codec",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Stable Codec GitHub implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Stability-AI/stable-codec/blob/main/LICENSE"
+          ],
+          "note": "Repository README expressly distinguishes the model's license.",
+          "sourceBlob": "f119f94cf2ec8269020dd0d8140a4c4b83cc65a1"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "stabilityai/stable-codec-speech-16k published model deposit",
+          "terms": "Stability AI Community License Agreement",
+          "sources": [
+            "https://github.com/Stability-AI/stable-codec/blob/main/README.md",
+            "https://huggingface.co/stabilityai/stable-codec-speech-16k/blob/main/LICENSE.md",
+            "https://huggingface.co/stabilityai/stable-codec-speech-16k"
+          ],
+          "note": "The attached agreement has a revenue threshold and attribution/redistribution conditions. The card gives contradictory summaries near the threshold; use the attached agreement, not the card's shorthand."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Stable Codec speech-16k files on Hugging Face",
+          "terms": "Hugging Face gate and publisher assent",
+          "sources": [
+            "https://huggingface.co/stabilityai/stable-codec-speech-16k"
+          ],
+          "note": "The public card requires sign-in and acceptance of the publisher terms before access to model files."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/openvpi/DiffSinger",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenVPI DiffSinger fork source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/openvpi/DiffSinger/blob/main/LICENSE"
+          ],
+          "note": "Scope is this fork, not other repositories with the DiffSinger name, voicebanks or pretrained vocoders.",
+          "sourceBlob": "58b657fc9a4e30fe06d95d0f6c23fe0bef699874"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "OpenVPI pretrained vocoder releases explicitly labeled noncommercial ShareAlike",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://github.com/openvpi/vocoders/releases"
+          ],
+          "note": "Scope is the publisher's identified vocoder weights for DiffSinger inference, not arbitrary third-party voicebanks; release notices may contain more terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nnsvs/nnsvs",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NNSVS toolkit implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/nnsvs/nnsvs/blob/master/LICENSE"
+          ],
+          "note": "The toolkit grant does not license external or user-created voicebanks, model deposits or corpora.",
+          "sourceBlob": "22bf3e7c97541ea10d108f94665e511feaeab03b"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model, voicebank or weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/openutau/OpenUtau",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenUtau editor source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/openutau/OpenUtau/blob/master/LICENSE.txt"
+          ],
+          "note": "Separate dependency, plugin, resampler, engine and singer-asset terms are not covered by this source record.",
+          "sourceBlob": "4fd6a32829054a6c0671d7d7f032a0b3a139a4a9"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model, voicebank or weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/r9y9/sinsy",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Sinsy v0.92 synthesis source in the mirrored src distribution",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/r9y9/sinsy/blob/master/src/COPYING",
+            "https://github.com/r9y9/sinsy/blob/master/src/README"
+          ],
+          "note": "Upstream calls this Modified BSD and provides the three-clause notice. This scope does not cover external synthesis engines, online service or voice databases.",
+          "sourceBlob": "854f722c4dd9e2938a934c70fd0f60416a1b87df"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model, voicebank or weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/LiuYunPlayer/TuneLab",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "TuneLab editor source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/LiuYunPlayer/TuneLab/blob/master/LICENSE.txt"
+          ],
+          "note": "Third-party synthesis engines, extensions, installers' bundled components and voices are outside this source scope.",
+          "sourceBlob": "72fa8ac67c56b411deb840e2c5ff1d9e20044ba3"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model, voicebank or weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sdercolin/utaformatix3",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "utaformatix3 format-conversion implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sdercolin/utaformatix3/blob/master/LICENSE.md"
+          ],
+          "note": "Does not change rights to the voicebanks, projects or other content converted by the tool.",
+          "sourceBlob": "82ec160d4fa8257b0fbd1d3674ea5b488db3ac1c"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model, voicebank or weights terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent training corpus, recordings and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
