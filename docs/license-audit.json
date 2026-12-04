@@ -13318,6 +13318,439 @@
           "note": "The card expressly preserves exceptions. This record does not override separately stated source or component terms."
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/santhosh-005/tamil-eot",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "TamilEOT annotations, boundaries, segmentation and splits",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/santhosh-005/tamil-eot#licensing-and-citation"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "SPRING_INX Tamil R1 speech as included in the TamilEOT release",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/santhosh-005/tamil-eot#licensing-and-citation"
+          ],
+          "note": "The card attributes the source audio to SPRING Lab at IIT Madras; this does not generalize to other SPRING_INX releases."
+        }
+      ]
+    },
+    {
+      "url": "https://mlcommons.org/datasets/multilingual-spoken-words/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MLCommons full MSWC corpus, Microset, metadata and the listed language releases",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://mlcommons.org/datasets/multilingual-spoken-words/"
+          ],
+          "note": "The publisher declares the grant for these downloads."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Cloudflare, Alibaba and Google mirror use",
+          "terms": "Publisher-stated mirror-access agreement",
+          "sources": [
+            "https://mlcommons.org/datasets/multilingual-spoken-words/"
+          ],
+          "note": "The publisher says users of these mirrors must agree not to determine speaker identity; this is separately recorded from the dataset license."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/GTSinger/GTSinger",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "GTSinger corpus deposit",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/GTSinger/GTSinger",
+            "https://github.com/AaronZ345/GTSinger/blob/main/dataset_license.md"
+          ],
+          "note": "The publisher links separate additional terms; the dataset license is not a grant for implementation code or checkpoints.",
+          "sourceBlob": "c5dced3ca87433d76c157bb871d4fd5c247d1ed4"
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Publisher-stated assent to GTSinger dataset terms",
+          "terms": "Additional terms in linked GTSinger dataset agreement",
+          "sources": [
+            "https://huggingface.co/datasets/GTSinger/GTSinger",
+            "https://github.com/AaronZ345/GTSinger/blob/main/dataset_license.md"
+          ],
+          "note": "The card says use constitutes acceptance. The separate document includes responsibility, authorization and citation statements and refers to M4Singer authors in its indemnity wording; no account gate inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/DNS-Challenge",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DNS Challenge GitHub repository software",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/DNS-Challenge/blob/master/LICENSE-CODE",
+            "https://github.com/microsoft/DNS-Challenge/blob/master/README.md#code-license"
+          ],
+          "note": "The CC BY repository file applies to documentation and other in-repository content, not this separately licensed software.",
+          "sourceBlob": "3d8b93bc7987d14c848448c089e2ae15311380d7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Named DNS source datasets and their component terms",
+          "terms": "Original source-specific terms",
+          "sources": [
+            "https://github.com/microsoft/DNS-Challenge/blob/master/README.md#dataset-licenses",
+            "https://datashare.ed.ac.uk/handle/10283/2791",
+            "https://zenodo.org/records/1227121"
+          ],
+          "note": "Microsoft expressly preserves source terms and lists them by component. The documentation license is not a blanket grant for all releases, source recordings or resulting mixtures."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/AEC-Challenge",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AEC Challenge GitHub repository software",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/AEC-Challenge/blob/main/LICENSE",
+            "https://github.com/microsoft/AEC-Challenge/blob/main/README.md#code-license"
+          ],
+          "sourceBlob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Named clean-speech and noise inputs covered by AEC's component notice",
+          "terms": "Original source-specific terms",
+          "sources": [
+            "https://github.com/microsoft/AEC-Challenge/blob/main/README.md#dataset-licenses",
+            "https://datashare.ed.ac.uk/handle/10283/2791",
+            "https://zenodo.org/records/1227121"
+          ],
+          "note": "The README says datasets retain original terms; does not establish a common grant for all separate real/synthetic sets, years, or generated mixtures."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Independently downloaded AEC challenge archives beyond the listed inputs",
+          "terms": null,
+          "sources": [
+            "https://github.com/microsoft/AEC-Challenge/blob/main/README.md#dataset-licenses",
+            "https://github.com/microsoft/AEC-Challenge/tree/main/datasets"
+          ],
+          "note": "No single license for every downloaded archive or recording was established by the checked materials."
+        }
+      ]
+    },
+    {
+      "url": "https://claritychallenge.org/docs/cec3/cec3_intro",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "PyClarity v0.5.1 software linked by the CEC3 download instructions",
+          "terms": "MIT",
+          "sources": [
+            "https://claritychallenge.org/docs/cec3/cec3_download",
+            "https://github.com/claritychallenge/clarity/blob/v0.5.1/LICENSE"
+          ],
+          "sourceBlob": "ec6a8ec8f135c4c6bc3db093bf9646a8c045499d"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Official CEC3 Zenodo Task 1, Task 2 and Task 3 deposits",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://zenodo.org/records/17063943",
+            "https://zenodo.org/records/17063979",
+            "https://zenodo.org/records/17063983"
+          ],
+          "note": "These are the checked release records, not an assertion about every CEC3 evaluation, MyAirBridge archive, raw source, or earlier challenge."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Other CEC3 archive versions and evaluation materials",
+          "terms": null,
+          "sources": [
+            "https://claritychallenge.org/docs/cec3/cec3_download",
+            "https://claritychallenge.org/docs/cec3/taking_part/cec3_rules"
+          ],
+          "note": "Packaging and competition rules do not establish a release-level license for unverified archives."
+        }
+      ]
+    },
+    {
+      "url": "http://wham.whisper.ai/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Website-published WHAM! noise materials",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://wham.whisper.ai/",
+            "https://www.isca-archive.org/interspeech_2019/wichern19_interspeech.pdf"
+          ],
+          "note": "The publisher site identifies CC BY-NC 4.0 and supplies noise, not the licensed WSJ0 speech; the authors' paper separately describes the noise and recipe release."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "WSJ0 source speech needed by WHAM! and WHAMR! recipes",
+          "terms": "LDC User Agreement for Non-Members",
+          "sources": [
+            "https://wham.whisper.ai/WHAM_README.html",
+            "https://wham.whisper.ai/WHAMR_README.html",
+            "https://catalog.ldc.upenn.edu/LDC93S6A"
+          ],
+          "note": "LDC lists this non-member route; member-specific terms were not checked. The noise license does not replace the WSJ0 grant."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Generated WHAM! and WHAMR! mixtures and separately repackaged copies",
+          "terms": null,
+          "sources": [
+            "https://wham.whisper.ai/WHAM_README.html",
+            "https://wham.whisper.ai/WHAMR_README.html"
+          ],
+          "note": "The source dependencies are identifiable; a blanket redistribution license covering every generated mixture or third-party package was not established."
+        }
+      ]
+    },
+    {
+      "url": "https://datashare.ed.ac.uk/handle/10283/2791",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate implementation terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Edinburgh DataShare VoiceBank + DEMAND noisy speech database deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://datashare.ed.ac.uk/handle/10283/2791",
+            "https://datashare.ed.ac.uk/server/api/core/bitstreams/7e7bc32f-e94a-436a-8e97-416a972c7e1a/content"
+          ],
+          "note": "The repository's attached end-user license explicitly uses CC BY 4.0. This is not a license for independently acquired source corpora, other versions, or repackaged copies."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/chenzhuo1011/libri_css",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LibriCSS evaluation repository software and associated documentation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/chenzhuo1011/libri_css/blob/master/LICENSE",
+            "https://github.com/chenzhuo1011/libri_css/blob/master/README.md"
+          ],
+          "sourceBlob": "94fd0352c28e781119694cc74c3478f350017a2e"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Original LibriSpeech corpus from OpenSLR",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://www.openslr.org/12/",
+            "https://github.com/chenzhuo1011/libri_css/blob/master/README.md"
+          ],
+          "note": "The source corpus grant is separate from that of the LibriCSS acoustic replay archive."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "LibriCSS published meeting replay recordings",
+          "terms": null,
+          "sources": [
+            "https://github.com/chenzhuo1011/libri_css/blob/master/README.md",
+            "https://github.com/chenzhuo1011/libri_css/blob/master/LICENSE",
+            "https://www.openslr.org/12/"
+          ],
+          "note": "The repository describes availability and licenses its evaluation software; no separate grant specifically naming the replayed recordings was verified."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/mandipgoswami/rir-mega-speech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Separately linked rirbench evaluation suite and portal source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/mandip42/rirmega-benchmark/blob/main/LICENSE",
+            "https://github.com/mandip42/rirmega-benchmark#license"
+          ],
+          "note": "This scopes to the linked benchmark code, not every data generation script or hosted service.",
+          "sourceBlob": "a27f7ab3b8a66d47a8942c386bb43afad1902085"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate weight and checkpoint terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "RIR-Mega-Speech derived reverberant speech deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/mandipgoswami/rir-mega-speech#license",
+            "https://www.openslr.org/12/"
+          ],
+          "note": "The exact speech card declares CC BY 4.0 for the derived speech; underlying room-response material is distinct."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Independently sourced RIR-Mega impulse responses beyond the exact speech deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/mandipgoswami/rir-mega-speech#license",
+            "https://huggingface.co/datasets/mandipgoswami/rirmega",
+            "https://github.com/mandip42/rirmega-benchmark#license"
+          ],
+          "note": "The speech card reports MIT for its RIR input; the current RIRmega card treats v1 audio and NC v2 metadata separately. The broad benchmark README uses NC wording for RIR-Mega datasets. Do not infer a common grant for all versions."
+        }
+      ]
     }
   ]
 }
