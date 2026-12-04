@@ -15744,6 +15744,498 @@
           "note": "The card identifies the license only as other; its card and file listing did not establish exact dataset permissions or identify a linked license text. Do not substitute Sarvam API or model terms."
         }
       ]
+    },
+    {
+      "url": "https://github.com/ttsds/ttsds",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "TTSDS evaluation package source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ttsds/ttsds",
+            "https://github.com/ttsds/ttsds/blob/main/pyproject.toml"
+          ],
+          "note": "Author README and package manifest identify the toolkit license; not a grant for datasets or external models."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Daisy multilingual dataset-building pipeline source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ttsds/daisy/blob/main/README.md"
+          ],
+          "note": "Named companion pipeline only."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "TTSDS2 publisher listening-test ratings deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/ttsds/listening_test",
+            "https://arxiv.org/abs/2506.19441"
+          ],
+          "note": "Named ratings deposit only, not a determination of rights in referenced source recordings, model outputs or all benchmark artifacts."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Daisy reference audio and third-party source media",
+          "terms": null,
+          "sources": [
+            "https://github.com/ttsds/daisy/blob/main/README.md",
+            "https://github.com/ttsds/daisy/blob/main/data_summary.md"
+          ],
+          "note": "Source listing includes many media providers; the pipeline's MIT grant does not establish a uniform license for the audio."
+        }
+      ]
+    },
+    {
+      "url": "https://sites.google.com/view/voicemos-challenge/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Official VoiceMOS Challenge 2026 baseline repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/voicemos-challenge/vmc2026-baselines/blob/main/LICENSE",
+            "https://github.com/voicemos-challenge/vmc2026-baselines/blob/main/README.md"
+          ],
+          "note": "Not a series-wide grant for other editions, checkpoints or participant implementations.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Blizzard samples referenced by VoiceMOS 2022 BVCC release",
+          "terms": "Publisher states Blizzard samples may not be redistributed",
+          "sources": [
+            "https://zenodo.org/records/10691660"
+          ],
+          "note": "The linked deposit excludes those samples, and gives separate retrieval instructions."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "VoiceMOS 2022 deposited data and other challenge editions beyond explicit exclusions",
+          "terms": null,
+          "sources": [
+            "https://zenodo.org/records/10691660",
+            "https://sites.google.com/view/voicemos-challenge/resources"
+          ],
+          "note": "The series distributes tracks via separate sources; no common reusable license was established."
+        },
+        {
+          "kind": "access",
+          "status": "unclear",
+          "scope": "Current access to VoiceMOS 2026 Track 2 and Track 3 synthesized samples",
+          "terms": null,
+          "sources": [
+            "https://sites.google.com/view/voicemos-challenge/resources"
+          ],
+          "note": "The organizer describes a license-form route ending September 30, 2026, with public release in progress; current access was not verified."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/WenetSpeech-Chuan#benchmark",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "WenetSpeech-Chuan repository pipeline and benchmark-related source",
+          "terms": null,
+          "sources": [
+            "https://github.com/ASLP-lab/WenetSpeech-Chuan/blob/main/readme.md",
+            "https://github.com/ASLP-lab/WenetSpeech-Chuan"
+          ],
+          "note": "Repository describes the pipeline but separate checked root sources did not establish source terms; do not copy the dataset declaration."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WSC-Eval publisher deposit with ASR and TTS subsets",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/WSC-Eval",
+            "https://github.com/ASLP-lab/WenetSpeech-Chuan/blob/main/readme.md"
+          ],
+          "note": "Both benchmark links point to this combined deposit; the declaration is not independent clearance of upstream recordings."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WenetSpeech-Yue/WenetSpeech-Pipe repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/WenetSpeech-Yue/blob/main/LICENSE",
+            "https://github.com/ASLP-lab/WenetSpeech-Yue/blob/main/README.md"
+          ],
+          "note": "Does not supersede the noncommercial dataset cards.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "WSYue-ASR-eval publisher dataset",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/WSYue-ASR-eval"
+          ],
+          "note": "Exact ASR evaluation deposit, not the training corpus."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "WSYue-TTS-eval publisher dataset",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/WSYue-TTS-eval",
+            "https://aslp-lab.github.io/WenetSpeech-Yue/"
+          ],
+          "note": "Checked the distinct TTS card; the current root README mistakenly links both benchmark labels to the ASR deposit."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WenetSpeech-Wu-Repo project source, separate from dataset deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/WenetSpeech-Wu-Repo/blob/main/LICENSE",
+            "https://github.com/ASLP-lab/WenetSpeech-Wu-Repo/blob/main/README.md"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Named Wu Speech Understanding and Speech Generation model deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/WenetSpeech-Wu-Speech-Understanding",
+            "https://huggingface.co/ASLP-lab/WenetSpeech-Wu-Speech-Generation"
+          ],
+          "note": "Publisher-level declarations for these two named model-family deposits, not independent clearance of every inherited base model."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WenetSpeech-Wu-Bench publisher deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench",
+            "https://github.com/ASLP-lab/WenetSpeech-Wu-Repo/blob/main/README.md"
+          ],
+          "note": "Named benchmark deposit, separate from the training corpus and underlying sources."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QuechuaBase/asr-puno-quechua",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Puno Quechua ASR training and evaluation source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QuechuaBase/asr-puno-quechua/blob/main/LICENSE",
+            "https://github.com/QuechuaBase/asr-puno-quechua/blob/main/README.md"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "QuechuaBase xls-r-cpt-qxp-cv26-silver checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/QuechuaBase/xls-r-cpt-qxp-cv26-silver"
+          ],
+          "note": "Exact CPT release only; not inferred for the second linked checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Common Voice Puno Quechua Scripted Speech 26.0 and Spontaneous Speech 4.0 and derived splits/transcripts",
+          "terms": "CC0-1.0",
+          "sources": [
+            "https://github.com/QuechuaBase/asr-puno-quechua/blob/main/README.md",
+            "https://github.com/QuechuaBase/asr-puno-quechua/blob/main/data/README.md"
+          ],
+          "note": "Project documents the two exact audio releases and distinct access agreement. Repository does not redistribute Common Voice audio."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Separate Puno Quechua out-of-domain evaluation recordings",
+          "terms": null,
+          "sources": [
+            "https://github.com/QuechuaBase/asr-puno-quechua/blob/main/data/README.md"
+          ],
+          "note": "Project flags each recording's original source/license or permission as a TODO; no OOD grant inferred."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Original Mozilla Data Collective audio access",
+          "terms": "Account and Data Usage Agreement; documented no re-identification or redistribution",
+          "sources": [
+            "https://github.com/QuechuaBase/asr-puno-quechua/blob/main/data/README.md"
+          ],
+          "note": "Access terms are recorded separately from the stated CC0 label; no agreement accepted."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Whisper-RIR-Mega benchmark curation and build repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mandip42/whisper-rirmega-bench/blob/main/README.md",
+            "https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench/raw/main/README.md"
+          ],
+          "note": "README declares MIT for curation; no blanket license inferred for acoustic components."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher whisper-medium-rirmega fine-tuned checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/mandipgoswami/whisper-medium-rirmega"
+          ],
+          "note": "Publisher card for this named checkpoint only."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Whisper-RIR-Mega benchmark card declaration",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench/raw/main/README.md"
+          ],
+          "note": "Header label is scoped by the same card's component terms: RIR audio follows RIR-Mega terms; do not read the header as blanket clearance."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "LibriSpeech test-clean speech component",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench/raw/main/README.md",
+            "https://www.openslr.org/12"
+          ],
+          "note": "The benchmark card names this upstream speech component."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "RIR-Mega v2 metadata and QC artifacts",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/mandipgoswami/rirmega#license"
+          ],
+          "note": "The source card explicitly limits this notice to metadata and QC and points RIR audio back to v1 terms."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "RIR-Mega v2 room-impulse-response audio used in reverberant pairs",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/mandipgoswami/rirmega#license",
+            "https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench/raw/main/README.md"
+          ],
+          "note": "The component refers to upstream v1 audio terms, which were not separately verified; do not apply either the benchmark's header or the v2 metadata license to that audio."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sarulab-speech/UTMOS22",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "UTMOS22 repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sarulab-speech/UTMOS22/blob/master/LICENSE",
+            "https://github.com/sarulab-speech/UTMOS22/blob/master/README.md"
+          ],
+          "sourceBlob": "f899c1d8b04bd092c1bc106c139b05b327caca01"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Official UTMOS22 strong learner Main and OOD Drive files",
+          "terms": null,
+          "sources": [
+            "https://github.com/sarulab-speech/UTMOS22/blob/master/strong/README.md",
+            "https://github.com/sarulab-speech/UTMOS22/blob/master/LICENSE"
+          ],
+          "note": "The README links separate files without an express deposit-wide terms statement; SpeechMOS documents the MIT derivation of one repackaged checkpoint, not every Drive file."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "VoiceMOS Challenge 2022 Main Track training data",
+          "terms": null,
+          "sources": [
+            "https://github.com/sarulab-speech/UTMOS22/blob/master/README.md",
+            "https://zenodo.org/records/10691660"
+          ],
+          "note": "Training data follows the VoiceMOS deposit and its component restrictions, not UTMOS22 repository MIT."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/tarepan/SpeechMOS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeechMOS wrapper repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/tarepan/SpeechMOS",
+            "https://github.com/tarepan/SpeechMOS/blob/v1.2.0/LICENSE"
+          ],
+          "sourceBlob": "f996375cd569b8ffbd174e9e3ea0804b95cedfba"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "SpeechMOS utmos22_strong_step7459_v1.pt repackaged checkpoint",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/tarepan/SpeechMOS/blob/v1.2.0/hubconf.py",
+            "https://github.com/tarepan/SpeechMOS/releases"
+          ],
+          "note": "The Torch Hub configuration expressly attributes this one derivative checkpoint to official UTMOS22 under MIT; no broad grant for other weight assets."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sjtuayj/OpenSTBench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenSTBench original repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sjtuayj/OpenSTBench/blob/main/LICENSE",
+            "https://github.com/sjtuayj/OpenSTBench/blob/main/README.md"
+          ],
+          "sourceBlob": "e23dffa270e59d3ba4a688ef22e3d78a34560496"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenSTBench latency code adapted from SimulEval",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://github.com/sjtuayj/OpenSTBench/blob/main/THIRD_PARTY_NOTICES.md"
+          ],
+          "note": "Maintainer notice explicitly assigns the adapted portions to separate terms."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenSTBench evaluator code adapted from MetricX",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sjtuayj/OpenSTBench/blob/main/THIRD_PARTY_NOTICES.md"
+          ],
+          "note": "Maintainer notice explicitly identifies the adapted evaluator file."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "External evaluation checkpoints referenced by the toolkit",
+          "terms": null,
+          "sources": [
+            "https://github.com/sjtuayj/OpenSTBench/blob/main/README.md",
+            "https://github.com/sjtuayj/OpenSTBench/blob/main/THIRD_PARTY_NOTICES.md"
+          ],
+          "note": "Original software MIT does not cover independently obtained model artifacts."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "OpenSTBench LibriTTS-derived paired speaker set",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/ayj111/openstbench-paired-set#license-and-terms",
+            "https://github.com/sjtuayj/OpenSTBench/blob/main/README.md"
+          ],
+          "note": "Exact card labels this mixed deposit as other and directs readers to underlying sources and synthesis-component terms; no single reuse grant inferred."
+        }
+      ]
     }
   ]
 }
