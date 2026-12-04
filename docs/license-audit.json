@@ -16619,6 +16619,467 @@
           "note": "Training instructions mention an external example, but no single released corpus and reuse grant were established."
         }
       ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-Omni",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Qwen2.5-Omni GitHub source and examples",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenLM/Qwen2.5-Omni/blob/main/LICENSE"
+          ],
+          "note": "Repository grant, separate from each checkpoint deposit.",
+          "sourceBlob": "9b1dd49441cd594560125cc7d79e886d0816cd8f"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official 7B, 7B-AWQ and 7B-GPTQ-Int4 checkpoint deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen2.5-Omni-7B/blob/main/LICENSE",
+            "https://huggingface.co/Qwen/Qwen2.5-Omni-7B-AWQ/blob/main/LICENSE",
+            "https://huggingface.co/Qwen/Qwen2.5-Omni-7B-GPTQ-Int4/blob/main/LICENSE"
+          ],
+          "note": "Each checked named deposit links its own license. Does not cover the 3B or third-party conversions."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Official Qwen2.5-Omni-3B checkpoint and materials in its deposit",
+          "terms": "Qwen Research License Agreement (noncommercial research or evaluation)",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/LICENSE",
+            "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+          ],
+          "note": "Exact 3B release restricts use to noncommercial purposes unless separately licensed. Do not apply the GitHub or 7B terms here."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Complete Qwen2.5-Omni training data",
+          "terms": null,
+          "sources": [
+            "https://github.com/QwenLM/Qwen2.5-Omni/blob/main/README.md",
+            "https://arxiv.org/abs/2503.20215"
+          ],
+          "note": "Technical material describes training and lists evaluation benchmarks; no uniform grant for the complete training mixture was established."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/baichuan-inc/Baichuan-Audio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Baichuan-Audio first-party GitHub code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/baichuan-inc/Baichuan-Audio/blob/main/LICENSE"
+          ],
+          "note": "README credits third-party implementations and vocoder; no blanket grant inferred for them.",
+          "sourceBlob": "81f3e2374f924916d1f74409600bf8926e6f2017"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Baichuan-Audio-Base and Baichuan-Audio-Instruct publisher checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/baichuan-inc/Baichuan-Audio-Base/raw/main/README.md",
+            "https://huggingface.co/baichuan-inc/Baichuan-Audio-Instruct/raw/main/README.md",
+            "https://github.com/baichuan-inc/Baichuan-Audio/blob/main/README.md"
+          ],
+          "note": "Model-specific terms are identified by both cards and the repository README."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Named OpenAudioBench evaluation deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/baichuan-inc/OpenAudioBench/raw/main/README.md",
+            "https://github.com/baichuan-inc/Baichuan-Audio/blob/main/README.md"
+          ],
+          "note": "The verified card describes its evaluation components but does not state a single reusable license for that deposit or convey new rights in its constituent sources."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Complete Baichuan-Audio pretraining mixture",
+          "terms": null,
+          "sources": [
+            "https://github.com/baichuan-inc/Baichuan-Audio/blob/main/README.md",
+            "https://arxiv.org/abs/2502.17239"
+          ],
+          "note": "README describes sources and advertises a future training-data release; no exact deposited complete corpus and scoped terms were established."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ictnlp/LLaMA-Omni",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LLaMA-Omni first-party GitHub implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ictnlp/LLaMA-Omni/blob/main/LICENSE"
+          ],
+          "note": "The README expressly distinguishes the model's usage conditions.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "ICTNLP Llama-3.1-8B-Omni original checkpoint",
+          "terms": "Publisher terms: academic research only; no commercial use",
+          "sources": [
+            "https://huggingface.co/ICTNLP/Llama-3.1-8B-Omni/raw/main/README.md",
+            "https://github.com/ictnlp/LLaMA-Omni/blob/main/README.md"
+          ],
+          "note": "Exact deposit metadata says other; model and repository READMEs explicitly describe the restriction. Does not replace relevant Llama base terms."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "ICTNLP InstructS2S-200K linked multi-turn deposit",
+          "terms": "CC-BY-NC-4.0; publisher states academic research only",
+          "sources": [
+            "https://huggingface.co/datasets/ICTNLP/InstructS2S-200K/blob/main/README.md",
+            "https://github.com/ictnlp/LLaMA-Omni/blob/main/README.md"
+          ],
+          "note": "The prior Multiturn-Speech-Conversations URL redirects to this named release. No terms inferred for prior recordings or a complete training mixture."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/inclusionAI/Ming-UniAudio",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Ming-UniAudio first-party GitHub source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/inclusionAI/Ming-UniAudio/blob/main/LICENSE"
+          ],
+          "note": "Do not apply this repository grant to checkpoints or benchmark data.",
+          "sourceBlob": "fc637dcc53bd81e03b6b896e632eee77b0e4ccae"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Ming-UniAudio 16B-A3B and 16B-A3B-Edit checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/inclusionAI/Ming-UniAudio-16B-A3B/raw/main/README.md",
+            "https://huggingface.co/inclusionAI/Ming-UniAudio-16B-A3B-Edit/raw/main/README.md"
+          ],
+          "note": "Exact publisher card declarations; no independent blanket rights in component outputs."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "MingTok-Audio companion tokenizer deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/inclusionAI/MingTok-Audio",
+            "https://github.com/inclusionAI/Ming-UniAudio/blob/main/README.md"
+          ],
+          "note": "The exact card labels its model Apache 2.0 and separately identifies the code repository as MIT."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Ming-Freeform-Audio-Edit-Benchmark publisher evaluation deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/inclusionAI/Ming-Freeform-Audio-Edit-Benchmark",
+            "https://github.com/inclusionAI/Ming-UniAudio/blob/main/README.md"
+          ],
+          "note": "Exact benchmark card declaration is not a training data grant or clearance of underlying audio."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Ming-UniAudio complete training corpora",
+          "terms": null,
+          "sources": [
+            "https://github.com/inclusionAI/Ming-UniAudio/blob/main/README.md",
+            "https://arxiv.org/abs/2511.05516"
+          ],
+          "note": "A released benchmark and SFT recipe are not a release or permission for the full underlying corpus."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/stepfun-ai/Step-Audio-R1",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Step-Audio-R1 repository first-party implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/stepfun-ai/Step-Audio-R1/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Step-Audio-R1 and Step-Audio-R1.1 exact publisher checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/stepfun-ai/Step-Audio-R1",
+            "https://huggingface.co/stepfun-ai/Step-Audio-R1.1/raw/main/README.md",
+            "https://github.com/stepfun-ai/Step-Audio-R1/blob/main/README.md"
+          ],
+          "note": "Two exact model card declarations only. A technical report for R1.5 is not a checkpoint release."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Three released Step-Audio-R1.5 benchmark packages",
+          "terms": null,
+          "sources": [
+            "https://github.com/stepfun-ai/Step-Audio-R1/blob/main/benchmarks/Step-Audio-R1.5/README.md",
+            "https://github.com/stepfun-ai/Step-Audio-R1/blob/main/benchmarks/Step-Audio-R1.5/step_spqa/README.md"
+          ],
+          "note": "Publisher lists separately scoped benchmark files, including audio; checked package documents do not name an independent data-specific grant. No uniform training-data permission inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/stepfun-ai/Step-Audio2",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Step-Audio2 GitHub inference code and examples",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/stepfun-ai/Step-Audio2/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Step-Audio-2-mini, mini-Base and mini-Think publisher checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/stepfun-ai/Step-Audio-2-mini",
+            "https://huggingface.co/stepfun-ai/Step-Audio-2-mini-Base",
+            "https://huggingface.co/stepfun-ai/Step-Audio-2-mini-Think",
+            "https://github.com/stepfun-ai/Step-Audio2/blob/main/README.md"
+          ],
+          "note": "README explicitly lists these exact variants; no grant inferred for unnamed or hosted-only models."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "StepEval-Audio-Toolcall benchmark deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/stepfun-ai/StepEval-Audio-Toolcall/raw/main/README.md",
+            "https://github.com/stepfun-ai/Step-Audio2/blob/main/README.md"
+          ],
+          "note": "Publisher's deposit declaration, not its neighboring benchmark or the full training set."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "StepEval-Audio-Paralinguistic benchmark deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/stepfun-ai/StepEval-Audio-Paralinguistic/raw/main/README.md",
+            "https://github.com/stepfun-ai/Step-Audio2/blob/main/README.md"
+          ],
+          "note": "No data-specific license declaration in the checked deposit card. Do not copy the Toolcall or software terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SJTU-OmniAgent/VocalNet",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VocalNet GitHub first-party training and inference source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/SJTU-OmniAgent/VocalNet/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "VocalNet-1B, VocalNet-8B and VocalNet-qwen25-7B exact publisher deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/VocalNet/VocalNet-1B",
+            "https://huggingface.co/VocalNet/VocalNet-8B/raw/main/README.md",
+            "https://huggingface.co/VocalNet/VocalNet-qwen25-7B"
+          ],
+          "note": "Exact publisher card declarations only. The authors identify separate Llama/Qwen bases and external decoding components; their terms are not superseded."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VocalNet VoiceAssistant-430K-vocalnet and UltraChat-vocalnet deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/VocalNet/VoiceAssistant-430K-vocalnet/raw/main/README.md",
+            "https://huggingface.co/datasets/VocalNet/UltraChat-vocalnet/raw/main/README.md",
+            "https://github.com/SJTU-OmniAgent/VocalNet/blob/main/README.md"
+          ],
+          "note": "Publisher-declared resynthesized releases. The cards name original Mini-Omni and SLAM-Omni material separately; no independent constituent rights inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/EIT-NLP/LLaSO",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LLaSO framework first-party GitHub code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/EIT-NLP/LLaSO/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "LLaSO-Base-3.8B-Align and 3.8B-Instruct exact checkpoint deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/YirongSun/LLaSO-Base-3.8B-Align",
+            "https://huggingface.co/YirongSun/LLaSO-Base-3.8B-Instruct/raw/main/README.md",
+            "https://github.com/EIT-NLP/LLaSO/blob/main/README.md"
+          ],
+          "note": "Model-card declarations do not supersede separately linked Llama 3.2 or other upstream component terms."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "LLaSO-Align, LLaSO-Instruct and LLaSO-Eval exact data deposits",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/YirongSun/LLaSO-Align",
+            "https://huggingface.co/datasets/YirongSun/LLaSO-Instruct",
+            "https://huggingface.co/datasets/YirongSun/LLaSO-Eval/raw/main/README.md"
+          ],
+          "note": "The three exact cards name noncommercial terms, separately from project code and weights. Not independent clearance of underlying sources."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/VITA-MLLM/Freeze-Omni",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Freeze-Omni standalone GitHub implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/VITA-MLLM/Freeze-Omni",
+            "https://github.com/VITA-MLLM/Freeze-Omni/blob/main/README.md"
+          ],
+          "note": "No GitHub root code license or explicit code grant was established from the normal root paths and project README. Do not infer it from the model card."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "VITA-MLLM/Freeze-Omni checkpoint deposit",
+          "terms": "Apache-2.0 card label subject to publisher Acceptable Use Policy",
+          "sources": [
+            "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md",
+            "https://github.com/VITA-MLLM/Freeze-Omni/blob/main/README.md"
+          ],
+          "note": "The exact card explicitly conditions any model license on its Acceptable Use Policy. The separately downloaded Qwen base is not governed by this deposit statement."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Freeze-Omni referenced large-scale training corpus",
+          "terms": null,
+          "sources": [
+            "https://github.com/VITA-MLLM/Freeze-Omni/blob/main/README.md",
+            "https://arxiv.org/abs/2411.00774"
+          ],
+          "note": "The source describes training; it did not establish a complete public corpus or a reuse grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MooreThreads/MooER",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Moore Threads first-party MooER GitHub software",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/MooreThreads/MooER/blob/main/LICENSE.md"
+          ],
+          "note": "The file separately lists software/model components under their own terms; MIT is not blanket coverage.",
+          "sourceBlob": "9fbaa219f0267a3b5f0b173e07bd1967f8356fd5"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "mtspeech MooER-MTL-5K and MooER-MTL-80K exact publisher model cards",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/mtspeech/MooER-MTL-5K/blob/main/LICENSE",
+            "https://huggingface.co/mtspeech/MooER-MTL-80K/raw/main/README.md",
+            "https://github.com/MooreThreads/MooER/blob/main/README.md"
+          ],
+          "note": "5K file checked. For 80K this records the publisher card declaration; the separately linked full 80K text was not independently retrieved."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "ModelScope MooER-omni-v1, MooER-S2ST-v1 and 5K-1.5B variants",
+          "terms": null,
+          "sources": [
+            "https://github.com/MooreThreads/MooER/blob/main/README.md"
+          ],
+          "note": "The repository names other publisher deposits separately. The exact variant terms were not independently established, so no MIT conclusion is carried forward."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "MooER combined training data and pseudo-labels",
+          "terms": null,
+          "sources": [
+            "https://github.com/MooreThreads/MooER/blob/main/README.md",
+            "https://arxiv.org/abs/2408.05101"
+          ],
+          "note": "The README distinguishes sampled public corpora, in-house speech and third-party ASR/translation services, not a uniform redistribution grant."
+        }
+      ]
     }
   ]
 }
