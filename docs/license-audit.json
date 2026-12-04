@@ -8440,6 +8440,416 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/hexgrad/misaki",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Misaki G2P implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/hexgrad/misaki/blob/main/LICENSE"
+          ],
+          "note": "The repository license does not cover Kokoro models or third-party dictionaries and language packages.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate artifact terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate dictionaries, lexical assets, and training data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/maxmelichov/RenikudPlus",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RenikudPlus GitHub project implementation",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/maxmelichov/RenikudPlus/blob/main/LICENSE"
+          ],
+          "note": "The repository grant is distinct from the separately published inference checkpoint.",
+          "sourceBlob": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "notmax123/RenikudPlus published ONNX deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/maxmelichov/RenikudPlus/blob/main/README.md",
+            "https://huggingface.co/notmax123/RenikudPlus/raw/main/README.md"
+          ],
+          "note": "The publisher's model card declares Apache-2.0 for this deposit, distinct from the project repository's CC BY 4.0."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and evaluation data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/hdae/yomi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "yomi frontend source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/hdae/yomi/blob/main/LICENSE"
+          ],
+          "note": "Does not cover the independently distributed dictionary.",
+          "sourceBlob": "7c9a86b21bdb8ade74f7db415b489217ca9ecb99"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate artifact terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "yomi's downloadable naist-jdic JTD1 dictionary asset",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/hdae/yomi/blob/main/NOTICE",
+            "https://github.com/hdae/yomi/blob/main/README.md"
+          ],
+          "note": "Upstream NOTICE identifies the build source and required attribution; the dictionary is not bundled with the package.",
+          "sourceBlob": "1248419019ec8d72bf2777b5a6417d4b7a08d87a"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/n4ze3m/dizione",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "dizione project source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/n4ze3m/dizione/blob/main/LICENSE"
+          ],
+          "note": "Code license does not replace the notices on the pronunciation or homograph data.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Small unknown-word model in dizione's built data recipe",
+          "terms": null,
+          "sources": [
+            "https://github.com/n4ze3m/dizione/blob/main/README.md"
+          ],
+          "note": "No distinct grant verified for this model or exported weights."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Carnegie Mellon Pronouncing Dictionary source named by dizione",
+          "terms": "CMUdict redistribution terms",
+          "sources": [
+            "https://github.com/n4ze3m/dizione/blob/main/README.md",
+            "https://github.com/cmusphinx/cmudict/blob/master/LICENSE"
+          ],
+          "note": "Source and binary redistribution require preserving the stated notices. This is not a blanket license for all built assets."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Google Wikipedia Homograph Data source named by dizione",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/n4ze3m/dizione/blob/main/README.md",
+            "https://github.com/google-research-datasets/WikipediaHomographData/blob/master/LICENSE"
+          ],
+          "note": "Applies to the named upstream dataset release; the compiled aggregate contains separately sourced data."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/tsukumijima/pyopenjtalk-plus",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "pyopenjtalk-plus Python package",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/tsukumijima/pyopenjtalk-plus/blob/master/LICENSE.md"
+          ],
+          "note": "Upstream distinguishes Open JTalk and marine from the Python package.",
+          "sourceBlob": "d66bbcca2d9f4d1f9244ea80ec5acda93dbb469b"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Open JTalk 1.10 components named in pyopenjtalk-plus",
+          "terms": "Modified BSD license",
+          "sources": [
+            "https://github.com/tsukumijima/pyopenjtalk-plus/blob/master/README.md",
+            "https://github.com/r9y9/open_jtalk/blob/1.10/src/COPYING"
+          ],
+          "note": "Publisher explicitly identifies separate terms; dictionary and voice assets are not included in this code scope."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "marine implementation named in pyopenjtalk-plus",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/tsukumijima/pyopenjtalk-plus/blob/master/README.md",
+            "https://github.com/6gsn/marine/blob/main/LICENSE"
+          ],
+          "note": "A separately licensed dependency."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "tsukumijima/tsqyomi-models ONNX deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/tsukumijima/pyopenjtalk-plus/blob/master/README.md",
+            "https://huggingface.co/tsukumijima/tsqyomi-models/raw/main/README.md"
+          ],
+          "note": "The model deposit declares MIT; this does not characterize other weights, Open JTalk voice files, or bundled dictionaries."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate bundled dictionaries and training corpora not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mush42/libtashkeel",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "libtashkeel library and CLI source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mush42/libtashkeel/blob/main/LICENSE"
+          ],
+          "note": "The code grant does not establish terms for Hareef-trained model files.",
+          "sourceBlob": "36d3ae88543ba83c7277cad91916329c93f5f383"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Hareef-derived ONNX assets used by Libtashkeel",
+          "terms": null,
+          "sources": [
+            "https://github.com/mush42/libtashkeel/blob/main/README.md",
+            "https://github.com/mush42/hareef/blob/main/README.md",
+            "https://github.com/mush42/hareef/blob/main/LICENSE"
+          ],
+          "note": "Both implementations name source licenses; no distinct official grant verified for all model assets used by libtashkeel."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/MeanVC",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MeanVC repository implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/MeanVC/blob/main/LICENSE"
+          ],
+          "note": "Dependency code and separately obtained files are not covered by this source grant.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "ASLP-lab/MeanVC official publisher deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/MeanVC/blob/main/README.md",
+            "https://huggingface.co/ASLP-lab/MeanVC#-license--disclaimer"
+          ],
+          "note": "The maintainer expressly names the model license; no blanket grant for separately sourced auxiliary dependencies or checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and reference data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/neuphonic/neutts",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "NeuTTS standalone Python implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/neuphonic/neutts/blob/main/LICENSE",
+            "https://github.com/neuphonic/neutts/blob/main/pyproject.toml"
+          ],
+          "note": "The root agreement describes NeuTTS model and specified Work terms, and package metadata does not independently state a source-code license; no separate code grant inferred."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "neuphonic/neutts-air unquantized publisher checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/neuphonic/neutts/blob/main/README.md",
+            "https://huggingface.co/neuphonic/neutts-air"
+          ],
+          "note": "The exact Air model card and project comparison both declare Apache-2.0."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "neuphonic/neutts-nano English model deposit",
+          "terms": "NeuTTS Open License v1.0",
+          "sources": [
+            "https://github.com/neuphonic/neutts/blob/main/README.md",
+            "https://github.com/neuphonic/neutts/blob/main/LICENSE",
+            "https://huggingface.co/neuphonic/neutts-nano"
+          ],
+          "note": "Publisher identifies Nano separately; the agreement conditions commercial use on an annual-revenue threshold and requires separate terms where the threshold is exceeded.",
+          "sourceBlob": "348b6fb436634e149cfa492a9a08b2d3b2922a7b"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "NeuTTS-2E model deposit",
+          "terms": null,
+          "sources": [
+            "https://github.com/neuphonic/neutts/blob/main/README.md",
+            "https://huggingface.co/neuphonic/neutts-2e",
+            "https://huggingface.co/neuphonic/neutts-2e/blob/main/README.md"
+          ],
+          "note": "The project comparison identifies the NeuTTS agreement, while publisher-hosted card views differ. No unambiguous license grant assigned here."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Reference voices and training data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/myshell-ai/OpenVoice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OpenVoice GitHub implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/myshell-ai/OpenVoice/blob/main/LICENSE"
+          ],
+          "note": "The project README names V1 and V2.",
+          "sourceBlob": "2d29d020b993b9c21e30aa6fc6c97737f34594b8"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher's OpenVoice V1 and V2 releases under its April 2024 licensing announcement",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/myshell-ai/OpenVoice/blob/main/README.md",
+            "https://github.com/myshell-ai/OpenVoice/blob/main/LICENSE"
+          ],
+          "note": "Project announcement names both versions. Separate dependency models, voices, and user recordings are outside this scope."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Reference audio and training data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Real-Time-Voice-Cloning implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/CorentinJ/Real-Time-Voice-Cloning/blob/master/LICENSE"
+          ],
+          "note": "Root grant applies to the repository implementation; publisher checkpoint listing reviewed separately.",
+          "sourceBlob": "5ed721bf8f29f5c8d947c2d333cc371021135fb0"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "CorentinJ/SV2TTS encoder, synthesizer and vocoder deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/CorentinJ/Real-Time-Voice-Cloning/blob/master/README.md",
+            "https://huggingface.co/CorentinJ/SV2TTS/blob/main/README.md",
+            "https://huggingface.co/CorentinJ/SV2TTS/tree/main"
+          ],
+          "note": "Publisher deposit declares MIT for the listed files; dataset and audio rights are separate."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and reference audio not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
