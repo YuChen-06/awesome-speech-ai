@@ -7279,6 +7279,418 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/cloud0day3/antalia-mini",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Antalia-2 Mini v1.0.1 inference code and text normalizer",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/cloud0day3/antalia-mini#license"
+          ],
+          "note": "Training code and data-generation scripts are not public according to the model card. Separate cmudict package and dictionary terms are not covered."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Antalia-2 Mini v1.0.1 model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/cloud0day3/antalia-mini#license"
+          ],
+          "note": "The publisher names model weights explicitly; no scope beyond the model deposit."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Antalia-2 Mini training data",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/cloud0day3/antalia-mini#license"
+          ],
+          "note": "Publisher says training data is not public and does not state a redistribution license for it here."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gradium-ai/xn-ptts",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Gradium xn-ptts runtime source",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/gradium-ai/xn-ptts/blob/main/README.md#license",
+            "https://github.com/gradium-ai/xn-ptts/blob/main/LICENSE-MIT",
+            "https://github.com/gradium-ai/xn-ptts/blob/main/LICENSE-APACHE"
+          ],
+          "note": "The publisher expressly offers either license for its runtime source; not a license for weights or external voices."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Phonon 31M English model-deposit weights, tokenizer and voices",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/gradium/phonon-31m-en#license"
+          ],
+          "note": "This is the public 31M English deposit, not 40M."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Phonon 40M multilingual model-deposit weights, tokenizer and voices",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/gradium/phonon-40m-multilingual#license"
+          ],
+          "note": "Limited to the identified 40M multilingual deposit."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Phonon 40M multilingual files on Hugging Face",
+          "terms": "Hugging Face access gate",
+          "sources": [
+            "https://huggingface.co/gradium/phonon-40m-multilingual",
+            "https://github.com/gradium-ai/xn-ptts/blob/main/README.md"
+          ],
+          "note": "The 40M deposit requires acceptance of its posted conditions; public 31M deposit is distinct."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/flockspeech/flockspeech",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Flock Speech package source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/flockspeech/flockspeech/blob/main/LICENSE",
+            "https://github.com/flockspeech/flockspeech/blob/main/README.md"
+          ],
+          "note": "Publisher excludes project branding and voice artwork from this grant; dependencies retain their own terms.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Bundled Junco and Goldfinch voice weights and configurations",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/flockspeech/flockspeech/blob/main/NOTICE"
+          ],
+          "note": "The NOTICE names these files explicitly; the vocoder has separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Bundled converted Vocos vocoder",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/flockspeech/flockspeech/blob/main/NOTICE"
+          ],
+          "note": "Publisher identifies Charactr's MIT license for this third-party component."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "LJ Speech Dataset used to train Junco",
+          "terms": "Public domain in the United States",
+          "sources": [
+            "https://github.com/flockspeech/flockspeech/blob/main/NOTICE",
+            "https://keithito.com/LJ-Speech-Dataset/#license"
+          ],
+          "note": "Scope follows the publisher's stated U.S. public-domain status."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "DisfluencySpeech deposit used to train Goldfinch",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/flockspeech/flockspeech/blob/main/NOTICE",
+            "https://huggingface.co/datasets/amaai-lab/DisfluencySpeech"
+          ],
+          "note": "Published deposit's declared terms; its text draws from Switchboard. This is not a grant covering the underlying Switchboard corpus."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sahilmahendrakar/paradee",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Paradee repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sahilmahendrakar/paradee/blob/main/LICENSE",
+            "https://github.com/sahilmahendrakar/paradee/blob/main/README.md"
+          ],
+          "note": "Code scope only; the separately released checkpoint is assessed below.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Paradee-8M-v1.3 model deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3#license"
+          ],
+          "note": "Publisher declares Apache-2.0 for v1.3. This does not establish separate terms for training corpora or prior revisions."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Ampixa/sanoTTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Named sanoTTS inference runtime and language bindings",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Ampixa/sanoTTS/blob/master/LICENSE.MIT",
+            "https://github.com/Ampixa/sanoTTS/blob/master/README.md#license"
+          ],
+          "note": "Limited to the files listed in LICENSE.MIT, not the complete project or packages that incorporate GPL components.",
+          "sourceBlob": "be72b4ff5206d100d503d9d6e5ab51b980650530"
+        },
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Other sanoTTS repository code, including eSpeak-based G2P and training tools",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/Ampixa/sanoTTS/blob/master/LICENSE",
+            "https://github.com/Ampixa/sanoTTS/blob/master/README.md"
+          ],
+          "note": "Maintainer README expressly gives or-later wording and separates the MIT runtime.",
+          "sourceBlob": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Voice packages distributed in the ampixa/sanoTTS deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/ampixa/sanoTTS#license",
+            "https://github.com/Ampixa/sanoTTS/blob/master/README.md#license"
+          ],
+          "note": "The deposit describes the complete pipeline as GPLv3, but the checked license statement does not clearly allocate terms to each separate voice bundle. Do not infer a per-voice grant from code terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MayaResearch/maya2-native",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Maya2 Native linked inference source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/MayaResearch/maya2-native/blob/main/LICENSE",
+            "https://github.com/MayaResearch/maya2-native/blob/main/README.md"
+          ],
+          "note": "Code does not establish the terms for all model components.",
+          "sourceBlob": "d0381d6d04c77c78c42ae875f97d38483ba0c636"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "maya-research/maya2-native model-deposit weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/maya-research/maya2-native#license"
+          ],
+          "note": "Publisher declares the main weights Apache-2.0 and separately identifies Qwen3-1.7B-Base, Mimi and ECAPA-TDNN notices; upstream components retain their own terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fedirz/parler-tts-server",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Parler-TTS Server wrapper source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fedirz/parler-tts-server/blob/master/LICENSE",
+            "https://github.com/fedirz/parler-tts-server/blob/master/README.md"
+          ],
+          "note": "The Docker example selects a separately published model. This does not license container dependencies.",
+          "sourceBlob": "d0b8925e544195e6a09f2420c2bcf6391066c85c"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher's Parler-TTS Mini Expresso checkpoint used in the documented example",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/fedirz/parler-tts-server/blob/master/README.md",
+            "https://huggingface.co/parler-tts/parler-tts-mini-expresso#license"
+          ],
+          "note": "Model card expressly states the checkpoint license; no blanket grant for all server backends or datasets."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/parisneo/parler-tts-fastapi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ParisNeo Parler-TTS FastAPI wrapper source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ParisNeo/parler-tts-fastapi/blob/main/LICENSE",
+            "https://github.com/ParisNeo/parler-tts-fastapi/blob/main/README.md"
+          ],
+          "note": "README expressly points to Parler-TTS for model terms; the wrapper grant does not apply to downloads.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Specific backend checkpoint and distribution not established in this pass",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Groxaxo Qwen3-TTS API and deployment source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi/blob/main/LICENSE",
+            "https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi/blob/main/README.md"
+          ],
+          "note": "Publisher directs users to upstream terms for every checkpoint; no blanket license for all variants.",
+          "sourceBlob": "c347eb5ec781d2702623e8e2b5923fa1a766a64d"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official Qwen3-TTS 12Hz 0.6B and 1.7B CustomVoice checkpoint deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi/blob/main/README.md",
+            "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/raw/main/README.md",
+            "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+          ],
+          "note": "Both model-specific publisher cards declare these terms. Not applied to third-party conversions, other checkpoints, or provided reference recordings."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/andimarafioti/faster-qwen3-tts",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Faster Qwen3-TTS implementation source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/andimarafioti/faster-qwen3-tts/blob/main/LICENSE",
+            "https://github.com/andimarafioti/faster-qwen3-tts/blob/main/README.md"
+          ],
+          "note": "No grant inferred for optional separately released wheels or bundled dependencies.",
+          "sourceBlob": "763b0decc696101b6daa07ac4ba48266a84d2449"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official Qwen3-TTS 12Hz 1.7B CustomVoice and VoiceDesign checkpoint deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/andimarafioti/faster-qwen3-tts/blob/main/README.md",
+            "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md",
+            "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign/raw/main/README.md"
+          ],
+          "note": "Publisher cards declare terms specific to these official deposits, not to quantizations, provided reference audio or other variants."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
