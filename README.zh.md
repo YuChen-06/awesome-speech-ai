@@ -2,9 +2,9 @@
 
 - 简体中文 | [English](./README.md)
 
-> 语音 AI 利用机器学习识别、生成和增强语音。
+> 收录语音转写、语音合成和音频修复工具，也整理相关模型、数据集与论文。
 
-按任务选型可看[目录使用指南](docs/catalog-guide.zh.md)；本地跑普通话或中英混说，可直接看[中文离线语音选型入门](docs/offline-chinese-speech.zh.md)。
+不确定从哪找？先看[按任务选工具](docs/catalog-guide.zh.md)。要离线处理普通话或中英混说，直接看[中文离线语音指南](docs/offline-chinese-speech.zh.md)。
 
 ## Contents
 
@@ -26,7 +26,7 @@
 ### 端到端工具箱
 
 - [ESPnet](https://github.com/espnet/espnet) ![stars](https://img.shields.io/github/stars/espnet/espnet.svg?cacheSeconds=86400) - 端到端语音处理工具箱（ASR/TTS/翻译/增强）。
-- [FunASR](https://github.com/modelscope/FunASR) ![stars](https://img.shields.io/github/stars/modelscope/FunASR.svg?cacheSeconds=86400) - 端到端语音工具箱，覆盖 ASR、VAD、标点恢复、说话人分离与部署流程。
+- [FunASR](https://github.com/modelscope/FunASR) ![stars](https://img.shields.io/github/stars/modelscope/FunASR.svg?cacheSeconds=86400) - 端到端语音工具箱，覆盖 ASR、VAD、标点恢复、说话人分段与部署流程。
 - [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Speech.svg?cacheSeconds=86400) - NVIDIA Speech AI 框架（训练+部署：ASR/TTS/说话人等）。
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) ![stars](https://img.shields.io/github/stars/speechbrain/speechbrain.svg?cacheSeconds=86400) - 基于 PyTorch 的语音工具箱（ASR/说话人/增强/分离等）。
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) ![stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleSpeech.svg?cacheSeconds=86400) - 语音工具箱，覆盖 ASR/TTS/说话人/KWS，提供 recipes 与部署工具。
@@ -239,29 +239,29 @@
 
 ### ASR > 说话人分离与 Diarization
 
-- [pyannote-audio](https://github.com/pyannote/pyannote-audio) ![stars](https://img.shields.io/github/stars/pyannote/pyannote-audio.svg?cacheSeconds=86400) - 说话人分离/变更/重叠检测工具箱，生态成熟.
-- [diart](https://github.com/juanmc2005/diart) ![stars](https://img.shields.io/github/stars/juanmc2005/diart.svg?cacheSeconds=86400) - 面向流式和低延迟音频应用的实时说话人分离工具包。
-- [simple_diarizer](https://github.com/cvqluu/simple_diarizer) ![stars](https://img.shields.io/github/stars/cvqluu/simple_diarizer.svg?cacheSeconds=86400) - 使用预训练 VAD 与说话人表示模型的极简说话人分离 pipeline，可快速把音频文件转成 diarized segments。
-- [diarize](https://github.com/notch-up/diarize) ![stars](https://img.shields.io/github/stars/notch-up/diarize.svg?cacheSeconds=86400) - CPU-only 说话人分离（who spoke when），ONNX 推理。
-- [3D-Speaker / CAM++](https://github.com/modelscope/3D-Speaker) ![stars](https://img.shields.io/github/stars/modelscope/3D-Speaker.svg?cacheSeconds=86400) - 阿里 DAMO 大规模说话人验证数据集与基准模型（CAM++、ERes2Net），覆盖多设备多距离场景。
-- [DiariZen](https://github.com/BUTSpeechFIT/DiariZen) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/DiariZen.svg?cacheSeconds=86400) - BUT 开源的说话人分离工具包，基于 Pyannote 3.1，使用 WavLM 驱动的局部端到端神经 diarization，并提供模型剪枝配方。
-- [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?cacheSeconds=86400) - 基于 Whisper 的转写流水线，结合说话人分离输出带说话人标签的转写。
-- [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo 流式说话人分离模型（最多 4 人），使用按到达顺序排列的说话人缓存（CC-BY-4.0）。
-- [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - 可本地运行的说话人分离流水线，模型权重为 CC BY 4.0；下载前须接受 Hugging Face 的访问条件。
+- [pyannote-audio](https://github.com/pyannote/pyannote-audio) ![stars](https://img.shields.io/github/stars/pyannote/pyannote-audio.svg?cacheSeconds=86400) - 用 Python 标注谁在何时说话，可检测语音活动、说话人切换和语音重叠。
+- [diart](https://github.com/juanmc2005/diart) ![stars](https://img.shields.io/github/stars/juanmc2005/diart.svg?cacheSeconds=86400) - 随音频流实时标注说话人。
+- [simple_diarizer](https://github.com/cvqluu/simple_diarizer) ![stars](https://img.shields.io/github/stars/cvqluu/simple_diarizer.svg?cacheSeconds=86400) - 用预训练的语音检测和说话人嵌入模型，为音频文件标注说话人时间段。
+- [diarize](https://github.com/notch-up/diarize) ![stars](https://img.shields.io/github/stars/notch-up/diarize.svg?cacheSeconds=86400) - 在 CPU 上用 ONNX 标注说话人。每段只标一人，不处理多人同时说话。
+- [3D-Speaker / CAM++](https://github.com/modelscope/3D-Speaker) ![stars](https://img.shields.io/github/stars/modelscope/3D-Speaker.svg?cacheSeconds=86400) - 提供说话人分段示例和 CAM++、ERes2Net 声纹验证模型，另有单独发布的语音语料库。
+- [DiariZen](https://github.com/BUTSpeechFIT/DiariZen) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/DiariZen.svg?cacheSeconds=86400) - BUT 开源的说话人分段工具包，基于 Pyannote 3.1，使用 WavLM 驱动的局部端到端神经 diarization，并提供模型剪枝配方。
+- [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?cacheSeconds=86400) - 用 Whisper 转写录音，并在转写稿里标出每段是谁说的。
+- [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo 流式说话人分段模型（最多 4 人），使用按到达顺序排列的说话人缓存（CC-BY-4.0）。
+- [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - 可本地运行的说话人分段流水线，模型权重为 CC BY 4.0；下载前须接受 Hugging Face 的访问条件。
 - [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - 支持流式与离线说话人分段，最多区分 8 位说话人（权重为 OpenMDW-1.1）。
 - [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - 基于 Whisper large-v3 微调，输出带说话人标签和词级时间戳的转写，并标注非语音事件（代码与权重均为 MIT）。
 - [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Transcribe-Diarize.svg?cacheSeconds=86400) - 联合完成长音频多语言转写和说话人分段，并输出时间戳（代码与权重均为 Apache-2.0）。
-- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - 利用外部提供的说话人分段结果转写英语会议音频，按说话人输出带时间戳的文本（权重为 CC BY 4.0）。
+- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - 输入英语会议录音和已有的说话人分段，输出按说话人标注的带时间戳文本（权重为 CC BY 4.0）。
 - [VBx](https://github.com/BUTSpeechFIT/VBx) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/VBx.svg?cacheSeconds=86400) - 说话人分段参考实现，使用变分贝叶斯隐马尔可夫模型对说话人 x-vector 进行聚类（代码为 Apache-2.0）。
 
 ### ASR > 说话人验证/识别
 
-- [WeSpeaker](https://github.com/wenet-e2e/wespeaker) ![stars](https://img.shields.io/github/stars/wenet-e2e/wespeaker.svg?cacheSeconds=86400) - 面向研究与生产的说话人验证、识别与分离工具箱。
+- [WeSpeaker](https://github.com/wenet-e2e/wespeaker) ![stars](https://img.shields.io/github/stars/wenet-e2e/wespeaker.svg?cacheSeconds=86400) - 面向研究与生产的说话人验证、识别与分段工具箱。
 - [Resemblyzer](https://github.com/resemble-ai/Resemblyzer) ![stars](https://img.shields.io/github/stars/resemble-ai/Resemblyzer.svg?cacheSeconds=86400) - 提取说话人嵌入以比较与分析声音的 Python 库。
 
 ### ASR > 服务端/部署工具
 
-- [WhisperX](https://github.com/m-bain/whisperX) ![stars](https://img.shields.io/github/stars/m-bain/whisperX.svg?cacheSeconds=86400) - Whisper 对齐增强，词级时间戳 + 可选说话人分离.
+- [WhisperX](https://github.com/m-bain/whisperX) ![stars](https://img.shields.io/github/stars/m-bain/whisperX.svg?cacheSeconds=86400) - Whisper 对齐增强，词级时间戳 + 可选说话人分段。
 - [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) ![stars](https://img.shields.io/github/stars/linto-ai/whisper-timestamped.svg?cacheSeconds=86400) - Whisper 词级时间戳与置信度。
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ![stars](https://img.shields.io/github/stars/SYSTRAN/faster-whisper.svg?cacheSeconds=86400) - Whisper 加速推理，CTranslate2 实现，高效部署.
 - [speaches](https://github.com/speaches-ai/speaches) ![stars](https://img.shields.io/github/stars/speaches-ai/speaches.svg?cacheSeconds=86400) - OpenAI API 兼容服务端，支持流式转写/翻译（STT 由 faster-whisper 驱动）。
