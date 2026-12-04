@@ -11,7 +11,9 @@
 
 ## Validation
 
+- Base commit used for validation: `...`
 - Commands run: `...`
+- Date, time zone, or async timing cases exercised (if relevant): `...`
 - Result: `...`
 - If a check failed, first actionable error and base commit: `...`
 - [ ] I ran `npm run validate` or `node scripts/validate-maintenance.mjs`
@@ -27,6 +29,7 @@
 - [ ] I did not create a new taxonomy / subcategory without prior discussion
 - [ ] I used an official primary source and a second official or near-official source
 - [ ] I confirmed the project has public licensing or access information
+- [ ] If license terms changed, I linked the exact code, model, dataset, or access scope and did not guess missing terms
 
 ## Notes
 

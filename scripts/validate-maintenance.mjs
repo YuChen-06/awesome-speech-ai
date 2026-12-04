@@ -27,6 +27,11 @@ const checks = [
     args: ['scripts/check-license-audit.mjs'],
   },
   {
+    label: 'license audit date regressions',
+    command: process.execPath,
+    args: ['--test', 'scripts/test-license-audit.mjs'],
+  },
+  {
     label: 'public boundary',
     command: process.execPath,
     args: ['scripts/check-public-boundary.mjs'],
