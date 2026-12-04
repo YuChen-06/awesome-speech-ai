@@ -11,6 +11,7 @@ Thanks for contributing to Awesome Speech AI. This is a curated list, not an exh
   - **Well categorized**: it fits the README taxonomy, and you explain why it belongs in that section.
   - **Clearly licensed**: license or access terms are public.
 - Use one canonical URL, preferably the upstream repository. Back it with a second official or near-official source, such as docs, a model card, a dataset page, or the paper.
+- When auditing existing entries, record artifact-specific upstream evidence in the [license audit ledger](docs/license-audit.md) without guessing terms for unchecked files.
 - Blogs, news, X/Twitter, and community posts are discovery leads only. They do not count as sources.
 - Popularity or a recent announcement alone is not enough. Explain what the entry adds.
 - Do not submit commercial-only landing pages, directories, affiliate pages, or ads. A project with paid hosting is fine if its core is publicly available under a clear license.

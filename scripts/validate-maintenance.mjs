@@ -22,6 +22,11 @@ const checks = [
     args: ['scripts/sync-offline-chinese-speech.mjs', '--check'],
   },
   {
+    label: 'license audit ledger',
+    command: process.execPath,
+    args: ['scripts/check-license-audit.mjs'],
+  },
+  {
     label: 'public boundary',
     command: process.execPath,
     args: ['scripts/check-public-boundary.mjs'],

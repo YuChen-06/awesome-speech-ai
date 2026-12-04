@@ -46,4 +46,4 @@ Check the license for what you actually plan to reuse. The [catalog's CC0 dedica
 
 `Unknown` means upstream explicitly reports that the terms are unknown. It is distinct from `Not labeled`.
 
-These are upstream license notes, not model tests or rankings.
+The [third-party license audit](license-audit.md) tracks checks across the full catalog. These notes do not report runtime tests or rankings.
