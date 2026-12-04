@@ -10312,6 +10312,438 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/google/visqol",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ViSQOL implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google/visqol/blob/master/LICENSE",
+            "https://github.com/google/visqol/blob/master/README.md#license"
+          ],
+          "note": "Upstream expressly names this for source code, not separate inputs or model assets.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "ViSQOL scoring model assets referenced by the implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/google/visqol/blob/master/README.md"
+          ],
+          "note": "No separately scoped model grant verified; the README's named grant is for source."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate dataset and corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fakufaku/fast_bss_eval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "fast_bss_eval source excluding the Hungarian solver exception",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fakufaku/fast_bss_eval/blob/main/LICENSE",
+            "https://github.com/fakufaku/fast_bss_eval/blob/main/README.md#license"
+          ],
+          "note": "Upstream explicitly names the exception.",
+          "sourceBlob": "c39ad046e6253c71093ccb157b778883ba204658"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "fast_bss_eval/torch/hungarian.py",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/fakufaku/fast_bss_eval/blob/main/fast_bss_eval/torch/hungarian.py",
+            "https://github.com/fakufaku/fast_bss_eval/blob/main/README.md#license"
+          ],
+          "note": "The module header confirms this distinct license.",
+          "sourceBlob": "10e538a50aa19bd48df0bd061ce318909343605e"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoint or scoring-model terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate dataset and corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gabrielmittag/NISQA",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NISQA source implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/gabrielmittag/NISQA/blob/master/LICENSE",
+            "https://github.com/gabrielmittag/NISQA/blob/master/README.md#paper-and-license"
+          ],
+          "note": "Checkpoint terms are stated separately.",
+          "sourceBlob": "73b3df79d819bb8ceca44f8ff8752db795eff44e"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Named NISQA, NISQA MOS-only and NISQA-TTS model archives",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://github.com/gabrielmittag/NISQA/blob/master/README.md#paper-and-license",
+            "https://github.com/gabrielmittag/NISQA/blob/master/weights/LICENSE_model_weights"
+          ],
+          "note": "Scoped to the three archives named by the publisher.",
+          "sourceBlob": "4fae8d57e9528c276f874de3b4a3c73504e41098"
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "NISQA Corpus components",
+          "terms": "Original source-specific terms",
+          "sources": [
+            "https://github.com/gabrielmittag/NISQA/wiki/NISQA-Corpus"
+          ],
+          "note": "Publisher describes mixed original terms and generally noncommercial research use; some subsets permit commercial use. Do not infer a common corpus-wide grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/unilight/sheet",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SHEET source implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/unilight/sheet/blob/main/LICENSE"
+          ],
+          "note": "This does not license external training corpora.",
+          "sourceBlob": "5168d113ea8572db1a99dbeeaa792f77ef05f965"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher's unilight/sheet-models deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/unilight/sheet/blob/main/hubconf.py",
+            "https://huggingface.co/unilight/sheet-models"
+          ],
+          "note": "Model card declares MIT for this deposit; the Hub component is linked explicitly by the implementation."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Early SHEET v0.1.0 GitHub release checkpoint",
+          "terms": null,
+          "sources": [
+            "https://github.com/unilight/sheet/blob/main/hubconf.py",
+            "https://github.com/unilight/sheet/releases/tag/v0.1.0"
+          ],
+          "note": "No separate checkpoint grant verified for the older GitHub release; the Hugging Face deposit is distinct."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent MOS-Bench and constituent training corpora terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.SQUIM_OBJECTIVE.html",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "TorchAudio source implementation of SQUIM",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/pytorch/audio/blob/main/LICENSE",
+            "https://github.com/pytorch/audio/blob/main/src/torchaudio/pipelines/_squim_pipeline.py"
+          ],
+          "note": "Named checkpoints are governed separately.",
+          "sourceBlob": "1bec23eaf1dd562ae3d3216420b1b1bbfbd39cbc"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "SQUIM_OBJECTIVE bundle",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.SQUIM_OBJECTIVE.html",
+            "https://github.com/pytorch/audio/blob/main/src/torchaudio/pipelines/_squim_pipeline.py"
+          ],
+          "note": "Upstream documentation expressly names the weights and the license."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "SQUIM_SUBJECTIVE bundle",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.SQUIM_SUBJECTIVE.html",
+            "https://github.com/pytorch/audio/blob/main/src/torchaudio/pipelines/_squim_pipeline.py",
+            "https://github.com/pytorch/audio/blob/main/README.md#pre-trained-model-license"
+          ],
+          "note": "This applies to the subjective bundle, not the objective model or the underlying training data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate dataset and corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/SIG-Challenge",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SIG-Challenge software in the linked Microsoft repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/SIG-Challenge/blob/main/LICENSE",
+            "https://github.com/microsoft/SIG-Challenge/blob/main/README.md"
+          ],
+          "note": "The README says separately supplied datasets retain their original terms.",
+          "sourceBlob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "SigMOS estimator assets linked from the challenge README",
+          "terms": null,
+          "sources": [
+            "https://github.com/microsoft/SIG-Challenge/blob/main/README.md",
+            "https://github.com/microsoft/SIG-Challenge/tree/main/ICASSP2024/sigmos"
+          ],
+          "note": "No clearly scoped separate checkpoint grant verified."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Challenge test, blind, and externally linked training datasets",
+          "terms": null,
+          "sources": [
+            "https://github.com/microsoft/SIG-Challenge/blob/main/README.md",
+            "https://www.microsoft.com/en-us/research/academic-program/speech-signal-improvement-challenge-icassp-2024/"
+          ],
+          "note": "Original terms differ by source; no repo-wide grant for the challenge audio or transcriptions was verified."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/vvwangvv/URGENT-MOS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "URGENT-MOS source implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/vvwangvv/URGENT-MOS/blob/main/LICENSE",
+            "https://github.com/vvwangvv/URGENT-MOS/blob/main/README.md#license"
+          ],
+          "note": "Checkpoint deposits and corpus licenses are separate.",
+          "sourceBlob": "dbac72cabdbfcad20db68e1a71956be000522423"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "urgent-mos-f1c1m5dcorpus and urgent-mos-f1c1m5dref publisher deposits",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/vvwangvv/URGENT-MOS/blob/main/README.md",
+            "https://huggingface.co/urgent-challenge/urgent-mos-f1c1m5dcorpus",
+            "https://huggingface.co/urgent-challenge/urgent-mos-f1c1m5dref"
+          ],
+          "note": "Both linked model cards declare the same license for their respective deposits."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No blanket terms established for MOS-Bench or VoiceMOS datasets",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "BC19 and BVCC training-corpus access named in URGENT-MOS",
+          "terms": "Publisher-described manual approval",
+          "sources": [
+            "https://github.com/vvwangvv/URGENT-MOS/blob/main/README.md"
+          ],
+          "note": "Applies to the two named training corpora, not the named released checkpoints."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/P.808",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Microsoft P.808 toolkit source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/P.808/blob/master/LICENSE",
+            "https://github.com/microsoft/P.808/blob/master/README.md#code-license"
+          ],
+          "note": "Does not apply to separately credited audio clips.",
+          "sourceBlob": "3d8b93bc7987d14c848448c089e2ae15311380d7"
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Original and degraded clip groups specifically listed as CC BY in the Microsoft README",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/microsoft/P.808/blob/master/README.md#audio-clips-license"
+          ],
+          "note": "Other clips in the repository have different source terms."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "PTDB-TUG environment clips and signal-level example identified by the README",
+          "terms": "ODbL-1.0",
+          "sources": [
+            "https://github.com/microsoft/P.808/blob/master/README.md#audio-clips-license",
+            "https://opendatacommons.org/licenses/odbl/1.0/"
+          ],
+          "note": "Upstream identifies the PTDB-TUG scope separately."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "P.501 source signals used for the named 3GPP reference condition",
+          "terms": "Source conformance-testing notice",
+          "sources": [
+            "https://github.com/microsoft/P.808/blob/master/README.md#audio-clips-license",
+            "https://github.com/microsoft/P.808/blob/master/p835_reference_conditions/3gpp_p501_FB/itu_license_text_from_P501.txt"
+          ],
+          "note": "The linked source-signal notice limits use to conformance testing; it is not a clearance for downstream clips.",
+          "sourceBlob": "cc4f0a6fdd4d0dec58d2d2c59cc132b341332190"
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "NSD and NOIZEUS source clips referenced in the README",
+          "terms": null,
+          "sources": [
+            "https://github.com/microsoft/P.808/blob/master/README.md#audio-clips-license"
+          ],
+          "note": "Upstream credits these source databases separately; no general grant for the clip folders is inferred."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoint or scoring-model terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/wavlab-speech/versa",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "VERSA repository and package's source licensing declarations",
+          "terms": null,
+          "sources": [
+            "https://github.com/wavlab-speech/versa/blob/main/LICENSE",
+            "https://github.com/wavlab-speech/versa/blob/main/README.md#-license",
+            "https://github.com/wavlab-speech/versa/blob/main/pyproject.toml"
+          ],
+          "note": "Root LICENSE contains Apache-2.0; README and packaging metadata declare MIT. The contradiction is retained rather than choosing either grant.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional third-party metric model checkpoints not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate dataset and corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/xiph/speexdsp",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeexDSP code under the repository COPYING terms",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/xiph/speexdsp/blob/master/COPYING"
+          ],
+          "note": "Scope confined to this library.",
+          "sourceBlob": "7d6dc4aabd38f6e184028ff871744ac6b71b63ae"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoint or scoring-model terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate dataset and corpus terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
