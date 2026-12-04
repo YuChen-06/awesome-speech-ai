@@ -9929,6 +9929,389 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/deezer/spleeter",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Spleeter source implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/deezer/spleeter/blob/master/LICENSE",
+            "https://github.com/deezer/spleeter/blob/master/README.md"
+          ],
+          "sourceBlob": "484aef79a7e70a2e6a7197f483cd06ce6e6e7c7d",
+          "note": "Deezer README explicitly names the code."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Original Deezer Spleeter checkpoints described in its JOSS paper",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/deezer/spleeter/blob/master/paper.md"
+          ],
+          "sourceBlob": "290a7c6744e0bfeb71e1b8d82d4385434846bc4e",
+          "note": "The authors expressly include the pretrained models in their distribution statement; this record does not extend to later releases or third-party checkpoints."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Exact current GitHub release assets beyond the paper-described scope",
+          "terms": null,
+          "sources": [
+            "https://github.com/deezer/spleeter/blob/master/README.md",
+            "https://github.com/deezer/spleeter/releases",
+            "https://github.com/deezer/spleeter/issues/959"
+          ],
+          "note": "README expressly names code, and open clarification does not independently establish an asset-level grant for the full release collection."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Specific example audio excerpt included by Spleeter",
+          "terms": "CC-BY-3.0",
+          "sources": [
+            "https://github.com/deezer/spleeter/blob/master/README.md"
+          ],
+          "note": "Only the publisher-attributed demo excerpt; Deezer's separate training corpus was not released in the cited paper."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nomadkaraoke/python-audio-separator",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Python Audio Separator wrapper implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/nomadkaraoke/python-audio-separator/blob/main/LICENSE",
+            "https://github.com/nomadkaraoke/python-audio-separator/blob/main/README.md"
+          ],
+          "sourceBlob": "47f04d39e8804def1c9afe7ae594eebec92d3e05",
+          "note": "The wrapper's source terms do not cover every selectable checkpoint."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Selectable weights from UVR and other third-party providers",
+          "terms": null,
+          "sources": [
+            "https://github.com/nomadkaraoke/python-audio-separator/blob/main/README.md",
+            "https://github.com/Anjok07/ultimatevocalremovergui/blob/master/README.md"
+          ],
+          "note": "Wrapper authors mention MIT attribution for UVR-trained models, but this is not a release-specific rights check for every model or an independent grant from each publisher."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/haoheliu/voicefixer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoiceFixer repository software as labeled by its publisher",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/haoheliu/voicefixer/blob/main/LICENSE",
+            "https://github.com/haoheliu/voicefixer/blob/main/setup.py"
+          ],
+          "sourceBlob": "8aa26455d23acf904be3ed9dfb3a3efe3e49245a",
+          "note": "Root notice keeps placeholder copyright fields; publisher package metadata also names MIT. The repository source label is not evidence for separately distributed vocoder or restorer weights."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Separately distributed VoiceFixer and universal-vocoder checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/haoheliu/voicefixer/blob/main/README.md"
+          ],
+          "note": "Publisher links checkpoints but no separate checkpoint license was confirmed."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/resemble-ai/resemble-enhance",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Resemble Enhance source implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/resemble-ai/resemble-enhance/blob/main/LICENSE"
+          ],
+          "sourceBlob": "2d7142fec5f1d19a870296cfa703e8bc18220a09",
+          "note": "Separate model deposit checked independently."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "ResembleAI/resemble-enhance publisher model deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ResembleAI/resemble-enhance/raw/main/README.md",
+            "https://huggingface.co/ResembleAI/resemble-enhance/tree/main"
+          ],
+          "note": "Publisher's own model card names MIT; scoped to this model deposit and not to independent ports or dataset rights."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ysharma3501/NovaSR",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NovaSR GitHub source implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ysharma3501/NovaSR/blob/main/LICENSE"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "note": "Separate model deposit checked independently."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "YatharthS/NovaSR publisher model deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ysharma3501/NovaSR/blob/main/README.md",
+            "https://huggingface.co/YatharthS/NovaSR/raw/main/README.md"
+          ],
+          "note": "Publisher's linked model card declares Apache-2.0; not inferred from source or extended to other deposits."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/yxlu-0102/AP-BWE",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AP-BWE GitHub source implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/yxlu-0102/AP-BWE/blob/main/LICENSE"
+          ],
+          "sourceBlob": "61a53b959de3005cda36b3bcbb46904fbffbcf9a",
+          "note": "Checkpoint grant is documented separately."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "AP-BWE checkpoints explicitly linked in the project README",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/yxlu-0102/AP-BWE/blob/main/README.md",
+            "https://github.com/yxlu-0102/AP-BWE/blob/main/weights_LICENSE.txt"
+          ],
+          "sourceBlob": "99f4bccf1d9798459f2bff0a6b7b57d7eed278ca",
+          "note": "The separate weights license expressly grants MIT terms for these linked checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/yuguochencuc/BAE-Net",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "BAE-Net implementation or materials in the linked repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/yuguochencuc/BAE-Net/blob/main/README.md",
+            "https://github.com/yuguochencuc/BAE-Net"
+          ],
+          "note": "Project page describes samples and says the network code will be released later; no source grant was verified."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "BAE-Net checkpoint release",
+          "terms": null,
+          "sources": [
+            "https://github.com/yuguochencuc/BAE-Net/blob/main/README.md",
+            "https://github.com/yuguochencuc/BAE-Net"
+          ],
+          "note": "No checkpoint-specific grant was found in the checked project page or listing."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/aliutkus/speechmetrics",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "speechmetrics wrapper authored in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/aliutkus/speechmetrics/blob/master/LICENSE",
+            "https://github.com/aliutkus/speechmetrics/blob/master/setup.py"
+          ],
+          "sourceBlob": "ce4785ca936cfda6bdaff37e2ac82482ed903389",
+          "note": "Optional and transitive metrics are not granted by the wrapper's license."
+        },
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "PESQ reference C component used through the ludlows/PESQ dependency",
+          "terms": "PESQ Intellectual Property Rights Notice",
+          "sources": [
+            "https://github.com/aliutkus/speechmetrics/blob/master/setup.py",
+            "https://github.com/ludlows/PESQ/blob/master/pesq/pesq.h",
+            "https://www.itu.int/rec/T-REC-P.862-200511-W%21Amd2"
+          ],
+          "sourceBlob": "e5d257b8cd66a17d0e52250d804af53ab1263d72",
+          "note": "Bundled implementation in that dependency carries separate use and redistribution conditions; this does not review other dependencies."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed or used in this scope",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mpariente/pystoi",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "pystoi Python implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mpariente/pystoi/blob/master/LICENSE",
+            "https://github.com/mpariente/pystoi/blob/master/setup.py"
+          ],
+          "sourceBlob": "09d0593af9dc60229ad832b7d0025a33f4a28854",
+          "note": "This is the named implementation only; does not cover other implementations, sample audio, or test assets."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed or used in this scope",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ludlows/PESQ",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ludlows/PESQ Python wrapper code covered by the top-level notice",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ludlows/PESQ/blob/master/LICENSE"
+          ],
+          "sourceBlob": "d0fe5f56975b94e46523145eb8d4280ac86d7294",
+          "note": "No blanket grant for bundled PESQ reference implementation."
+        },
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Bundled PESQ reference C implementation identified by its source header",
+          "terms": "PESQ Intellectual Property Rights Notice",
+          "sources": [
+            "https://github.com/ludlows/PESQ/blob/master/pesq/pesq.h",
+            "https://www.itu.int/rec/T-REC-P.862-200511-W%21Amd2"
+          ],
+          "sourceBlob": "e5d257b8cd66a17d0e52250d804af53ab1263d72",
+          "note": "The embedded notice describes narrowly permitted uses and separate terms for other uses or distribution; do not treat it as the Python wrapper's MIT grant."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed or used in this scope",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training or evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
