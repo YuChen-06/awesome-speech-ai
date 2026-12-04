@@ -4,7 +4,7 @@
 
 > Speech recognition, synthesis, and audio cleanup tools, plus models, datasets, and papers.
 
-New to the list? Browse the [task guide](docs/catalog-guide.md) or find tools for [offline Mandarin and mixed Chinese–English speech](docs/offline-chinese-speech.md).
+[Find a tool](docs/catalog-guide.md) · [Offline Mandarin and mixed Chinese–English speech](docs/offline-chinese-speech.md) · [Third-party license audit](docs/license-audit.md)
 
 ## Contents
 
@@ -701,7 +701,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 
 ## Papers
 
+Expand a topic to see its papers. Open the relevant list before searching for a title.
+
 ### Papers > Foundation Models
+
+<details>
+
+<summary>Show Foundation Models papers</summary>
 
 - **OWSM v4: Improving Open Whisper-Style Speech Models via Data Scaling and Cleaning** (2025), Peng et al. [pdf](https://arxiv.org/abs/2506.00338) - Open Whisper-style speech foundation models scaled to 166k hours across 75 languages via data scaling/cleaning, matching or surpassing Whisper/MMS on multilingual benchmarks.
 - **FAMA: The First Large-Scale Open-Science Speech Foundation Model for English and Italian** (2025), Papi et al. [pdf](https://arxiv.org/abs/2505.22759) - First large-scale open-science speech foundation model family for English and Italian, trained on 150k+ hours of open-source speech with released data, code, and models.
@@ -715,7 +721,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **HuBERT** (2021), Hsu et al. [pdf](https://arxiv.org/abs/2106.07447) [code](https://github.com/facebookresearch/fairseq) - Self-supervised speech pretraining with discrete pseudo-labels.
 - **wav2vec 2.0** (2020), Baevski et al. [pdf](https://arxiv.org/abs/2006.11477) [code](https://github.com/facebookresearch/fairseq) - Self-supervised speech pretraining baseline for representation learning.
 
+</details>
+
 ### Papers > TTS
+
+<details>
+
+<summary>Show TTS papers</summary>
 
 - **LEMAS** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.04233) - 150K-hour multilingual audio suite with word-level timestamps and benchmark generative speech models for zero-shot TTS and speech editing.
 - **NV-Bench** (2026), Ni et al. [pdf](https://arxiv.org/abs/2603.15352) - First benchmark for evaluating nonverbal vocalization synthesis in expressive TTS with paired reference audio and dual controllability/fidelity metrics.
@@ -744,7 +756,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **FastSpeech 2** (2020), Ren et al. [pdf](https://arxiv.org/abs/2006.04558) - Non-autoregressive TTS with faster inference and more controllable factors.
 - **Tacotron 2** (2017), Shen et al. [pdf](https://arxiv.org/abs/1712.05884) - Classic neural TTS (text-to-mel + neural vocoder).
 
+</details>
+
 ### Papers > ASR
+
+<details>
+
+<summary>Show ASR papers</summary>
 
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - Qwen3-ASR-based streaming recognizer that leaves committed transcript prefixes unchanged (code: Apache-2.0; weights: separate custom terms).
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - Separates recognition, formatting, language handling, and dropped audio in streaming dictation, including whispered and bilingual test inputs.
@@ -789,7 +807,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **Conformer** (2020), Gulati et al. [pdf](https://arxiv.org/abs/2005.08100) - Convolution-augmented Transformer architecture for ASR.
 - **Emformer** (2020), Shi et al. [pdf](https://arxiv.org/abs/2010.10759) - Efficient memory Transformer for low-latency streaming ASR.
 
+</details>
+
 ### Papers > Speech Translation
+
+<details>
+
+<summary>Show Speech Translation papers</summary>
 
 - **Learning When to Commit from Partial Speech for End-to-End Simultaneous Speech Translation** (2026), Hoang et al. [pdf](https://arxiv.org/abs/2610.02612) - Adapts a full-utterance speech LM to simultaneous speech translation with self-derived prefix supervision, without transcripts or human translations.
 - **DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation** (2026), Deng et al. [pdf](https://arxiv.org/abs/2609.33742) - EMNLP 2026 duration-aligned S2ST that plans timing with chain-of-thought and reinforcement learning for uses such as video dubbing.
@@ -801,7 +825,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **StreamSpeech: Simultaneous Speech-to-Speech Translation with Multi-task Learning** (2024), Zhang et al. [pdf](https://arxiv.org/abs/2406.03049) [code](https://github.com/ictnlp/StreamSpeech) - ACL 2024 direct simultaneous S2ST model trained with multi-task learning.
 - **Seamless: Multilingual Expressive and Streaming Speech Translation** (2023), Meta AI [pdf](https://arxiv.org/abs/2312.05187) [code](https://github.com/facebookresearch/seamless_communication) - SeamlessM4T v2 plus expressive and streaming translation models for multilingual speech translation.
 
+</details>
+
 ### Papers > Voice Cloning
+
+<details>
+
+<summary>Show Voice Cloning papers</summary>
 
 - **X-VC: Zero-shot Streaming Voice Conversion in Codec Space** (2026), Zheng et al. [pdf](https://arxiv.org/abs/2604.12456) - Zero-shot streaming voice conversion in codec space with one-step conversion, strong same-language/cross-lingual speaker similarity, and low-latency inference.
 - **PFluxTTS** (2026), ICASSP, [pdf](https://arxiv.org/abs/2602.04160) - Hybrid flow-matching TTS focused on robust cross-lingual voice cloning and inference-time model fusion.
@@ -813,7 +843,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **ClonEval** (2025), Cai et al. [pdf](https://arxiv.org/abs/2504.20581) [code](https://github.com/amu-cai/cloneval) - Benchmark for evaluating voice cloning systems.
 - **OpenVoice** (2023), MyShell AI [pdf](https://arxiv.org/abs/2312.01479) [code](https://github.com/myshell-ai/OpenVoice) - Flexible instant voice cloning with style control.
 
+</details>
+
 ### Papers > Audio Enhancement
+
+<details>
+
+<summary>Show Audio Enhancement papers</summary>
 
 - **RIR-Mega-Speech** (2026), Goswami [pdf](https://arxiv.org/abs/2601.19949) - Reverberant speech corpus with acoustic metadata and reproducible evaluation for ASR and dereverberation research.
 - **ICASSP 2026 URGENT Speech Enhancement Challenge** (2026), Li et al. [pdf](https://arxiv.org/abs/2601.13531) - Universal speech enhancement challenge covering diverse distortions, evaluation tracks, baselines, and results.
@@ -826,7 +862,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **DNSMOS Pro** (2024), Cumlin et al. [pdf](https://www.isca-archive.org/interspeech_2024/cumlin24_interspeech.pdf) - Improved DNSMOS model for speech enhancement assessment.
 - **DNSMOS** (2020), Reddy et al. [pdf](https://arxiv.org/pdf/2010.15258) - No-reference speech quality assessment metric for noise suppression.
 
+</details>
+
 ### Papers > Speech LLM
+
+<details>
+
+<summary>Show Speech LLM papers</summary>
 
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - Human-recorded multi-turn emotional intelligence benchmark for audio language models.
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - Benchmark for tool use, latency, and turn-taking in full-duplex voice agents under real-world disfluency.
@@ -861,7 +903,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **AudioLM** (2022), Borsos et al. [pdf](https://arxiv.org/abs/2209.03143) - Audio token + LM generative audio framework (textless speech generation).
 - **SpeechT5** (2022), Ao et al. [pdf](https://arxiv.org/abs/2110.07205) [code](https://github.com/microsoft/SpeechT5) - Unified speech-text multitask pretraining (ASR/TTS/VC/enhancement).
 
+</details>
+
 ### Papers > Watermarking & Anti-Spoofing
+
+<details>
+
+<summary>Show Watermarking &amp; Anti-Spoofing papers</summary>
 
 - **The Vulnerability of Neural Audio Watermarks under Speech Enhancement** (2026), Zhong et al. [pdf](https://arxiv.org/abs/2609.29040) - Shows that noise plus speech enhancement models can strip six neural watermarks including AudioSeal, WavMark, and SilentCipher.
 - **SPADE: A Multilingual Dataset for Speech Partial Deepfake Detection and Localization** (2026), Tseng et al. [pdf](https://arxiv.org/abs/2609.25197) - SLT 2026 multilingual dataset for detecting and localizing partially manipulated speech.
@@ -876,7 +924,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **Automatic speaker verification spoofing and deepfake detection using wav2vec 2.0 and data augmentation** (2022), Tak et al. [pdf](https://arxiv.org/abs/2202.12233) [code](https://github.com/TakHemlata/SSL_Anti-spoofing) - Odyssey 2022 paper combining wav2vec 2.0 features with AASIST for spoofing detection.
 - **AASIST: Audio Anti-Spoofing using Integrated Spectro-Temporal Graph Attention Networks** (2021), Jung et al. [pdf](https://arxiv.org/abs/2110.01200) [code](https://github.com/clovaai/aasist) - ICASSP 2022 graph attention model for unified spoofing detection.
 
+</details>
+
 ### Papers > Surveys
+
+<details>
+
+<summary>Show surveys</summary>
 
 - **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), [pdf](https://arxiv.org/abs/2510.12827) - Survey of modern ASR architectures, training pipelines, evaluation practices, and open challenges.
 - **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), [pdf](https://arxiv.org/abs/2511.01299) - Survey of large multimodal auditory models spanning machine listening, speaking, and audio-visual understanding.
@@ -886,13 +940,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - **Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey** (2025), EMNLP, [pdf](https://aclanthology.org/2025.emnlp-main.40.pdf) - Survey on controllable TTS with LLM/diffusion/natural language control.
 - **A Survey on Speech Large Language Models for Understanding** (2025), IEEE JSTSP, [pdf](https://doi.org/10.1109/JSTSP.2025.3640535) - Survey and taxonomy of Speech LLM for understanding.
 
+</details>
+
 ---
 
 ## Contributing
 
-The [license audit](docs/license-audit.md) tracks code, weights, data, and access separately. It covers catalog entries, not papers or archived links. A record is not a usage clearance or a local test.
-
-Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn how to submit new entries.
+See the [contribution guide](CONTRIBUTING.md) to add or update an entry.
 
 ## Footnotes
 

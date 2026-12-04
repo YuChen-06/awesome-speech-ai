@@ -4,7 +4,7 @@
 
 ## English
 
-These upstream projects are archived or no longer maintained and are kept here for historical reference. [Back to the English list](../README.md).
+Archived or unmaintained resources. [Back to the English list](../README.md).
 
 ### Foundation Models & Frameworks
 
@@ -35,7 +35,7 @@ These upstream projects are archived or no longer maintained and are kept here f
 
 ## 简体中文
 
-以下上游项目已归档或停止维护，仅供历史参考。[返回中文主列表](../README.zh.md)。
+以下资源已归档或停止维护。[返回中文主列表](../README.zh.md)。
 
 ### 语音基础模型与框架
 

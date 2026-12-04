@@ -16,7 +16,7 @@ Run `npm run render:offline-speech` and commit the options file with both Markdo
 
 ## License records
 
-Use the [license audit instructions](license-audit.md). Keep the exact release evidence in the ledger rather than copying license tables across guides.
+Keep release evidence in the [license ledger](license-audit.md), not in duplicate tables.
 
 ## After merging
 
