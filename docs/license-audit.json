@@ -16236,6 +16236,389 @@
           "note": "Exact card labels this mixed deposit as other and directs readers to underlying sources and synthesis-component terms; no single reuse grant inferred."
         }
       ]
+    },
+    {
+      "url": "https://github.com/pe-trik/OmniSTEval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OmniSTEval repository toolkit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/pe-trik/OmniSTEval/blob/main/LICENSE"
+          ],
+          "note": "Scope does not cover external evaluation inputs, translation outputs or separately obtained metric models.",
+          "sourceBlob": "c41db64c8b6d2d918d7fddf1bc24afdd2c5b5d28"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate metric model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "External evaluation input datasets were not audited for this toolkit",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/voicetestdev/voicetest",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "voicetest source repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/voicetestdev/voicetest/blob/main/LICENSE"
+          ],
+          "note": "Does not establish terms for a provider service, imported agents or users' test recordings.",
+          "sourceBlob": "ef6c260df97eda9f8634650cf9906257aee18974"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "External evaluator/model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No separate test corpus or user-input rights evaluated",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/ChengqianMa/Duplex-MPE",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Duplex-MPE first-party evaluation tools",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/step-out/Duplex-MPE/blob/main/LICENSE"
+          ],
+          "note": "Does not cover independently obtained inference integrations or model checkpoints.",
+          "sourceBlob": "980cd4076178de6f7672b56ff23b5f81d699f133"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Evaluated assistants' separate weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ChengqianMa/Duplex-MPE benchmark deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ChengqianMa/Duplex-MPE#license",
+            "https://github.com/step-out/Duplex-MPE/blob/main/README.md"
+          ],
+          "note": "Author card explicitly states the data grant for this deposit; no license inferred for participant outputs or separate evaluation artifacts."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ebu/benchmarkstt",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "European Broadcasting Union BenchmarkSTT software and associated documentation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ebu/benchmarkstt/blob/master/LICENCE.md"
+          ],
+          "note": "Root licence uses British spelling; setup.py separately identifies MIT. Input transcripts and provider service terms are not covered.",
+          "sourceBlob": "860282d5c914c2e4a9b5980f9c9547868b866f77"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No external recognizer model checked",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate reference transcripts and evaluation input rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/swagshaw/voxmem",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoxMem repository evaluation code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/swagshaw/voxmem/blob/main/LICENSE"
+          ],
+          "note": "Distinct from the noncommercial benchmark deposit and from evaluated third-party models.",
+          "sourceBlob": "640ac37d040e3f7e5896e1c4193f1fbdf64de2c7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Evaluated model weights are not part of this code or data statement",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "AudioMemory/voxmembench benchmark deposit",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/AudioMemory/voxmembench",
+            "https://github.com/swagshaw/voxmem/blob/main/README.md"
+          ],
+          "note": "The card attributes the noncommercial condition to its ESC-50 component and notes VCTK and ESC-50 attribution; this is not a new grant for their original corpora."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/livekit/eot-bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LiveKit eot-bench repository software",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/livekit/eot-bench/blob/main/LICENSE"
+          ],
+          "note": "The code terms do not decide the separately deposited recording license.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Adapter providers' separate weights and service terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "livekit/eot-bench-data named public deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/livekit/eot-bench-data/blob/main/README.md",
+            "https://github.com/livekit/eot-bench/blob/main/README.md"
+          ],
+          "note": "Exact dataset card metadata identifies CC BY 4.0; the linked toolkit README calls the same dataset Apache 2.0. Record the disagreement rather than selecting one or declaring a dual license."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/ly-corporation/PASQA",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LY Corporation PASQA repository code",
+          "terms": "CC0-1.0",
+          "sources": [
+            "https://github.com/lycorp-jp/PASQA/blob/main/LICENSE"
+          ],
+          "note": "README explicitly uses CC0 for code and separately notes that the repository is temporarily public; access longevity is not a reuse restriction.",
+          "sourceBlob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "ly-corporation/PASQA model parameters",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ly-corporation/PASQA#license",
+            "https://huggingface.co/ly-corporation/PASQA/blob/main/README.md"
+          ],
+          "note": "The card expressly limits its statement to model parameters, separate from code and training data."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Synthetic Japanese pitch-accent training data described in the paper",
+          "terms": null,
+          "sources": [
+            "https://research.lycorp.co.jp/en/publications/2810",
+            "https://github.com/lycorp-jp/PASQA/blob/main/README.md"
+          ],
+          "note": "Sources describe construction, but do not establish a separately released dataset or its reuse grant."
+        }
+      ]
+    },
+    {
+      "url": "https://groups.inf.ed.ac.uk/edacc/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Original EdAcc publication release evaluation scripts",
+          "terms": "CC-BY-SA-2.0",
+          "sources": [
+            "https://groups.inf.ed.ac.uk/edacc/edacc.pdf#page=1",
+            "https://groups.inf.ed.ac.uk/edacc/"
+          ],
+          "note": "The publication explicitly includes evaluation scripts and footnotes BY-SA 2.0. This is not a statement for a later repackage or third-party implementations."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Third-party ASR evaluation models were not checked",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Original EdAcc publication release recordings, linguistic backgrounds and data statement",
+          "terms": "CC-BY-SA-2.0",
+          "sources": [
+            "https://groups.inf.ed.ac.uk/edacc/edacc.pdf#page=1",
+            "https://groups.inf.ed.ac.uk/edacc/"
+          ],
+          "note": "The licensor publication names these materials and links the 2.0 text. The version printed in the catalog should not be assumed to cover these original files."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "edinburghcstr/edacc Hugging Face packaged corpus",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/edinburghcstr/edacc",
+            "https://groups.inf.ed.ac.uk/edacc/edacc.pdf#page=1"
+          ],
+          "note": "The card describes both Public Domain and ShareAlike without assigning each a scope, and its CC BY-SA hyperlink leads to 4.0, unlike the original paper's 2.0 footnote. No unrestricted status or equivalence between releases inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gpt-omni/mini-omni2",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Mini-Omni2 repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/gpt-omni/mini-omni2/blob/main/LICENSE"
+          ],
+          "note": "Does not transfer third-party models, dependencies or training materials to MIT.",
+          "sourceBlob": "d2a97f3fe0a1c3bc13a57333bc46897407cf2010"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "gpt-omni/mini-omni2 exact named checkpoint",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/gpt-omni/mini-omni2/raw/main/README.md",
+            "https://github.com/gpt-omni/mini-omni2/blob/main/README.md"
+          ],
+          "note": "Publisher card metadata for this deposit; does not independently resolve inherited components or external model terms."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Mini-Omni2 training or alignment material",
+          "terms": null,
+          "sources": [
+            "https://github.com/gpt-omni/mini-omni2/blob/main/README.md",
+            "https://arxiv.org/abs/2410.11190"
+          ],
+          "note": "The authors identify separate upstream alignment datasets and synthetic speech tooling; no uniform grant for the training mixture was established."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenAudio/Fun-Audio-Chat",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Fun-Audio-Chat repository first-party source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenAudio/Fun-Audio-Chat/blob/main/LICENSE"
+          ],
+          "note": "README recognizes third-party components under separate terms.",
+          "sourceBlob": "b09cd7856d58590578ee1a4f3ad45d1310a97f87"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "FunAudioLLM/Fun-Audio-Chat-8B exact model release",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B/raw/main/README.md",
+            "https://github.com/QwenAudio/Fun-Audio-Chat/blob/main/README.md"
+          ],
+          "note": "The model card states Apache 2.0 for this exact checkpoint, not all separately linked artifacts."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512 companion checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+            "https://github.com/QwenAudio/Fun-Audio-Chat/blob/main/README.md"
+          ],
+          "note": "The publisher model card labels this exact companion deposit Apache 2.0; no inference for other CosyVoice releases."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "FunAudioLLM/SpeechFCEval evaluation deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/FunAudioLLM/SpeechFCEval",
+            "https://github.com/QwenAudio/Fun-Audio-Chat/blob/main/README.md"
+          ],
+          "note": "Publisher card metadata for this named deposit only; it does not cover OpenAudioBench or Fun-Audio-Chat training corpora."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Fun-Audio-Chat full training mixture",
+          "terms": null,
+          "sources": [
+            "https://github.com/QwenAudio/Fun-Audio-Chat/blob/main/README.md",
+            "https://arxiv.org/abs/2512.20156"
+          ],
+          "note": "Training instructions mention an external example, but no single released corpus and reuse grant were established."
+        }
+      ]
     }
   ]
 }
