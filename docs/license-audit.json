@@ -15338,6 +15338,412 @@
           "note": "Publisher additionally describes the release as intended for benchmarking only."
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/VocalNet/CS3-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SJTU-OmniAgent benchmark repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/SJTU-OmniAgent/CS3-Bench/blob/main/LICENSE",
+            "https://github.com/SJTU-OmniAgent/CS3-Bench/blob/main/README.md"
+          ],
+          "note": "Applies to the stated repository scope.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VocalNet CS3-Bench deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/VocalNet/CS3-Bench"
+          ],
+          "note": "Publisher card declaration for the deposit. Its examples identify TriviaQA and WebQuestions sources; this does not establish new rights in underlying items."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/MrSupW/ContextASR-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ContextASR-Bench evaluation repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/MrSupW/ContextASR-Bench/blob/main/LICENSE"
+          ],
+          "sourceBlob": "47289ad1ef72e22c6b6c0bc05a9d4c67c4d838e0"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ContextASR-Dialogue and ContextASR-Term deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/MrSupW/ContextASR-Bench",
+            "https://github.com/MrSupW/ContextASR-Bench/blob/main/README.md"
+          ],
+          "note": "Publisher's card declaration for the named deposit is distinct from the root code license; underlying source material or synthesis rights were not independently cleared."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/tiantiaf0627/voxlect",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Voxlect root implementation",
+          "terms": "Responsible AI Source Code License",
+          "sources": [
+            "https://github.com/tiantiaf0627/voxlect/blob/main/LICENSE"
+          ],
+          "note": "The explicit source code terms include use restrictions and downstream notice requirements. Do not apply them to separate checkpoints or source corpora.",
+          "sourceBlob": "418b25b65d01a388d5869c458d05f98527cbf15c"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Exact Mandarin-Cantonese Whisper Large v3 and English MMS-LID-256 releases",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/tiantiaf/voxlect-mandarin-cantonese-dialect-whisper-large-v3/raw/main/README.md",
+            "https://huggingface.co/tiantiaf/voxlect-english-dialect-mms-lid-256/raw/main/README.md"
+          ],
+          "note": "Publisher declarations apply to these two exact releases; other dialect checkpoints or underlying model terms not inferred."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Thirty source corpora and aggregate benchmark material",
+          "terms": null,
+          "sources": [
+            "https://github.com/tiantiaf0627/voxlect/blob/main/README.md",
+            "https://arxiv.org/abs/2508.01691"
+          ],
+          "note": "The authors describe publicly available corpora, not a uniform reuse permission for original corpora or the aggregate."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/UBC-NLP/SimbaBench_dataset",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Companion UBC-NLP/simba implementation",
+          "terms": null,
+          "sources": [
+            "https://github.com/UBC-NLP/simba",
+            "https://github.com/UBC-NLP/simba/blob/main/README.md"
+          ],
+          "note": "Public repository and open-source description did not establish exact code terms in the checked root sources."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Exact Simba-S, Simba-W, Simba-X, Simba-M, Simba-H and Simba-TTS-tsn model cards",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/UBC-NLP/Simba-S",
+            "https://huggingface.co/UBC-NLP/Simba-W",
+            "https://huggingface.co/UBC-NLP/Simba-X",
+            "https://huggingface.co/UBC-NLP/Simba-M",
+            "https://huggingface.co/UBC-NLP/Simba-H",
+            "https://huggingface.co/UBC-NLP/Simba-TTS-tsn"
+          ],
+          "note": "Card declarations for the exact checked deposits; not a determination of inherited base model rights or terms for other checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "SimbaBench_dataset publisher deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/UBC-NLP/SimbaBench_dataset",
+            "https://github.com/UBC-NLP/simba/blob/main/README.md"
+          ],
+          "note": "Records the publisher-level declaration. Source corpus grants and individual downstream use must be checked separately."
+        }
+      ]
+    },
+    {
+      "url": "https://nadi.dlnlp.ai/2025/index.html",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Organizer-linked tutorial and evaluation scripts",
+          "terms": null,
+          "sources": [
+            "https://nadi.dlnlp.ai/2025/index.html"
+          ],
+          "note": "The task site links scripts; their availability does not supply a code license."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Task 1 spoken dialect identification dataset",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/UBC-NLP/NADI2025_subtask1_SLID",
+            "https://nadi.dlnlp.ai/2025/index.html"
+          ],
+          "note": "Public card and challenge instructions describe participant access, without a verified reusable data grant."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Task 1 spoken dialect identification download",
+          "terms": "Hugging Face approval and Codabench participation form",
+          "sources": [
+            "https://huggingface.co/datasets/UBC-NLP/NADI2025_subtask1_SLID"
+          ],
+          "note": "The landing page lists registration and matching contact information for the access request; this is access, not a reuse license."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Task 2 ASR train/validation and challenge blind test",
+          "terms": null,
+          "sources": [
+            "https://nadi.dlnlp.ai/2025/index.html",
+            "https://aclanthology.org/2025.arabicnlp-sharedtasks.99/"
+          ],
+          "note": "The official task description distinguishes development data from its private Codabench blind test. Complete current terms for these releases were not verified."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MBZUAI Task 3 combined closed-track training/development deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/MBZUAI/NADI-2025-Sub-task-3-all",
+            "https://huggingface.co/datasets/MBZUAI/NADI-2025-Sub-task-3-all/blame/main/README.md"
+          ],
+          "note": "Card declaration for that deposit only; not the held-out test set or a clearance of its underlying corpora."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/MALIBA-AI/bambara-asr-benchmark",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Linked Bambara ASR leaderboard code per publisher README",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/MALIBA-AI/bambara-asr-leaderboard/blob/main/README.md",
+            "https://huggingface.co/datasets/MALIBA-AI/bambara-asr-benchmark"
+          ],
+          "note": "The README declares MIT, but its linked standalone LICENSE was not independently retrieved."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MALIBA-AI Bambara ASR benchmark deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/MALIBA-AI/bambara-asr-benchmark"
+          ],
+          "note": "Applies to the publisher's named benchmark declaration; does not include related training corpora or trained models."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/AnonyData/NV-Bench",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "AmphionTeam NV-Bench evaluation project",
+          "terms": "Publisher-stated research purposes only",
+          "sources": [
+            "https://github.com/AmphionTeam/NV-Bench/blob/main/README.md"
+          ],
+          "note": "The README does not establish a broader standard software grant; a separate statement covers the vendored scorer."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Vendored DNSMOS scorer identified by the repository",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/AmphionTeam/NV-Bench/blob/main/README.md",
+            "https://github.com/AmphionTeam/NV-Bench/blob/main/third_party/dnsmos/dnsmos.py"
+          ],
+          "note": "The vendored Python file header explicitly confirms its separate license, not a grant for all third-party models or tooling.",
+          "sourceBlob": "cc89282da50ce2077cd611111ca2083129e7614a"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "CharlesNi NV-Bench deposit reached by the old AnonyData URL",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/AnonyData/NV-Bench",
+            "https://huggingface.co/datasets/CharlesNi/NV-Bench#license"
+          ],
+          "note": "The old catalog URL redirects to the same publisher deposit. The release does not establish permission for other recordings or tools."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "NV-Bench dataset file access",
+          "terms": "Hugging Face account and acceptance of access conditions",
+          "sources": [
+            "https://huggingface.co/datasets/CharlesNi/NV-Bench"
+          ],
+          "note": "Public card is readable; no terms behind the gate or files were accessed."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/CaasiHUANG/InstructTTSEval",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Separate InstructTTSEval evaluation repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/KexinHUANG19/InstructTTSEval",
+            "https://github.com/KexinHUANG19/InstructTTSEval/blob/main/README.md"
+          ],
+          "note": "The public repository and README checked did not establish a code grant. Do not carry over the dataset tag."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "English and Chinese InstructTTSEval publisher deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/CaasiHUANG/InstructTTSEval",
+            "https://huggingface.co/datasets/CaasiHUANG/InstructTTSEval/raw/main/README.md"
+          ],
+          "note": "The metadata declaration identifies this dataset, including named reference-audio fields; source recording rights are not independently established."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/sarvamai/tts-general-benchmark",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No separate scoring implementation reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Sarvam general benchmark text dataset",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/sarvamai/tts-general-benchmark",
+            "https://huggingface.co/datasets/sarvamai/tts-general-benchmark/tree/main",
+            "https://huggingface.co/datasets/sarvamai/tts-general-benchmark/blob/main/README.md"
+          ],
+          "note": "The card identifies the license only as other; its card and file listing did not establish exact dataset permissions or identify a linked license text. Do not substitute Sarvam API or model terms."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No separate scoring implementation reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No separate benchmark checkpoint reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Sarvam robustness benchmark text dataset",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark",
+            "https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark/tree/main",
+            "https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark/blob/main/README.md"
+          ],
+          "note": "The card identifies the license only as other; its card and file listing did not establish exact dataset permissions or identify a linked license text. Do not substitute Sarvam API or model terms."
+        }
+      ]
     }
   ]
 }
