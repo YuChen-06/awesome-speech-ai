@@ -18003,6 +18003,414 @@
           "note": "Complete data reuse terms were not established. The publisher explicitly retains the original voice owner's rights, separately from code and parameters."
         }
       ]
+    },
+    {
+      "url": "https://github.com/FireRedTeam/FireRedChat",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FireRedChat repository software",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/FireRedTeam/FireRedChat/blob/main/LICENSE"
+          ],
+          "note": "Separately hosted services and upstream components are not covered by this statement.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Named FireRedChat pVAD and turn-detector publisher deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/FireRedTeam/FireRedChat-pvad/blob/74561b17a50fbe9d8f84dacc453f175cb97f567c/README.md",
+            "https://huggingface.co/FireRedTeam/FireRedChat-turn-detector"
+          ],
+          "note": "Exact declarations for these two model deposits; the authors separately identify upstream embeddings and tokenizer."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Complete FireRedChat pVAD and turn-detector training corpora",
+          "terms": null,
+          "sources": [
+            "https://github.com/FireRedTeam/FireRedChat/blob/main/README.md",
+            "https://huggingface.co/FireRedTeam/FireRedChat-pvad",
+            "https://huggingface.co/FireRedTeam/FireRedChat-turn-detector"
+          ],
+          "note": "The checked component documentation does not establish a complete released corpus or uniform data grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/adventists-ai/sophon-realtime",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Sophon-Realtime repository software",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/adventists-ai/sophon-realtime/blob/main/LICENSE"
+          ],
+          "note": "Root NOTICE separately attributes bundled or third-party code/model components.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Exact Sophon-Realtime 4B Flash release",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash",
+            "https://github.com/adventists-ai/sophon-realtime/blob/main/NOTICE"
+          ],
+          "note": "Exact card points to build NOTICE and asks users to use only their own voice or a voice they have permission to use; model terms do not convey voice consent."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Named Sophon-Realtime 32B Tag and 32B E2E deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/adventists-ai/Sophon-Realtime-v1",
+            "https://huggingface.co/adventists-ai/Sophon-Realtime-32B-E2E",
+            "https://github.com/adventists-ai/sophon-realtime/blob/main/NOTICE"
+          ],
+          "note": "Both checked cards label exact deposits; bundled upstream components remain separately attributed."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher repository declaration for the named 32B Flash build",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/adventists-ai/sophon-realtime/blob/main/README.md",
+            "https://github.com/adventists-ai/sophon-realtime/blob/main/flash/NOTICE"
+          ],
+          "note": "Publisher README covers code and weights and the exact Flash NOTICE identifies bundled model sources. The separate 32B Flash card did not render; third-party conversions are not covered."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Sophon-Realtime training recordings and voices",
+          "terms": null,
+          "sources": [
+            "https://github.com/adventists-ai/sophon-realtime/blob/main/README.md",
+            "https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash"
+          ],
+          "note": "Benchmark references and voice consent language do not establish a complete training corpus grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/higurashi-ai/Haru",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Haru repository source including inference implementations",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/higurashi-ai/Haru/blob/main/LICENSE"
+          ],
+          "note": "Separate from dependencies or third-party model conversions.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Exact Haru-4B release",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/higurashi-ai/Haru-4B/raw/main/README.md",
+            "https://github.com/higurashi-ai/Haru/blob/main/README.md"
+          ],
+          "note": "Exact model card and repository agree for 4B. Other sizes and conversions are not determined by this record."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Complete Haru-4B training dataset and voice samples",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/higurashi-ai/Haru-4B/raw/main/README.md",
+            "https://github.com/higurashi-ai/Haru/blob/main/README.md"
+          ],
+          "note": "Publisher materials do not establish uniform terms for a separately released complete training corpus or voice samples."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/agentvoiceresponse/avr-infra",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AVR Infra repository software and deployment examples",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/agentvoiceresponse/avr-infra/blob/main/LICENSE.md"
+          ],
+          "note": "Separate provider integrations, independent containers, credentials and user recordings are outside the linked repository grant.",
+          "sourceBlob": "428baef9b954d4c39728d10030902bf95218a886"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gradio-app/fastrtc",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FastRTC repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/gradio-app/fastrtc/blob/main/LICENSE"
+          ],
+          "note": "Separate services and optional model artifacts do not inherit MIT.",
+          "sourceBlob": "b16f82910e6be73baae8a3f18a26d7ec387fa3c8"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Optional FastRTC speech packages and hosted demo backends",
+          "terms": null,
+          "sources": [
+            "https://github.com/gradio-app/fastrtc/blob/main/pyproject.toml",
+            "https://github.com/gradio-app/fastrtc/blob/main/README.md"
+          ],
+          "note": "Optional integrations include separate speech packages and demos; neither the root MIT license nor example code settles their weights or service terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pipecat-ai/pipecat",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Pipecat framework source",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/pipecat-ai/pipecat/blob/main/LICENSE"
+          ],
+          "note": "Does not cover every provider, optional model or hosted service.",
+          "sourceBlob": "88cf66570d9c1e77bcb44f9eeacfa051d840267c"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Bundled Pipecat Smart Turn v3.2 CPU model",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/pipecat-ai/pipecat/blob/main/src/pipecat/audio/turn/smart_turn/local_smart_turn_v3.py",
+            "https://huggingface.co/pipecat-ai/smart-turn-v3/tree/main"
+          ],
+          "note": "Named default ONNX file matches the separately checked published files. Other provider checkpoints are not included."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/streamcoreai/streamcore-server",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "StreamCore AI voice-agent server source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/streamcoreai/streamcore-server/blob/main/LICENSE"
+          ],
+          "note": "The separate user-provided models, hosted platform and provider services do not inherit the self-hosted server terms.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/livekit/agents",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LiveKit Agents framework source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/livekit/agents/blob/main/LICENSE"
+          ],
+          "note": "The framework README explicitly distinguishes the separate model terms.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Exact LiveKit turn-detector deposit",
+          "terms": "LiveKit Model License Agreement",
+          "sources": [
+            "https://github.com/livekit/agents/blob/main/MODEL_LICENSE",
+            "https://huggingface.co/livekit/turn-detector/blob/main/LICENSE",
+            "https://github.com/livekit/agents/blob/main/livekit-plugins/livekit-plugins-turn-detector/README.md"
+          ],
+          "note": "Custom model terms limit use to LiveKit Agents and restrict development of non-LiveKit models from the material or outputs. The deprecated plugin identifies this earlier deposit; no conclusion about its successor or hosted providers.",
+          "sourceBlob": "44bea4802590797ce6ce49fa85541cc6aab40d03"
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/soniqo/speech-core",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Soniqo Speech Core repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/soniqo/speech-core/blob/main/LICENSE"
+          ],
+          "note": "Does not determine separately obtained models, runtime dependencies, or bundled release terms.",
+          "sourceBlob": "d200af4427b5a9b7b91c19d100c548909e4b09b4"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Soniqo Smart Turn v3.2 ONNX export",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://huggingface.co/soniqo/Smart-Turn-v3.2-ONNX",
+            "https://github.com/soniqo/speech-core/blob/main/README.md"
+          ],
+          "note": "The exact exporter card identifies the upstream BSD-2-Clause notice for these weights."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Soniqo Parakeet TDT v3 and Nemotron Speech Streaming LiteRT exports",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/soniqo/Parakeet-TDT-0.6B-v3-LiteRT-INT8",
+            "https://huggingface.co/soniqo/Nemotron-Speech-Streaming-LiteRT"
+          ],
+          "note": "Each checked exporter card expressly inherits the named upstream CC BY terms. No other model/format/version inferred."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Other Soniqo independently listed model downloads",
+          "terms": null,
+          "sources": [
+            "https://github.com/soniqo/speech-core/blob/main/README.md"
+          ],
+          "note": "Multiple vendor models and export formats are linked. The three checked examples do not establish uniform terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/TEN-framework/ten-framework",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "TEN Framework root scope outside publisher exceptions",
+          "terms": "Apache License 2.0 with TEN Framework additional deployment conditions",
+          "sources": [
+            "https://github.com/TEN-framework/ten-framework/blob/main/LICENSE",
+            "https://github.com/TEN-framework/ten-framework/blob/main/README.md"
+          ],
+          "note": "Root terms restrict end-user-device hosting and competing or enabling competition with Agora, limit eligible deployment scope and cover derivative works. Not unmodified Apache-2.0.",
+          "sourceBlob": "2706c625a291ae0b08ed9a94b190ef9061c7917a"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Publisher-described TEN packages with their own LICENSE",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/TEN-framework/ten-framework/blob/main/README.md"
+          ],
+          "note": "README states the separately identified packages use their own Apache license files. This records the publisher statement, not individual package file verification or application of the exception to the root."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
