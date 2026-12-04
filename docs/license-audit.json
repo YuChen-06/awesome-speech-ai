@@ -8041,6 +8041,405 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/alirezazd/minimal-tts",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Minimal TTS repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/alirezazd/minimal-tts/blob/master/LICENSE",
+            "https://github.com/alirezazd/minimal-tts/blob/master/README.md"
+          ],
+          "note": "The project names separate terms for runtime components and bundled fonts.",
+          "sourceBlob": "b54391c2f0b45d736a60b702068b667504ae27ad"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Linked Hexgrad Kokoro-82M model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/alirezazd/minimal-tts/blob/master/README.md",
+            "https://huggingface.co/hexgrad/Kokoro-82M"
+          ],
+          "note": "Publisher expressly identifies the checkpoint weights; not a grant covering unrelated voices, output rights, or training corpora."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NadirWeb-App/Inknarrate-OS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Inknarrate app's own source",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/NadirWeb-App/Inknarrate-OS/blob/main/LICENSE",
+            "https://github.com/NadirWeb-App/Inknarrate-OS/blob/main/README.md",
+            "https://github.com/NadirWeb-App/Inknarrate-OS/blob/main/NOTICE.md"
+          ],
+          "note": "The publisher expressly identifies or-later for its own code and separates bundled third-party grants.",
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Linked Hexgrad Kokoro-82M model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NadirWeb-App/Inknarrate-OS/blob/main/README.md",
+            "https://huggingface.co/hexgrad/Kokoro-82M"
+          ],
+          "note": "Publisher expressly identifies the checkpoint weights; not a grant covering unrelated voices, output rights, or training corpora."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher deposit Kitten TTS Nano 0.8 int8 named by Inknarrate",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NadirWeb-App/Inknarrate-OS/blob/main/NOTICE.md",
+            "https://huggingface.co/KittenML/kitten-tts-nano-0.8-int8"
+          ],
+          "note": "The exact checkpoint's publisher card declares these terms. No blanket grant inferred for Piper voices or other compatible downloads."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/denizsafak/abogen",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Abogen repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/denizsafak/abogen/blob/main/LICENSE",
+            "https://github.com/denizsafak/abogen/blob/main/README.md"
+          ],
+          "note": "Separate model deposits and third-party assets retain their terms.",
+          "sourceBlob": "ebfbc4b2e1c3944ae37b0034157b2ad588183322"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Linked Hexgrad Kokoro-82M model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/denizsafak/abogen/blob/main/README.md",
+            "https://huggingface.co/hexgrad/Kokoro-82M"
+          ],
+          "note": "Publisher expressly identifies the checkpoint weights; not a grant covering unrelated voices, output rights, or training corpora."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sahilmahendrakar/chickadee",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Chickadee extension repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sahilmahendrakar/chickadee/blob/main/LICENSE",
+            "https://github.com/sahilmahendrakar/chickadee/blob/main/README.md"
+          ],
+          "note": "The source grant does not automatically cover model deposits or embedded media.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Paradee-8M-v1.3 model deposit explicitly linked by Chickadee",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sahilmahendrakar/chickadee/blob/main/README.md",
+            "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3"
+          ],
+          "note": "The model publisher expressly names these terms for this deposit."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Linked Hexgrad Kokoro-82M model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sahilmahendrakar/chickadee/blob/main/README.md",
+            "https://huggingface.co/hexgrad/Kokoro-82M"
+          ],
+          "note": "Publisher expressly identifies the checkpoint weights; not a grant covering unrelated voices, output rights, or training corpora."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/RHVoice/RHVoice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "RHVoice main library without MAGE",
+          "terms": "LGPL-2.1-or-later",
+          "sources": [
+            "https://github.com/RHVoice/RHVoice/blob/master/doc/en/License.md",
+            "https://github.com/RHVoice/RHVoice/blob/master/src/core/engine.cpp"
+          ],
+          "note": "The upstream source header and licensing document agree for the main library.",
+          "sourceBlob": "992763e944ff735a4cbe8b801f324b66a56a4e11"
+        },
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "RHVoice combined with MAGE as described by upstream",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/RHVoice/RHVoice/blob/master/doc/en/License.md"
+          ],
+          "note": "This is the publisher's combination-specific statement, not all builds or components."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Voice packages from RHVoice Lab's site",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://github.com/RHVoice/RHVoice/blob/master/doc/en/License.md",
+            "https://github.com/RHVoice/umka-rus"
+          ],
+          "note": "Only the named lab distribution; the project documents different terms for other voices."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "RHVoice Letícia-F123 named voice package",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://github.com/RHVoice/RHVoice/blob/master/doc/en/License.md"
+          ],
+          "note": "Scope limited to this voice; other voice releases and underlying recordings have separate terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/VOICEVOX/voicevox_engine",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "VOICEVOX ENGINE source under the publisher's dual-license statement",
+          "terms": "LGPL v3 OR separate license from the publisher",
+          "sources": [
+            "https://github.com/VOICEVOX/voicevox_engine/blob/master/LICENSE",
+            "https://github.com/VOICEVOX/voicevox_engine/blob/master/README.md"
+          ],
+          "note": "Root LICENSE names LGPL v3 and a separately obtained alternative; no terms assumed for the alternative or VOICEVOX CORE.",
+          "sourceBlob": "66148ef648aa2374982179d24d51c77add72082c"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Voice libraries separately loaded by VOICEVOX ENGINE",
+          "terms": null,
+          "sources": [
+            "https://github.com/VOICEVOX/voicevox_engine/blob/master/README.md",
+            "https://voicevox.hiroshiba.jp/term/"
+          ],
+          "note": "The software terms point users to the rules of each voice library for use of generated audio. No family-wide grant for separate libraries or generated audio is inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/espeak-ng/espeak-ng",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "eSpeak NG Text-to-Speech source",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/espeak-ng/espeak-ng/blob/master/COPYING",
+            "https://github.com/espeak-ng/espeak-ng/blob/master/README.md"
+          ],
+          "note": "The upstream README expressly gives or-later and identifies a separate BSD component.",
+          "sourceBlob": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NetBSD-derived getopt_long implementation only",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/espeak-ng/espeak-ng/blob/master/README.md",
+            "https://github.com/espeak-ng/espeak-ng/blob/master/COPYING.BSD2"
+          ],
+          "note": "Publisher's separately licensed component, not the repository-wide license.",
+          "sourceBlob": "fb5ced2e1d81f7bdf4f4bf32c886b6476ca8b534"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Third-party voice files and backends not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/bootphon/phonemizer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Phonemizer library source",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/bootphon/phonemizer/blob/master/LICENSE",
+            "https://github.com/bootphon/phonemizer/blob/master/README.md"
+          ],
+          "note": "The README grants or-later. External systems and voices used through backends have separate terms.",
+          "sourceBlob": "733c072369ca77331f392c40da7404c85c36542c"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "External backend models and voice packages not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/wenet-e2e/WeTextProcessing",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WeTextProcessing repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/wenet-e2e/WeTextProcessing/blob/master/LICENSE",
+            "https://github.com/wenet-e2e/WeTextProcessing/blob/master/README.md"
+          ],
+          "note": "The code record does not establish terms for independent artifacts or data resources.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separately packaged normalization resources not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/NeMo-text-processing",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NeMo Text Processing source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NVIDIA/NeMo-text-processing/blob/main/LICENSE",
+            "https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md"
+          ],
+          "note": "This scope is the linked source project, not separately hosted NeMo models or datasets.",
+          "sourceBlob": "f49a4e16e68b128803cc2dcea614603632b04eac"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separately distributed models or resources not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate datasets, reference recordings, and training data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
