@@ -2,9 +2,9 @@
 
 - [简体中文](./README.zh.md) | **English**
 
-> Speech AI uses machine learning to recognize, generate, and enhance spoken audio.
+> Speech recognition, synthesis, and audio cleanup tools, plus models, datasets, and papers.
 
-Start with the [task guide](docs/catalog-guide.md), or go straight to [offline Chinese speech](docs/offline-chinese-speech.md).
+New to the list? Browse the [task guide](docs/catalog-guide.md) or find tools for [offline Mandarin and mixed Chinese–English speech](docs/offline-chinese-speech.md).
 
 ## Contents
 
@@ -239,19 +239,19 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 
 ### ASR > Speaker Diarization
 
-- [pyannote-audio](https://github.com/pyannote/pyannote-audio) ![stars](https://img.shields.io/github/stars/pyannote/pyannote-audio.svg?cacheSeconds=86400) - Speaker diarization/speaker change/overlap detection toolkit with mature ecosystem.
-- [diart](https://github.com/juanmc2005/diart) ![stars](https://img.shields.io/github/stars/juanmc2005/diart.svg?cacheSeconds=86400) - Real-time speaker diarization toolkit for streaming and other low-latency audio applications.
-- [simple_diarizer](https://github.com/cvqluu/simple_diarizer) ![stars](https://img.shields.io/github/stars/cvqluu/simple_diarizer.svg?cacheSeconds=86400) - Simplified speaker diarization pipeline using pretrained VAD and speaker embedding models to turn audio files into diarized segments quickly.
-- [diarize](https://github.com/notch-up/diarize) ![stars](https://img.shields.io/github/stars/notch-up/diarize.svg?cacheSeconds=86400) - CPU-only speaker diarization (who spoke when) with ONNX inference.
-- [3D-Speaker / CAM++](https://github.com/modelscope/3D-Speaker) ![stars](https://img.shields.io/github/stars/modelscope/3D-Speaker.svg?cacheSeconds=86400) - Large-scale speaker verification dataset and benchmark models (CAM++, ERes2Net) from Alibaba DAMO Academy.
+- [pyannote-audio](https://github.com/pyannote/pyannote-audio) ![stars](https://img.shields.io/github/stars/pyannote/pyannote-audio.svg?cacheSeconds=86400) - Python toolkit for labeling who spoke when, with speech activity, speaker change, and overlap detection.
+- [diart](https://github.com/juanmc2005/diart) ![stars](https://img.shields.io/github/stars/juanmc2005/diart.svg?cacheSeconds=86400) - Labels speakers as audio streams in.
+- [simple_diarizer](https://github.com/cvqluu/simple_diarizer) ![stars](https://img.shields.io/github/stars/cvqluu/simple_diarizer.svg?cacheSeconds=86400) - Labels speaker intervals in audio files using pretrained speech detection and speaker embedding models.
+- [diarize](https://github.com/notch-up/diarize) ![stars](https://img.shields.io/github/stars/notch-up/diarize.svg?cacheSeconds=86400) - CPU-only ONNX diarization: one speaker per interval, with no overlap modeling.
+- [3D-Speaker / CAM++](https://github.com/modelscope/3D-Speaker) ![stars](https://img.shields.io/github/stars/modelscope/3D-Speaker.svg?cacheSeconds=86400) - Speaker diarization recipes and CAM++/ERes2Net verification models, with a separately released speech corpus.
 - [DiariZen](https://github.com/BUTSpeechFIT/DiariZen) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/DiariZen.svg?cacheSeconds=86400) - Speaker diarization toolkit from BUT built on Pyannote 3.1, with WavLM-based local end-to-end neural diarization and pruning recipes.
-- [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?cacheSeconds=86400) - Whisper-based transcription pipeline combined with speaker diarization for speaker-attributed transcripts.
+- [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?cacheSeconds=86400) - Combines Whisper with diarization to show who said what.
 - [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo streaming diarization model for up to 4 speakers using an arrival-order speaker cache (CC-BY-4.0).
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - Local speaker diarization pipeline with CC BY 4.0 weights; download requires accepting the Hugging Face access conditions.
 - [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - Streaming and offline speaker diarization with up to eight speakers (OpenMDW-1.1 weights).
 - [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - Whisper large-v3 fine-tune for speaker-attributed transcription with word timestamps and non-speech event tags (MIT code and weights).
 - [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Transcribe-Diarize.svg?cacheSeconds=86400) - Joint long-form multilingual transcription and speaker diarization with timestamps (Apache-2.0 code and weights).
-- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - English meeting transcription that uses externally supplied speaker segments to generate timestamped text per speaker (CC BY 4.0 weights).
+- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - Takes an English meeting recording and supplied speaker intervals; returns timestamped text per speaker (CC BY 4.0 weights).
 - [VBx](https://github.com/BUTSpeechFIT/VBx) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/VBx.svg?cacheSeconds=86400) - Reference speaker diarization implementation that clusters speaker x-vectors with a variational Bayesian hidden Markov model (Apache-2.0 code).
 
 ### ASR > Speaker Verification / Recognition
