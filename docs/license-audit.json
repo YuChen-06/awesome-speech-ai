@@ -9214,6 +9214,355 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/rvc-project/retrieval-based-voice-conversion-webui",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RVC WebUI repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/LICENSE"
+          ],
+          "note": "This grant does not set the terms of bundled executables or weights.",
+          "sourceBlob": "d798ccddbd8934674c41dd780a58fdcc1e0b706b"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "lj1995 VoiceConversionWebUI publisher deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/README.md",
+            "https://huggingface.co/lj1995/VoiceConversionWebUI/raw/main/README.md"
+          ],
+          "note": "Deposit-level publisher declaration, not a file-by-file verification of included checkpoints, executables, or third-party bundles."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/yxlllc/DDSP-SVC",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DDSP-SVC source on the 6.3 branch",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/yxlllc/DDSP-SVC/blob/6.3/LICENSE"
+          ],
+          "note": "This source grant does not cover linked dependency models.",
+          "sourceBlob": "efb5ece034a6da9106fd0533df5505848593da9c"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Externally hosted encoder, vocoder, and extractor checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/yxlllc/DDSP-SVC/blob/6.3/README.md"
+          ],
+          "note": "Upstream links multiple separately distributed checkpoints; no shared checkpoint grant was confirmed."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/thuhcsi/NeuCoSVC",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "NeuCoSVC repository source",
+          "terms": null,
+          "sources": [
+            "https://github.com/thuhcsi/NeuCoSVC",
+            "https://github.com/thuhcsi/NeuCoSVC/blob/master/README.md"
+          ],
+          "note": "No express source license was found in the default branch listing or standard license-file checks."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "NeuCoSVC authors' linked FastSVC research checkpoint",
+          "terms": null,
+          "sources": [
+            "https://github.com/thuhcsi/NeuCoSVC/blob/master/README.md",
+            "https://drive.google.com/file/d/1QjoQ6mt7-OZPHF4X20TXbikYdg8NlepR/view"
+          ],
+          "note": "The README distinguishes the checkpoint from WavLM; no separate grant for the linked FastSVC model was confirmed."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Soul-AILab/SoulX-Singer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SoulX-Singer implementation in the upstream repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Soul-AILab/SoulX-Singer/blob/main/LICENSE"
+          ],
+          "note": "The separate evaluation data has its own stated terms.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher's SoulX-Singer deposit, including the listed SVC checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Soul-AILab/SoulX-Singer/blob/main/README.md",
+            "https://huggingface.co/Soul-AILab/SoulX-Singer#license"
+          ],
+          "note": "The project links the SVC checkpoint in this deposit, and the publisher expressly grants Apache-2.0 for SoulX-Singer weights. External prerequisites are outside scope."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "SoulX-Singer Eval Dataset publisher deposit",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Soul-AILab/SoulX-Singer-Eval-Dataset/raw/main/README.md"
+          ],
+          "note": "This declaration is for the evaluation deposit, not the undistributed training corpus."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/xiph/rnnoise",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RNNoise library code in Xiph's GitHub convenience mirror",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/xiph/rnnoise/blob/main/COPYING"
+          ],
+          "note": "The README identifies GitHub as a convenience mirror and the default model files are acquired separately.",
+          "sourceBlob": "59d7d09c80c17e60a972bf730caf6a3e005b17b1"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Default model archives downloaded from Xiph.Org during bootstrap",
+          "terms": null,
+          "sources": [
+            "https://github.com/xiph/rnnoise/blob/main/README",
+            "https://github.com/xiph/rnnoise/blob/main/COPYING"
+          ],
+          "note": "The reviewed materials identify separately downloaded files but do not state an unambiguous model-specific grant; archive internals were not inspected."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Rikorose/DeepFilterNet",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DeepFilterNet code as expressly dual-licensed upstream",
+          "terms": "Apache-2.0 OR MIT",
+          "sources": [
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/LICENSE"
+          ],
+          "note": "Third-party components may have their own notices.",
+          "sourceBlob": "09250ca89f273c2eae410e7e7756c9ff7589ca02"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "DeepFilterNet model weights in the linked repository",
+          "terms": "Apache-2.0 OR MIT",
+          "sources": [
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/README.md#license",
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/LICENSE"
+          ],
+          "note": "The maintainer expressly names repository model weights. This does not cover third-party checkpoints or training audio.",
+          "sourceBlob": "09250ca89f273c2eae410e7e7756c9ff7589ca02"
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/wangtianrui/DCCRN",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "DCCRN reference implementation in the catalog-linked repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/wangtianrui/DCCRN",
+            "https://github.com/wangtianrui/DCCRN/blob/master/README.md"
+          ],
+          "note": "No express source license was found in the default branch listing or standard license-file checks. Do not infer a grant from the linked paper."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoint availability and terms not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/yxlu-0102/MP-SENet",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MP-SENet implementation source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/yxlu-0102/MP-SENet/blob/main/LICENSE"
+          ],
+          "note": "No inference about weight redistribution from the software grant.",
+          "sourceBlob": "d1f1d55f4f342d6152467c80b305905da9e758ef"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Provided MP-SENet best checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/yxlu-0102/MP-SENet/blob/main/README.md",
+            "https://github.com/yxlu-0102/MP-SENet/tree/main/best_ckpt"
+          ],
+          "note": "Upstream documents best_ckpt; a separate express checkpoint grant was not verified."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/RookieJunChen/FullSubNet-plus",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FullSubNet-plus implementation in the upstream repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/RookieJunChen/FullSubNet-plus/blob/master/LICENSE"
+          ],
+          "note": "The publisher links a separately hosted research checkpoint.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "FullSubNet-plus checkpoint linked in the README",
+          "terms": null,
+          "sources": [
+            "https://github.com/RookieJunChen/FullSubNet-plus/blob/master/README.md",
+            "https://drive.google.com/file/d/1UJSt1G0P_aXry-u79LLU_l9tCnNa2u7C/view"
+          ],
+          "note": "Checkpoint link is separate; no explicit grant for that deposit was verified."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/CleanUNet",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NVIDIA CleanUNet implementation as published in the repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/NVIDIA/CleanUNet/blob/main/LICENSE"
+          ],
+          "note": "README lists adapted upstream files and components with separate notices.",
+          "sourceBlob": "e9663595cc28938f88d6299acd3ba791542e4c0c"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "CleanUNet pretrained checkpoints listed in Git LFS",
+          "terms": null,
+          "sources": [
+            "https://github.com/NVIDIA/CleanUNet/blob/main/README.md",
+            "https://github.com/NVIDIA/CleanUNet/blob/main/LICENSE"
+          ],
+          "note": "The README lists the checkpoints, but a separate express weight grant was not verified. No model files were downloaded."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate corpus, recordings, and sample terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
