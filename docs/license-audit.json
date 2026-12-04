@@ -6510,6 +6510,371 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/Zyphra/Zonos",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Zonos repository implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Zyphra/Zonos/blob/main/LICENSE",
+            "https://github.com/Zyphra/Zonos/blob/main/README.md"
+          ],
+          "sourceBlob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "note": "Third-party dependencies and training assets are outside this source scope."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Zyphra Zonos-v0.1 transformer and hybrid publisher deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Zyphra/Zonos-v0.1-transformer",
+            "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+          ],
+          "note": "Both model-specific cards declare Apache-2.0; no grant inferred for other checkpoints or training data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/index-tts/index-tts",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Publisher's IndexTTS-2 final code covered by the repository agreement",
+          "terms": "bilibili Model Use License Agreement",
+          "sources": [
+            "https://github.com/index-tts/index-tts/blob/main/LICENSE",
+            "https://github.com/index-tts/index-tts/blob/main/README.md"
+          ],
+          "sourceBlob": "a41d45fac40811452bcb5160877544f22829207b",
+          "note": "Agreement defines a limited grant, with scale thresholds, downstream terms and model improvement restrictions; this scope does not cover independently licensed upstream components."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "IndexTTS-2.5 Hugging Face publisher deposit",
+          "terms": "bilibili Model Use License Agreement",
+          "sources": [
+            "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md",
+            "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/LICENSE"
+          ],
+          "note": "The 2.5 card points to the shipped agreement (which calls its subject indextts2). See the version-specific deposit terms, not an unrestricted grant to the family."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "IndexTTS-2 and earlier checkpoint deposits, separate asset scope",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/IndexTeam/IndexTTS-2/raw/main/README.md",
+            "https://github.com/index-tts/index-tts/blob/main/LICENSE"
+          ],
+          "note": "The GitHub agreement names IndexTTS-2 and covers weights and final code published at the stated GitHub location; the linked 2.0 model card inspected here did not separately specify terms for its Hugging Face files. Older versions not cleared."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoxCPM repository implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenBMB/VoxCPM/blob/main/LICENSE",
+            "https://github.com/OpenBMB/VoxCPM/blob/main/README.md"
+          ],
+          "sourceBlob": "abd7fd66f359b65b3f65c9b495f24a5120e9b98e",
+          "note": "Scope does not extend to third-party quantizations or assets."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official VoxCPM2 publisher checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenBMB/VoxCPM/blob/main/README.md",
+            "https://huggingface.co/openbmb/VoxCPM2"
+          ],
+          "note": "The upstream README grants Apache-2.0 for weights and code; this record is scoped to the linked VoxCPM2 release."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zai-org/GLM-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "GLM-TTS source in the GitHub repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/zai-org/GLM-TTS/blob/main/LICENSE",
+            "https://github.com/zai-org/GLM-TTS/blob/main/README.md"
+          ],
+          "sourceBlob": "827fdc3a6b57acf622dd6bf4d36bac98509d6a58",
+          "note": "The example prompt recordings carry a separate notice."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "zai-org/GLM-TTS publisher model deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/zai-org/GLM-TTS/raw/main/README.md"
+          ],
+          "note": "The model deposit's own card declares MIT; do not conflate it with the GitHub code license."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Four Jiayan prompt recordings named in the examples/prompt notice",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/zai-org/GLM-TTS/blob/main/examples/prompt/LICENSE"
+          ],
+          "note": "Only the four named recordings are covered by this statement; the upstream notice also disallows commercial use of derived voice models from those clips. Training data terms are not established.",
+          "sourceBlob": "68bf2d45ec6ab3081beb58f0a56e63adefd1ddcc"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/samuel-vitorino/sopro",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Sopro repository implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/samuel-vitorino/sopro/blob/main/LICENSE.txt",
+            "https://github.com/samuel-vitorino/sopro/blob/main/README.md"
+          ],
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Sopro v2 Turbo publisher model deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/samuel-vitorino/sopro-v2-turbo"
+          ],
+          "note": "Publisher card declares Apache-2.0 for this deposit; this does not clear other sizes, versions or bundled voices."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Implementation code identified by the Realistic-Air model card",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air#license-and-acknowledgements"
+          ],
+          "note": "The model publisher explicitly names code; unrelated base-model implementations retain separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Edge0 Audio8-TTS-Realistic-Air published model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air#license-and-acknowledgements"
+          ],
+          "note": "The publisher expressly names weights; the notice does not establish rights to dataset inputs, examples or user recordings."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zeroweight-ai/ZeroTTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ZeroTTS implementation in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/zeroweight-ai/ZeroTTS/blob/main/LICENSE",
+            "https://github.com/zeroweight-ai/ZeroTTS/blob/main/README.md"
+          ],
+          "sourceBlob": "575bcd1a1e4bd88d3c461b910be6d1194f02ffc3",
+          "note": "Redistributed MOSS codec graphs retain their Apache-2.0 notice; no blanket grant for third-party assets."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official ZeroTTS publisher model deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/zeroweight-ai/ZeroTTS#license"
+          ],
+          "note": "The publisher expressly names weights separately from benchmark terms."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "ZeroBench-TTS benchmark dataset deposit",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/zeroweight-ai/ZeroBench-TTS#provenance--license",
+            "https://huggingface.co/zeroweight-ai/ZeroTTS#license"
+          ],
+          "note": "The benchmark includes redistributed reference audio from named upstream corpora; their terms still need to be respected."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/shivammehta25/Matcha-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Matcha-TTS implementation in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/shivammehta25/Matcha-TTS/blob/main/LICENSE",
+            "https://github.com/shivammehta25/Matcha-TTS/blob/main/README.md"
+          ],
+          "sourceBlob": "858018e750da7be7b271bb7307e68d159ed67ef6"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Project's externally published pretrained Matcha-TTS files",
+          "terms": null,
+          "sources": [
+            "https://github.com/shivammehta25/Matcha-TTS/blob/main/README.md"
+          ],
+          "note": "README links separately stored pretrained files but does not state a checkpoint-specific license in the inspected material. Not inferred from code."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/WelkinYang/GradTTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WelkinYang/GradTTS unofficial PyTorch implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/WelkinYang/GradTTS/blob/main/LICENSE",
+            "https://github.com/WelkinYang/GradTTS/blob/main/README.md"
+          ],
+          "sourceBlob": "dc3a128458cea17acef01a05adab550677a0935f",
+          "note": "This applies to the exact linked implementation, not the original authors' repository or externally linked WaveGlow checkpoint."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model artifacts not audited in this record",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/naver-ai/RapFlow-TTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RapFlow-TTS implementation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/naver-ai/RapFlow-TTS/blob/main/LICENSE",
+            "https://github.com/naver-ai/RapFlow-TTS/blob/main/README.md"
+          ],
+          "sourceBlob": "7ca3f462ea107a293d339bd94f041764477c6412"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "LJSpeech and VCTK checkpoints linked in the RapFlow-TTS release",
+          "terms": null,
+          "sources": [
+            "https://github.com/naver-ai/RapFlow-TTS/blob/main/README.md",
+            "https://github.com/naver-ai/RapFlow-TTS/releases/tag/checkpoint"
+          ],
+          "note": "Release and README identify the checkpoints, but no express checkpoint-specific grant was found in the inspected text."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
