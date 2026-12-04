@@ -11824,6 +11824,378 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/sdercolin/vlabeler",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "vLabeler repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/sdercolin/vlabeler/blob/main/LICENSE",
+            "https://github.com/sdercolin/vlabeler/blob/main/NOTICE"
+          ],
+          "note": "The companion NOTICE names Apache 2.0 for the project; this does not cover separate voicebanks or assert all package dependencies share the same grant.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/apothecary103/Cantor",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cantor repository source",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/apothecary103/Cantor/blob/main/LICENSE-MIT",
+            "https://github.com/apothecary103/Cantor/blob/main/LICENSE-APACHE",
+            "https://github.com/apothecary103/Cantor#license"
+          ],
+          "note": "The maintainer expressly states a choice between the two grants. Cantor does not ship a voicebank; inputs retain their own terms.",
+          "sourceBlob": "6b4b7adaf249c6d5497916cdcfe7d8fe78898fe3"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/praat/praat",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Praat distributed as a whole",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://praat.org/manual/License.html",
+            "https://praat.org/manual/Acknowledgments.html",
+            "https://praat.org/download_sources.html"
+          ],
+          "note": "The publisher distinguishes the combined program from individual source portions and third-party libraries."
+        },
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Praat-owned source portions as described in the official acknowledgments",
+          "terms": "File-specific GPL-2.0-or-later or GPL-3.0-or-later",
+          "sources": [
+            "https://praat.org/manual/Acknowledgments.html",
+            "https://praat.org/manual/General_Public_License__version_2.html",
+            "https://praat.org/manual/General_Public_License__version_3.html"
+          ],
+          "note": "The alternative versions apply to different source portions; this is not permission to select GPL v2 for the combined program."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/YannickJadoul/Parselmouth",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Parselmouth project source",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/YannickJadoul/Parselmouth/blob/master/LICENSE",
+            "https://github.com/YannickJadoul/Parselmouth/blob/master/README.md#license",
+            "https://github.com/YannickJadoul/Parselmouth/blob/master/pyproject.toml"
+          ],
+          "note": "The project README and package configuration expressly say or later. Praat, pybind11, and fmt have separately identified scopes.",
+          "sourceBlob": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sonic-visualiser/sonic-visualiser",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Sonic Visualiser project source",
+          "terms": "GPL-2.0-or-later",
+          "sources": [
+            "https://github.com/sonic-visualiser/sonic-visualiser/blob/default/COPYING",
+            "https://github.com/sonic-visualiser/sonic-visualiser/blob/default/README.md",
+            "https://github.com/sonic-visualiser/sonic-visualiser/blob/default/main/main.cpp"
+          ],
+          "note": "README and entry-point copyright banner give the or-later grant; the listed third-party audio and UI components carry their own terms.",
+          "sourceBlob": "8420802e2fe557646face398e5982cc48d9018ba"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://archive.mpi.nl/tla/elan",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Exact software grant for the ELAN 7.2 publisher source release",
+          "terms": null,
+          "sources": [
+            "https://archive.mpi.nl/tla/elan/download",
+            "https://archive.mpi.nl/forums/t/get-started-to-the-source-code-of-elan/3269"
+          ],
+          "note": "The publisher lists the 7.2 source archive but its exact license text was not verified in this pass. A public download is not an exact grant."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Publisher's ELAN 7.2 download page",
+          "terms": "Publisher-stated citation and assent conditions",
+          "sources": [
+            "https://archive.mpi.nl/tla/elan/download",
+            "https://www.mpi.nl/tools/elan/docs/ELAN_Privacy_Policy_20240508.pdf"
+          ],
+          "note": "The page states a research citation condition and links terms of use and privacy policy; this does not establish an account gate or source license."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/AugLy",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AugLy source implementation, including its audio transforms",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/facebookresearch/AugLy/blob/main/LICENSE",
+            "https://github.com/facebookresearch/AugLy#license"
+          ],
+          "note": "Dependencies and bundled media can be governed by other terms.",
+          "sourceBlob": "754f06ea7be8d8c576200a3ab7a7f4ed0ba272f3"
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Twemoji graphics used as an AugLy augmentation asset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/facebookresearch/AugLy#assets",
+            "https://github.com/twitter/twemoji#license"
+          ],
+          "note": "The upstream asset list treats the graphics separately from Twemoji code; this is not permission covering augmentation audio, fonts, or other assets."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/taishi-n/torchrir",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "TorchRIR source implementation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/taishi-n/torchrir/blob/main/LICENSE",
+            "https://github.com/taishi-n/torchrir/blob/main/NOTICE"
+          ],
+          "note": "Dataset download and scene utilities do not transfer rights in source recordings.",
+          "sourceBlob": "7a1b6a3fc07dda4a44dbed418ccb3d46b0a3c9ad"
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "LibriSpeech OpenSLR SLR12 corpus referenced by TorchRIR",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/taishi-n/torchrir/blob/main/NOTICE",
+            "https://www.openslr.org/12"
+          ],
+          "note": "Only this named corpus release is covered; CMU ARCTIC and user-supplied recordings are separate."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Rikorose/DeepFilterNet/tree/master/ladspa",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DeepFilterNet LADSPA implementation in the upstream main-branch subtree",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/ladspa/Cargo.toml",
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/LICENSE",
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/ladspa/README.md"
+          ],
+          "note": "The upstream LADSPA manifest and root grant agree. Evidence uses main; the existing catalog still keys this entry by its older master-subtree URL. Installed binary dependencies were not separately audited.",
+          "sourceBlob": "7259047ac62482b53adb19af21e36782e5057374"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Low-latency DeepFilterNet3 model embedded by the upstream default LADSPA build feature",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/ladspa/Cargo.toml",
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/libDF/src/tract.rs",
+            "https://github.com/Rikorose/DeepFilterNet#license"
+          ],
+          "note": "The build sources identify the in-repository low-latency asset, and the README expressly includes in-repository weights in the dual-license grant. This does not extend to arbitrary external models or bundles."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/werman/noise-suppression-for-voice",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Repository's noise-suppression plugin source",
+          "terms": "GNU GPL v3",
+          "sources": [
+            "https://github.com/werman/noise-suppression-for-voice/blob/master/LICENSE",
+            "https://github.com/werman/noise-suppression-for-voice/blob/master/README.md"
+          ],
+          "note": "The project labels its license GPLv3; this record does not infer an or-later grant or a license for every separately packaged binary.",
+          "sourceBlob": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Vendored Xiph RNNoise component source",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/werman/noise-suppression-for-voice/blob/master/external/rnnoise/COPYING",
+            "https://github.com/werman/noise-suppression-for-voice/blob/master/CMakeLists.txt",
+            "https://github.com/xiph/rnnoise/blob/main/COPYING"
+          ],
+          "note": "The vendored notice is separate from the plugin source license; this record does not settle independent weights or complete plugin-package terms.",
+          "sourceBlob": "59d7d09c80c17e60a972bf730caf6a3e005b17b1"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate checkpoints or model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate audio, media assets, or datasets not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
