@@ -4742,6 +4742,347 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/amphion/Emilia-Dataset",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "terms": "MIT",
+          "scope": "Emilia-Pipe code within the Amphion source repository",
+          "sources": [
+            "https://github.com/open-mmlab/Amphion/blob/main/LICENSE",
+            "https://github.com/open-mmlab/Amphion/tree/main/preprocessors/Emilia",
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset"
+          ],
+          "sourceBlob": "68c66d23fb4c573b2fe039374d2f0a561a36f892",
+          "note": "Root software license only; no grant inferred for dependencies, model checkpoints, or audio."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model checkpoints not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "terms": "CC-BY-NC-4.0",
+          "scope": "Original Emilia component",
+          "sources": [
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset",
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset#notes"
+          ],
+          "note": "Publisher says underlying audio copyrights remain with original owners. The deposit-level badge does not override component terms."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "Emilia-YODAS component",
+          "sources": [
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset",
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset#notes"
+          ],
+          "note": "The component-specific license does not remove access conditions on the listed deposit."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "terms": "Amphion Terms of Access on Hugging Face",
+          "scope": "Access to the original Emilia and Emilia-YODAS files on this deposit",
+          "sources": [
+            "https://huggingface.co/datasets/Amphion/Emilia-Dataset"
+          ],
+          "note": "The card is public; the files require a Hugging Face account and acceptance of the publisher's posted terms."
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/33",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code license not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "Apache-2.0",
+          "scope": "AISHELL-1 corpus release listed as OpenSLR SLR33",
+          "sources": [
+            "https://www.openslr.org/33/"
+          ],
+          "note": "OpenSLR lists Apache-2.0 and separately describes the data as free for academic use. No terms inferred for other AISHELL releases or provider-specific access channels."
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/94",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code license not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "Multilingual LibriSpeech corpus release listed as OpenSLR SLR94",
+          "sources": [
+            "https://www.openslr.org/94/"
+          ],
+          "note": "The OpenSLR release page links to the publisher's external data files."
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/141",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Restoration implementation not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Restoration model weights not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "LibriTTS-R restored-speech corpus listed as OpenSLR SLR141",
+          "sources": [
+            "https://www.openslr.org/141/"
+          ],
+          "note": "Applies to the listed corpus release, not the restoration model or its implementation."
+        }
+      ]
+    },
+    {
+      "url": "https://datashare.ed.ac.uk/handle/10283/3443",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code license not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "CSTR VCTK Corpus v0.92 as deposited in Edinburgh DataShare",
+          "sources": [
+            "https://datashare.ed.ac.uk/handle/10283/3443",
+            "https://datashare.ed.ac.uk/server/api/core/bitstreams/956a1688-0b59-428c-8a2f-10837433dde3/content"
+          ],
+          "note": "The deposit includes a separate CC BY 4.0 license file; the scope does not cover other VCTK versions."
+        }
+      ]
+    },
+    {
+      "url": "https://groups.inf.ed.ac.uk/ami/corpus/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code license not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "AMI Meeting Corpus public signals, transcripts, and publisher-specified annotations",
+          "sources": [
+            "https://groups.inf.ed.ac.uk/ami/corpus/"
+          ],
+          "note": "The publisher grants the license for some annotations, not every annotation; separately obtainable materials were not reviewed."
+        }
+      ]
+    },
+    {
+      "url": "https://catalog.ldc.upenn.edu/LDC97S62",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code license not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "terms": "LDC User Agreement for Non-Members",
+          "scope": "Switchboard-1 Release 2 (LDC97S62) under the listed non-member agreement",
+          "sources": [
+            "https://catalog.ldc.upenn.edu/LDC97S62",
+            "https://catalog.ldc.upenn.edu/license/ldc-non-members-agreement.pdf"
+          ],
+          "note": "The agreement limits use to noncommercial linguistic education, research, or technology development; restricts redistribution; and requires for-profit membership and applicable fees before releasing a resulting commercial product. Member-specific terms were not reviewed."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "terms": "LDC licensing and account process",
+          "scope": "LDC download and displayed fees for LDC97S62",
+          "sources": [
+            "https://catalog.ldc.upenn.edu/LDC97S62"
+          ],
+          "note": "The catalog requires sign-in to view the applicable fee."
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/102",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code license not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "ISSAI Kazakh Speech Corpus v1.1 (OpenSLR SLR102)",
+          "sources": [
+            "https://www.openslr.org/102/"
+          ],
+          "note": "Release lists speech, transcripts, and metadata; no baseline model or code license inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/40",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate code license not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Standalone license for the bundled language model not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "Zeroth-Korean transcribed speech corpus listed as OpenSLR SLR40",
+          "sources": [
+            "https://www.openslr.org/40/"
+          ],
+          "note": "The release also lists a language model and lexicon; this record does not verify separate artifact terms."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/speech_commands",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Dataset loader code not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate baseline checkpoints not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "terms": "CC-BY-4.0",
+          "scope": "Google Speech Commands dataset v0.02",
+          "sources": [
+            "https://huggingface.co/datasets/google/speech_commands#licensing-information",
+            "https://arxiv.org/pdf/1804.03209"
+          ],
+          "note": "The release paper identifies v0.02 and states CC BY 4.0 for the dataset. The card separately asks users not to identify speakers."
+        }
+      ]
     }
   ]
 }
