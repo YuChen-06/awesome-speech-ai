@@ -95,5 +95,11 @@ const remaining = entries.filter(x => !seen.has(x.url));
 if (args[0] === '--remaining') {
   for (const {section, title, url} of remaining) console.log(`${section}\t${title}\t${url}`);
 } else {
-  console.log(`License audit OK: ${seen.size}/${entries.length} entries recorded, ${remaining.length} not yet recorded; ${evidencedArtifacts} artifact statements have evidence.`);
+  if (remaining.length > 0) {
+    console.error(`License audit incomplete: ${seen.size}/${entries.length} entries recorded.`);
+    for (const {section, url} of remaining) console.error(`${section}\t${url}`);
+    process.exitCode = 1;
+  } else {
+    console.log(`License audit OK: ${seen.size}/${entries.length} entries recorded; ${evidencedArtifacts} artifact statements have evidence.`);
+  }
 }

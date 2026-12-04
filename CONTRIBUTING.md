@@ -6,7 +6,7 @@ Add public projects, tools, models, datasets, or papers that serve a specific sp
 
 Use the upstream project, paper, or release as the main link. Add a second official or near-official source, such as a paper, docs page, model card, or dataset card, in the PR. The license or access terms must be public. News, social posts, and popularity can help you find an entry but do not qualify it. Skip ads, affiliate pages, and commercial-only landing pages; paid hosting is fine if the core has a public release under clear terms.
 
-For license-only changes, follow the [audit guide](docs/license-audit.md). Check the specific code, weights, data, or access terms. Do not fill an unknown field with the repository license.
+For regular catalog additions, add a [license audit record](docs/license-audit.md) in the same PR. Check the specific code, weights, data, or access terms; if the sources conflict, record what they say. Do not fill an unknown field with the repository license. Remove the matching record when dropping an entry.
 
 ## Write both entries
 

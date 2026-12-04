@@ -16,17 +16,17 @@ npm run check:license-audit
 node scripts/check-license-audit.mjs --remaining
 ```
 
-The first command checks the ledger against the live checkout and reports
-coverage. The second lists the unrecorded URLs with their sections in catalog
-order so another batch can resume without repeating work. Neither command
-checks the remote sources or downloads models.
+The first command fails if any regular catalog entry has no ledger record.
+The second lists the missing URLs in catalog order without failing on missing
+coverage. Neither command checks remote sources or downloads models. Add or
+remove the ledger row in the same PR as its regular catalog entry.
 
 For each entry, record the exact primary link from the README, the UTC check
 date, and separate statements for code, model weights, data, and access or
 service conditions if applicable. Link to the upstream license text, package,
 model card or data release that supports that exact statement. A GitHub badge
-alone does not establish license scope. For a moved project, keep the catalog
-URL as the key and cite the current upstream location. When possible use a
+alone does not establish license scope. If a primary catalog URL changes, update both READMEs and the ledger key in
+the same PR. When possible use a
 release-pinned URL or record the Git blob ID alongside the checked file.
 
 | Status | Meaning |
@@ -49,9 +49,9 @@ legal clearance.
 不表示该项目的所有版本、用途或文件都已核实。使用或分发前应核对具体
 版本。[目录本身的 CC0](../LICENSE) 不改变第三方条款。
 
-运行上面的第一个命令可校验记录并查看覆盖率。第二个命令按目录顺序列出
-尚无记录的条目、栏目和链接，方便接着核对。两条命令都不会访问上游或
-下载模型。
+上面的第一个命令要求每条正式目录条目都有台账记录，缺一条就不通过。
+第二个命令按目录顺序列出漏项，不会因覆盖不全而报错。新增或移除正式条目
+时，在同一 PR 更新台账。两条命令都不会访问上游或下载模型。
 
 逐条保留 README 主链接、UTC 核对日期和具体证据。代码、权重、数据、
 下载门槛与托管服务条件分开记；优先链接上游具体版本的许可证、包页面、
