@@ -6875,6 +6875,410 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/jik876/hifi-gan",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "HiFi-GAN repository implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/jik876/hifi-gan/blob/master/LICENSE",
+            "https://github.com/jik876/hifi-gan/blob/master/README.md"
+          ],
+          "sourceBlob": "5afae394d6b37da0e12ba6b290d2512687f421ac",
+          "note": "The linked checkpoint archive is a separate artifact."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Externally hosted official pretrained checkpoint archive",
+          "terms": null,
+          "sources": [
+            "https://github.com/jik876/hifi-gan/blob/master/README.md"
+          ],
+          "note": "The README links the checkpoints and describes them as open source but does not separately name their terms; no grant is inferred from the code license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/BigVGAN",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NVIDIA BigVGAN source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/NVIDIA/BigVGAN/blob/main/LICENSE",
+            "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+          ],
+          "sourceBlob": "4c78361c86d4f685117d60d6623e2197fcfed706",
+          "note": "Source scope only; individual model deposits are checked separately."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official BigVGAN v2 24 kHz 100-band 256x deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/nvidia/bigvgan_v2_24khz_100band_256x"
+          ],
+          "note": "The publisher's model card declares MIT for this deposit; other variants are not covered by this scoped record."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gemelo-ai/vocos",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Vocos repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/gemelo-ai/vocos/blob/main/LICENSE",
+            "https://github.com/gemelo-ai/vocos/blob/main/README.md"
+          ],
+          "sourceBlob": "c37bdaf99c6921f5849425d546069e972f52d7fa",
+          "note": "The README expressly identifies the code grant."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Vocos mel-24khz and EnCodec-24khz publisher deposits",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/charactr/vocos-mel-24khz",
+            "https://huggingface.co/charactr/vocos-encodec-24khz"
+          ],
+          "note": "The individual publisher cards declare MIT; no grant inferred for the underlying codec or corpora."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kyutai-labs/pocket-tts",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Kyutai Pocket TTS repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kyutai-labs/pocket-tts/blob/main/LICENSE",
+            "https://github.com/kyutai-labs/pocket-tts/blob/main/README.md"
+          ],
+          "sourceBlob": "31aa79387f27e730e33d871925e152e35e428031",
+          "note": "Not the license of model files or reference voices."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Kyutai Pocket TTS model deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/pocket-tts"
+          ],
+          "note": "Publisher model card declaration; file access separately requires accepting conditions."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VCTK-derived files specifically identified in Kyutai tts-voices",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/tts-voices"
+          ],
+          "note": "The publisher lists multiple sources and distinct terms; this is not a grant for the whole deposit."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Expresso- and EARS-derived files specifically identified in Kyutai tts-voices",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/tts-voices"
+          ],
+          "note": "No inference about voice-use permission or recordings from other sources."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Pocket TTS file access on Hugging Face",
+          "terms": "Hugging Face gated access and publisher conditions",
+          "sources": [
+            "https://huggingface.co/kyutai/pocket-tts"
+          ],
+          "note": "The model card and its terms are public; file access requires sign-in and acceptance of the posted conditions."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kyutai-labs/delayed-streams-modeling",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Delayed Streams Modeling Python and web client source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/README.md#license",
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-MIT"
+          ],
+          "note": "Publisher README explicitly separates Python and web code from the Rust backend.",
+          "sourceBlob": "31aa79387f27e730e33d871925e152e35e428031"
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Delayed Streams Modeling Rust backend source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/README.md#license",
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE"
+          ],
+          "note": "README identifies the Apache grant for this component only.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Kyutai English/French 1.6B TTS deposit",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+          ],
+          "note": "Specific publisher model-card declaration, not inferred from the README's separate speech-to-text weights statement."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kyutai-labs/unmute",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Kyutai Unmute application source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kyutai-labs/unmute/blob/main/LICENSE",
+            "https://github.com/kyutai-labs/unmute/blob/main/README.md"
+          ],
+          "sourceBlob": "832dd87d7ab6afe6c08dc920cfe0a1b9e044bbc3",
+          "note": "Third-party TTS, ASR and language-model releases are separate."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate upstream model grants not reproduced here",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Reference voices and other data require exact upstream terms",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face downloads of the optional Mistral Small 3.2 24B provider model",
+          "terms": "Provider account, acceptance and token",
+          "sources": [
+            "https://github.com/kyutai-labs/unmute/blob/main/README.md",
+            "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+          ],
+          "note": "The project's setup guide names these requirements for this optional dependency; no blanket gate on the application."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mbzuai-oryx/LLMVoX",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "LLMVoX GitHub repository source grant",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://github.com/mbzuai-oryx/LLMVoX/blob/main/LICENSE.txt",
+            "https://github.com/mbzuai-oryx/LLMVoX/blob/main/README.md"
+          ],
+          "sourceBlob": "cbe5ad1670406e4402217edfb82d2c56af7e8631",
+          "note": "The linked GitHub LICENSE.txt is noncommercial ShareAlike; the separate model card text is internally inconsistent."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "MBZUAI LLMVoX publisher model deposit",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/MBZUAI/LLMVoX",
+            "https://github.com/mbzuai-oryx/LLMVoX/blob/main/README.md"
+          ],
+          "note": "The deposit's license field says CC BY-NC-SA 4.0 while its license section says MIT for the project. A distinct unambiguous weight grant was not established."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OpenMOSS/MOSS-TTS#moss-tts-realtime",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MOSS-TTS-Realtime code in the MOSS-TTS GitHub repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenMOSS/MOSS-TTS/blob/main/LICENSE",
+            "https://github.com/OpenMOSS/MOSS-TTS/blob/main/README.md"
+          ],
+          "sourceBlob": "0652054b20b554fa1cb6208a1f8dbc2ceab35233",
+          "note": "The model repository has its own declaration."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official MOSS-TTS-Realtime model deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Realtime",
+            "https://github.com/OpenMOSS/MOSS-TTS/blob/main/moss_tts_realtime/README.md"
+          ],
+          "note": "Publisher card declaration for the real-time deposit; no grant inferred for tokenizers, other MOSS models, or recordings."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/KoljaB/RealtimeTTS",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RealtimeTTS current own source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/KoljaB/RealtimeTTS/blob/master/LICENSE",
+            "https://github.com/KoljaB/RealtimeTTS/blob/master/README.md"
+          ],
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "note": "The upstream README excludes external engines, voices, model weights and providers and distinguishes older releases."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RealtimeTTS releases through 0.8.10, as described upstream",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/KoljaB/RealtimeTTS/blob/master/README.md#license"
+          ],
+          "note": "Historical release statement, not the terms of current source."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate engine weights and voice latents not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "EARS-derived audio examples identified in RealtimeTTS",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/KoljaB/RealtimeTTS/blob/master/README.md#license",
+            "https://sp-uhh.github.io/ears_dataset/"
+          ],
+          "note": "Not a grant for every sample or user-provided audio."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Separate training and inference implementations not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "TontaubeV1.1 Flash weights only",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash#license",
+            "https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash/blob/main/NOTICE",
+            "https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash/blob/main/THIRD_PARTY_NOTICES.md"
+          ],
+          "note": "Publisher distinguishes Flash from non-Flash V1.1. Respect NOTICE and upstream third-party component terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
