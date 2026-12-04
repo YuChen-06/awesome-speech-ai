@@ -410,7 +410,7 @@
 - [Descript Audio Codec (DAC)](https://github.com/descriptinc/descript-audio-codec) ![stars](https://img.shields.io/github/stars/descriptinc/descript-audio-codec.svg?cacheSeconds=86400) - 高保真神经音频编解码器，支持 44.1/24/16 kHz 单声道与立体声，压缩倍率达 90 倍。
 - [SpeechTokenizer](https://github.com/ZhangXInFD/SpeechTokenizer) ![stars](https://img.shields.io/github/stars/ZhangXInFD/SpeechTokenizer.svg?cacheSeconds=86400) - 统一语音 tokenizer（ICLR 2024），通过残差向量量化桥接语义与声学表征。
 - [SAC](https://github.com/Soul-AILab/SAC) ![stars](https://img.shields.io/github/stars/Soul-AILab/SAC.svg?cacheSeconds=86400) - 语义-声学双流神经语音编解码器，公开训练与推理资源，用于不同码率下的离散语音表征。
-- [SiTok](https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer) ![stars](https://img.shields.io/github/stars/HeCheng0625/Diffusion-Speech-Tokenizer.svg?cacheSeconds=86400) - 基于扩散自编码器的语音 tokenizer，学习富语义表征并提供开放实现。
+- [SiTok](https://sitok-demo.github.io/) - 基于扩散自编码器的语音分词方法，作者提供论文和音频演示。
 - [SNAC](https://github.com/hubertsiuzdak/snac) ![stars](https://img.shields.io/github/stars/hubertsiuzdak/snac.svg?cacheSeconds=86400) - 多尺度神经音频编解码器，为语音与音乐生成分层低码率 token。
 - [WavTokenizer](https://github.com/jishengpeng/WavTokenizer) ![stars](https://img.shields.io/github/stars/jishengpeng/WavTokenizer.svg?cacheSeconds=86400) - 单码本声学编解码器，40/75 token/秒，面向音频语言建模（ICLR 2025）。
 - [X-Codec-2.0](https://github.com/zhenye234/X-Codec-2.0) ![stars](https://img.shields.io/github/stars/zhenye234/X-Codec-2.0.svg?cacheSeconds=86400) - 融合语义与声学的单码本语音编解码器，Llasa TTS 使用。
@@ -459,7 +459,7 @@
 - [Praat](https://github.com/praat/praat) ![stars](https://img.shields.io/github/stars/praat/praat.svg?cacheSeconds=86400) - 语音学“做语音分析的工具箱”，支持语音分析/标注/可视化。
 - [Parselmouth](https://github.com/YannickJadoul/Parselmouth) ![stars](https://img.shields.io/github/stars/YannickJadoul/Parselmouth.svg?cacheSeconds=86400) - Praat 的 Python 接口：以 Pythonic 方式调用 Praat 语音分析算法。
 - [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) ![stars](https://img.shields.io/github/stars/sonic-visualiser/sonic-visualiser.svg?cacheSeconds=86400) - 音频（含语音）可视化/分析/标注桌面工具。
-- [AudioLens](https://github.com/SimZhou/vscode-audiolens) ![stars](https://img.shields.io/github/stars/SimZhou/vscode-audiolens.svg?cacheSeconds=86400) - VS Code 音频检查扩展，支持逐声道波形、频谱、原始 PCM 参数及 Remote SSH，适用于语音数据集排障（Apache-2.0）。
+- [AudioLens](https://github.com/SimZhou/vscode-audiolens) ![stars](https://img.shields.io/github/stars/SimZhou/vscode-audiolens.svg?cacheSeconds=86400) - VS Code 音频检查扩展，支持逐声道波形、频谱、原始 PCM 参数及 Remote SSH，适用于语音数据集排障。
 - [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) ![stars](https://img.shields.io/github/stars/csteinmetz1/pyloudnorm.svg?cacheSeconds=86400) - 实现 ITU-R BS.1770-4 综合响度测量和响度归一化的 Python 工具，可用于音频质检。
 - [ELAN](https://archive.mpi.nl/tla/elan) - 桌面音视频标注工具，支持多层时间对齐的转写和分析。
 - [REAPER](https://github.com/google/REAPER) ![stars](https://img.shields.io/github/stars/google/REAPER.svg?cacheSeconds=86400) - 语音分析工具，可估计声门闭合时刻、清浊状态和基频。
@@ -473,7 +473,7 @@
 
 ### 音频工程 > 降噪插件
 
-- [DeepFilterNet LADSPA Plugin](https://github.com/Rikorose/DeepFilterNet/tree/master/ladspa) ![stars](https://img.shields.io/github/stars/Rikorose/DeepFilterNet.svg?cacheSeconds=86400) - 支持 PipeWire 虚拟麦克风集成的实时 LADSPA 降噪插件。
+- [DeepFilterNet LADSPA Plugin](https://github.com/Rikorose/DeepFilterNet/tree/main/ladspa) ![stars](https://img.shields.io/github/stars/Rikorose/DeepFilterNet.svg?cacheSeconds=86400) - 支持 PipeWire 虚拟麦克风集成的实时 LADSPA 降噪插件。
 - [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) ![stars](https://img.shields.io/github/stars/werman/noise-suppression-for-voice.svg?cacheSeconds=86400) - 基于 RNNoise 的实时降噪插件（VST2/VST3/LV2/LADSPA/AU/AUv3）。
 - [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) ![stars](https://img.shields.io/github/stars/olilarkin/IPlugRNNoise.svg?cacheSeconds=86400) - iPlug2 框架 RNNoise 降噪插件.
 - [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) ![stars](https://img.shields.io/github/stars/mumble-voip/ReNameNoise.svg?cacheSeconds=86400) - RNNoise fork，符号不冲突，CMake 支持。
@@ -618,7 +618,7 @@
 - [VoxMem](https://github.com/swagshaw/voxmem) ![stars](https://img.shields.io/github/stars/swagshaw/voxmem.svg?cacheSeconds=86400) - 跨会话语音对话记忆基准，考查对话内容、说话人、声音线索和环境音的记忆。
 - [LiveKit eot-bench](https://github.com/livekit/eot-bench) ![stars](https://img.shields.io/github/stars/livekit/eot-bench.svg?cacheSeconds=86400) - 使用 14 种语言的人机对话真实停顿，比较回合结束检测的延迟和误判截断情况。
 - [PASQA](https://huggingface.co/ly-corporation/PASQA) - 面向日语合成语音的质量预测模型，重点评估音高重音是否正确。
-- [EdAcc](https://groups.inf.ed.ac.uk/edacc/) - 包含多种国际口音的双人英语对话语料，并提供自动语音识别评测脚本（CC BY-SA 4.0）。
+- [EdAcc](https://groups.inf.ed.ac.uk/edacc/) - 包含多种国际口音的双人英语对话语料，并提供自动语音识别评测脚本。
 
 ## 语音大模型与实时系统
 
@@ -671,7 +671,7 @@
 - [StreamCore AI](https://github.com/streamcoreai/streamcore-server) ![stars](https://img.shields.io/github/stars/streamcoreai/streamcore-server.svg?cacheSeconds=86400) - 可自托管的 Go 语音智能体服务，支持 WebRTC、WHIP、SIP 电话桥接及可替换的 STT、LLM 和 TTS 后端。
 - [LiveKit Agents](https://github.com/livekit/agents) ![stars](https://img.shields.io/github/stars/livekit/agents.svg?cacheSeconds=86400) - 实时语音 AI Agent 框架（WebRTC + 多供应商集成）。
 - [Soniqo Speech Core](https://github.com/soniqo/speech-core) ![stars](https://img.shields.io/github/stars/soniqo/speech-core.svg?cacheSeconds=86400) - 端侧 C++ 语音运行时，支持语音活动检测、流式转写、说话人分段和语音合成。
-- [TEN Framework](https://github.com/TEN-framework/ten-framework) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-framework.svg?cacheSeconds=86400) - 面向实时会话式语音 Agent 的开源框架，支持 RTC/WebSocket 传输、回合检测与语音处理流水线。
+- [TEN Framework](https://github.com/TEN-framework/ten-framework) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-framework.svg?cacheSeconds=86400) - 面向实时会话式语音 Agent 的框架，支持 RTC/WebSocket 传输、回合检测与语音处理流水线。
 - [Vocode Core](https://github.com/vocodedev/vocode-core) ![stars](https://img.shields.io/github/stars/vocodedev/vocode-core.svg?cacheSeconds=86400) - 语音 Agent 编排库（电话/会议等实时语音应用）。
 - [VoxServe](https://github.com/vox-serve/vox-serve) ![stars](https://img.shields.io/github/stars/vox-serve/vox-serve.svg?cacheSeconds=86400) - 面向 TTS 与 speech-to-speech 模型低延迟、高吞吐推理的流式原生服务引擎。
 - [vLLM-Omni](https://github.com/vllm-project/vllm-omni) ![stars](https://img.shields.io/github/stars/vllm-project/vllm-omni.svg?cacheSeconds=86400) - 基于 vLLM 的全模态模型高效推理与服务框架，支持语音模型。
@@ -889,6 +889,8 @@
 ---
 
 ## 贡献指南
+
+[第三方许可核对](docs/license-audit.md)分开记录代码、权重、数据和访问条件。只统计正式目录条目，不含论文和归档。已记录不代表所有用途均获许可，也不代表本地实测。
 
 欢迎贡献！请阅读 [贡献指南](CONTRIBUTING.md) 了解如何提交条目。
 
