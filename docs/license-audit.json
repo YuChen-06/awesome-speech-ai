@@ -11121,6 +11121,367 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/fgnt/nara_wpe",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "nara_wpe source in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fgnt/nara_wpe/blob/master/LICENSE"
+          ],
+          "note": "Scope is the linked Python dereverberation implementation.",
+          "sourceBlob": "bee267761def410b69877b6729cd9bb60d8c517b"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Separate model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent speech and evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ddlBoJack/emotion2vec",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "emotion2vec repository code",
+          "terms": null,
+          "sources": [
+            "https://github.com/ddlBoJack/emotion2vec",
+            "https://github.com/ddlBoJack/emotion2vec/blob/main/README.md"
+          ],
+          "note": "README includes an MIT badge but checked common root license paths did not establish a matching source grant; inherited components are not covered by the badge."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Official emotion2vec_base and emotion2vec_plus_large Hugging Face checkpoints",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/emotion2vec/emotion2vec_base/tree/main",
+            "https://huggingface.co/emotion2vec/emotion2vec_plus_large/tree/main",
+            "https://github.com/ddlBoJack/emotion2vec/blob/main/README.md"
+          ],
+          "note": "Both deposits use the generic model-license label; no concrete redistribution terms were found in the checked cards and text-file listings. Do not infer MIT from the GitHub badge."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training material and extracted-feature distribution terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://sail.usc.edu/iemocap/",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Independent implementation code not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "USC SAIL IEMOCAP Database release",
+          "terms": "USC SAIL IEMOCAP Data Release Agreement",
+          "sources": [
+            "https://sail.usc.edu/iemocap/Data_Release_Form_IEMOCAP.pdf",
+            "https://sail.usc.edu/iemocap/iemocap_release.htm"
+          ],
+          "note": "Agreement limits use to noncommercial purposes and the specified licensee, with restrictions on onward distribution and conditions for approved laboratory users."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "USC SAIL official IEMOCAP application",
+          "terms": "Academic-institution email, agreement, and manual review",
+          "sources": [
+            "https://sail.usc.edu/iemocap/release_form.php",
+            "https://sail.usc.edu/iemocap/iemocap_release.htm"
+          ],
+          "note": "Application requests an academic email and agreement acceptance; USC states that it verifies applicants and sends login details to that address."
+        }
+      ]
+    },
+    {
+      "url": "https://zenodo.org/records/1188976",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Independent implementation or tooling not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Original RAVDESS audiovisual corpus deposit at Zenodo record 1188976",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://zenodo.org/records/1188976",
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          ],
+          "note": "The record offers a separate route to inquire about a commercial license; its terms were not reviewed. No grant inferred for unrelated deposits or derivative mirrors."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/CheyneyComputerScience/CREMA-D",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Repository scripts and dependent software not reviewed for a separate grant",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Independent model weights not reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "CREMA-D database as a compilation",
+          "terms": "ODbL-1.0",
+          "sources": [
+            "https://github.com/CheyneyComputerScience/CREMA-D/blob/master/README.md#license",
+            "https://opendatacommons.org/licenses/odbl/1-0/"
+          ],
+          "note": "Publisher names the database license separately from the license applying to individual contents."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Rights in individual CREMA-D contents held by the publisher",
+          "terms": "DbCL-1.0",
+          "sources": [
+            "https://github.com/CheyneyComputerScience/CREMA-D/blob/master/README.md#license",
+            "https://opendatacommons.org/licenses/dbcl/1-0/"
+          ],
+          "note": "Record follows the separate contents declaration; no rights are inferred beyond the published grant."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/encodec",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "encodec source in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/facebookresearch/encodec/blob/main/LICENSE"
+          ],
+          "note": "README expressly scopes the GitHub grant to code.",
+          "sourceBlob": "a45a376fb0fcd4a3de06b6c096e62028929a2dcb"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Named facebook/encodec_24khz and facebook/encodec_48khz Hugging Face deposits",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/facebook/encodec_24khz/blob/main/README.md",
+            "https://huggingface.co/facebook/encodec_48khz/blob/main/README.md",
+            "https://github.com/facebookresearch/encodec/blob/main/README.md"
+          ],
+          "note": "Both exact deposits are labeled MIT in their own metadata and linked by the publisher. This is not inferred from the code license and does not characterize other checkpoints or AudioCraft models."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training-corpus rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/descriptinc/descript-audio-codec",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "descript-audio-codec source in the linked repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/descriptinc/descript-audio-codec/blob/main/LICENSE"
+          ],
+          "note": "Applies to project code separately from the weight release.",
+          "sourceBlob": "8356bd6f68a2bdacfb37a4d0deaf42e446025279"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Weights expressly released by the linked Descript Audio Codec repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/descriptinc/descript-audio-codec/blob/main/README.md",
+            "https://github.com/descriptinc/descript-audio-codec/blob/main/LICENSE"
+          ],
+          "note": "Maintainer explicitly identifies weights released as part of this repository; separate ports or fine-tunes are not included."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training-corpus rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZhangXInFD/SpeechTokenizer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeechTokenizer source in the linked repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ZhangXInFD/SpeechTokenizer/blob/main/LICENSE"
+          ],
+          "note": "GitHub README expressly describes this as a code license.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "SpeechTokenizer HuBERT-average and Snake checkpoint deposits linked by the publisher",
+          "terms": null,
+          "sources": [
+            "https://github.com/ZhangXInFD/SpeechTokenizer/blob/main/README.md",
+            "https://huggingface.co/OpenMOSS-Team/SpeechTokenizer",
+            "https://huggingface.co/fnlp/AnyGPT-speech-modules/tree/main/speechtokenizer"
+          ],
+          "note": "The first deposit's README scopes Apache-2.0 to code; a separate explicit grant for these weights was not established in checked sources."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Independent terms for LibriSpeech or Common Voice corpus releases not reviewed here",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Soul-AILab/SAC",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SAC source in the linked repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Soul-AILab/SAC/blob/main/LICENSE"
+          ],
+          "note": "Root grant does not cover separately distributed semantic or speaker-encoder dependencies.",
+          "sourceBlob": "4d656faac10e2402101e0bd2da93aa1e086f02d0"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Publisher's SAC-16k-37_5Hz and SAC-16k-62_5Hz model deposits",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Soul-AILab/SAC-16k-37_5Hz#license",
+            "https://huggingface.co/Soul-AILab/SAC-16k-62_5Hz#license"
+          ],
+          "note": "Both named model cards carry the matching license label and license section. No blanket grant is inferred for pretrained dependencies."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus, reference audio and separate recordings not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer",
+      "checkedOn": "2026-12-04",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "SiTok code for the work named in the catalog",
+          "terms": null,
+          "sources": [
+            "https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer/blob/main/README.md",
+            "https://arxiv.org/abs/2602.06602",
+            "https://sitok-demo.github.io/"
+          ],
+          "note": "The catalog URL documents TaDiCodec (arXiv:2508.16790), not the differently authored SiTok paper. The TaDiCodec license statement is not evidence of a SiTok code grant."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "SiTok model weights for the work named in the catalog",
+          "terms": null,
+          "sources": [
+            "https://arxiv.org/abs/2602.06602",
+            "https://sitok-demo.github.io/",
+            "https://huggingface.co/Amphion/TaDiCodec"
+          ],
+          "note": "Checked SiTok sources show the paper and research demo, but no verified weight terms. The linked TaDiCodec deposit is a different project and its license is not attributed to SiTok."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "SiTok training and demo audio rights not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
