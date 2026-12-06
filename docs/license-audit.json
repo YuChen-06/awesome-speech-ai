@@ -18106,7 +18106,7 @@
     },
     {
       "url": "https://github.com/higurashi-ai/Haru",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-06",
       "artifacts": [
         {
           "kind": "code",
@@ -18120,17 +18120,6 @@
           "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
         },
         {
-          "kind": "weights",
-          "status": "declared",
-          "scope": "Exact Haru-4B release",
-          "terms": "Apache-2.0",
-          "sources": [
-            "https://huggingface.co/higurashi-ai/Haru-4B/raw/main/README.md",
-            "https://github.com/higurashi-ai/Haru/blob/main/README.md"
-          ],
-          "note": "Exact model card and repository agree for 4B. Other sizes and conversions are not determined by this record."
-        },
-        {
           "kind": "data",
           "status": "unclear",
           "scope": "Complete Haru-4B training dataset and voice samples",
@@ -18140,6 +18129,18 @@
             "https://github.com/higurashi-ai/Haru/blob/main/README.md"
           ],
           "note": "Publisher materials do not establish uniform terms for a separately released complete training corpus or voice samples."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Haru-4B and Haru-122B-A10B-Preview releases listed by the publisher",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/higurashi-ai/Haru-4B/raw/main/README.md",
+            "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview/raw/main/README.md",
+            "https://github.com/higurashi-ai/Haru/blob/main/README.md"
+          ],
+          "note": "The publisher's repository README lists both releases and the Apache-2.0 license badge. NVFP4/GGUF conversions and runtime dependencies retain their own terms."
         }
       ]
     },
@@ -19201,6 +19202,41 @@
           "scope": "Not a dataset deposit; individual linked datasets were not reviewed",
           "terms": null,
           "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/RightNowAI/duplex-v0",
+      "checkedOn": "2026-12-06",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RightNow Duplex v0 duplex layer and serving/evaluation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/RightNowAI/duplex-v0/blob/main/LICENSE",
+            "https://huggingface.co/RightNowAI/duplex-v0/blob/main/README.md"
+          ],
+          "note": "The model card describes the duplex layer and its code/weights; this does not license the Step-Audio dependency."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "RightNow Duplex v0 released encoder/controller weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/RightNowAI/duplex-v0/blob/main/README.md"
+          ],
+          "note": "Step-Audio R1.1 and Step-Audio 2 decoder weights are separate dependencies with their own terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and synthetic evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "The model card reports synthetic evaluation details but does not establish a standalone data license."
         }
       ]
     }
