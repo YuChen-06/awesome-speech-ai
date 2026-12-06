@@ -661,7 +661,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [FLM-Audio](https://github.com/cofe-ai/flm-audio) ![stars](https://img.shields.io/github/stars/cofe-ai/flm-audio.svg?cacheSeconds=86400) - Native full-duplex audio-language model (listen/speak/internal monologue).
 - [FireRedChat](https://github.com/FireRedTeam/FireRedChat) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedChat.svg?cacheSeconds=86400) - Fully self-hosted full-duplex voice interaction stack (ASR/TTS/turn-taking).
 - [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) ![stars](https://img.shields.io/github/stars/adventists-ai/sophon-realtime.svg?cacheSeconds=86400) - Self-hostable full-duplex speech-to-speech model family with real-time interruption and a shared 32B backbone (Apache-2.0 code and released family weights).
-- [Haru-4B](https://github.com/higurashi-ai/Haru) ![stars](https://img.shields.io/github/stars/higurashi-ai/Haru.svg?cacheSeconds=86400) - Multilingual full-duplex research model with PyTorch and MLX inference and a vLLM-Omni serving plugin.
+- [Haru-122B-A10B-Preview / Haru-4B](https://github.com/higurashi-ai/Haru) ![stars](https://img.shields.io/github/stars/higurashi-ai/Haru.svg?cacheSeconds=86400) - Multilingual full-duplex spoken-dialogue models with PyTorch, MLX, vLLM-Omni, and llama.cpp implementations; native 7.5 Hz full-duplex audio/text. The repository and listed releases use Apache-2.0; conversions and dependencies retain separate terms.
+- [RightNow Duplex v0](https://huggingface.co/RightNowAI/duplex-v0) - Apache-2.0 duplex layer for interruption-aware speech reasoning and turn-taking; it runs on Step-Audio R1.1 unchanged, which is a separate dependency.
 
 ### Speech LLM > Real-time Processing Frameworks
 
