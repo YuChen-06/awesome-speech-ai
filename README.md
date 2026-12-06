@@ -729,6 +729,14 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 
 <summary>Show TTS papers</summary>
 
+- **Caesura: Learning to Speak Before Learning to Read** (2026), Karl [pdf](https://arxiv.org/abs/2612.05410) [code](https://github.com/ManifestoAI/caesura) - Conversational-speech-pretrained English TTS; the project reports Apache-2.0 for code and weights.
+- **DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech** (2026), Moon et al. [pdf](https://arxiv.org/abs/2607.04140) [project](https://slpr-lab.github.io/) - Adapts an autoregressive TTS model to confidence-ordered diffusion decoding; linked dependencies and data retain separate terms.
+- **TaDiCodec: Text-aware Diffusion Speech Tokenizer for Speech Language Modeling** (2025), Wang et al. [pdf](https://arxiv.org/abs/2508.16790) [code](https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer) - Text-aware diffusion speech tokenizer; no project-wide license claim is made here.
+- **CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech** (2025), Wang et al. [pdf](https://arxiv.org/abs/2506.02863) [code](https://github.com/WangHelin1997/CapSpeech) - Style-captioned TTS benchmark/data suite; the repository states CC BY-NC 4.0 for released artifacts.
+- **ParaStyleTTS** (2025), [pdf](https://arxiv.org/abs/2510.18308) [code](https://github.com/haoweilou/ParaStyleTTS) - TTS style control for paralinguistic information such as laughter, breath, and speaking manner.
+- **A-DMA: Accelerating Diffusion TTS via Dual-Modality Alignment** (2025), [pdf](https://arxiv.org/abs/2505.19595) [code](https://github.com/ZhikangNiu/A-DMA) - Diffusion-TTS acceleration through dual-modality alignment; code is MIT, while model and data terms remain separate.
+
+
 - **LEMAS** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.04233) - 150K-hour multilingual audio suite with word-level timestamps and benchmark generative speech models for zero-shot TTS and speech editing.
 - **NV-Bench** (2026), Ni et al. [pdf](https://arxiv.org/abs/2603.15352) - First benchmark for evaluating nonverbal vocalization synthesis in expressive TTS with paired reference audio and dual controllability/fidelity metrics.
 - **MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2604.17958) - Multilingual instruction-following TTS benchmark spanning 10 languages with hierarchical taxonomy and hybrid evaluation of content, control, and perceptual quality.
@@ -763,6 +771,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 <details>
 
 <summary>Show ASR papers</summary>
+
+- **TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use** (2026), Liu et al. [pdf](https://arxiv.org/abs/2612.01891) [code](https://github.com/tether-ai-research/qvac-transcribepsy) - Compact multilingual on-device ASR with GGUF/Core ML builds; the paper states the released models use Apache-2.0.
 
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - Qwen3-ASR-based streaming recognizer that leaves committed transcript prefixes unchanged (code: Apache-2.0; weights: separate custom terms).
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - Separates recognition, formatting, language handling, and dropped audio in streaming dictation, including whispered and bilingual test inputs.
@@ -870,6 +880,27 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 
 <summary>Show Speech LLM papers</summary>
 
+- **SALM-Duplex** (2025) [pdf](https://arxiv.org/abs/2505.15670) - Full-duplex speech interaction with continuous input, interruption handling, and turn-taking; listed as a paper reference because no separately verified official code release was found.
+- **MOSS-Speech** (2025) [pdf](https://arxiv.org/abs/2510.00499) [code](https://github.com/OpenMOSS/MOSS-Speech) - End-to-end speech-to-speech without a text-only intermediate representation; code is Apache-2.0, while model and data terms remain separate.
+- **TASTE2** (2026) [pdf](https://arxiv.org/abs/2609.08956) - Incremental full-duplex speech interaction with interruption-aware streaming generation.
+- **NemotronLabs VoiceChat** (2026) [pdf](https://arxiv.org/abs/2609.21967) - Full-duplex speech-to-speech dialogue with native tool calling; OpenMDW and NGC terms are not conflated with the paper.
+- **BayLing-Duplex** (2026) [pdf](https://arxiv.org/abs/2606.14528) - Autoregressive full-duplex dialogue in which one model decides when to listen, speak, or stop; dependencies retain their own terms.
+- **LM-SPT** (2025) [pdf](https://arxiv.org/abs/2506.16738) - Semantic speech tokenization for SpeechLMs; code is Apache-2.0, while released weights and Emilia data are CC BY-NC 4.0.
+- **StableToken** (2025) [pdf](https://arxiv.org/abs/2509.22220) - Noise-robust semantic speech tokenizer under Tencent custom terms, including a stated EU-use restriction.
+- **Realtime-Venus** (2026) [pdf](https://arxiv.org/abs/2609.13814) - Asynchronous full-duplex runtime with delegated work and dual-loop scheduling; code and model are reported Apache-2.0, while third-party materials remain separate.
+- **Voice-Light** (2026) [pdf](https://arxiv.org/abs/2609.20995) - Cascaded full-duplex speech agent with causal turn-taking, speculative generation, and tool calling; no overall license claim is made here.
+- **SteerDuplex** (2026) [pdf](https://arxiv.org/abs/2609.12623) - Controllable full-duplex dialogue and SteerBench; checkpoint and training-code availability are not assumed beyond the paper.
+- **StepAudio 3 Realtime** (2026) [pdf](https://arxiv.org/abs/2609.14005) - Real-time speech reasoning with asynchronous tool execution; code and model terms are not asserted here.
+- **SoulX-Duplug** (2026) [pdf](https://arxiv.org/abs/2603.14877) [code](https://github.com/Soul-AILab/SoulX-Duplug) - Streaming state prediction combining streaming ASR and semantic VAD; code, weights, and evaluation data are separate scopes.
+- **HumDial-FDBench** (2026) [pdf](https://arxiv.org/abs/2604.21406) - Full-duplex benchmark from dual-channel human recordings covering interruption, overlap, and backchanneling; underlying recording permissions are not inferred.
+- **MultiTalk** (2026) [pdf](https://arxiv.org/abs/2609.36903) - Long-horizon bilingual multi-party full-duplex modeling with MultiTalkBench and synthetic data; benchmark, data, code, and weights are separate scopes.
+- **DuplexAct-Bench** (2026) [pdf](https://arxiv.org/abs/2609.39446) [project](https://alitaxky.icu/DuplexAct-Bench/) - Bilingual benchmark for interruption, yielding, proactive initiation, active silence, and backchanneling; license was not verified.
+- **Duplex-MPE** (2026) [pdf](https://arxiv.org/abs/2609.31948) [dataset](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - Selective participation benchmark for three- or four-speaker conversation; the linked dataset is CC BY 4.0, without implying code/model terms.
+- **Enabling Streaming User Transcription in Full-Duplex S2S** (2026) [pdf](https://arxiv.org/abs/2609.15759) - Adds a parallel ASR head for user transcription in full-duplex speech-to-speech; no code release is asserted.
+- **A frontend-backend architecture for tool calls in full-duplex speech models** (2026) [pdf](https://arxiv.org/abs/2609.19334) - Separates tool-call handling into a text backend; listed as a paper reference only.
+- **HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding** (2026) [pdf](https://arxiv.org/abs/2608.29120) [code](https://github.com/dwsmart32/HEAR) - Speaker-attributed reasoning benchmark and A2R model; code is MIT, while HEAR/CASH-60K are CC BY-NC 4.0 and source corpora retain their terms.
+
+
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - Human-recorded multi-turn emotional intelligence benchmark for audio language models.
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - Benchmark for tool use, latency, and turn-taking in full-duplex voice agents under real-world disfluency.
 - **DuplexCascade** (2026), [pdf](https://arxiv.org/html/2603.09180v1) - VAD-free cascaded full-duplex S2S dialogue with micro-turn optimization.
@@ -931,6 +962,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 <details>
 
 <summary>Show surveys</summary>
+
+- **A Survey of Full-Duplex Spoken Dialogue Systems: Architectural Hierarchy, Interaction Ontology, and Decision State Machine** (2026), Lu et al. [pdf](https://arxiv.org/abs/2606.19453) - Survey of full-duplex spoken-dialogue architectures, interaction phenomena, and decision-state modeling.
+
 
 - **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), [pdf](https://arxiv.org/abs/2510.12827) - Survey of modern ASR architectures, training pipelines, evaluation practices, and open challenges.
 - **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), [pdf](https://arxiv.org/abs/2511.01299) - Survey of large multimodal auditory models spanning machine listening, speaking, and audio-visual understanding.

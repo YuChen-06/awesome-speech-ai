@@ -729,6 +729,14 @@
 
 <summary>展开 TTS论文</summary>
 
+- **Caesura: Learning to Speak Before Learning to Read**（2026），Karl [论文](https://arxiv.org/abs/2612.05410) [代码](https://github.com/ManifestoAI/caesura) - 基于会话语音预训练的英语 TTS；项目说明代码和权重采用 Apache-2.0。
+- **DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech**（2026），Moon 等 [论文](https://arxiv.org/abs/2607.04140) [项目页](https://slpr-lab.github.io/) - 将自回归 TTS 适配为按置信度顺序解码的扩散语言模型；依赖与数据仍须分别遵守各自条款。
+- **TaDiCodec: Text-aware Diffusion Speech Tokenizer for Speech Language Modeling**（2025），Wang 等 [论文](https://arxiv.org/abs/2508.16790) [代码](https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer) - 面向语音语言建模的文本感知扩散语音 tokenizer；此处不作项目整体许可承诺。
+- **CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech**（2025），Wang 等 [论文](https://arxiv.org/abs/2506.02863) [代码](https://github.com/WangHelin1997/CapSpeech) - 面向风格描述 TTS 的基准与数据套件；仓库声明发布物采用 CC BY-NC 4.0。
+- **ParaStyleTTS**（2025）[论文](https://arxiv.org/abs/2510.18308) [代码](https://github.com/haoweilou/ParaStyleTTS) - 控制笑声、呼吸和说话方式等副语言信息的 TTS 风格方法。
+- **A-DMA: Accelerating Diffusion TTS via Dual-Modality Alignment**（2025）[论文](https://arxiv.org/abs/2505.19595) [代码](https://github.com/ZhikangNiu/A-DMA) - 通过双模态对齐加速扩散 TTS；代码为 MIT，模型与数据条款仍需单独确认。
+
+
 - **LEMAS** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.04233) - 150K 小时多语种音频套件，含词级时间戳，并给出零样本 TTS 与语音编辑生成模型基线。
 - **NV-Bench** (2026), Ni et al. [pdf](https://arxiv.org/abs/2603.15352) - 首个面向表达型 TTS 非言语发声合成的基准，提供配对真人参考音频与双维度可控性/逼真度指标。
 - **MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2604.17958) - 多语言 instruction-following TTS 基准，覆盖 10 种语言，并采用分层 taxonomy 与内容一致性、控制能力、感知质量的混合评测协议。
@@ -763,6 +771,9 @@
 <details>
 
 <summary>展开 ASR论文</summary>
+
+- **TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use**（2026），Liu 等 [论文](https://arxiv.org/abs/2612.01891) [代码](https://github.com/tether-ai-research/qvac-transcribepsy) - 面向端侧的紧凑多语种 ASR，提供 GGUF/Core ML 构建；论文说明发布模型采用 Apache-2.0。
+
 
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - 基于 Qwen3-ASR 的流式识别，已提交的转写前缀不被后续更新改写（代码：Apache-2.0；权重另有专门条款）。
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - 分开评估实时听写里的识别、格式、语言处理和音频丢失错误，覆盖耳语和双语测试输入。
@@ -870,6 +881,27 @@
 
 <summary>展开语音大模型论文</summary>
 
+- **SALM-Duplex**（2025）[论文](https://arxiv.org/abs/2505.15670) - 覆盖连续输入、打断处理和 turn-taking 的全双工语音交互模型；由于未核验到独立官方代码仓库，此处只作为论文收录。
+- **MOSS-Speech**（2025）[论文](https://arxiv.org/abs/2510.00499) [代码](https://github.com/OpenMOSS/MOSS-Speech) - 不经纯文本中间层的端到端语音到语音模型；代码为 Apache-2.0，模型与数据条款分开记录。
+- **TASTE2**（2026）[论文](https://arxiv.org/abs/2609.08956) - 支持打断感知流式生成的增量式全双工语音交互。
+- **NemotronLabs VoiceChat**（2026）[论文](https://arxiv.org/abs/2609.21967) - 原生支持工具调用的全双工语音到语音对话；OpenMDW 与 NGC 条款不与论文许可混写。
+- **BayLing-Duplex**（2026）[论文](https://arxiv.org/abs/2606.14528) - 由单一自回归模型决定何时听、说或停止的全双工对话；依赖项目仍遵守自身条款。
+- **LM-SPT**（2025）[论文](https://arxiv.org/abs/2506.16738) - 面向 SpeechLM 的语义语音 tokenization；代码为 Apache-2.0，发布权重和 Emilia 数据为 CC BY-NC 4.0。
+- **StableToken**（2025）[论文](https://arxiv.org/abs/2509.22220) - 抗噪语义语音 tokenizer，适用腾讯自定义条款，其中包含明确的欧盟使用限制。
+- **Realtime-Venus**（2026）[论文](https://arxiv.org/abs/2609.13814) - 带异步委托和双循环调度的全双工运行时；代码与模型标为 Apache-2.0，第三方材料仍须分别遵守条款。
+- **Voice-Light**（2026）[论文](https://arxiv.org/abs/2609.20995) - 级联式全双工语音 Agent，含因果 turn-taking、推测生成和工具调用；此处不作整体许可承诺。
+- **SteerDuplex**（2026）[论文](https://arxiv.org/abs/2609.12623) - 可控全双工对话与 SteerBench；不把论文之外的 checkpoint 或训练代码当作已发布。
+- **StepAudio 3 Realtime**（2026）[论文](https://arxiv.org/abs/2609.14005) - 实时语音推理与异步工具执行；此处不声明代码和模型许可。
+- **SoulX-Duplug**（2026）[论文](https://arxiv.org/abs/2603.14877) [代码](https://github.com/Soul-AILab/SoulX-Duplug) - 联合流式 ASR 与 semantic VAD 的流式状态预测；代码、权重、评测数据分开记录。
+- **HumDial-FDBench**（2026）[论文](https://arxiv.org/abs/2604.21406) - 基于双通道人类录音的全双工基准，覆盖打断、重叠和 backchannel；不从论文推断底层录音授权。
+- **MultiTalk**（2026）[论文](https://arxiv.org/abs/2609.36903) - 面向长时中英多方全双工对话，发布 MultiTalkBench 与合成数据；基准、数据、代码和权重分开记录。
+- **DuplexAct-Bench**（2026）[论文](https://arxiv.org/abs/2609.39446) [项目页](https://alitaxky.icu/DuplexAct-Bench/) - 覆盖打断、让步、主动发起、主动静默和 backchannel 的双语基准；未核验许可证。
+- **Duplex-MPE**（2026）[论文](https://arxiv.org/abs/2609.31948) [数据集](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - 三至四人对话中的选择性参与基准；链接数据集为 CC BY 4.0，不延伸到代码或模型。
+- **Enabling Streaming User Transcription in Full-Duplex S2S**（2026）[论文](https://arxiv.org/abs/2609.15759) - 为全双工语音到语音系统增加并行 ASR head；此处不声明代码已发布。
+- **A frontend-backend architecture for tool calls in full-duplex speech models**（2026）[论文](https://arxiv.org/abs/2609.19334) - 将工具调用委托给文本后端；仅作为论文参考。
+- **HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding**（2026）[论文](https://arxiv.org/abs/2608.29120) [代码](https://github.com/dwsmart32/HEAR) - 面向说话人归因推理的基准与 A2R 模型；代码为 MIT，HEAR/CASH-60K 为 CC BY-NC 4.0，源语料保留各自条款。
+
+
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - 基于真人多轮对话的音频语言模型情感智能评测基准。
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - 面向真实口吃与多步工具调用场景的全双工语音 Agent 基准。
 - **DuplexCascade** (2026), [pdf](https://arxiv.org/html/2603.09180v1) - VAD-free cascaded 全双工 S2S 对话（micro-turn 优化）。
@@ -931,6 +963,9 @@
 <details>
 
 <summary>展开综述论文</summary>
+
+- **A Survey of Full-Duplex Spoken Dialogue Systems: Architectural Hierarchy, Interaction Ontology, and Decision State Machine**（2026），Lu 等 [论文](https://arxiv.org/abs/2606.19453) - 从架构层级、交互现象与决策状态机视角梳理全双工语音对话系统。
+
 
 - **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), [pdf](https://arxiv.org/abs/2510.12827) - 现代 ASR 的综述，覆盖架构、训练流程、评测实践与开放挑战。
 - **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), [pdf](https://arxiv.org/abs/2511.01299) - 大规模多模态听觉模型综述，覆盖 machine listening、speaking 与音视频理解。
