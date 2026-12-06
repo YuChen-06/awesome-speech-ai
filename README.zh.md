@@ -772,7 +772,6 @@
 
 <summary>展开 ASR论文</summary>
 
-- **X2Streaming-ASR: Wait When Uncertain, Emit When Ready for Streaming ASR**（2026），Lin 等 [论文](https://arxiv.org/abs/2609.08672) [代码](https://github.com/X-Square-Robot/X2Streaming-ASR) - 学习“何时提交、提交什么”的流式 ASR；官方仓库记录代码和权重为 Apache-2.0。
 - **TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use**（2026），Liu 等 [论文](https://arxiv.org/abs/2612.01891) [代码](https://github.com/tether-ai-research/qvac-transcribepsy) - 面向端侧的紧凑多语种 ASR，提供 GGUF/Core ML 构建；论文说明发布模型采用 Apache-2.0。
 
 
