@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 42079)
-Total output lines: 987
-
 # Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 - [简体中文](./README.zh.md) | **English**
@@ -477,7 +474,57 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 ### Audio Engineering > Noise Suppression Plugins
 
 - [DeepFilterNet LADSPA Plugin](https://github.com/Rikorose/DeepFilterNet/tree/main/ladspa) ![stars](https://img.shields.io/github/stars/Rikorose/DeepFilterNet.svg?cacheSeconds=86400) - Real-time LADSPA noise suppression plugin with PipeWire virtual-microphone integration.
-- [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) ![stars](https://img.shields.io/github/stars/werman/noise-suppression-for-voice.svg?cacheSeconds=86400) - RNNoise-based real-time noise suppress…2079 tokens truncated…ect speech corpus with multi-dimensional annotations, translations, emotion labels, and speaker metadata.
+- [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) ![stars](https://img.shields.io/github/stars/werman/noise-suppression-for-voice.svg?cacheSeconds=86400) - RNNoise-based real-time noise suppression plugin (VST2/VST3/LV2/LADSPA/AU/AUv3).
+- [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) ![stars](https://img.shields.io/github/stars/olilarkin/IPlugRNNoise.svg?cacheSeconds=86400) - RNNoise noise suppression plugin using iPlug2 framework.
+- [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) ![stars](https://img.shields.io/github/stars/mumble-voip/ReNameNoise.svg?cacheSeconds=86400) - RNNoise fork with non-conflicting symbols and CMake support.
+
+### Audio Engineering > Real-time Audio Processing
+
+- [RTNeural](https://github.com/jatinchowdhury18/RTNeural) ![stars](https://img.shields.io/github/stars/jatinchowdhury18/RTNeural.svg?cacheSeconds=86400) - Lightweight C++ neural inference engine for real-time audio processing and plugins.
+- [Neutone SDK](https://github.com/Neutone/neutone_sdk) ![stars](https://img.shields.io/github/stars/Neutone/neutone_sdk.svg?cacheSeconds=86400) - Open-source framework for deploying PyTorch neural audio models into real-time and offline DAW host plugins.
+- [webrtc-audio-processing](https://github.com/alfatraining/webrtc-audio-processing) ![stars](https://img.shields.io/github/stars/alfatraining/webrtc-audio-processing.svg?cacheSeconds=86400) - WebRTC AudioProcessing (AEC/NS/AGC 3A) standalone library.
+- [Lyra](https://github.com/google/lyra) ![stars](https://img.shields.io/github/stars/google/lyra.svg?cacheSeconds=86400) - Google's ultra-low-bitrate speech codec for real-time voice communication and on-device usage.
+- [Opus codec](https://github.com/xiph/opus) ![stars](https://img.shields.io/github/stars/xiph/opus.svg?cacheSeconds=86400) - Low-latency audio codec for VoIP/WebRTC real-time transmission.
+- [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) ![stars](https://img.shields.io/github/stars/tpt-solutions/tpt-dsp.svg?cacheSeconds=86400) - Rust DSP library for real-time audio graphs, with effects, dynamics, and WebAssembly support.
+
+### Audio Engineering > Watermarking & Anti-Spoofing
+
+- [AudioSeal](https://github.com/facebookresearch/audioseal) ![stars](https://img.shields.io/github/stars/facebookresearch/audioseal.svg?cacheSeconds=86400) - Meta's localized watermarking for AI-generated speech, detecting watermarked segments at sample level (MIT).
+- [WavMark](https://github.com/wavmark/wavmark) ![stars](https://img.shields.io/github/stars/wavmark/wavmark.svg?cacheSeconds=86400) - Neural audio watermarking tool robust to noise, MP3 compression, filtering, and speed changes (MIT).
+- [SilentCipher](https://github.com/sony/silentcipher) ![stars](https://img.shields.io/github/stars/sony/silentcipher.svg?cacheSeconds=86400) - Sony's deep audio watermarking for 16 kHz and 44.1 kHz audio, installable from PyPI (MIT).
+- [Perth](https://github.com/resemble-ai/Perth) ![stars](https://img.shields.io/github/stars/resemble-ai/Perth.svg?cacheSeconds=86400) - Resemble AI's Python library and CLI for embedding and detecting imperceptible audio watermarks (MIT).
+- [AASIST](https://github.com/clovaai/aasist) ![stars](https://img.shields.io/github/stars/clovaai/aasist.svg?cacheSeconds=86400) - Official spectro-temporal graph attention network for audio anti-spoofing, a common ASVspoof baseline (MIT).
+- [SSL_Anti-spoofing](https://github.com/TakHemlata/SSL_Anti-spoofing) ![stars](https://img.shields.io/github/stars/TakHemlata/SSL_Anti-spoofing.svg?cacheSeconds=86400) - Wav2vec 2.0 front end with AASIST back end and data augmentation for spoofing and deepfake detection (MIT).
+- [deepfake-whisper-features](https://github.com/piotrkawa/deepfake-whisper-features) ![stars](https://img.shields.io/github/stars/piotrkawa/deepfake-whisper-features.svg?cacheSeconds=86400) - Audio deepfake detection using Whisper encoder features, from the Interspeech 2023 paper (MIT).
+
+## Datasets & Benchmarks
+
+### Datasets & Benchmarks > Speech Datasets
+
+- [Emilia Dataset](https://huggingface.co/datasets/amphion/Emilia-Dataset) - Large-scale multilingual speech generation dataset (6 languages, 101k+ hours) with Emilia-Pipe preprocessing toolkit.
+- [LibriSpeech](https://www.openslr.org/12) - English ASR corpus (paired speech-text) commonly used for training and evaluation.
+- [Common Voice](https://github.com/common-voice/common-voice) ![stars](https://img.shields.io/github/stars/common-voice/common-voice.svg?cacheSeconds=86400) - Community-driven multilingual speech dataset.
+- [FLEURS](https://huggingface.co/datasets/google/fleurs) - Multilingual speech dataset (many languages) for ASR evaluation.
+- [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) - Read, extemporaneous, and conversational speech across 22 Indian languages (CC BY 4.0; access agreement required).
+- [Multilingual LibriSpeech (MLS)](https://www.openslr.org/94) - Large-scale multilingual speech dataset for ASR.
+- [VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) - English multi-speaker speech corpus with 110 speakers, diverse accents, and roughly 400 utterances per speaker, widely used in TTS and voice cloning.
+- [VoxpopuliTTS](https://voxpopulitts.github.io/) - 30K-hour multilingual TTS-oriented corpus refined from VoxPopuli for zero-shot speech generation and related synthesis tasks.
+- [AISHELL-1](https://www.openslr.org/33) - Mandarin speech corpus for ASR.
+- [ASCEND](https://huggingface.co/datasets/CAiRE/ASCEND) - Chinese–English conversational speech collected in Hong Kong, with 10.62 hours total including code-switching (data: CC BY-SA 4.0).
+- [CS-Dialogue](https://huggingface.co/datasets/BAAI/CS-Dialogue) - 104 hours of spontaneous Mandarin–English conversations with full-length audio and transcripts (data: CC BY-NC-SA 4.0).
+- [Kazakh Speech Corpus (KSC)](https://www.openslr.org/102) - Crowdsourced Kazakh read-speech corpus with about 332 hours of transcribed audio for ASR (CC BY 4.0).
+- [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech.svg?cacheSeconds=86400) - Large-scale English speech corpus for ASR/SLU research.
+- [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) - 100-hour multimodal meeting corpus with close-talk and far-field audio plus rich meeting annotations.
+- [Switchboard-1 Release 2](https://catalog.ldc.upenn.edu/LDC97S62) - Classic English conversational telephone-speech corpus of roughly 260 hours and about 2,400 calls, widely used for ASR and speaker research.
+- [VoxKnesset](https://huggingface.co/datasets/yanirmr/VoxKnesset) - Longitudinal Hebrew parliamentary speech dataset with age and demographic metadata for speaker and speech modeling.
+- [Samrómur Milljón](https://huggingface.co/datasets/language-and-voice-lab/samromur_milljon) - Icelandic read-speech corpus with roughly one million automatically verified utterances (CC BY 4.0).
+- [GigaSpeech2](https://github.com/SpeechColab/GigaSpeech2) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech2.svg?cacheSeconds=86400) - Official large-scale multi-domain ASR corpus for low-resource languages with automated crawling and transcript refinement.
+- [LEMAS](https://lemas-project.github.io/LEMAS-Project/) - 150K-hour multilingual audio suite with word-level timestamps for TTS, speech editing, and related generative speech tasks.
+- [Swivuriso](https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices) - Large-scale multilingual South African speech dataset targeting 3,000 hours across 7 languages for low-resource ASR research.
+- [WAXAL](https://huggingface.co/datasets/google/WaxalNLP) - Open multilingual African speech corpus covering 24 languages with ASR and TTS subsets for low-resource speech research.
+- [WenetSpeech-Chuan](https://github.com/ASLP-lab/WenetSpeech-Chuan) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - Large-scale Sichuanese speech corpus with rich annotation and released ASR/TTS evaluation resources.
+- [WenetSpeech-Formal](https://huggingface.co/datasets/TaurenMountain/WenetSpeech-Formal) - Chinese speech dataset with verbatim and LLM-assisted written-style transcripts for spoken-to-written normalization (CC BY 4.0 dataset).
+- [WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Wu-Repo.svg?cacheSeconds=86400) - Large-scale Wu dialect speech corpus with multi-dimensional annotations, translations, emotion labels, and speaker metadata.
 - [WenetSpeech-Yue](https://github.com/ASLP-lab/WenetSpeech-Yue) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - Large-scale Cantonese speech corpus with rich annotations and released ASR/TTS benchmark resources.
 - [SynParaSpeech](https://github.com/ShawnPi233/SynParaSpeech) - Paralinguistic speech dataset and synthesis pipeline with timestamped non-verbal event annotations for speech generation and understanding.
 - [NaijaS2ST](https://huggingface.co/datasets/McGill-NLP/NaijaS2ST) - Multi-accent parallel speech translation benchmark pairing Hausa, Igbo, Yorùbá, and Nigerian Pidgin with English.
