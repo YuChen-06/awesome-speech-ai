@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 40514)
+Total output lines: 989
+
 # Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 - 简体中文 | [English](./README.md)
@@ -491,21 +494,7 @@
 
 - [AudioSeal](https://github.com/facebookresearch/audioseal) ![stars](https://img.shields.io/github/stars/facebookresearch/audioseal.svg?cacheSeconds=86400) - Meta 开源的 AI 生成语音局部水印方案，可在样本级定位带水印片段（MIT）。
 - [WavMark](https://github.com/wavmark/wavmark) ![stars](https://img.shields.io/github/stars/wavmark/wavmark.svg?cacheSeconds=86400) - 神经网络音频水印工具，可抵抗噪声、MP3 压缩、滤波和变速等攻击（MIT）。
-- [SilentCipher](https://github.com/sony/silentcipher) ![stars](https://img.shields.io/github/stars/sony/silentcipher.svg?cacheSeconds=86400) - Sony 开源的深度音频水印方法，支持 16 kHz 和 44.1 kHz 音频，可通过 PyPI 安装（MIT）。
-- [Perth](https://github.com/resemble-ai/Perth) ![stars](https://img.shields.io/github/stars/resemble-ai/Perth.svg?cacheSeconds=86400) - Resemble AI 开源的音频水印 Python 库与命令行工具，用于嵌入和检测不可感知的水印（MIT）。
-- [AASIST](https://github.com/clovaai/aasist) ![stars](https://img.shields.io/github/stars/clovaai/aasist.svg?cacheSeconds=86400) - 官方实现的频谱-时序图注意力防伪检测模型，常用作 ASVspoof 基线（MIT）。
-- [SSL_Anti-spoofing](https://github.com/TakHemlata/SSL_Anti-spoofing) ![stars](https://img.shields.io/github/stars/TakHemlata/SSL_Anti-spoofing.svg?cacheSeconds=86400) - 以 wav2vec 2.0 为前端、AASIST 为后端并结合数据增强的语音伪造与 deepfake 检测（MIT）。
-- [deepfake-whisper-features](https://github.com/piotrkawa/deepfake-whisper-features) ![stars](https://img.shields.io/github/stars/piotrkawa/deepfake-whisper-features.svg?cacheSeconds=86400) - 利用 Whisper 编码器特征进行音频 deepfake 检测，对应 Interspeech 2023 论文（MIT）。
-
-## 数据集与评测基准
-
-### 数据集与评测 > 语音数据集
-
-- [Emilia Dataset](https://huggingface.co/datasets/amphion/Emilia-Dataset) - 大规模多语种语音生成数据集（6种语言，101k+小时），含 Emilia-Pipe 预处理工具.
-- [LibriSpeech](https://www.openslr.org/12) - 英语 ASR 数据集（语音-文本对齐），常用于训练与评测.
-- [Common Voice](https://github.com/common-voice/common-voice) ![stars](https://img.shields.io/github/stars/common-voice/common-voice.svg?cacheSeconds=86400) - 社区驱动的多语种语音数据集。
-- [FLEURS](https://huggingface.co/datasets/google/fleurs) - 多语种语音数据集（覆盖多语言），常用于 ASR 评测.
-- [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) - 覆盖印度 22 种语言的朗读、即兴与对话语音语料（CC BY 4.0，需接受访问协议）。
+- [SilentCipher](https://github.com/sony/silentcipher) !…514 tokens truncated…度 22 种语言的朗读、即兴与对话语音语料（CC BY 4.0，需接受访问协议）。
 - [Multilingual LibriSpeech (MLS)](https://www.openslr.org/94) - 大规模多语种语音数据集（ASR）。
 - [VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) - 经典英语多说话人语音语料，覆盖 110 位不同口音说话人与约 400 句每人录音，常用于 TTS 与语音克隆。
 - [VoxpopuliTTS](https://voxpopulitts.github.io/) - 基于 VoxPopuli 精炼得到的 30K 小时多语种 TTS 语料，适用于零样本语音生成及相关合成任务。
@@ -729,6 +718,14 @@
 
 <summary>展开 TTS论文</summary>
 
+- **Caesura: Learning to Speak Before Learning to Read**（2026），Karl [论文](https://arxiv.org/abs/2612.05410) [代码](https://github.com/ManifestoAI/caesura) - 基于会话语音预训练的英语 TTS；项目说明代码和权重采用 Apache-2.0。
+- **DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech**（2026），Moon 等 [论文](https://arxiv.org/abs/2607.04140) [项目页](https://slpr-lab.github.io/) - 将自回归 TTS 适配为按置信度顺序解码的扩散语言模型；依赖与数据仍须分别遵守各自条款。
+- **TaDiCodec: Text-aware Diffusion Speech Tokenizer for Speech Language Modeling**（2025），Wang 等 [论文](https://arxiv.org/abs/2508.16790) [代码](https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer) - 面向语音语言建模的文本感知扩散语音 tokenizer；此处不作项目整体许可承诺。
+- **CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech**（2025），Wang 等 [论文](https://arxiv.org/abs/2506.02863) [代码](https://github.com/WangHelin1997/CapSpeech) - 面向风格描述 TTS 的基准与数据套件；仓库声明发布物采用 CC BY-NC 4.0。
+- **ParaStyleTTS**（2025）[论文](https://arxiv.org/abs/2510.18308) [代码](https://github.com/haoweilou/ParaStyleTTS) - 控制笑声、呼吸和说话方式等副语言信息的 TTS 风格方法。
+- **A-DMA: Accelerating Diffusion TTS via Dual-Modality Alignment**（2025）[论文](https://arxiv.org/abs/2505.19595) [代码](https://github.com/ZhikangNiu/A-DMA) - 通过双模态对齐加速扩散 TTS；代码为 MIT，模型与数据条款仍需单独确认。
+
+
 - **LEMAS** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.04233) - 150K 小时多语种音频套件，含词级时间戳，并给出零样本 TTS 与语音编辑生成模型基线。
 - **NV-Bench** (2026), Ni et al. [pdf](https://arxiv.org/abs/2603.15352) - 首个面向表达型 TTS 非言语发声合成的基准，提供配对真人参考音频与双维度可控性/逼真度指标。
 - **MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2604.17958) - 多语言 instruction-following TTS 基准，覆盖 10 种语言，并采用分层 taxonomy 与内容一致性、控制能力、感知质量的混合评测协议。
@@ -763,6 +760,10 @@
 <details>
 
 <summary>展开 ASR论文</summary>
+
+- **X2Streaming-ASR: Wait When Uncertain, Emit When Ready for Streaming ASR**（2026），Lin 等 [论文](https://arxiv.org/abs/2609.08672) [代码](https://github.com/X-Square-Robot/X2Streaming-ASR) - 学习“何时提交、提交什么”的流式 ASR；官方仓库记录代码和权重为 Apache-2.0。
+- **TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use**（2026），Liu 等 [论文](https://arxiv.org/abs/2612.01891) [代码](https://github.com/tether-ai-research/qvac-transcribepsy) - 面向端侧的紧凑多语种 ASR，提供 GGUF/Core ML 构建；论文说明发布模型采用 Apache-2.0。
+
 
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - 基于 Qwen3-ASR 的流式识别，已提交的转写前缀不被后续更新改写（代码：Apache-2.0；权重另有专门条款）。
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - 分开评估实时听写里的识别、格式、语言处理和音频丢失错误，覆盖耳语和双语测试输入。
@@ -870,6 +871,27 @@
 
 <summary>展开语音大模型论文</summary>
 
+- **SALM-Duplex**（2025）[论文](https://arxiv.org/abs/2505.15670) - 覆盖连续输入、打断处理和 turn-taking 的全双工语音交互模型；由于未核验到独立官方代码仓库，此处只作为论文收录。
+- **MOSS-Speech**（2025）[论文](https://arxiv.org/abs/2510.00499) [代码](https://github.com/OpenMOSS/MOSS-Speech) - 不经纯文本中间层的端到端语音到语音模型；代码为 Apache-2.0，模型与数据条款分开记录。
+- **TASTE2**（2026）[论文](https://arxiv.org/abs/2609.08956) - 支持打断感知流式生成的增量式全双工语音交互。
+- **NemotronLabs VoiceChat**（2026）[论文](https://arxiv.org/abs/2609.21967) - 原生支持工具调用的全双工语音到语音对话；OpenMDW 与 NGC 条款不与论文许可混写。
+- **BayLing-Duplex**（2026）[论文](https://arxiv.org/abs/2606.14528) - 由单一自回归模型决定何时听、说或停止的全双工对话；依赖项目仍遵守自身条款。
+- **LM-SPT**（2025）[论文](https://arxiv.org/abs/2506.16738) - 面向 SpeechLM 的语义语音 tokenization；代码为 Apache-2.0，发布权重和 Emilia 数据为 CC BY-NC 4.0。
+- **StableToken**（2025）[论文](https://arxiv.org/abs/2509.22220) - 抗噪语义语音 tokenizer，适用腾讯自定义条款，其中包含明确的欧盟使用限制。
+- **Realtime-Venus**（2026）[论文](https://arxiv.org/abs/2609.13814) - 带异步委托和双循环调度的全双工运行时；代码与模型标为 Apache-2.0，第三方材料仍须分别遵守条款。
+- **Voice-Light**（2026）[论文](https://arxiv.org/abs/2609.20995) - 级联式全双工语音 Agent，含因果 turn-taking、推测生成和工具调用；此处不作整体许可承诺。
+- **SteerDuplex**（2026）[论文](https://arxiv.org/abs/2609.12623) - 可控全双工对话与 SteerBench；不把论文之外的 checkpoint 或训练代码当作已发布。
+- **StepAudio 3 Realtime**（2026）[论文](https://arxiv.org/abs/2609.14005) - 实时语音推理与异步工具执行；此处不声明代码和模型许可。
+- **SoulX-Duplug**（2026）[论文](https://arxiv.org/abs/2603.14877) [代码](https://github.com/Soul-AILab/SoulX-Duplug) - 联合流式 ASR 与 semantic VAD 的流式状态预测；代码、权重、评测数据分开记录。
+- **HumDial-FDBench**（2026）[论文](https://arxiv.org/abs/2604.21406) - 基于双通道人类录音的全双工基准，覆盖打断、重叠和 backchannel；不从论文推断底层录音授权。
+- **MultiTalk**（2026）[论文](https://arxiv.org/abs/2609.36903) - 面向长时中英多方全双工对话，发布 MultiTalkBench 与合成数据；基准、数据、代码和权重分开记录。
+- **DuplexAct-Bench**（2026）[论文](https://arxiv.org/abs/2609.39446) [项目页](https://alitaxky.icu/DuplexAct-Bench/) - 覆盖打断、让步、主动发起、主动静默和 backchannel 的双语基准；未核验许可证。
+- **Duplex-MPE**（2026）[论文](https://arxiv.org/abs/2609.31948) [数据集](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - 三至四人对话中的选择性参与基准；链接数据集为 CC BY 4.0，不延伸到代码或模型。
+- **Enabling Streaming User Transcription in Full-Duplex S2S**（2026）[论文](https://arxiv.org/abs/2609.15759) - 为全双工语音到语音系统增加并行 ASR head；此处不声明代码已发布。
+- **A frontend-backend architecture for tool calls in full-duplex speech models**（2026）[论文](https://arxiv.org/abs/2609.19334) - 将工具调用委托给文本后端；仅作为论文参考。
+- **HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding**（2026）[论文](https://arxiv.org/abs/2608.29120) [代码](https://github.com/dwsmart32/HEAR) - 面向说话人归因推理的基准与 A2R 模型；代码为 MIT，HEAR/CASH-60K 为 CC BY-NC 4.0，源语料保留各自条款。
+
+
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - 基于真人多轮对话的音频语言模型情感智能评测基准。
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - 面向真实口吃与多步工具调用场景的全双工语音 Agent 基准。
 - **DuplexCascade** (2026), [pdf](https://arxiv.org/html/2603.09180v1) - VAD-free cascaded 全双工 S2S 对话（micro-turn 优化）。
@@ -931,6 +953,9 @@
 <details>
 
 <summary>展开综述论文</summary>
+
+- **A Survey of Full-Duplex Spoken Dialogue Systems: Architectural Hierarchy, Interaction Ontology, and Decision State Machine**（2026），Lu 等 [论文](https://arxiv.org/abs/2606.19453) - 从架构层级、交互现象与决策状态机视角梳理全双工语音对话系统。
+
 
 - **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), [pdf](https://arxiv.org/abs/2510.12827) - 现代 ASR 的综述，覆盖架构、训练流程、评测实践与开放挑战。
 - **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), [pdf](https://arxiv.org/abs/2511.01299) - 大规模多模态听觉模型综述，覆盖 machine listening、speaking 与音视频理解。
