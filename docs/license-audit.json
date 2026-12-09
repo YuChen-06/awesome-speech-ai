@@ -19239,6 +19239,197 @@
           "note": "The model card reports synthetic evaluation details but does not establish a standalone data license."
         }
       ]
+    },
+    {
+      "url": "https://github.com/nyosegawa/speech.cpp",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "speech.cpp runtime repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/nyosegawa/speech.cpp/blob/main/LICENSE"
+          ],
+          "note": "Runtime code only; supported model weights and bundled dependencies retain separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Supported speech model weights",
+          "terms": null,
+          "sources": [
+            "https://github.com/nyosegawa/speech.cpp/blob/main/docs/models.md"
+          ],
+          "note": "Model-specific terms must be checked from each upstream model card."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google-ai-edge/gallery",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Google AI Edge Gallery application source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google-ai-edge/gallery/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Speech bundles exposed by the Gallery",
+          "terms": null,
+          "sources": [
+            "https://github.com/google-ai-edge/gallery",
+            "https://developers.googleblog.com/en/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data for bundled models",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google-ai-edge/LiteRT",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LiteRT on-device runtime",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google-ai-edge/LiteRT/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Models and speech bundles executed through LiteRT",
+          "terms": null,
+          "sources": [
+            "https://github.com/google-ai-edge/litert-samples"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data for bundled models",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google-ai-edge/litert-samples",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LiteRT sample applications and recipes",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google-ai-edge/litert-samples/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Speech model bundles used by samples",
+          "terms": null,
+          "sources": [
+            "https://github.com/google-ai-edge/litert-samples"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data for bundled models",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Custom model files in the model repository",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Cohere Transcribe 2 official 2B model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+          ],
+          "note": "This entry covers the 2.0 release only; model code and data terms are not inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Custom model files in the model repository",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Cohere Transcribe 2 Nano official 0.5B model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+          ],
+          "note": "This entry covers the Nano release only; model code and data terms are not inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
