@@ -53,7 +53,7 @@
 - [Parler-TTS](https://github.com/huggingface/parler-tts) ![stars](https://img.shields.io/github/stars/huggingface/parler-tts.svg?cacheSeconds=86400) - 自然语言提示控制的 TTS 实现。
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) ![stars](https://img.shields.io/github/stars/myshell-ai/MeloTTS.svg?cacheSeconds=86400) - 多语言 TTS 库。
 - [Fish Speech](https://github.com/fishaudio/fish-speech) ![stars](https://img.shields.io/github/stars/fishaudio/fish-speech.svg?cacheSeconds=86400) - 多语言表现力语音合成工具；当前代码和 Drama 3 权重的许可文件是自定义社区协议，S2-Pro 权重另用研究协议。
-- [KittenTTS](https://github.com/KittenML/KittenTTS) ![stars](https://img.shields.io/github/stars/KittenML/KittenTTS.svg?cacheSeconds=86400) - 适合 CPU 运行的 TTS 库，提供 KittenTTS 2 Mini、Nano 和 Pico 多语种 ONNX 模型。
+- [KittenTTS](https://github.com/KittenML/KittenTTS) ![stars](https://img.shields.io/github/stars/KittenML/KittenTTS.svg?cacheSeconds=86400) - 适合 CPU 运行的 TTS 库，提供 KittenTTS 2 Mini、Nano 和 Pico 多语种 ONNX 模型（仓库代码为 Apache-2.0；模型条款需分别核对，完整 KittenTTS 2 权重采用 Stellon Labs Community License）。
 - [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) ![stars](https://img.shields.io/github/stars/canopyai/orpheus-tts.svg?cacheSeconds=86400) - 基于 Llama-3b 的 TTS，支持情感控制与流式推理.
 - [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTSD.svg?cacheSeconds=86400) - 长时对话语音生成模型，支持多说话人表达式合成与零样本语音克隆。
 - [CSM](https://github.com/SesameAILabs/csm) ![stars](https://img.shields.io/github/stars/SesameAILabs/csm.svg?cacheSeconds=86400) - Sesame 对话式语音生成模型，基于文本与语音上下文，采用 Llama 主干和 Mimi 音频解码器。
@@ -192,9 +192,11 @@
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-onnx.svg?cacheSeconds=86400) - 端侧/离线/流式 ASR+TTS+VAD+增强一体化（ONNX，无需联网）。
 - [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-ncnn.svg?cacheSeconds=86400) - 端侧实时 ASR + VAD + TTS（ncnn，移动端友好，无需联网）。
 - [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - 面向端侧设备优化的语音识别模型与工具（识别代码与权重默认 MIT；部分旧版非英语非流式权重另有限制）。
+- [speech.cpp](https://github.com/nyosegawa/speech.cpp) - 基于 C++/ggml 的 MIT 许可本地运行时，支持 CPU、Metal 与 Vulkan 上的 TTS、ASR、VAD、说话人分离和增强，并提供 OpenAI 兼容服务；具体模型条款另行核对。
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - 原生 C++ 推理运行时，可在本地运行受支持的 Nemotron 和 Parakeet 语音模型。
 - [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - 支持 Windows、macOS 和 Linux 的离线桌面听写应用，可将转写结果输入当前文本框。
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - 面向 Apple 设备的 Swift 和 Core ML 工具包，支持端侧转写、语音活动检测和说话人分段。
+- [Google AI Edge Gallery / LiteRT Speech](https://github.com/google-ai-edge/gallery)（[LiteRT](https://github.com/google-ai-edge/LiteRT)，[语音样例](https://github.com/google-ai-edge/litert-samples)）- 面向端侧的语音演示与运行时，覆盖 Parakeet、PocketTTS、Kokoro、Phonon 等 ASR/TTS bundle；Gallery/LiteRT 代码为 Apache-2.0，各模型 bundle 仍按自身条款执行。
 - [Myna](https://github.com/canonical/myna) ![stars](https://img.shields.io/github/stars/canonical/myna.svg?cacheSeconds=86400) - Ubuntu 桌面语音听写技术预览，支持快捷键输入和本地 Whisper、Parakeet 或 FunASR 引擎。
 - [Transcriptor](https://github.com/shimadachi/transcriptor) ![stars](https://img.shields.io/github/stars/shimadachi/transcriptor.svg?cacheSeconds=86400) - 本地桌面录音与转写工具，支持说话人分段、词级时间戳和本地语言模型摘要（代码为 MIT）。
 - [Hush (khawkins98)](https://github.com/khawkins98/Hush) ![stars](https://img.shields.io/github/stars/khawkins98/Hush.svg?cacheSeconds=86400) - 本地按键听写与会议转写工具，macOS 可同时采集麦克风和系统音频（上游称 Apache-2.0 许可仍待最终确认）。
@@ -220,7 +222,7 @@
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - 基于 Whisper Small 微调，使用人工转写语音训练，输出拉丁字母书写的乌兹别克语文本（权重为 Apache-2.0）。
 - [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - 覆盖 FLEURS 102 种语言的 Whisper large-v3 单语微调模型集合，并提供训练与评测代码。
 - [Klang Pianissimo](https://klang.ai/pianissimo/) - 面向瑞典语、丹麦语和挪威语（书面挪威语与新挪威语）的 Parakeet v3 微调模型，支持词级时间戳（所列权重：CC BY 4.0）。
-- [Cohere Transcribe](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026) - Cohere Labs 发布的 14 语言语音识别模型（权重为 Apache-2.0；通过 Hugging Face 下载需同意分享账户信息）。
+- [Cohere Transcribe 2 / 2 Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)（[Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano)）- Cohere Labs 的 14 语言 ASR 模型，提供 2B 与 0.5B 版本，支持词级时间戳和自动语言识别（权重为 Apache-2.0）。
 
 ### ASR > VAD 与语音活动检测
 
