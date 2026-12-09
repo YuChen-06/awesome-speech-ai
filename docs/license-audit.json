@@ -19291,17 +19291,16 @@
           "status": "not-reviewed",
           "scope": "Speech bundles exposed by the Gallery",
           "terms": null,
-          "sources": [
-            "https://github.com/google-ai-edge/gallery",
-            "https://developers.googleblog.com/en/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/"
-          ]
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
         },
         {
           "kind": "data",
           "status": "not-reviewed",
           "scope": "Training and evaluation data for bundled models",
           "terms": null,
-          "sources": []
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
         }
       ]
     },
@@ -19323,16 +19322,16 @@
           "status": "not-reviewed",
           "scope": "Models and speech bundles executed through LiteRT",
           "terms": null,
-          "sources": [
-            "https://github.com/google-ai-edge/litert-samples"
-          ]
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
         },
         {
           "kind": "data",
           "status": "not-reviewed",
           "scope": "Training and evaluation data for bundled models",
           "terms": null,
-          "sources": []
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
         }
       ]
     },
@@ -19354,16 +19353,16 @@
           "status": "not-reviewed",
           "scope": "Speech model bundles used by samples",
           "terms": null,
-          "sources": [
-            "https://github.com/google-ai-edge/litert-samples"
-          ]
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
         },
         {
           "kind": "data",
           "status": "not-reviewed",
           "scope": "Training and evaluation data for bundled models",
           "terms": null,
-          "sources": []
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
         }
       ]
     },
