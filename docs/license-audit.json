@@ -19290,38 +19290,6 @@
           "sources": []
         }
       ]
-    },
-    {
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-      "checkedOn": "2026-12-09",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "unclear",
-          "scope": "Custom model files in the model repository",
-          "terms": null,
-          "sources": [
-            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
-          ]
-        },
-        {
-          "kind": "weights",
-          "status": "declared",
-          "scope": "Cohere Transcribe 2 Nano official 0.5B model weights",
-          "terms": "Apache-2.0",
-          "sources": [
-            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
-          ],
-          "note": "This entry covers the Nano release only; model code and data terms are not inferred."
-        },
-        {
-          "kind": "data",
-          "status": "not-reviewed",
-          "scope": "Training and evaluation data",
-          "terms": null,
-          "sources": []
-        }
-      ]
     }
   ]
 }
