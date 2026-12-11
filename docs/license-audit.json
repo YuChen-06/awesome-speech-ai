@@ -19353,6 +19353,38 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/google-ai-edge/LiteRT",
+      "checkedOn": "2026-12-11",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LiteRT on-device runtime",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google-ai-edge/LiteRT/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model bundles, datasets, or dependencies."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Models and speech bundles executed through LiteRT",
+          "terms": null,
+          "sources": [],
+          "note": "Model terms remain unreviewed and are not inferred from the runtime license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data for bundled models",
+          "terms": null,
+          "sources": [],
+          "note": "Data terms remain unreviewed and are not inferred from the runtime license."
+        }
+      ]
     }
   ]
 }
