@@ -3883,51 +3883,6 @@
       ]
     },
     {
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
-      "checkedOn": "2026-12-04",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "unclear",
-          "scope": "Custom model Python files in the gated model repository",
-          "terms": null,
-          "sources": [
-            "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
-            "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026/tree/main"
-          ],
-          "note": "Publisher confirms the model terms. Bundled source files were not accessible without accepting the gate; no separate code-license assertion."
-        },
-        {
-          "kind": "weights",
-          "status": "declared",
-          "scope": "Cohere Transcribe March 2026 official model weights",
-          "terms": "Apache-2.0",
-          "sources": [
-            "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
-            "https://docs.cohere.com/v2/docs/transcribe"
-          ],
-          "note": "This named model release only."
-        },
-        {
-          "kind": "access",
-          "status": "restricted",
-          "scope": "CohereLabs Hugging Face checkpoint files",
-          "terms": "Hugging Face information-sharing gate",
-          "sources": [
-            "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
-          ],
-          "note": "Access requires agreeing to share Hugging Face account information; that does not change the model license."
-        },
-        {
-          "kind": "data",
-          "status": "not-reviewed",
-          "scope": "Other training and evaluation data terms",
-          "terms": null,
-          "sources": []
-        }
-      ]
-    },
-    {
       "url": "https://github.com/SimZhou/vscode-audiolens",
       "checkedOn": "2026-12-04",
       "artifacts": [
@@ -19237,6 +19192,102 @@
           "terms": null,
           "sources": [],
           "note": "The model card reports synthetic evaluation details but does not establish a standalone data license."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nyosegawa/speech.cpp",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "speech.cpp runtime repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/nyosegawa/speech.cpp/blob/main/LICENSE"
+          ],
+          "note": "Runtime code only; supported model weights and bundled dependencies retain separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Supported speech model weights",
+          "terms": null,
+          "sources": [
+            "https://github.com/nyosegawa/speech.cpp/blob/main/docs/models.md"
+          ],
+          "note": "Model-specific terms must be checked from each upstream model card."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google-ai-edge/gallery",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Google AI Edge Gallery application source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google-ai-edge/gallery/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Speech bundles exposed by the Gallery",
+          "terms": null,
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data for bundled models",
+          "terms": null,
+          "sources": [],
+          "note": "Model or data terms remain unreviewed and are not inferred from the runtime license."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "checkedOn": "2026-12-09",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Custom model files in the model repository",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Cohere Transcribe 2 official 2B model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+          ],
+          "note": "This entry covers the 2.0 release only; model code and data terms are not inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
         }
       ]
     }
