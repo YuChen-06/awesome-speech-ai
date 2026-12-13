@@ -6905,7 +6905,7 @@
           "terms": "MIT",
           "sources": [
             "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/README.md#license",
-            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-MIT"
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE-MIT"
           ],
           "note": "Publisher README explicitly separates Python and web code from the Rust backend.",
           "sourceBlob": "31aa79387f27e730e33d871925e152e35e428031"
@@ -6917,7 +6917,7 @@
           "terms": "Apache-2.0",
           "sources": [
             "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/README.md#license",
-            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE"
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE-APACHE"
           ],
           "note": "README identifies the Apache grant for this component only.",
           "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
@@ -20957,7 +20957,7 @@
           "scope": "sacreBLEU package",
           "terms": "Apache-2.0",
           "sources": [
-            "https://github.com/mjpost/sacrebleu/blob/master/LICENSE"
+            "https://github.com/mjpost/sacrebleu/blob/master/LICENSE.txt"
           ]
         },
         {
@@ -21985,7 +21985,7 @@
           "scope": "delayed-streams-modeling training and inference code",
           "terms": "Apache-2.0",
           "sources": [
-            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE"
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE"
           ]
         },
         {
