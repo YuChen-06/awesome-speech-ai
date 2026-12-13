@@ -82,6 +82,8 @@
 - [ChatTTS](https://github.com/2noise/ChatTTS) ![stars](https://img.shields.io/github/stars/2noise/ChatTTS.svg?cacheSeconds=86400) - Dialogue-oriented Chinese and English TTS that models prosody, including laughter, pauses and interjections; code is AGPL-3.0 and released weights are non-commercial.
 - [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) ![stars](https://img.shields.io/github/stars/litagin02/Style-Bert-VITS2.svg?cacheSeconds=86400) - Japanese Bert-VITS2 variant adding BERT-conditioned style-strength control, with training code, ONNX conversion and CPU-capable inference.
 - [Silero Models](https://github.com/snakers4/silero-models) ![stars](https://img.shields.io/github/stars/snakers4/silero-models.svg?cacheSeconds=86400) - CPU-oriented multilingual TTS with PyTorch Hub and pip use, including Russian stress handling and CIS and Indic voice sets.
+- [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) ![stars](https://img.shields.io/github/stars/Aratako/Irodori-TTS.svg?cacheSeconds=86400) - Japanese flow-matching TTS (rectified-flow DiT over DACVAE latents) whose v5-Small release supports text-described voice design, reference-audio cloning and up to 60 seconds per generation.
+- [Maya-1](https://huggingface.co/maya-research/maya1) - 3.30B-parameter Llama-style TTS model that predicts SNAC 24 kHz audio codes from text plus a natural-language voice description, with reference inference code in the model repository.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -95,6 +97,7 @@
 - [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) ![stars](https://img.shields.io/github/stars/zeroweight-ai/ZeroTTS.svg?cacheSeconds=86400) - Vietnamese zero-shot TTS with streaming ONNX inference on CPU.
 - [VoiceCraft](https://github.com/jasonppy/VoiceCraft) ![stars](https://img.shields.io/github/stars/jasonppy/VoiceCraft.svg?cacheSeconds=86400) - Token-infilling codec language model for zero-shot speech editing and TTS; code is CC BY-NC-SA 4.0 and released weights use the non-commercial Coqui Public Model License.
 - [IndicF5](https://github.com/AI4Bharat/IndicF5) ![stars](https://img.shields.io/github/stars/AI4Bharat/IndicF5.svg?cacheSeconds=86400) - Zero-shot TTS for 11 Indian languages trained on 1,417 hours of Indic speech, conditioned on a reference clip and its transcript.
+- [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) ![stars](https://img.shields.io/github/stars/pnnbao97/VieNeu-TTS.svg?cacheSeconds=86400) - Vietnamese on-device TTS with instant voice cloning, 48 kHz output and 25 preset voices; v3 Turbo is the latest open release (Apache-2.0 weights) while v4 is API-only.
 
 ### TTS > Diffusion / Flow Matching Methods
 
@@ -108,6 +111,11 @@
 - [HiFi-GAN](https://github.com/jik876/hifi-gan) ![stars](https://img.shields.io/github/stars/jik876/hifi-gan.svg?cacheSeconds=86400) - GAN-based neural vocoder for efficient high-fidelity speech synthesis.
 - [BigVGAN](https://github.com/NVIDIA/BigVGAN) ![stars](https://img.shields.io/github/stars/NVIDIA/BigVGAN.svg?cacheSeconds=86400) - NVIDIA universal neural vocoder trained at scale for robust out-of-distribution audio (ICLR 2023).
 - [Vocos](https://github.com/gemelo-ai/vocos) ![stars](https://img.shields.io/github/stars/gemelo-ai/vocos.svg?cacheSeconds=86400) - Fourier-based neural vocoder that predicts spectral coefficients for fast high-quality synthesis.
+- [Parallel WaveGAN](https://github.com/kan-bayashi/ParallelWaveGAN) ![stars](https://img.shields.io/github/stars/kan-bayashi/ParallelWaveGAN.svg?cacheSeconds=86400) - PyTorch vocoder codebase used by ESPnet recipes that implements Parallel WaveGAN alongside MelGAN, multi-band MelGAN, HiFi-GAN and StyleMelGAN, with pretrained LJSpeech checkpoints linked from the README.
+- [MelGAN](https://github.com/descriptinc/melgan-neurips) ![stars](https://img.shields.io/github/stars/descriptinc/melgan-neurips.svg?cacheSeconds=86400) - Official Descript MelGAN repository whose torch.hub entry point loads two pretrained vocoders (`linda_johnson` and `multi_speaker`) for mel-spectrogram inversion.
+- [WaveGlow](https://github.com/NVIDIA/waveglow) ![stars](https://img.shields.io/github/stars/NVIDIA/waveglow.svg?cacheSeconds=86400) - NVIDIA's flow-based mel-spectrogram vocoder that generates audio in a single non-autoregressive network, with a 256-channel LJSpeech checkpoint (`waveglow_256channels.pt`) published from the README.
+- [WaveRNN](https://github.com/fatchord/WaveRNN) ![stars](https://img.shields.io/github/stars/fatchord/WaveRNN.svg?cacheSeconds=86400) - PyTorch WaveRNN implementation from the DeepMind paper with a Tacotron front end; two LJSpeech pretrained models (WaveRNN with mixture-of-logistics output at 800k steps and Tacotron at 180k) ship in the repository's `pretrained/` folder.
+- [DiffWave](https://github.com/lmnt-com/diffwave) ![stars](https://img.shields.io/github/stars/lmnt-com/diffwave.svg?cacheSeconds=86400) - LMNT's diffusion vocoder with a pip-installable package and a 31 MB 22.05 kHz LJSpeech checkpoint; the README reports a real-time factor of 0.87 for the released model.
 
 ### TTS > Low-Latency / Real-time
 
@@ -126,6 +134,8 @@
 - [Maya 2 Native](https://github.com/MayaResearch/maya2-native) ![stars](https://img.shields.io/github/stars/MayaResearch/maya2-native.svg?cacheSeconds=86400) - Streaming TTS for 11 Indian languages and English, with 20 built-in voices and a WebSocket interface.
 - [canto-tts](https://github.com/typangaa/canto-tts) ![stars](https://img.shields.io/github/stars/typangaa/canto-tts.svg?cacheSeconds=86400) - Cantonese (Hong Kong) TTS SDK running on ONNX Runtime on CPU, using Jyutping phoneme input and a 0.1B MOSS-TTS-Nano backbone.
 - [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) ![stars](https://img.shields.io/github/stars/HoppouAI/Breeze-TTS-2.cpp.svg?cacheSeconds=86400) - C++/ggml runtime for Breeze TTS 2 GGUF weights, with Vulkan or CPU inference, voice design/cloning and a streaming HTTP/WebSocket server.
+- [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) ![stars](https://img.shields.io/github/stars/thewh1teagle/kokoro-onnx.svg?cacheSeconds=86400) - ONNX Runtime port of Kokoro-82M with ~300 MB fp32 and ~80 MB quantized models published as GitHub release assets, plus a pip package and near-real-time CPU synthesis.
+- [TTS.cpp](https://github.com/mmwillet/TTS.cpp) ![stars](https://img.shields.io/github/stars/mmwillet/TTS.cpp.svg?cacheSeconds=86400) - GGUF/ggml inference project for Kokoro, Parler-TTS, Dia and Orpheus with quantized GGUF conversions on Hugging Face; the README describes it as macOS-first and still a proof of concept.
 
 ### TTS > Server / Deployment
 
@@ -151,6 +161,12 @@
 - [RHVoice](https://github.com/RHVoice/RHVoice) ![stars](https://img.shields.io/github/stars/RHVoice/RHVoice.svg?cacheSeconds=86400) - Multilingual speech synthesizer with NVDA, Speech Dispatcher, SAPI5, and Android TTS integration (voice terms vary).
 - [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine) ![stars](https://img.shields.io/github/stars/VOICEVOX/voicevox_engine.svg?cacheSeconds=86400) - Local Japanese text-to-speech HTTP engine for the VOICEVOX editor (LGPL-3.0 code option; voice terms vary).
 - [mlx-audio](https://github.com/Neywa-Labs/mlx-audio) ![stars](https://img.shields.io/github/stars/Neywa-Labs/mlx-audio.svg?cacheSeconds=86400) - Apple Silicon MLX library that runs TTS, STT and speech-to-speech models behind an OpenAI-compatible API server and web UI.
+- [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) ![stars](https://img.shields.io/github/stars/remsky/Kokoro-FastAPI.svg?cacheSeconds=86400) - Dockerized OpenAI-compatible `/v1/audio/speech` server for Kokoro-82M, with CPU, CUDA and ROCm images on GHCR and a hash-pinned model download.
+- [Chatterbox TTS Server](https://github.com/devnen/Chatterbox-TTS-Server) ![stars](https://img.shields.io/github/stars/devnen/Chatterbox-TTS-Server.svg?cacheSeconds=86400) - Self-hosted Web UI and OpenAI-compatible API around the Chatterbox family, including the 23-language Multilingual model and the 350M Turbo model with paralinguistic tags.
+- [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) ![stars](https://img.shields.io/github/stars/DrewThomasson/ebook2audiobook.svg?cacheSeconds=86400) - Converts EPUB, PDF and text files into chaptered M4B audiobooks through pluggable TTS engines, with GUI, CLI and Docker entry points and optional voice cloning.
+- [Audiblez](https://github.com/santinic/audiblez) ![stars](https://img.shields.io/github/stars/santinic/audiblez.svg?cacheSeconds=86400) - Pip-installable EPUB-to-M4B audiobook generator built on Kokoro-82M, with a v4 GUI and optional CUDA acceleration.
+- [Speech Note (dsnote)](https://github.com/mkiol/dsnote) ![stars](https://img.shields.io/github/stars/mkiol/dsnote.svg?cacheSeconds=86400) - Linux and Sailfish OS desktop app for offline speech-to-text, text-to-speech and translation, shipping as the `net.mkiol.SpeechNote` Flatpak and supporting Coqui, Parler-TTS, F5-TTS and Qwen3-TTS engines.
+- [Voice-Pro](https://github.com/abus-aikorea/voice-pro) ![stars](https://img.shields.io/github/stars/abus-aikorea/voice-pro.svg?cacheSeconds=86400) - Gradio WebUI for multilingual dubbing and translation that combines Whisper transcription, Demucs separation and TTS/cloning engines such as Edge-TTS, Kokoro, F5-TTS, CosyVoice and VoxCPM2.
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 
@@ -164,6 +180,11 @@
 - [dizione](https://github.com/n4ze3m/dizione) ![stars](https://img.shields.io/github/stars/n4ze3m/dizione.svg?cacheSeconds=86400) - English phonemizer combining a pronunciation dictionary, text rules, and a compact model for out-of-vocabulary words.
 - [pyopenjtalk-plus](https://github.com/tsukumijima/pyopenjtalk-plus) ![stars](https://img.shields.io/github/stars/tsukumijima/pyopenjtalk-plus.svg?cacheSeconds=86400) - Python Open JTalk frontend for Japanese phonemization and pitch-accent analysis, with an updated dictionary and prebuilt wheels.
 - [Libtashkeel](https://github.com/mush42/libtashkeel) ![stars](https://img.shields.io/github/stars/mush42/libtashkeel.svg?cacheSeconds=86400) - Rust library and command-line tool for restoring Arabic diacritics, with Python bindings for text preprocessing.
+- [SEA-G2P](https://github.com/pnnbao97/sea-g2p) ![stars](https://img.shields.io/github/stars/pnnbao97/sea-g2p.svg?cacheSeconds=86400) - Rust-based text-to-phoneme converter for Vietnamese, Thai and Indonesian with English code-switching, exposed to Python and C, and used as the phonemizer inside VieNeu-TTS.
+- [CharsiuG2P](https://github.com/lingjzhu/CharsiuG2P) ![stars](https://img.shields.io/github/stars/lingjzhu/CharsiuG2P.svg?cacheSeconds=86400) - ByT5-based multilingual G2P covering 100 languages through the Hugging Face checkpoint `charsiu/g2p_multilingual_byT5_tiny_16_layers_100`; the README warns that its Uzbek dictionary is incorrect.
+- [Epitran](https://github.com/dmort27/epitran) ![stars](https://img.shields.io/github/stars/dmort27/epitran.svg?cacheSeconds=86400) - Rule-based orthography-to-IPA transliteration library with mapping tables for many languages, including low-resource ones; Mandarin and Cantonese require CC-CEDICT/CC-Canto dictionaries that cannot be redistributed with the package.
+- [num2words](https://github.com/savoirfairelinux/num2words) ![stars](https://img.shields.io/github/stars/savoirfairelinux/num2words.svg?cacheSeconds=86400) - Number-to-words library for TTS text normalization that converts cardinals, ordinals and decimals from the Python API or the `num2words` command; the latest release is 0.5.14 (December 2024).
+- [pypinyin](https://github.com/mozillazg/python-pinyin) ![stars](https://img.shields.io/github/stars/mozillazg/python-pinyin.svg?cacheSeconds=86400) - Han-to-Pinyin converter that chooses readings by phrase to disambiguate polyphones and can also output zhuyin or Wade-Giles, commonly used to prepare Mandarin text for TTS front ends.
 
 ## Automatic Speech Recognition (ASR)
 
@@ -183,6 +204,7 @@
 - [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) - Open-weight 2B English ASR model (Qwen3-ASR architecture, CC BY-NC 4.0) with 5.52% Open ASR v1.16.3 average WER and BF16, GGUF, ONNX, and MLX weights.
 - [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - Speech recognition model with prompt-selectable speaker-attributed transcription or word-level timestamps (Apache-2.0 weights).
 - [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) - NVIDIA speech-augmented language model that pairs a FastConformer encoder with a Qwen decoder for English transcription, released with NeMo inference code.
+- [MMS-1B-all](https://huggingface.co/facebook/mms-1b-all) - Meta's 1B-parameter MMS Wav2Vec2 ASR checkpoint that swaps per-language adapters to cover 1,162 languages (CC-BY-NC 4.0 weights).
 
 ### ASR > Real-time / Streaming
 
@@ -222,6 +244,7 @@
 - [Transformers.js](https://github.com/huggingface/transformers.js) ![stars](https://img.shields.io/github/stars/huggingface/transformers.js.svg?cacheSeconds=86400) - JavaScript library that runs Transformers models in the browser through ONNX Runtime WebAssembly/WebGPU, including an automatic-speech-recognition pipeline; v4.3.2 released 2026-10-28 (Apache-2.0).
 - [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) ![stars](https://img.shields.io/github/stars/cmusphinx/pocketsphinx.svg?cacheSeconds=86400) - Compact C speech recognizer with recognition, live and align modes for constrained devices; v5.1.1 released 2026-06-06 (BSD-2-Clause).
 - [text-processing-rs](https://github.com/FluidInference/text-processing-rs) ![stars](https://img.shields.io/github/stars/FluidInference/text-processing-rs.svg?cacheSeconds=86400) - Rust port of NVIDIA NeMo Text Processing for inverse text normalization and text normalization, with optional NeMo WFST grammars that reproduce NeMo output in en, de, es, fr, hi, ja and zh; v0.3.5 released 2026-12-12 (Apache-2.0).
+- [Buzz](https://github.com/chidiwilliams/buzz) ![stars](https://img.shields.io/github/stars/chidiwilliams/buzz.svg?cacheSeconds=86400) - Offline desktop Whisper transcription app that exports SRT and VTT subtitles and supports live microphone input (v1.4.5, MIT).
 
 ### ASR > Multilingual
 
@@ -246,6 +269,12 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Cohere Transcribe 2 / 2 Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) ([Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano)) - Cohere Labs ASR models for 14 languages, offered as 2B and 0.5B variants with word-level timestamps and automatic language detection (Apache-2.0 weights).
 - [Breeze-ASR-26 (Taigi)](https://huggingface.co/MediaTek-Research/Breeze-ASR-26) - Taiwanese Hokkien ASR model fine-tuned from Whisper-large-v2 on about 10,000 hours of synthetic Taigi speech, outputting Mandarin Chinese character transcriptions (Apache-2.0 weights).
 - [Breeze-ASR-25](https://huggingface.co/MediaTek-Research/Breeze-ASR-25) - Whisper-large-v2 fine-tune optimized for Taiwanese Mandarin and Mandarin-English code-switching, with enhanced timestamp alignment for captioning (Apache-2.0 weights; MIT code).
+- [MMS-LID-256](https://huggingface.co/facebook/mms-lid-256) - MMS language-identification checkpoint with 256 output classes, fine-tuned from the 1B-parameter MMS Wav2Vec2 model (CC-BY-NC 4.0).
+- [VoxLingua107 ECAPA LID](https://huggingface.co/speechbrain/lang-id-voxlingua107-ecapa) - SpeechBrain ECAPA-TDNN spoken-language classifier for 107 languages, reporting 6.7% error on the VoxLingua107 development set (Apache-2.0).
+- [IndicConformer](https://github.com/AI4Bharat/IndicConformerASR) ![stars](https://img.shields.io/github/stars/AI4Bharat/IndicConformerASR.svg?cacheSeconds=86400) - AI4Bharat's 600M-parameter hybrid RNNT IndicConformer covering all 22 official Indian languages, with MIT code and released weights.
+- [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026) - Cohere Labs' Apache-2.0 Arabic/English ASR checkpoint fine-tuned from cohere-transcribe-03-2026, carrying an `arabic-dialect` metadata tag; download is gated.
+- [Thonburian Whisper](https://github.com/biodatlab/thonburian-whisper) ![stars](https://img.shields.io/github/stars/biodatlab/thonburian-whisper.svg?cacheSeconds=86400) - Thai Whisper fine-tunes trained on Common Voice 13, Gowajee, Thai Elderly Speech and Thai Dialect corpora, released with MIT code and Apache-2.0 weights.
+- [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) - Sunbird's Apache-2.0 ASR checkpoint covering 51 African languages, distributed as safetensors with gated access.
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -257,6 +286,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Brouhaha](https://huggingface.co/pyannote/brouhaha) - Joint estimator for voice activity, speech-to-noise ratio, and C50 room clarity (gated OpenRAIL weights).
 - [FireRedVAD](https://github.com/FireRedTeam/FireRedVAD) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedVAD.svg?cacheSeconds=86400) - Standalone DFSMN-based voice-activity and audio-event detector released with weights, supporting streaming and non-streaming VAD plus speech/singing/music detection (Apache-2.0 code and weights).
 - [@ricky0123/vad](https://github.com/ricky0123/vad) ![stars](https://img.shields.io/github/stars/ricky0123/vad.svg?cacheSeconds=86400) - Browser and Node VAD package that runs Silero VAD through ONNX Runtime Web/Node and emits speech segments via callbacks; vad-web v0.0.31 released 2026-09-12 (ISC code; Silero VAD weights MIT).
+- [auditok](https://github.com/amsehili/auditok) ![stars](https://img.shields.io/github/stars/amsehili/auditok.svg?cacheSeconds=86400) - Lightweight audio-activity detection library that splits streams into events by energy thresholding, with an optional WebRTC VAD for speech (v0.5.2, MIT).
 
 ### ASR > Wake Word / Keyword Spotting
 
@@ -284,6 +314,10 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [VBx](https://github.com/BUTSpeechFIT/VBx) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/VBx.svg?cacheSeconds=86400) - Reference speaker diarization implementation that clusters speaker x-vectors with a variational Bayesian hidden Markov model (Apache-2.0 declared in the upstream README; no standalone licence file).
 - [Sommelier](https://github.com/naver-ai/sommelier) ![stars](https://img.shields.io/github/stars/naver-ai/sommelier.svg?cacheSeconds=86400) - Podcast and meeting pipeline combining Sortformer diarization, Whisper-family ASR with ROVER voting, and Demucs-based background music removal.
 - [aTrain](https://github.com/aTrainTranscription/aTrain) ![stars](https://img.shields.io/github/stars/aTrainTranscription/aTrain.svg?cacheSeconds=86400) - Offline transcription GUI built on faster-whisper with a speaker-detection mode based on pyannote.audio; v1.5.0 released 2026-12-11 (AGPL-3.0).
+- [Sortformer 4spk v1 (offline)](https://huggingface.co/nvidia/diar_sortformer_4spk-v1) - NVIDIA's 123M-parameter offline Sortformer diarizer that resolves speaker permutation by arrival order and supports up to four speakers (CC-BY-NC 4.0 weights).
+- [pyannote/segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) - MIT-licensed pyannote segmentation checkpoint whose task tags cover speaker segmentation, speaker-change and overlapped-speech detection, and resegmentation; download is gated.
+- [senko](https://github.com/narcotic-sh/senko) ![stars](https://img.shields.io/github/stars/narcotic-sh/senko.svg?cacheSeconds=86400) - MIT-licensed diarization pipeline that bundles CAM++ speaker embeddings and pyannote segmentation 3.0, reporting 13.5% DER on VoxConverse (PyPI 0.2.2).
+- [FASTDIAR](https://github.com/microsoft/fastdiar) ![stars](https://img.shields.io/github/stars/microsoft/fastdiar.svg?cacheSeconds=86400) - Microsoft's streaming diarizer with confidence-gated online clustering at a fixed 960 ms delay; release v0.1.0 ships 2.4M, 4.6M and 10.4M-parameter checkpoints (MIT).
 
 ### ASR > Speaker Verification / Recognition
 
@@ -292,6 +326,9 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [TitaNet-Large (NeMo)](https://huggingface.co/nvidia/speakerverification_en_titanet_large) - NVIDIA NeMo TitaNet-Large English speaker-embedding checkpoint for speaker verification and diarization; the model card lists VoxCeleb, Fisher, Switchboard, LibriSpeech, and SRE as training data (CC BY 4.0 weights).
 - [WeSpeaker ResNet34 (pyannote)](https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM) - Wrapper around WeSpeaker's wespeaker-voxceleb-resnet34-LM embedding model for pyannote.audio 3.1+, usable for cosine-distance speaker comparison (CC BY 4.0 weights).
 - [ReDimNet2](https://github.com/PalabraAI/redimnet2) ![stars](https://img.shields.io/github/stars/PalabraAI/redimnet2.svg?cacheSeconds=86400) - Official ReDimNet2 speaker-verification implementation whose v1.0.0 GitHub release ships B0-B6 pretrained checkpoints; it extends ReDimNet with time-pooled dimension reshaping (MIT code).
+- [ECAPA-TDNN VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) - Pretrained ECAPA-TDNN speaker-embedding model trained on VoxCeleb 1+2, reporting 0.80% EER on the cleaned VoxCeleb1 test set (Apache-2.0).
+- [x-vector VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-xvect-voxceleb) - SpeechBrain x-vector speaker-embedding checkpoint (TDNN with statistical pooling) trained on VoxCeleb 1+2, reporting 3.2% EER on VoxCeleb1 test (Apache-2.0).
+- [pyannote/embedding](https://huggingface.co/pyannote/embedding) - Speaker-embedding checkpoint from pyannote (pytorch_model.bin) trained on VoxCeleb for speaker verification and identification; MIT-licensed but gated on Hugging Face.
 
 ### ASR > Server / Deployment Tools
 
@@ -304,6 +341,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) ![stars](https://img.shields.io/github/stars/Vaibhavs10/insanely-fast-whisper.svg?cacheSeconds=86400) - CLI for very fast Whisper transcription with Transformers, batching, and Flash Attention.
 - [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) ![stars](https://img.shields.io/github/stars/QuentinFuxa/WhisperLiveKit.svg?cacheSeconds=86400) - Self-hosted WebSocket server for streaming transcription with optional speaker diarization and translation.
 - [Wyoming Faster Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper) ![stars](https://img.shields.io/github/stars/OHF-Voice/wyoming-faster-whisper.svg?cacheSeconds=86400) - Wyoming-protocol server that exposes faster-whisper speech-to-text to Home Assistant and other Wyoming clients; v3.12.0 released 2026-12-08 (MIT).
+- [punct_cap_seg_47_language](https://huggingface.co/1-800-BAD-CODE/punct_cap_seg_47_language) - ONNX model for punctuation restoration, truecasing and sentence-boundary detection across 47 languages, with a punctuators inference package (Apache-2.0).
 
 ### ASR > Forced Alignment
 
@@ -386,6 +424,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [noisereduce](https://github.com/timsainb/noisereduce) ![stars](https://img.shields.io/github/stars/timsainb/noisereduce.svg?cacheSeconds=86400) - Python spectral-gating denoiser with stationary and non-stationary modes for speech and other audio.
 - [DPDFNet](https://github.com/ceva-ip/DPDFNet) ![stars](https://img.shields.io/github/stars/ceva-ip/DPDFNet.svg?cacheSeconds=86400) - Streaming speech denoiser with pretrained 8, 16, and 48 kHz models and ONNX/TFLite inference exports.
 - [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) ![stars](https://img.shields.io/github/stars/inworld-ai/voice-isolator.svg?cacheSeconds=86400) - Full-band 48 kHz speech denoiser with separate pretrained checkpoints for offline recordings and live streaming.
+- [pb_bss](https://github.com/fgnt/pb_bss) ![stars](https://img.shields.io/github/stars/fgnt/pb_bss.svg?cacheSeconds=86400) - EM-based blind source separation toolkit for multi-channel recordings that also integrates Deep Clustering with a probabilistic spatial mixture model (Interspeech 2017) and installs from PyPI as pb-bss (MIT).
+- [UL-UNAS](https://github.com/Xiaobin-Rong/UL-UNAS) ![stars](https://img.shields.io/github/stars/Xiaobin-Rong/UL-UNAS.svg?cacheSeconds=86400) - Official IEEE TASLP implementation of architecture-search-derived ultra-lightweight U-Net speech enhancement, with a released checkpoint (2026-02-01) and ONNX streaming inference code (2026-02-13).
+- [SEMamba](https://github.com/RoyChao19477/SEMamba) ![stars](https://img.shields.io/github/stars/RoyChao19477/SEMamba.svg?cacheSeconds=86400) - Mamba-based speech enhancement from IEEE SLT 2024 that ships the ckpts/vd.pth checkpoint trained on VCTK-DEMAND plus DNS-2020, together with training and evaluation recipes (MIT).
 
 ### Audio Enhancement > Music Source Separation
 
@@ -407,6 +448,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [AudioSR](https://github.com/haoheliu/versatile_audio_super_resolution) ![stars](https://img.shields.io/github/stars/haoheliu/versatile_audio_super_resolution.svg?cacheSeconds=86400) - Diffusion-based audio super-resolution that upsamples arbitrary input sample rates to 48 kHz for speech, music and environmental audio; MIT code with basic and speech checkpoints on Hugging Face.
 - [WeSep](https://github.com/wenet-e2e/wesep) ![stars](https://img.shields.io/github/stars/wenet-e2e/wesep.svg?cacheSeconds=86400) - Target speaker extraction toolkit covering speaker, spatial, visual and textual cues; the wesep_2024 branch ships a pretrained BSRNN + ECAPA extractor with LibriMix and VoxCeleb recipes and a TSE command-line tool.
 - [Falcon (Audio-Visual Target Speaker Extraction)](https://github.com/JusperLee/Falcon) ![stars](https://img.shields.io/github/stars/JusperLee/Falcon.svg?cacheSeconds=86400) - Causal, streaming audio-visual target speaker extraction model released with Falcon and Falcon-Big checkpoints, a live demo and a studio application (NeurIPS 2026).
+- [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) ![stars](https://img.shields.io/github/stars/rajmic/declipping2020_codes.svg?cacheSeconds=86400) - MATLAB toolbox published with the 2021 audio-declipping survey (arXiv:2007.07663) that bundles implementations and example audio for many declipping algorithms, plus a crossfading variant and the analysis social-sparsity declipper (GPL-3.0).
 
 ### Audio Enhancement > Metrics & Benchmarks
 
@@ -455,6 +497,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SpeechBrain Emotion Diarization (WavLM Large)](https://huggingface.co/speechbrain/emotion-diarization-wavlm-large) - WavLM-Large checkpoint that predicts an emotion label for each speaker segment (emotion diarization), scored with Emotion Diarization Error Rate and trained on five emotional speech corpora.
 - [MELD](https://github.com/declare-lab/MELD) ![stars](https://img.shields.io/github/stars/declare-lab/MELD.svg?cacheSeconds=86400) - Multi-party conversational emotion-recognition corpus released with the ACL 2019 MELD paper; audio, transcripts and visual features are distributed on Hugging Face while the repo hosts baselines and the leaderboard.
 - [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) ![stars](https://img.shields.io/github/stars/HLTSingapore/Emotional-Speech-Data.svg?cacheSeconds=86400) - Emotional Speech Dataset with 350 parallel utterances from 10 Mandarin and 10 English speakers across five emotions, released for emotional voice conversion and TTS; access requires a signed research licence.
+- [nkululeko](https://github.com/felixbur/nkululeko) ![stars](https://img.shields.io/github/stars/felixbur/nkululeko.svg?cacheSeconds=86400) - Experiment framework for speaker-characteristics tasks such as emotion recognition, wrapping feature extraction, model training and report generation (including confusion matrices for corpora like emoDB) behind a high-level interface, with a JOSS paper and hosted docs (MIT).
 
 ## Audio Engineering Tools
 
@@ -473,6 +516,11 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [BigCodec](https://github.com/Aria-K-Alethia/BigCodec) ![stars](https://img.shields.io/github/stars/Aria-K-Alethia/BigCodec.svg?cacheSeconds=86400) - Low-bitrate neural speech codec that emits a single token per frame, with training and inference code (MIT) and a released checkpoint under CC BY-SA 4.0.
 - [FocalCodec](https://github.com/lucadellalib/focalcodec) ![stars](https://img.shields.io/github/stars/lucadellalib/focalcodec.svg?cacheSeconds=86400) - Single-codebook 16/24 kHz speech codec built on focal modulation, shipped with causal streaming checkpoints, ONNX export and a SpeechBrain training recipe (NeurIPS 2025).
 - [MuCodec](https://github.com/tencent-ailab/MuCodec) ![stars](https://img.shields.io/github/stars/tencent-ailab/MuCodec.svg?cacheSeconds=86400) - Stereo 48 kHz music codec whose released 0.35 kbps checkpoint was trained on the Million Song Dataset; MIT code with weights licensed CC BY-NC 4.0.
+- [SemantiCodec](https://huggingface.co/haoheliu/SemantiCodec) - Ultra-low-bitrate semantic audio codec with MIT checkpoints at 25, 50 and 100 tokens per second covering 0.31-1.40 kbps; the pip-installable SemantiCodec-inference package downloads them automatically for CPU, CUDA and MPS.
+- [DualCodec](https://github.com/jiaqili3/DualCodec) ![stars](https://img.shields.io/github/stars/jiaqili3/DualCodec.svg?cacheSeconds=86400) - Low-frame-rate neural speech codec (12.5 Hz or 25 Hz) that injects SSL features for semantic enhancement, published with an Interspeech 2025 paper, a PyPI package and 12hz_v1/25hz_v1 checkpoints on Hugging Face (MIT code).
+- [HILCodec](https://github.com/aask1357/hilcodec) ![stars](https://img.shields.io/github/stars/aask1357/hilcodec.svg?cacheSeconds=86400) - Lightweight streaming convolution-based neural audio codec from arXiv:2405.04752 with full training/inference code and ONNX export notebooks; released checkpoints and training logs are distributed through Google Drive links in the README (MIT code).
+- [SoCodec](https://github.com/hhguo/SoCodec) ![stars](https://img.shields.io/github/stars/hhguo/SoCodec.svg?cacheSeconds=86400) - Semantic-ordered multi-stream speech codec that compresses audio to discrete codes at 0.47 kbps with a 120 ms frame shift, released as a drop-in replacement for EnCodec-style multi-stream codecs in speech language models.
+- [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer) ![stars](https://img.shields.io/github/stars/xingchensong/S3Tokenizer.svg?cacheSeconds=86400) - Standalone pure-PyTorch reimplementation of CosyVoice's supervised semantic speech tokenizer (S3Tokenizer), providing 25 Hz and 50 Hz variants converted from the CosyVoice-300M ONNX deposits and reporting a ~790x inference speedup over the original offline extraction script (Apache-2.0).
 
 ### Audio Engineering > I/O & Format Processing
 
@@ -543,6 +591,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Lyra](https://github.com/google/lyra) ![stars](https://img.shields.io/github/stars/google/lyra.svg?cacheSeconds=86400) - Google's ultra-low-bitrate speech codec for real-time voice communication and on-device usage.
 - [Opus codec](https://github.com/xiph/opus) ![stars](https://img.shields.io/github/stars/xiph/opus.svg?cacheSeconds=86400) - Low-latency audio codec for VoIP/WebRTC real-time transmission.
 - [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) ![stars](https://img.shields.io/github/stars/tpt-solutions/tpt-dsp.svg?cacheSeconds=86400) - Rust DSP library for real-time audio graphs, with effects, dynamics, and WebAssembly support.
+- [Codec 2](https://github.com/drowe67/codec2) ![stars](https://img.shields.io/github/stars/drowe67/codec2.svg?cacheSeconds=86400) - LGPL-2.1 open-source speech codec for communications-quality voice between 700 and 3200 bit/s, still actively developed and deployed in the FreeDV HF radio system.
+- [CamillaDSP](https://github.com/HEnquist/camilladsp) ![stars](https://img.shields.io/github/stars/HEnquist/camilladsp.svg?cacheSeconds=86400) - Rust real-time DSP engine that processes audio in fixed-size chunks through a YAML-configured IIR/FIR filter pipeline, usable for microphone-path EQ and room correction; dual-licensed GPL-3.0 / MPL-2.0.
 
 ### Audio Engineering > Watermarking & Anti-Spoofing
 
@@ -556,6 +606,10 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [AntiDeepfake](https://github.com/nii-yamagishilab/AntiDeepfake) ![stars](https://img.shields.io/github/stars/nii-yamagishilab/AntiDeepfake.svg?cacheSeconds=86400) - Yamagishi Lab project for SSL-based speech deepfake detection, including training/evaluation code under BSD-3-Clause and published checkpoints under CC BY-NC-SA 4.0 archived on Zenodo.
 - [audiowmark](https://github.com/swesterfeld/audiowmark) ![stars](https://img.shields.io/github/stars/swesterfeld/audiowmark.svg?cacheSeconds=86400) - C++ audio watermarking library and CLI that embeds a 128-bit message and decodes it blindly, remaining readable after MP3/OGG re-encoding.
 - [AudioMarkBench](https://github.com/mileskuo42/AudioMarkBench) ![stars](https://img.shields.io/github/stars/mileskuo42/AudioMarkBench.svg?cacheSeconds=86400) - Benchmark harness for audio-watermark robustness under black-box adversarial attacks, bundling attack implementations and the audio sets used for evaluation.
+- [SA-toolkit](https://github.com/deep-privacy/SA-toolkit) ![stars](https://img.shields.io/github/stars/deep-privacy/SA-toolkit.svg?cacheSeconds=86400) - PyTorch toolkit that assembles speaker-anonymization pipelines from building blocks (speaker embedding, ASR, TTS) and ships an anonymize CLI, TorchScript-ready models, a Colab notebook and a Gradio demo (Apache-2.0).
+- [Speaker Anonymization Pipeline (DigitalPhonetics)](https://github.com/DigitalPhonetics/speaker-anonymization) ![stars](https://img.shields.io/github/stars/DigitalPhonetics/speaker-anonymization.svg?cacheSeconds=86400) - GPL-3.0 anonymization pipeline that hides speaker identity by chaining Whisper-large-v3 ASR with the IMS-Toucan TTS stack, with pretrained components fetched from IMS-Toucan v2.5 release assets and a multilingual configuration variant.
+- [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) ![stars](https://img.shields.io/github/stars/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026.svg?cacheSeconds=86400) - GPL-3.0 baseline recipe for the VoicePrivacy Challenge 2026, providing per-track anonymization systems, download scripts for models and trial data, and the official anonymization evaluation code last updated 2026-09-01.
+- [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) ![stars](https://img.shields.io/github/stars/nii-yamagishilab/PartialSpoof.svg?cacheSeconds=86400) - Partially spoofed speech database (CC BY 4.0 on Zenodo) paired with a BSD-3-Clause countermeasure baseline that adds SegmentEER and RangeEER metrics for segment-level spoofing localisation.
 
 ## Datasets & Benchmarks
 
@@ -609,6 +663,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Hi-Fi Multi-Speaker English TTS Dataset (Hi-Fi TTS)](https://www.openslr.org/109/) - Multi-speaker English TTS corpus built from LibriVox audiobooks and Project Gutenberg texts: about 291.6 hours from 10 speakers (at least 17 hours each) sampled at 44.1 kHz (CC BY 4.0).
 - [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) - Large-scale speech-to-text translation corpus built on Common Voice, covering 21 languages into English and English into 15 languages, about 2,880 hours from 78k speakers. License records disagree: the GitHub repository states CC0-1.0 while the Hugging Face dataset card metadata lists CC BY-NC 4.0, so confirm before commercial use.
 - [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) ![stars](https://img.shields.io/github/stars/wenet-e2e/WenetSpeech.svg?cacheSeconds=86400) - Multi-domain Mandarin corpus of 10,000+ hours from YouTube and podcasts with OCR/ASR-generated transcripts and confidence labels; download requires a password request (CC BY 4.0).
+- [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) - CHiME-8 NOTSOFAR-1 distant-meeting corpus of 315 meetings of about six minutes recorded in 30 conference rooms, distributed with multi-channel and single-channel dev sets under CC BY 4.0 alongside an MIT baseline system.
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 

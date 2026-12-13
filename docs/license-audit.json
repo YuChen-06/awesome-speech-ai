@@ -19893,7 +19893,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "inference code; original training code",
           "terms": "MIT (inference), Apache-2.0 (training)",
           "sources": [
@@ -22099,7 +22099,7 @@
         },
         {
           "kind": "weights",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Raon-Speech-9B and Raon-SpeechChat-9B checkpoints",
           "terms": "CC BY-NC 4.0",
           "sources": [
@@ -22643,6 +22643,1707 @@
           "kind": "data",
           "status": "not-reviewed",
           "scope": "No dataset released",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kan-bayashi/ParallelWaveGAN",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Vocoder training/inference repository (Parallel WaveGAN, MelGAN, multi-band MelGAN, HiFi-GAN, StyleMelGAN)",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kan-bayashi/ParallelWaveGAN/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Pretrained checkpoints for LJSpeech, LibriTTS, VCTK, JSUT, CSMSC, JSSS, KSS and several singing corpora, linked from the README to Google Drive",
+          "terms": null,
+          "sources": [
+            "https://github.com/kan-bayashi/ParallelWaveGAN#results"
+          ],
+          "note": "Checkpoints are hosted by the project without a separate licence statement; the repository licence covers code only."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training corpora (LJSpeech, LibriTTS, VCTK, JSUT, CSMSC, JSSS, KSS, singing datasets) are not redistributed; recipes download them from upstream",
+          "terms": null,
+          "sources": [
+            "https://github.com/kan-bayashi/ParallelWaveGAN/tree/master/egs"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/descriptinc/melgan-neurips",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Official MelGAN training and inversion repository, including hubconf.py",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/descriptinc/melgan-neurips/blob/master/LICENSE.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Two pretrained MelGAN vocoders exposed as `linda_johnson` (single speaker) and `multi_speaker` through torch.hub",
+          "terms": null,
+          "sources": [
+            "https://github.com/descriptinc/melgan-neurips/blob/master/hubconf.py"
+          ],
+          "note": "Checkpoints are hosted by the project without a separate licence statement; the repository licence covers code only."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training audio used for the released single-speaker and multi-speaker vocoders is not published with the repository",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/waveglow",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WaveGlow training and inference repository (PyTorch, with Apex dependency)",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/NVIDIA/waveglow/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "256-channel WaveGlow checkpoint hosted on Google Drive and referenced by the README inference command",
+          "terms": null,
+          "sources": [
+            "https://github.com/NVIDIA/waveglow#generate-audio-with-our-pre-existing-model"
+          ],
+          "note": "Checkpoints are hosted by the project without a separate licence statement; the repository licence covers code only."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training recipe uses LJSpeech, downloaded from the upstream dataset site rather than redistributed",
+          "terms": null,
+          "sources": [
+            "https://github.com/NVIDIA/waveglow#train-your-own-model"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fatchord/WaveRNN",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "WaveRNN vocoder plus Tacotron training and quick-start inference scripts",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fatchord/WaveRNN/blob/master/LICENSE.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "LJSpeech WaveRNN (mixture-of-logistics, 800k steps) and Tacotron (180k steps) models in `pretrained/`",
+          "terms": null,
+          "sources": [
+            "https://github.com/fatchord/WaveRNN#pretrained-models"
+          ],
+          "note": "Checkpoints are hosted by the project without a separate licence statement; the repository licence covers code only."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "LJSpeech is downloaded by the user for preprocessing; not redistributed",
+          "terms": null,
+          "sources": [
+            "https://github.com/fatchord/WaveRNN#training-your-own-models"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/lmnt-com/diffwave",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DiffWave training and fast-sampling inference code, installable as the `diffwave` package",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/lmnt-com/diffwave/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "22.05 kHz LJSpeech checkpoint (31 MB, trained 1,000,578 steps), plus an unconditional model path",
+          "terms": null,
+          "sources": [
+            "https://github.com/lmnt-com/diffwave#pretrained-models"
+          ],
+          "note": "Checkpoints are hosted by the project without a separate licence statement; the repository licence covers code only."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Trained on LJSpeech excluding LJ001* and LJ002*; audio is not redistributed",
+          "terms": null,
+          "sources": [
+            "https://github.com/lmnt-com/diffwave#pre-trained-model-details"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pnnbao97/sea-g2p",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Rust core with Python bindings and a C ABI shared library",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/pnnbao97/sea-g2p/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No neural model weights are released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Pronunciation rules and language lexicons bundled in the repository; their upstream provenance is not itemised in the README",
+          "terms": null,
+          "sources": [
+            "https://github.com/pnnbao97/sea-g2p"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/lingjzhu/CharsiuG2P",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Training, evaluation and inference scripts for the ByT5 G2P models, plus an espeak-ng Docker image",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/lingjzhu/CharsiuG2P/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "ByT5 G2P checkpoints on Hugging Face (tiny 16-layer 100-language model and per-language variants)",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/charsiu/g2p_multilingual_byT5_tiny_16_layers_100"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "G2P training/evaluation datasets listed in the README's G2P datasets section",
+          "terms": null,
+          "sources": [
+            "https://github.com/lingjzhu/CharsiuG2P#g2p-datasets"
+          ],
+          "note": "Training text sources carry separate per-dataset terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/dmort27/epitran",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Python library and command-line transliterator with per-language pre/post-processors",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/dmort27/epitran/blob/master/LICENSE.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No neural model weights are released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Mapping tables ship with the package, but CC-CEDICT and CC-Canto dictionaries needed for Chinese and Cantonese are not bundled because of licensing restrictions",
+          "terms": "CC-CEDICT/CC-Canto terms; users must obtain the dictionaries separately",
+          "sources": [
+            "https://github.com/dmort27/epitran#the-epitran-class"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/savoirfairelinux/num2words",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Python package and CLI with per-language conversion modules",
+          "terms": "LGPL-2.1",
+          "sources": [
+            "https://github.com/savoirfairelinux/num2words/blob/master/COPYING"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No neural model weights are released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Language-specific number-word rules are code modules inside the package, not a separately licensed data release",
+          "terms": null,
+          "sources": [
+            "https://github.com/savoirfairelinux/num2words/tree/master/num2words"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mozillazg/python-pinyin",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Python library and CLI for Han-to-Pinyin conversion",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mozillazg/python-pinyin/blob/master/LICENSE.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No neural model weights are released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Bundled pinyin/phrase dictionaries; the README does not state their upstream provenance",
+          "terms": null,
+          "sources": [
+            "https://pypinyin.readthedocs.io/"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/remsky/Kokoro-FastAPI",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FastAPI server, Docker images and optional read-along web UI",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/remsky/Kokoro-FastAPI/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Kokoro-82M checkpoint downloaded at build/run time and verified against a hardcoded SHA-256",
+          "terms": "Apache-2.0 (upstream Kokoro-82M model card)",
+          "sources": [
+            "https://huggingface.co/hexgrad/Kokoro-82M"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Kokoro training data is not part of this server repository",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/devnen/Chatterbox-TTS-Server",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Server, Web UI and container packaging around the Chatterbox models",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/devnen/Chatterbox-TTS-Server/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Chatterbox original, Multilingual and Turbo checkpoints fetched at runtime",
+          "terms": "MIT (ResembleAI/chatterbox model card)",
+          "sources": [
+            "https://huggingface.co/ResembleAI/chatterbox"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Chatterbox training data is not distributed with the server",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/DrewThomasson/ebook2audiobook",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Conversion pipeline, GUI, CLI and Docker image",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/DrewThomasson/ebook2audiobook/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Weights are fetched per selected engine (for example XTTSv2, Kokoro, Piper, Chatterbox, F5-TTS); each engine keeps its own terms",
+          "terms": null,
+          "sources": [
+            "https://github.com/DrewThomasson/ebook2audiobook#-features"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User-supplied books are processed locally; the project ships no training corpus",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/santinic/audiblez",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "CLI and Qt GUI that chunk EPUB text into M4B chapters",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/santinic/audiblez/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Kokoro-82M voices installed through the Kokoro Python package",
+          "terms": "Apache-2.0 (upstream Kokoro-82M model card)",
+          "sources": [
+            "https://huggingface.co/hexgrad/Kokoro-82M"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Books are user-supplied; no dataset is released",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mkiol/dsnote",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Qt/QML desktop application with Flatpak packaging",
+          "terms": "MPL-2.0",
+          "sources": [
+            "https://github.com/mkiol/dsnote/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Engines and voices (Piper, Coqui, Parler-TTS, F5-TTS, Qwen3-TTS) are downloaded or bundled separately, each with its own terms",
+          "terms": null,
+          "sources": [
+            "https://github.com/mkiol/dsnote#engines"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User audio and documents stay local; no dataset is shipped",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/abus-aikorea/voice-pro",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Gradio application, dubbing pipeline and installer scripts",
+          "terms": "GPL-3.0 (repository LICENSE; the README metadata line still says LGPL)",
+          "sources": [
+            "https://github.com/abus-aikorea/voice-pro/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Engine weights (F5-TTS, E2-TTS, CosyVoice, VoxCPM2, Kokoro) are downloaded on first use with per-model terms; the README notes VoxCPM2 is Apache-2.0",
+          "terms": null,
+          "sources": [
+            "https://github.com/abus-aikorea/voice-pro#-key-features"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User media only; no dataset release",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/pnnbao97/VieNeu-TTS",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SDK, streaming server and Gradio demo for the v3 Turbo model",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/pnnbao97/VieNeu-TTS/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "VieNeu-TTS v3 Turbo checkpoints on Hugging Face (ONNX, safetensors and GGUF variants)",
+          "terms": "Apache-2.0 (model card)",
+          "sources": [
+            "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Model card references pnnbao-ump/VieNeu-TTS-10k-ENVI, which returned HTTP 401 (not publicly retrievable) at review time",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Aratako/Irodori-TTS",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Training and inference code for Irodori-TTS v5, including DACVAE latent preparation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Aratako/Irodori-TTS/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "v5-Small checkpoint on Hugging Face, plus a quantized and a GGUF community conversion",
+          "terms": "MIT (model card licence field)",
+          "sources": [
+            "https://huggingface.co/Aratako/Irodori-TTS-v5-Small"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Japanese training speech is not released with the repository; only a manifest-preparation script is provided",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/maya-research/maya1",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Model-card release; no separate inference-code licence recorded",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "3.30B decoder-only transformer weights for voice-design TTS with inline expressive tokens",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/maya-research/maya1"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training audio (speech pretraining plus curated studio recordings) is not released",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/thewh1teagle/kokoro-onnx",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Python ONNX Runtime inference wrapper and CLI",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/thewh1teagle/kokoro-onnx/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "ONNX exports of Kokoro-82M (fp32 and quantized) attached to GitHub releases",
+          "terms": "Apache-2.0 (upstream Kokoro-82M model card)",
+          "sources": [
+            "https://github.com/thewh1teagle/kokoro-onnx/releases"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Kokoro training data is not redistributed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mmwillet/TTS.cpp",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "C++ inference library and server built on a TTS-patched GGML fork",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mmwillet/TTS.cpp/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Quantized GGUF conversions for Kokoro, Parler-TTS mini/large, Dia and Orpheus",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/mmwillet2/Kokoro_GGUF"
+          ],
+          "note": "Conversions follow their upstream model terms; only the Kokoro conversion repository is MIT."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No training data is released; the models are converted from upstream checkpoints",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/facebook/mms-1b-all",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Loading and adapter switching via Hugging Face Transformers",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/huggingface/transformers/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "facebook/mms-1b-all base model and language adapters",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/facebook/mms-1b-all"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data for 1,162 languages not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/facebook/mms-lid-256",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Loading and inference via Hugging Face Transformers",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/huggingface/transformers/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "facebook/mms-lid-256 checkpoint",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/facebook/mms-lid-256"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "256-language training data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/speechbrain/lang-id-voxlingua107-ecapa",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeechBrain inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/speechbrain/speechbrain/blob/develop/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "VoxLingua107 ECAPA-TDNN checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/speechbrain/lang-id-voxlingua107-ecapa"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "VoxLingua107 corpus licence not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeechBrain inference and embedding extraction code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/speechbrain/speechbrain/blob/develop/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "spkrec-ecapa-voxceleb checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "VoxCeleb training data terms not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/speechbrain/spkrec-xvect-voxceleb",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SpeechBrain inference and embedding extraction code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/speechbrain/speechbrain/blob/develop/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "spkrec-xvect-voxceleb checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/speechbrain/spkrec-xvect-voxceleb"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "VoxCeleb training data terms not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/pyannote/embedding",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "pyannote.audio embedding inference",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/pyannote/pyannote-audio/blob/develop/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "pyannote/embedding checkpoint",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/pyannote/embedding"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "VoxCeleb training data terms not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/diar_sortformer_4spk-v1",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NeMo inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NVIDIA-NeMo/Speech/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "diar_sortformer_4spk-v1 checkpoint",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/nvidia/diar_sortformer_4spk-v1"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Fisher, NIST SRE, LibriSpeech and AMI training data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/pyannote/segmentation-3.0",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "pyannote.audio segmentation inference",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/pyannote/pyannote-audio/blob/develop/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "pyannote/segmentation-3.0 checkpoint",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/pyannote/segmentation-3.0"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data not disclosed or audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/narcotic-sh/senko",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "senko diarization pipeline",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/narcotic-sh/senko/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Bundled CAM++ embedding and pyannote segmentation 3.0 weights",
+          "terms": "Apache-2.0 AND MIT",
+          "sources": [
+            "https://github.com/narcotic-sh/senko/blob/main/THIRD_PARTY_LICENSES"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Evaluation and training data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/fastdiar",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FASTDIAR inference and training code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/fastdiar/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "small/medium/large streaming encoder checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/fastdiar/releases/tag/v0.1.0"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and benchmark data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/1-800-BAD-CODE/punct_cap_seg_47_language",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "punctuators inference package",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/1-800-BAD-CODE/punctuators/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "47-language PCS ONNX checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/1-800-BAD-CODE/punct_cap_seg_47_language"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data (about 1M lines per language per card) not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/amsehili/auditok",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "auditok library and CLI",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/amsehili/auditok/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No neural weights bundled",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No dataset shipped",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/chidiwilliams/buzz",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Buzz desktop app",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/chidiwilliams/buzz/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Uses OpenAI Whisper checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/openai/whisper/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No dataset shipped",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/AI4Bharat/IndicConformerASR",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "IndicConformer training/inference recipes (AI4Bharat NeMo)",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/AI4Bharat/IndicConformerASR/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "600M multilingual and 22 monolingual checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Inference code not audited separately from the gated model",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "cohere-transcribe-arabic-07-2026 checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Arabic/English training data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/biodatlab/thonburian-whisper",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Thai Whisper fine-tuning and inference code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/biodatlab/thonburian-whisper/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "whisper-th-medium-combined and related Thai checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/biodatlab/whisper-th-medium-combined"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Common Voice 13, Gowajee, Thai Elderly and Thai Dialect corpus terms not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/Sunbird/SunflowerASR-51-african-languages",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Inference code not audited separately from the gated model",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "SunflowerASR 51-language checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Sunbird/SunflowerASR-51-african-languages"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "African speech training data not audited",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fgnt/pb_bss",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "EM source-separation algorithms, Deep Clustering integration, tests",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/fgnt/pb_bss/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained checkpoints; EM/spatial models are estimated per recording",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No recordings bundled in the repository",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Xiaobin-Rong/UL-UNAS",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Model, training and inference code, ONNX streaming export",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Xiaobin-Rong/ul-unas/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "checkpoints/ directory in the repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/Xiaobin-Rong/ul-unas/tree/main/checkpoints"
+          ],
+          "note": "In-repo checkpoint has no separate terms; the MIT repository licence is recorded for code only."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora not bundled and not licence-stated in the repo",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/RoyChao19477/SEMamba",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SEMamba model, training and inference scripts",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/RoyChao19477/SEMamba/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "ckpts/vd.pth (VCTK-DEMAND + DNS-2020) and related checkpoints in repo",
+          "terms": null,
+          "sources": [
+            "https://github.com/RoyChao19477/SEMamba/tree/main/ckpts"
+          ],
+          "note": "ckpts/vd.pth has no separate terms; the MIT repository licence is recorded for code only."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "VCTK-DEMAND and DNS-2020 training corpora, downloaded separately",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/rajmic/declipping2020_codes",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Declipping algorithm implementations and evaluation scripts (MATLAB)",
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/rajmic/declipping2020_codes/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No trained weights; sparse/analysis declippers are optimisation-based",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Example clipped audio shipped in the repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/rajmic/declipping2020_codes"
+          ],
+          "note": "The repository licence covers code; example recordings carry no separate terms."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/haoheliu/SemantiCodec",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Inference package (encoder/decoder loading, CLI-style helpers)",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "semanticodec_tokenrate_25/50/100 encoder.ckpt + decoder.ckpt",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/haoheliu/SemantiCodec"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training audio (AudioSet-scale general sound) not redistributed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/jiaqili3/DualCodec",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Training/inference code, tokenizer utilities, PyPI package",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/jiaqili3/DualCodec/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "12hz_v1 and 25hz_v1 checkpoints (Amphion/dualcodec, jiaqili3/dualcodec12hz_v1.5_sensevoice)",
+          "terms": null,
+          "sources": [],
+          "note": "Model cards at https://huggingface.co/Amphion/dualcodec and https://huggingface.co/jiaqili3/dualcodec12hz_v1.5_sensevoice carry no licence metadata; only the repository code is MIT."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training speech corpora not redistributed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/aask1357/hilcodec",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Codec model, training pipeline, ONNX inference notebooks",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/aask1357/hilcodec/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "PyTorch checkpoints and tensorboard logs on Google Drive",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "VCTK, DNS-Challenge4 and Jamendo named as training data, downloaded separately",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/hhguo/SoCodec",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Inference scripts for the codec",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/hhguo/SoCodec/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "socodec_16384x4_120ms_16khz_chinese.safetensors and variants",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/hhguo/SoCodec"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Chinese training speech not redistributed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/xingchensong/S3Tokenizer",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "PyTorch tokenizer implementation, ONNX-to-torch converter, batch inference",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/xingchensong/S3Tokenizer/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Derived from CosyVoice-300M / CosyVoice-300M-25Hz ONNX weights on ModelScope",
+          "terms": null,
+          "sources": [],
+          "note": "Weights are converted from the ModelScope CosyVoice deposits; terms belong to the upstream CosyVoice release, not to this repository."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No training data released",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/felixbur/nkululeko",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Framework code, experiment configs, demo notebooks",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/felixbur/nkululeko/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Models are trained per experiment; no bundled checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Corpora (IEMOCAP, emoDB, ...) obtained separately under their own terms",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/deep-privacy/SA-toolkit",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Anonymization pipelines, CLI, ASR training utilities",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/deep-privacy/SA-toolkit/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Tagged TorchScript models downloaded by the install scripts",
+          "terms": null,
+          "sources": [],
+          "note": "README points at version-tagged model downloads; no licence statement accompanies those artefacts."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Evaluation corpora not bundled",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/DigitalPhonetics/speaker-anonymization",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Anonymization pipeline scripts and configs",
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/DigitalPhonetics/speaker-anonymization/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "embedding_function.pt, aligner.pt, ToucanTTS_Meta.pt from IMS-Toucan v2.5",
+          "terms": null,
+          "sources": [],
+          "note": "Weights come from the separate IMS-Toucan release assets; that repository's terms govern them."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Evaluation speech not bundled",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Baseline anonymization systems, track scripts, evaluation software",
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Track scripts download pretrained speaker/ASR/TTS models at run time",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "LibriSpeech/VCTK-derived trial lists; source corpora keep their own terms",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nii-yamagishilab/PartialSpoof",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Data preparation and countermeasure training/evaluation recipes",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/nii-yamagishilab/PartialSpoof/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "PartialSpoof database (partially spoofed audio with annotations)",
+          "terms": "CC BY 4.0",
+          "sources": [
+            "https://zenodo.org/records/5766198"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Trained countermeasure checkpoints not distributed with the repo",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/drowe67/codec2",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Codec implementation, CLI tools, test vectors",
+          "terms": "LGPL-2.1",
+          "sources": [
+            "https://github.com/drowe67/codec2/blob/master/COPYING"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Signal-processing codec; no trained weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No dataset released (test vectors only)",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/HEnquist/camilladsp",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Rust DSP engine, CLI, WebSocket control",
+          "terms": "GPL-3.0 or MPL-2.0 (dual)",
+          "sources": [
+            "https://github.com/HEnquist/camilladsp/blob/master/LICENSE_GLPv3.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No trained models; filters come from user configuration",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No data released",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Recorded meeting audio, multi-channel and single-channel dev sets",
+          "terms": "CC BY 4.0",
+          "sources": [
+            "https://huggingface.co/datasets/microsoft/NOTSOFAR"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Baseline inference/evaluation system",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/NOTSOFAR1-Challenge"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Baseline checkpoints not distributed with the dataset card",
           "terms": null,
           "sources": []
         }
