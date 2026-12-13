@@ -11743,7 +11743,7 @@
       ]
     },
     {
-      "url": "https://github.com/praat/praat",
+      "url": "https://github.com/praat/praat.github.io",
       "checkedOn": "2026-12-04",
       "artifacts": [
         {
@@ -12743,7 +12743,7 @@
       ]
     },
     {
-      "url": "https://huggingface.co/datasets/yanirmr/VoxKnesset",
+      "url": "https://huggingface.co/datasets/ivrit-ai/VoxKnesset",
       "checkedOn": "2026-12-04",
       "artifacts": [
         {
@@ -14861,7 +14861,7 @@
       ]
     },
     {
-      "url": "https://huggingface.co/datasets/AIDC-AI/Marco_Longspeech",
+      "url": "https://huggingface.co/datasets/ATH-MaaS/Marco_Longspeech",
       "checkedOn": "2026-12-04",
       "artifacts": [
         {
@@ -15410,7 +15410,7 @@
       ]
     },
     {
-      "url": "https://huggingface.co/datasets/AnonyData/NV-Bench",
+      "url": "https://huggingface.co/datasets/CharlesNi/NV-Bench",
       "checkedOn": "2026-12-04",
       "artifacts": [
         {
@@ -15673,87 +15673,6 @@
             "https://sites.google.com/view/voicemos-challenge/resources"
           ],
           "note": "The organizer describes a license-form route ending September 30, 2026, with public release in progress; current access was not verified."
-        }
-      ]
-    },
-    {
-      "url": "https://github.com/ASLP-lab/WenetSpeech-Chuan#benchmark",
-      "checkedOn": "2026-12-04",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "unclear",
-          "scope": "WenetSpeech-Chuan repository pipeline and benchmark-related source",
-          "terms": null,
-          "sources": [
-            "https://github.com/ASLP-lab/WenetSpeech-Chuan/blob/main/readme.md",
-            "https://github.com/ASLP-lab/WenetSpeech-Chuan"
-          ],
-          "note": "Repository describes the pipeline but separate checked root sources did not establish source terms; do not copy the dataset declaration."
-        },
-        {
-          "kind": "weights",
-          "status": "not-reviewed",
-          "scope": "Separate model weights not reviewed",
-          "terms": null,
-          "sources": []
-        },
-        {
-          "kind": "data",
-          "status": "declared",
-          "scope": "WSC-Eval publisher deposit with ASR and TTS subsets",
-          "terms": "Apache-2.0",
-          "sources": [
-            "https://huggingface.co/datasets/ASLP-lab/WSC-Eval",
-            "https://github.com/ASLP-lab/WenetSpeech-Chuan/blob/main/readme.md"
-          ],
-          "note": "Both benchmark links point to this combined deposit; the declaration is not independent clearance of upstream recordings."
-        }
-      ]
-    },
-    {
-      "url": "https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark",
-      "checkedOn": "2026-12-04",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "declared",
-          "scope": "WenetSpeech-Yue/WenetSpeech-Pipe repository source",
-          "terms": "Apache-2.0",
-          "sources": [
-            "https://github.com/ASLP-lab/WenetSpeech-Yue/blob/main/LICENSE",
-            "https://github.com/ASLP-lab/WenetSpeech-Yue/blob/main/README.md"
-          ],
-          "note": "Does not supersede the noncommercial dataset cards.",
-          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
-        },
-        {
-          "kind": "weights",
-          "status": "not-reviewed",
-          "scope": "Separate model weights not reviewed",
-          "terms": null,
-          "sources": []
-        },
-        {
-          "kind": "data",
-          "status": "restricted",
-          "scope": "WSYue-ASR-eval publisher dataset",
-          "terms": "CC-BY-NC-4.0",
-          "sources": [
-            "https://huggingface.co/datasets/ASLP-lab/WSYue-ASR-eval"
-          ],
-          "note": "Exact ASR evaluation deposit, not the training corpus."
-        },
-        {
-          "kind": "data",
-          "status": "restricted",
-          "scope": "WSYue-TTS-eval publisher dataset",
-          "terms": "CC-BY-NC-4.0",
-          "sources": [
-            "https://huggingface.co/datasets/ASLP-lab/WSYue-TTS-eval",
-            "https://aslp-lab.github.io/WenetSpeech-Yue/"
-          ],
-          "note": "Checked the distinct TTS card; the current root README mistakenly links both benchmark labels to the ASR deposit."
         }
       ]
     },

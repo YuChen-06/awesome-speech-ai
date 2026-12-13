@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 
 const files = ['README.md', 'README.zh.md'];
-const entryPattern = /^- \[([^\]]+)\]\(([^)]+)\)/;
+const entryPattern = /^- \[([^\]]+)\]\((https?:\/\/[^)]+)\)/;
 
 const archived = await readFile('docs/archived.md', 'utf8');
 const archivedUrls = new Set(
@@ -20,7 +20,7 @@ for (const file of files) {
     }
 
     const title = match[1].trim().toLowerCase();
-    const url = match[2].trim().toLowerCase();
+    const url = match[2].trim().toLowerCase().replace(/#.*$/u, '').replace(/\/+$/u, '');
     const lineNumber = index + 1;
 
     byTitle.set(title, [...(byTitle.get(title) ?? []), lineNumber]);

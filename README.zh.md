@@ -508,7 +508,7 @@
 
 - [librosa](https://github.com/librosa/librosa) ![stars](https://img.shields.io/github/stars/librosa/librosa.svg?cacheSeconds=86400) - 音频/音乐分析库（特征提取/可视化/工具集）。
 - [openSMILE](https://github.com/audeering/opensmile) ![stars](https://img.shields.io/github/stars/audeering/opensmile.svg?cacheSeconds=86400) - 从录音或实时音频提取声学特征。audEERING 研究许可对商业使用有限制。
-- [Praat](https://github.com/praat/praat) ![stars](https://img.shields.io/github/stars/praat/praat.svg?cacheSeconds=86400) - 语音学“做语音分析的工具箱”，支持语音分析/标注/可视化。
+- [Praat](https://github.com/praat/praat.github.io) ![stars](https://img.shields.io/github/stars/praat/praat.github.io.svg?cacheSeconds=86400) - 语音学“做语音分析的工具箱”，支持语音分析/标注/可视化。
 - [Parselmouth](https://github.com/YannickJadoul/Parselmouth) ![stars](https://img.shields.io/github/stars/YannickJadoul/Parselmouth.svg?cacheSeconds=86400) - Praat 的 Python 接口：以 Pythonic 方式调用 Praat 语音分析算法。
 - [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) ![stars](https://img.shields.io/github/stars/sonic-visualiser/sonic-visualiser.svg?cacheSeconds=86400) - 音频（含语音）可视化/分析/标注桌面工具。
 - [AudioLens](https://github.com/SimZhou/vscode-audiolens) ![stars](https://img.shields.io/github/stars/SimZhou/vscode-audiolens.svg?cacheSeconds=86400) - VS Code 音频检查扩展，支持逐声道波形、频谱、原始 PCM 参数及 Remote SSH，适用于语音数据集排障。
@@ -570,12 +570,12 @@
 - [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech.svg?cacheSeconds=86400) - 大规模英语语音语料，用于 ASR/SLU 研究.
 - [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) - 100 小时多模态会议语料，包含近讲与远场音频以及丰富的会议标注。
 - [Switchboard-1 Release 2](https://catalog.ldc.upenn.edu/LDC97S62) - 经典英语电话会话语音语料，约 260 小时、2,400 通双声道通话，广泛用于 ASR 与说话人研究。
-- [VoxKnesset](https://huggingface.co/datasets/yanirmr/VoxKnesset) - 带年龄与人口统计元数据的希伯来语议会纵向语音数据集，适用于说话人与语音建模研究。
+- [VoxKnesset](https://huggingface.co/datasets/ivrit-ai/VoxKnesset) - 带年龄与人口统计元数据的希伯来语议会纵向语音数据集，适用于说话人与语音建模研究。
 - [Samrómur Milljón](https://huggingface.co/datasets/language-and-voice-lab/samromur_milljon) - 冰岛语朗读语料，含约 100 万条经自动核验的录音（CC BY 4.0）。
 - [GigaSpeech2](https://github.com/SpeechColab/GigaSpeech2) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech2.svg?cacheSeconds=86400) - 面向低资源语言的官方大规模多领域 ASR 语料库，含自动爬取与转写修正流程。
 - [LEMAS](https://lemas-project.github.io/LEMAS-Project/) - 150K 小时多语种音频套件，带词级时间戳，适用于 TTS、语音编辑与生成式语音任务。
 - [Swivuriso](https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices) - 面向 7 种南非语言、目标规模 3,000 小时的大型多语种语音数据集，适合低资源 ASR 研究。
-- [WAXAL](https://huggingface.co/datasets/google/WaxalNLP) - 面向 24 种非洲语言的开放多语种语音语料，提供 ASR 与 TTS 子集，适合低资源语音研究。
+- [WAXAL](https://huggingface.co/datasets/google/WaxalNLP) - 面向 27 种非洲语言的开放多语种语音语料，提供 ASR 与 TTS 子集，适合低资源语音研究。
 - [WenetSpeech-Chuan](https://github.com/ASLP-lab/WenetSpeech-Chuan) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - 面向四川话的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 评测资源。
 - [WenetSpeech-Formal](https://huggingface.co/datasets/TaurenMountain/WenetSpeech-Formal) - 含逐字转写和大语言模型辅助整理的书面语标注，用于中文口语转书面语（数据集为 CC BY 4.0）。
 - [WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Wu-Repo.svg?cacheSeconds=86400) - 面向吴语的多维标注大规模语音语料库，含转写、翻译、情感标签与说话人属性。
@@ -647,7 +647,7 @@
 - [VoiceAgentBench](https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench) - 面向语音助手 agentic 任务的评测基准，覆盖多语种口语工具调用、多轮工作流与安全请求。
 - [VoxEval](https://huggingface.co/datasets/qqjz/VoxEval) - 面向端到端 spoken language model 的纯语音知识理解基准，覆盖口语问答、口语数学推理，并提供公开数据与已发布评测代码。
 - [WildSpeech-Bench](https://huggingface.co/datasets/tencent/WildSpeech-Bench) - 面向端到端 Speech LLM 的真实场景评测基准，覆盖真实对话音频、语音特有现象与 query-aware 评测。
-- [LongSpeech](https://huggingface.co/datasets/AIDC-AI/Marco_Longspeech) - 面向长时语音理解的多任务 benchmark，覆盖十万级约 10 分钟音频，并统一评测 ASR、翻译、摘要、问答、说话人数统计与语言理解。
+- [LongSpeech](https://huggingface.co/datasets/ATH-MaaS/Marco_Longspeech) - 面向长时语音理解的多任务 benchmark，覆盖十万级约 10 分钟音频，并统一评测 ASR、翻译、摘要、问答、说话人数统计与语言理解。
 - [MTalk-Bench](https://huggingface.co/datasets/FreedomIntelligence/MTalk-Bench) - 面向多轮 speech-to-speech 对话的评测基准，覆盖语义、副语言与环境声能力，并结合 arena 与 rubric 两类评测协议。
 - [EchoMind](https://huggingface.co/datasets/hlt-cuhksz/EchoMind) - 面向共情语音大模型的多层级评测基准，串联内容理解、声学线索感知、推理与响应生成。
 - [PARSA-Bench](https://huggingface.co/datasets/MohammadJRanjbar/PARSA-Bench) - 面向波斯语音频语言模型的综合评测基准，覆盖 16 个任务，横跨语音理解、副语言分析与文化音频推理。
@@ -661,14 +661,12 @@
 - [SimbaBench](https://huggingface.co/datasets/UBC-NLP/SimbaBench_dataset) - 面向非洲语音技术的大规模评测基准，覆盖 61 种语言与 ASR、TTS、口语语种识别任务。
 - [NADI 2025](https://nadi.dlnlp.ai/2025/index.html) - ArabicNLP 2025 官方多方言阿拉伯语语音处理 shared task，覆盖方言识别、ASR 与口语加注恢复。
 - [Bambara ASR Benchmark](https://huggingface.co/datasets/MALIBA-AI/bambara-asr-benchmark) - 面向 Bambara 语的标准化 ASR 基准，配套公开排行榜，用于受控低资源识别评测。
-- [NV-Bench](https://huggingface.co/datasets/AnonyData/NV-Bench) - 面向表达型 TTS 的非言语发声基准，含真人参考音频、14 类非语言事件与可控性/逼真度评测。
+- [NV-Bench](https://huggingface.co/datasets/CharlesNi/NV-Bench) - 面向表达型 TTS 的非言语发声基准，含真人参考音频、14 类非语言事件与可控性/逼真度评测。
 - [InstructTTSEval](https://huggingface.co/datasets/CaasiHUANG/InstructTTSEval) - 面向指令跟随 TTS 的评测基准，含 6k 条中英测试样本，覆盖声学参数、描述性风格与角色扮演提示。
 - [TTS General Benchmark](https://huggingface.co/datasets/sarvamai/tts-general-benchmark) - 覆盖 11 种印度语言的 TTS 多语种评测基准，含高质量与电话语音场景子集。
 - [TTS Robustness Benchmark](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark) - 面向多语种 TTS 鲁棒性的压力测试基准，覆盖数字、缩写、代码混合、命名实体、URL 等难例。
 - [TTSDS2](https://github.com/ttsds/ttsds) ![stars](https://img.shields.io/github/stars/ttsds/ttsds.svg?cacheSeconds=86400) - 持续更新的多语种 TTS 评测基准与工具链，结合主观评分、抗泄漏测试集与接近人类判断的综合评分。
 - [VoiceMOS Challenge](https://sites.google.com/view/voicemos-challenge/) - 面向合成语音自动 MOS 预测的官方评测基准系列，提供 shared task 赛道与语音质量评测协议。
-- [WSChuan-eval](https://github.com/ASLP-lab/WenetSpeech-Chuan#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - 面向四川话语音处理的综合评测基准，包含 ASR 与 TTS 子集。
-- [WSYue-eval](https://github.com/ASLP-lab/WenetSpeech-Yue#benchmark) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - 粤语综合评测基准，包含 ASR 与零样本 TTS 子集，覆盖代码混说与多样化场景。
 - [WenetSpeech-Wu-Bench](https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench) - 吴语语音处理综合基准，覆盖 ASR、AST、说话人属性、情感识别、TTS 与指令 TTS。
 - [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - 人工标注的多语种语音识别与语音翻译基准，共 54 个测试子集，覆盖方言、口音、垂直领域及老年人与儿童语音（数据集为 CC BY 4.0）。
 - [Puno Quechua ASR benchmark](https://github.com/QuechuaBase/asr-puno-quechua) ![stars](https://img.shields.io/github/stars/QuechuaBase/asr-puno-quechua.svg?cacheSeconds=86400) - 提供普诺克丘亚语朗读和自发语音的可复现 ASR 数据划分与评测，Common Voice 音频需单独获取。
@@ -835,7 +833,7 @@
 - **IndexTTS2** (2025), [pdf](https://arxiv.org/abs/2506.21619) [code](https://github.com/index-tts/index-tts) - 工业级可控零样本 TTS，支持精确时长控制、音色/情感解耦与文本软指令。
 - **VoxpopuliTTS: a large-scale multilingual TTS corpus for zero-shot speech generation** (2025), Liu et al. [pdf](https://aclanthology.org/2025.coling-main.685.pdf) - 基于 VoxPopuli 精炼得到的 30K 小时多语种 TTS 语料，面向零样本语音生成及相关合成任务。
 - **Fast F5-TTS / EPSS** (2025), [pdf](https://arxiv.org/pdf/2505.19931) - 通过步数剪枝实现 Flow-Matching TTS 的无训练加速.
-- **DiTTo-TTS** (2025), ICLR, [pdf](https://proceedings.iclr.cc/paper_files/paper/2025/file/80e77d9ed2f74dcaf1a42cb1a2593559-Paper-Conference.pdf) - 基于 DiT 的 TTS，可扩展到大数据无需音素/时长依赖.
+- **DiTTo-TTS** (2025), Keon Lee et al., [pdf](https://proceedings.iclr.cc/paper_files/paper/2025/file/80e77d9ed2f74dcaf1a42cb1a2593559-Paper-Conference.pdf) - 基于 DiT 的 TTS，可扩展到大数据无需音素/时长依赖.
 - **CosyVoice 2** (2024), Du et al. [pdf](https://arxiv.org/abs/2412.10117) [code](https://github.com/QwenAudio/CosyVoice) - 可扩展流式/非流式 LLM-TTS（低延迟）。
 - **VALL-E 2** (2024), Chen et al. [pdf](https://arxiv.org/abs/2406.05370) - Neural codec LM 零样本 TTS 达到“human parity”。
 - **ARDiT-TTS** (2024), Liu et al. [pdf](https://arxiv.org/html/2406.05551v1) - 自回归扩散 Transformer 的低延迟 TTS.
@@ -844,7 +842,7 @@
 - **VoiceCraft: Zero-Shot Speech Editing and Text-to-Speech in the Wild** (2024), Peng et al. [pdf](https://arxiv.org/abs/2403.16973) [code](https://github.com/jasonppy/VoiceCraft) - 基于 token infilling 的 neural codec language model，面向真实世界音频场景下的零样本语音编辑与零样本 TTS。
 - **Voicebox** (2023), Meta, [pdf](https://export.arxiv.org/pdf/2306.15687v1.pdf) - 基于 Flow-Matching 的文本引导多语言通用语音生成.
 - **NaturalSpeech 2** (2023), Shen et al. [pdf](https://arxiv.org/abs/2304.09116) - 基于 latent diffusion 的零样本语音与歌声合成模型，强调说话人保真度、自然韵律与富表现力生成。
-- **Audio Diffusion Survey** (2023), Liu et al. [pdf](https://arxiv.org/abs/2303.13336) - 音频扩散模型综述（TTS/增强）。
+- **Audio Diffusion Survey** (2023), Chenshuang Zhang et al. [pdf](https://arxiv.org/abs/2303.13336) - 音频扩散模型综述（TTS/增强）。
 - **StyleTTS 2** (2023), Li et al. [pdf](https://arxiv.org/abs/2306.07691) [code](https://github.com/yl4579/StyleTTS2) - 风格扩散+对抗训练的高质量TTS.
 - **VALL-E** (2023), Wang et al. [pdf](https://arxiv.org/abs/2301.02111) - 语言模型式零样本TTS（离散codec token）。
 - **VITS** (2021), Kim et al. [pdf](https://arxiv.org/abs/2106.06103) [code](https://github.com/jaywalnut310/vits) - 端到端TTS（VAE+flow+GAN）强基线.
@@ -881,7 +879,7 @@
 - **Ramsa** (2026), Al-Sabbagh [pdf](https://arxiv.org/abs/2603.08125) - 具社会语言学覆盖与次方言多样性的阿联酋阿拉伯语语音语料，并提供零样本 ASR/TTS 基线。
 - **Nwāchā Munā** (2026), Sharma et al. [pdf](https://arxiv.org/abs/2603.07554) - 面向 Nepal Bhasha 的天城文语音语料与首个基准，验证近邻语言迁移在超低资源 ASR 中具竞争力。
 - **Whisper-RIR-Mega** (2026), Goswami [pdf](https://arxiv.org/abs/2603.02252) - 用于评测 ASR 房间声学鲁棒性的成对干净/混响语音基准。
-- **WAXAL** (2026), Diack et al. [pdf](https://arxiv.org/abs/2602.02734) - 面向 24 种非洲语言的大规模多语种语音语料，开放发布 ASR 与 TTS 子集。
+- **WAXAL** (2026), Diack et al. [pdf](https://arxiv.org/abs/2602.02734) - 面向 27 种非洲语言的大规模多语种语音语料，开放发布 ASR 与 TTS 子集。
 - **Where Are We At with Automatic Speech Recognition for the Bambara Language?** (2026), Diallo et al. [pdf](https://arxiv.org/abs/2602.09785) - 提出首个 Bambara 语标准化 ASR 基准与公开排行榜，用于受控低资源评测。
 - **WenetSpeech-Wu** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.11027) [code](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) - 8,000 小时吴语语音生态，包含语料、统一基准与公开模型。
 - **Swivuriso: The South African Next Voices Multilingual Speech Dataset** (2025), Marivate et al. [pdf](https://arxiv.org/abs/2512.02201) - 面向 7 种南非语言的 3,000 小时多语种语音数据集，覆盖多领域低资源 ASR 场景。
@@ -900,8 +898,8 @@
 - **Codec-ASR** (2024), Dhawan et al. [pdf](https://arxiv.org/html/2407.03495v1) - 使用离散 codec 表征训练 ASR 的系统性研究与 pipeline.
 - **Streaming Decoder-Only ASR** (2024), Chen et al. [pdf](https://arxiv.org/abs/2406.18862) - 离散语音单元 + decoder-only 的流式识别.
 - **Speech ReaLLM** (2024), Seide et al. [pdf](https://arxiv.org/abs/2406.09569) - 面向实时连续输入的 decoder-only 流式 ASR 范式.
-- **Simul-Whisper** (2024), Interspeech, Gaido et al. [pdf](https://arxiv.org/abs/2406.10052) - 无需微调的 Whisper 流式 ASR.
-- **WeNet / U2** (2021), Zhang et al. [pdf](https://arxiv.org/abs/2102.01547) [code](https://github.com/wenet-e2e/wenet) - 统一流式/非流式两阶段端到端 ASR 框架.
+- **Simul-Whisper** (2024), Haoyu Wang et al. [pdf](https://arxiv.org/abs/2406.10052) - 无需微调的 Whisper 流式 ASR.
+- **WeNet / U2** (2021), Zhuoyuan Yao et al. [pdf](https://arxiv.org/abs/2102.01547) [code](https://github.com/wenet-e2e/wenet) - 统一流式/非流式两阶段端到端 ASR 框架.
 - **Transformer Transducer** (2020), Zhang et al. [pdf](https://arxiv.org/abs/2002.02562) - 可流式 Transformer-RNNT.
 - **Conformer** (2020), Gulati et al. [pdf](https://arxiv.org/abs/2005.08100) - 卷积增强的 Transformer ASR 架构.
 - **Emformer** (2020), Shi et al. [pdf](https://arxiv.org/abs/2010.10759) - 低延迟流式 ASR 的高效记忆 Transformer.
@@ -940,13 +938,13 @@
 <summary>展开Voice Cloning论文</summary>
 
 - **X-VC: Zero-shot Streaming Voice Conversion in Codec Space** (2026), Zheng et al. [pdf](https://arxiv.org/abs/2604.12456) - 基于 codec space 的零样本流式语音转换方法，采用一步式转换，在同语种与跨语言场景下都强调说话人相似度与低时延推理。
-- **PFluxTTS** (2026), ICASSP, [pdf](https://arxiv.org/abs/2602.04160) - 面向稳健跨语言语音克隆的混合 Flow-Matching TTS，并支持推理时模型融合。
-- **RVCBench: Benchmarking the Robustness of Voice Cloning Across Modern Audio Generation Models** (2026), Liao et al. [pdf](https://arxiv.org/abs/2602.00443) [code](https://github.com/Nanboy-Ronan/RVCBench) - 面向现代语音克隆模型的鲁棒性评测基准，覆盖输入扰动、生成挑战、后处理、对抗扰动与跨语言场景。
+- **PFluxTTS** (2026), Vikentii Pankov et al., [pdf](https://arxiv.org/abs/2602.04160) - 面向稳健跨语言语音克隆的混合 Flow-Matching TTS，并支持推理时模型融合。
+- **RVCBench: Benchmarking the Robustness of Voice Cloning Across Modern Audio Generation Models** (2026), Ruinan Jin et al. [pdf](https://arxiv.org/abs/2602.00443) [code](https://github.com/Nanboy-Ronan/RVCBench) - 面向现代语音克隆模型的鲁棒性评测基准，覆盖输入扰动、生成挑战、后处理、对抗扰动与跨语言场景。
 - **Mimic Blocker: Secure Zero-Shot Voice Conversion Against Unauthorized Voice Cloning** (2025), Yu et al. [pdf](https://www.isca-archive.org/interspeech_2025/yu25c_interspeech.pdf) [code](https://github.com/yugwangyeol/Mimic-Blocker) - 面向未授权语音克隆防护的零样本语音转换框架，在阻断声音滥用的同时尽量保留可懂度与转换可用性。
 - **EZ-VC: Easy Zero-shot Any-to-Any Voice Conversion** (2025), Joglekar et al. [pdf](https://aclanthology.org/2025.findings-emnlp.1077.pdf) [code](https://github.com/ez-vc/ez-vc) - 无文本零样本 any-to-any 语音转换方法，强调在未见语言与未见口音条件下仍保持较强说话人保真度。
 - **Cross-Lingual F5-TTS** (2025), Liu et al. [pdf](https://arxiv.org/abs/2509.14579) - 无需音频提示转录文本的跨语言语音克隆与语音合成方法。
-- **RT-VC: Real-Time Zero-Shot Voice Conversion with Speech Articulatory Coding** (2025), ACL Demo, [pdf](https://aclanthology.org/2025.acl-demo.37.pdf) [code](https://github.com/Berkeley-Speech-Group/RT-VC) - 基于发音器官编码的实时零样本语音转换，强调低延迟合成。
-- **ClonEval** (2025), Cai et al. [pdf](https://arxiv.org/abs/2504.20581) [code](https://github.com/amu-cai/cloneval) - voice cloning 系统评测基准.
+- **RT-VC: Real-Time Zero-Shot Voice Conversion with Speech Articulatory Coding** (2025), Yisi Liu et al., [pdf](https://aclanthology.org/2025.acl-demo.37.pdf) [code](https://github.com/Berkeley-Speech-Group/RT-VC) - 基于发音器官编码的实时零样本语音转换，强调低延迟合成。
+- **ClonEval** (2025), Iwona Christop et al. [pdf](https://arxiv.org/abs/2504.20581) [code](https://github.com/amu-cai/cloneval) - voice cloning 系统评测基准.
 - **OpenVoice** (2023), MyShell AI [pdf](https://arxiv.org/abs/2312.01479) [code](https://github.com/myshell-ai/OpenVoice) - 灵活风格控制的即时语音克隆.
 - **AUTOVC: Zero-Shot Voice Style Transfer with Only Autoencoder Loss** (2019), Qian et al. [pdf](https://arxiv.org/abs/1905.05879) [code](https://github.com/auspicious3000/autovc) - 基于自编码器的任意到任意声音转换：通过瓶颈层与预训练说话人编码器分离内容与音色，无需平行数据。
 - **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - 基于 StarGAN 的多对多声音转换：多个说话人对共享一个生成器，并以目标说话人属性为条件。
@@ -963,7 +961,7 @@
 - **RIR-Mega-Speech** (2026), Goswami [pdf](https://arxiv.org/abs/2601.19949) - 带详细声学元数据与可复现实验流程的混响语音语料库，用于稳健 ASR 与去混响研究。
 - **ICASSP 2026 URGENT Speech Enhancement Challenge** (2026), Li et al. [pdf](https://arxiv.org/abs/2601.13531) - 面向通用语音增强的挑战赛总览，覆盖多类失真、评测赛道、基线系统与结果分析。
 - **Towards Real-Time Generative Speech Restoration with Flow-Matching** (2026), Microsoft Research [pdf](https://www.microsoft.com/en-us/research/publication/towards-real-time-generative-speech-restoration-with-flow-matching/) - ICASSP 2026，基于 Flow-Matching 的实时语音修复/增强/去混响论文。
-- **FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching** (2025), Welch et al. [pdf](https://arxiv.org/abs/2505.19476) - 基于 Flow Matching 的高质量高效率语音增强方法，强调较低采样成本下的增强质量。
+- **FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching** (2025), Ziqian Wang et al. [pdf](https://arxiv.org/abs/2505.19476) - 基于 Flow Matching 的高质量高效率语音增强方法，强调较低采样成本下的增强质量。
 - **ReverbMiipher** (2025), Nakata et al. [pdf](https://arxiv.org/abs/2505.05077) - 生成式语音修复方法，在降噪修复的同时保留并支持可控混响特征。
 - **Miipher-2** (2025), Karita et al. [pdf](https://arxiv.org/abs/2505.04457) - 面向多语种百万小时级数据清洗与增强的通用语音修复模型。
 - **A Hybrid Model for Weakly-Supervised Speech Dereverberation** (2025), Bahrman et al. [pdf](https://arxiv.org/abs/2502.06839) - 基于 RT60 等有限声学线索、无需成对干/湿目标的弱监督语音去混响方法。
@@ -1021,13 +1019,13 @@
 - **CCFQA: A Benchmark for Cross-Lingual and Cross-Modal Speech and Text Factuality Evaluation** (2025), Du et al. [pdf](https://arxiv.org/abs/2508.07295) - 面向多语种多模态模型事实性的评测基准，提供 8 种语言的平行语音/文本问题集。
 - **SpeechR** (2025), Yang et al. [pdf](https://arxiv.org/abs/2508.02018) - 面向大音频语言模型的语音推理基准，覆盖事实检索、程序推理与规范判断。
 - **WildSpeech-Bench** (2025), Zhang et al. [pdf](https://arxiv.org/abs/2506.21875) - 面向端到端 Speech LLM 的真实场景评测基准，以 query-aware 方法覆盖多类语音特有现象与真实聊天任务。
-- **VoxEval** (2025), Huang et al. [pdf](https://arxiv.org/abs/2501.04962) [code](https://github.com/dreamtheater123/VoxEval) - Spoken LM 评测基准（SpeechQA）。
-- **SLAM-LLM** (2026), Chen et al. [pdf](https://arxiv.org/abs/2601.09385) [code](https://github.com/X-LANCE/SLAM-LLM) - 语音/语言/音频/音乐多模态 LLM 训练框架。
+- **VoxEval** (2025), Wenqian Cui et al. [pdf](https://arxiv.org/abs/2501.04962) [code](https://github.com/dreamtheater123/VoxEval) - Spoken LM 评测基准（SpeechQA）。
+- **SLAM-LLM** (2026), Ziyang Ma et al. [pdf](https://arxiv.org/abs/2601.09385) [code](https://github.com/X-LANCE/SLAM-LLM) - 语音/语言/音频/音乐多模态 LLM 训练框架。
 - **SALMONN-omni** (2025), Bytedance [pdf](https://arxiv.org/html/2505.17060v1) - 单模型全双工 Speech LLM（无需 codec 注入）。
-- **SpiRit-LM** (2025), TACL, Hassid et al. [pdf](https://arxiv.org/abs/2402.05755) [code](https://github.com/facebookresearch/spiritlm) - 语音与文本 token 交错训练的 SpeechLM。
-- **VoiceBench** (2024), Wang et al. [pdf](https://arxiv.org/abs/2410.17196) [code](https://github.com/MatthewCYM/VoiceBench) - LLM 语音助手评测基准。
+- **SpiRit-LM** (2025), Tu Anh Nguyen et al. [pdf](https://arxiv.org/abs/2402.05755) [code](https://github.com/facebookresearch/spiritlm) - 语音与文本 token 交错训练的 SpeechLM。
+- **VoiceBench** (2024), Yiming Chen et al. [pdf](https://arxiv.org/abs/2410.17196) [code](https://github.com/MatthewCYM/VoiceBench) - LLM 语音助手评测基准。
 - **Moshi** (2024), Kyutai [pdf](https://arxiv.org/abs/2410.00037) [code](https://github.com/kyutai-labs/moshi) - 实时全双工语音对话 Speech-Text 基础模型。
-- **Language Model Can Listen While Speaking** (2024), Chen et al. [pdf](https://arxiv.org/abs/2408.02622) - 让 SpeechLM 支持“边说边听”的全双工建模。
+- **Language Model Can Listen While Speaking** (2024), Ziyang Ma et al. [pdf](https://arxiv.org/abs/2408.02622) - 让 SpeechLM 支持“边说边听”的全双工建模。
 - **MSLM-S2ST** (2024), [pdf](https://arxiv.org/abs/2403.12408) - 多任务 decoder-only SpeechLM：无文本 S2ST 与说话人风格保持。
 - **LTU** (2024), Gong et al. [pdf](https://arxiv.org/abs/2305.10790) [code](https://github.com/YuanGongND/ltu) - 具备感知与推理能力的音频/语音 LLM（ICLR 2024）。
 - **SALMONN** (2024), Bytedance [pdf](https://arxiv.org/abs/2310.13289) [code](https://github.com/bytedance/SALMONN) - 通用听觉能力的多模态LLM。
