@@ -9,8 +9,8 @@ on:
 jobs:
   check-links:
     runs-on: ubuntu-latest
-    # Never block other workflows; a red run flags broken links for maintainers
-    continue-on-error: true
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout
@@ -33,7 +33,7 @@ jobs:
           # (shields.io returns 403 to CI, arxiv.org rate-limits aggressively)
           lycheeVersion: "v0.18.1"
           token: ${{ secrets.GITHUB_TOKEN }}
-          # Report broken links as a failed (red) run; continue-on-error keeps it non-blocking
+          # A red run means the report needs review; the workflow is not a required PR check
           fail: true
 
       - name: Upload link report
