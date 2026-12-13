@@ -662,7 +662,7 @@
 - [LibriTTS](https://www.openslr.org/60/) - 由 LibriSpeech 有声书材料衍生的约 585 小时、24 kHz 英语多说话人朗读语料，按句切分并提供原始与规整文本，面向 TTS 研究（CC BY 4.0）。
 - [Hi-Fi Multi-Speaker English TTS Dataset (Hi-Fi TTS)](https://www.openslr.org/109/) - 基于 LibriVox 有声书与 Project Gutenberg 文本的英语多说话人 TTS 语料：10 名说话人、约 291.6 小时（每人至少 17 小时）、44.1 kHz 采样（CC BY 4.0）。
 - [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) - 基于 Common Voice 的大规模语音翻译语料，覆盖 21 种语言到英语、英语到 15 种语言，约 2,880 小时、7.8 万说话人。许可记录不一致：GitHub 仓库标注 CC0-1.0，而 Hugging Face 数据集卡片元数据为 CC BY-NC 4.0，商用前需确认。
-- [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) ![stars](https://img.shields.io/github/stars/wenet-e2e/WenetSpeech.svg?cacheSeconds=86400) - 多领域普通话语料，1 万小时以上，来自 YouTube 与播客，转写由 OCR/ASR 生成并带置信度标注；下载需申请密码（CC BY 4.0）。
+- [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) ![stars](https://img.shields.io/github/stars/wenet-e2e/WenetSpeech.svg?cacheSeconds=86400) - 多领域普通话语料，共 2.24 万小时，其中 1 万小时以上为标注语音，来自 YouTube 与播客，转写由 OCR/ASR 生成并带置信度标注；下载需申请密码（CC BY 4.0）。
 - [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) - CHiME-8 NOTSOFAR-1 远场会议语料：315 场约 6 分钟的会议、覆盖 30 个会议室，按 CC BY 4.0 提供多通道与单通道开发集，并配套 MIT 基线系统。
 - [WenetSpeech4TTS](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS) - 由 WenetSpeech 重新切分、重新转写并按质量过滤得到的 12,800 小时普通话 TTS 语料，按质量分档发布，附 VALL-E 与 NaturalSpeech 2 基线；数据集卡的 CC BY 4.0 元数据与“仅限非商业研究”的使用条款并存。
 - [MAGICDATA Mandarin Chinese Read Speech Corpus](https://www.openslr.org/68/) - 1,080 位母语者录制的 755 小时普通话朗读语音，转写准确率高于 98%，含训练/开发/测试集与说话人元数据，许可为 CC BY-NC-ND 4.0。
