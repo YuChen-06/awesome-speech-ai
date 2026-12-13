@@ -664,6 +664,18 @@
 - [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) - 基于 Common Voice 的大规模语音翻译语料，覆盖 21 种语言到英语、英语到 15 种语言，约 2,880 小时、7.8 万说话人。许可记录不一致：GitHub 仓库标注 CC0-1.0，而 Hugging Face 数据集卡片元数据为 CC BY-NC 4.0，商用前需确认。
 - [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) ![stars](https://img.shields.io/github/stars/wenet-e2e/WenetSpeech.svg?cacheSeconds=86400) - 多领域普通话语料，1 万小时以上，来自 YouTube 与播客，转写由 OCR/ASR 生成并带置信度标注；下载需申请密码（CC BY 4.0）。
 - [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) - CHiME-8 NOTSOFAR-1 远场会议语料：315 场约 6 分钟的会议、覆盖 30 个会议室，按 CC BY 4.0 提供多通道与单通道开发集，并配套 MIT 基线系统。
+- [WenetSpeech4TTS](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS) - 由 WenetSpeech 重新切分、重新转写并按质量过滤得到的 12,800 小时普通话 TTS 语料，按质量分档发布，附 VALL-E 与 NaturalSpeech 2 基线；数据集卡的 CC BY 4.0 元数据与“仅限非商业研究”的使用条款并存。
+- [MAGICDATA Mandarin Chinese Read Speech Corpus](https://www.openslr.org/68/) - 1,080 位母语者录制的 755 小时普通话朗读语音，转写准确率高于 98%，含训练/开发/测试集与说话人元数据，许可为 CC BY-NC-ND 4.0。
+- [KeSpeech](https://github.com/KeSpeech/KeSpeech) ![stars](https://img.shields.io/github/stars/KeSpeech/KeSpeech.svg?cacheSeconds=86400) - 覆盖普通话及八种官话次方言，27,237 位说话人、约 1,542 小时；采用自定义许可，仅限非商业使用、禁止再分发且不允许演绎。
+- [Multilingual TEDx](https://www.openslr.org/100/) - 八种源语言的 TEDx 演讲，句子级对齐转写与目标语言译文，提供多向平行开发/测试集用于 ASR 与语音翻译（CC BY-NC-ND 4.0）。
+- [VoxLingua107](https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/) - 覆盖 107 种语言、共 6,628 小时的 YouTube 自动采集语音，用于语种识别，另含 33 种语言、1,609 条经志愿者核验的开发集。
+- [VoxBlink2](https://voxblink2.github.io/) - 约 1,000 万条标注语音、11 万余名真实场景说话人（项目页称约 1.6 万小时），并提供开集说话人识别基准；仅发布 YouTube 链接、时间戳与标签。
+- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) ![stars](https://img.shields.io/github/stars/google-research-datasets/cvss.svg?cacheSeconds=86400) - 基于 Common Voice 与 CoVoST 2 的 21 语种到英语语音翻译语料，提供统一音色（CVSS-C）与音色迁移（CVSS-T）两种目标语音，各约 1,900 小时，采用 CC BY 4.0 许可。
+- [Europarl-ST](https://www.mllp.upv.es/europarl-st/) - 2008–2012 年欧洲议会辩论，覆盖九种语言、72 个语音翻译方向；v1.1 新增罗马尼亚语、波兰语、荷兰语以及 train-noisy 数据集。
+- [The People's Speech](https://huggingface.co/datasets/MLCommons/peoples_speech) - 三万小时英文对话语音语料，自带转写文本，以 CC BY-SA（含 CC BY 子集）许可允许学术与商业使用。
+- [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) - 5,000 小时专业转写的英文财报电话会议语音，转写为完整格式化文本（含大小写与标点），需接受 Kensho 条款、限非商业使用。
+- [ICSI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/icsi/) - 约 70 小时多通道近讲会议录音，附逐字转写、对话行为与语音质量标注，以 CC BY 4.0 公开发布。
+- [AISHELL-2](https://www.aishelltech.com/aishell_2) - 1,000 小时 iOS 录制的清晰普通话朗读语音，另含 Android 与麦克风通道的开发/测试集，学术免费并提供工业级 ASR 配方。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -749,6 +761,8 @@
 - [MIVAS Bench](https://github.com/bluejay-ai-dev/mivas-bench) ![stars](https://img.shields.io/github/stars/bluejay-ai-dev/mivas-bench.svg?cacheSeconds=86400) - MIT 许可的基准，将语音到语音模型放入医疗、法律和客服等多智能体行业工作流，用确定性验证器评分工具使用、转接路径和最终数据库状态。
 - [AudioBench](https://github.com/AudioLLMs/AudioBench) ![stars](https://img.shields.io/github/stars/AudioLLMs/AudioBench.svg?cacheSeconds=86400) - 面向音频大模型的评测框架与基准，覆盖语音、音频场景与声音理解，聚合 50+ 数据集并提供公开榜单；源码为 CC BY-NC（非商业），各数据集沿用各自条款。
 - [NVIDIA NeMo Voice Agent](https://github.com/NVIDIA-NeMo/labs-Voice-Agent) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/labs-Voice-Agent.svg?cacheSeconds=86400) - Apache-2.0 的 NVIDIA NeMo 框架：用 Nemotron 等开放模型跑 WebSocket 语音 Agent（流式 ASR、话轮结束检测、TTS、说话人分离），并附带语音 Agent 评测工具，含 4 个基准套件（eva_airline、tau2_airline、tau2_retail、tau2_telecom）共 328 个场景。
+- [AIR-Bench](https://github.com/OFA-Sys/AIR-Bench) ![stars](https://img.shields.io/github/stars/OFA-Sys/AIR-Bench.svg?cacheSeconds=86400) - 面向大型音频语言模型的音频指令基准：19 项基础任务（约 1.9 万道单选）与 2,000 条开放式对话实例，由 GPT-4 类裁判打分；代码采用 Apache-2.0。
+- [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) ![stars](https://img.shields.io/github/stars/dynamic-superb/dynamic-superb.svg?cacheSeconds=86400) - 面向通用语音语言模型的协作式指令基准，按阶段扩展（Phase-2 含 180 项任务），并开放社区贡献新任务。
 
 ## 语音大模型与实时系统
 
@@ -885,6 +899,7 @@
 - **wav2vec 2.0** (2020), Baevski et al. [pdf](https://arxiv.org/abs/2006.11477) [code](https://github.com/facebookresearch/fairseq) - 自监督语音预训练基线，用于表征学习.
 - **data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language** (2022), Baevski et al. [pdf](https://arxiv.org/abs/2202.03555) - 自监督框架，在语音、视觉与文本上用同一目标预测被掩码输入的隐层表征。
 - **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - 将对比学习与掩码语言建模结合，预训练用于 ASR 的语音表征。
+- **wav2vec: Unsupervised Pre-training for Speech Recognition** (2019), Schneider et al. [pdf](https://arxiv.org/abs/1904.05862) - 最早的 wav2vec 论文，通过对比预测未来音频采样学习语音表示并微调用于 ASR，奠定了后续 wav2vec 2.0 的自监督路线。
 
 </details>
 
@@ -936,6 +951,13 @@
 - **Parallel WaveGAN: A Fast Waveform Generation Model Based on Generative Adversarial Networks with Multi-Resolution Spectrogram Losses** (2019), Yamamoto et al. [pdf](https://arxiv.org/abs/1910.11480) [code](https://github.com/kan-bayashi/ParallelWaveGAN) - 结合多分辨率 STFT 损失的 GAN 并行波形生成方法，去除自回归采样。
 - **HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis** (2020), Kong et al. [pdf](https://arxiv.org/abs/2010.05646) [code](https://github.com/jik876/hifi-gan) - 使用多周期与多尺度判别器的 GAN 声码器，实现高效高保真语音合成。
 - **WaveGlow: A Flow-based Generative Network for Speech Synthesis** (2018), Prenger et al. [pdf](https://arxiv.org/abs/1811.00002) [code](https://github.com/NVIDIA/waveglow) - 基于流的生成式声码器，用单一网络将梅尔频谱映射为原始音频。
+- **Glow-TTS: A Generative Flow for Text-to-Speech via Monotonic Alignment Search** (2020), Kim et al. [pdf](https://arxiv.org/abs/2005.11129) [code](https://github.com/jaywalnut310/glow-tts) - 使用单调对齐搜索训练的流式 TTS，可并行快速合成且无需外部对齐。
+- **NaturalSpeech: End-to-End Text to Speech Synthesis with Human-Level Quality** (2022), Tan et al. [pdf](https://arxiv.org/abs/2205.04421) - 结合变分自编码、双向先验/后验建模与可微时长模型的端到端 TTS。
+- **DiffWave: A Versatile Diffusion Model for Audio Synthesis** (2020), Kong et al. [pdf](https://arxiv.org/abs/2009.09761) [code](https://github.com/lmnt-com/diffwave) - 用于条件与非条件波形生成的非自回归扩散模型。
+- **WaveGrad: Estimating Gradients for Waveform Generation** (2020), Chen et al. [pdf](https://arxiv.org/abs/2009.00713) - 以梅尔频谱为条件、基于梯度估计的扩散波形生成器。
+- **BigVGAN: A Universal Neural Vocoder with Large-Scale Training** (2022), Lee et al. [pdf](https://arxiv.org/abs/2206.04658) [code](https://github.com/NVIDIA/BigVGAN) - 采用周期激活与抗混叠表示的大规模训练 GAN 声码器，可零样本泛化。
+- **Neural Source-Filter Waveform Models for Statistical Parametric Speech Synthesis** (2019), Wang et al. [pdf](https://arxiv.org/abs/1904.12088) [code](https://github.com/nii-yamagishilab/project-NN-Pytorch-scripts) - 把正弦激励源与滤波网络分离的源-滤波神经声码器，可对基频与谱包络做可解释的控制。
+- **AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing** (2026), Ma et al. [pdf](https://arxiv.org/abs/2609.08936) [code](https://github.com/Tencent-Hunyuan/AuK) - 以自然语言指令统一零样本语音生成与内容、副语言、声学编辑，在多模态大模型条件下训练整流流模型，使用约 195 万小时监督数据。
 
 </details>
 
@@ -1001,6 +1023,13 @@
 - **End-to-End Neural Speaker Diarization with Self-attention** (2019), Fujita et al. [pdf](https://arxiv.org/abs/1909.06247) [code](https://github.com/hitachi-speech/EEND) - 使用自注意力的端到端神经说话人分离，直接预测说话人活动，替代聚类流水线。
 - **Speaker Recognition from Raw Waveform with SincNet** (2018), Ravanelli et al. [pdf](https://arxiv.org/abs/1808.00158) [code](https://github.com/mravanelli/SincNet) - 在首层使用参数化 sinc 带通滤波器，直接从原始波形进行说话人识别。
 - **WenetSpeech: A 10000+ Hours Multi-Domain Mandarin Corpus for Speech Recognition** (2021), Zhang et al. [pdf](https://arxiv.org/abs/2110.03370) [code](https://github.com/wenet-e2e/WenetSpeech) - 发布 1 万小时以上多领域普通话语料，含 OCR/ASR 辅助标注、置信度过滤与识别基线。
+- **Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks** (2006), Graves et al. [pdf](https://doi.org/10.1145/1143844.1143891) - 提出 CTC，通过对齐路径边缘化，使循环网络可直接标注未分割序列。
+- **Deep Speech 2: End-to-End Speech Recognition in English and Mandarin** (2015), Amodei et al. [pdf](https://arxiv.org/abs/1512.02595) - 使用 CTC、批归一化与大规模数据训练的英汉端到端循环 ASR 系统。
+- **Jasper: An End-to-End Convolutional Neural Acoustic Model** (2019), Li et al. [pdf](https://arxiv.org/abs/1904.03288) - 结合残差与稠密连接的深层卷积声学模型，用于端到端语音识别。
+- **QuartzNet: Deep Automatic Speech Recognition with 1D Time-Channel Separable Convolutions** (2019), Kriman et al. [pdf](https://arxiv.org/abs/1910.10261) - 使用一维时间-通道可分离卷积的卷积 ASR 架构，在保持精度的同时减少参数量。
+- **Target-Speaker Voice Activity Detection: A Novel Approach for Multi-Speaker Diarization in a Dinner Party Scenario** (2020), Medennikov et al. [pdf](https://arxiv.org/abs/2005.07272) - TS-VAD 用目标说话人模型估计每位注册说话人的活动区间，可处理聚类流程难以应对的严重重叠语音。
+- **Mega-ASR: Towards In-the-wild^2 Speech Recognition via Scaling up Real-world Acoustic Simulation** (2026), Xie et al. [pdf](https://arxiv.org/abs/2605.19833) [code](https://github.com/xzf-thu/Mega-ASR) - 构建覆盖 54 种复合声学场景的 Voices-in-the-Wild-2M 模拟语料，并以渐进式声学到语义微调与 WER 门控策略优化训练 ASR，应对真实失真语音。
+- **X-Vectors: Robust DNN Embeddings for Speaker Recognition** (2018), Snyder et al. [pdf](https://doi.org/10.1109/ICASSP.2018.8461375) - 提出使用 TDNN 与统计池化训练的 x-vector 说话人嵌入，并结合数据增强提升验证鲁棒性。
 
 </details>
 
@@ -1021,6 +1050,9 @@
 - **Seamless: Multilingual Expressive and Streaming Speech Translation** (2023), Meta AI [pdf](https://arxiv.org/abs/2312.05187) [code](https://github.com/facebookresearch/seamless_communication) - SeamlessM4T v2 以及富表现力和流式翻译模型，面向多语言语音翻译。
 - **CoVoST 2 and Massively Multilingual Speech-to-Text Translation** (2020), Wang et al. [pdf](https://arxiv.org/abs/2007.10310) [code](https://github.com/facebookresearch/covost) - 发布 CoVoST 2：基于 Common Voice 的大规模多语种语音翻译语料，覆盖 21 种语言到英语、英语到 15 种语言，并给出多语种语音翻译基线。
 - **Quality-Aware Self-Correcting Speech Translation on an Edge Device** (2026), Farooq et al. [pdf](https://arxiv.org/abs/2610.07545) [code](https://github.com/surrey-nlp/speech-translation_edge_device) - 在 Jetson Nano 上完全离线的语音到语音翻译流程：用质量估计门控触发第二轮解码（QE 重排、MBR 或约束束搜索），无需重训练即可纠正低质量译文。
+- **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - 发布 CVSS 语音到语音翻译语料，提供统一音色与音色迁移两种目标语音，并给出 21 种语言到英语的多语种直接式与级联式 S2ST 基线。
+- **Europarl-ST: A Multilingual Corpus for Speech Translation of Parliamentary Debates** (2020), Iranzo-Sánchez et al. [pdf](https://arxiv.org/abs/1911.03167) - 从欧洲议会辩论构建覆盖九种语言、72 个方向的语音翻译语料，并给出级联与端到端基线。
+- **MuST-C: A Multilingual Speech Translation Corpus** (2019), Di Gangi et al. [pdf](https://aclanthology.org/N19-1202/) - 基于 TED 演讲构建的英语到八种语言语音翻译语料，提供句级对齐音频与转写。
 
 </details>
 
@@ -1064,6 +1096,10 @@
 - **Conv-TasNet: Surpassing Ideal Time-Frequency Magnitude Masking for Speech Separation** (2019), Luo et al. [pdf](https://arxiv.org/abs/1809.07454) [code](https://github.com/naplab/Conv-TasNet) - 全卷积时域语音分离网络：用可学习的编码器、分离器与解码器替代 STFT 幅度掩蔽，直接估计每个说话人的波形。
 - **Attention is All You Need in Speech Separation** (2021), Subakan et al. [pdf](https://arxiv.org/abs/2010.13154) [code](https://github.com/speechbrain/speechbrain) - 提出 SepFormer：不依赖 RNN、用多尺度注意力建模短时与长时依赖的 Transformer 分离模型；官方实现在 SpeechBrain 工具包中。
 - **Separate Anything You Describe** (2024), Liu et al. [pdf](https://arxiv.org/abs/2308.05037) [code](https://github.com/Audio-AGI/AudioSep) - AudioSep：面向开放域语言查询音频分离的基础模型，在大规模多模态数据上训练，并在开放域音频概念上评测。
+- **DCCRN: Deep Complex Convolution Recurrent Network for Phase-Aware Speech Enhancement** (2020), Hu et al. [pdf](https://arxiv.org/abs/2008.00264) [code](https://github.com/wangtianrui/DCCRN) - 复值卷积循环网络，同时增强幅度与相位以进行语音降噪。
+- **Music Source Separation in the Waveform Domain** (2019), Défossez et al. [pdf](https://arxiv.org/abs/1911.13254) [code](https://github.com/facebookresearch/demucs) - Demucs：波形域编码器-解码器结合 biLSTM 的音乐源分离模型，并与频谱基线比较。
+- **PASE: Leveraging the Phonological Prior of WavLM for Low-Hallucination Generative Speech Enhancement** (2025), Rong et al. [pdf](https://arxiv.org/abs/2511.13300) [code](https://github.com/cisco-open/pase) - 将 WavLM 蒸馏为去噪专家，并用其音系先验驱动双流声码器，显著降低生成式增强中的语言与音色幻觉。
+- **StuPASE: Towards Low-Hallucination Studio-Quality Generative Speech Enhancement** (2026), Rong et al. [pdf](https://arxiv.org/abs/2603.09234) [code](https://github.com/cisco-open/pase) - 把 PASE 的 GAN 模块换成流匹配并以干声目标微调，在保持低幻觉的同时把感知质量提升到录音棚级。
 
 </details>
 
@@ -1129,6 +1165,12 @@
 - **SoundStream: An End-to-End Neural Audio Codec** (2021), Zeghidour et al. [pdf](https://arxiv.org/abs/2107.03312) - 端到端神经音频编解码器：全卷积编解码器加残差矢量量化，单个模型通过量化器 dropout 可在 3-18 kbps 工作，其离散 token 是后续语音语言模型分词器的基础。
 - **D2: High-Capability Full-Duplex Spoken Language Models from Half-Duplex Backbones** (2026), Chang et al. [pdf](https://arxiv.org/abs/2610.17124) [code](https://d2-duplex-demo.github.io/) - Dialogue-to-Duplex 通过流式表示蒸馏与监督微调，把预训练半双工语音语言模型改造成全双工模型，并在 Qwen3-Omni 与 LLaMA-Omni 2 上研究分块大小的影响。
 - **Beyond Voice Activity: Robust Turn-Taking Prediction for Full-Duplex Speech Interaction with Real User Conversations** (2026), Liu et al. [pdf](https://arxiv.org/abs/2612.10891) - RoCS-Turn 以 160 毫秒步长结合用户对话上下文与声学特征预测“继续听”或“接管”状态，训练数据来自真实用户对话的因果感知标注。
+- **High Fidelity Neural Audio Compression** (2022), Défossez et al. [pdf](https://arxiv.org/abs/2210.13438) [code](https://github.com/facebookresearch/encodec) - EnCodec：结合残差矢量量化与熵编码的流式神经音频编解码器，用于高保真压缩。
+- **High-Fidelity Audio Compression with Improved RVQGAN** (2023), Kumar et al. [pdf](https://arxiv.org/abs/2306.06546) [code](https://github.com/descriptinc/descript-audio-codec) - Descript Audio Codec 改进残差矢量量化，实现高保真低码率音频压缩。
+- **DualCodec: A Low-Frame-Rate, Semantically-Enhanced Neural Audio Codec for Speech Generation** (2025), Li et al. [pdf](https://arxiv.org/abs/2505.13000) [code](https://github.com/jiaqili3/DualCodec) - 并行编码自监督表示与波形两路信息，使首层码本在低帧率下仍保持语义性，从而提升基于语言模型的语音生成效率。
+- **ESDCodec: Ultra-Low Bitrate Speech Codec with Enhanced Semantic Disentanglement and Subband Decoding** (2026), Xu et al. [pdf](https://arxiv.org/abs/2611.14043) [code](https://github.com/vspeech/ESDCodec) - 以冻结随机码本配合子带条件解码器，实现 0.85 kbps 的语音编码，并同时提升基于语言模型的语音生成。
+- **ZipCodec: Ultra-Low-Frame-Rate Streaming Speech Coding** (2026), Della Libera et al. [pdf](https://arxiv.org/abs/2609.11642) [code](https://github.com/lucadellalib/zipcodec) - 以 WavLM 蒸馏、Transformer 编码器与标量球面量化器实现 6.25 Hz、0.80 kbps 的流式编码（理论延迟 160 ms），并可在消费级 CPU 上实时推理。
+- **AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent** (2026), Li et al. [pdf](https://arxiv.org/abs/2612.13684) [code](https://github.com/AmphionTeam/AmphionLive) - 开源全双工语音智能体的技术报告：常开语音前端对接异步 LLM 后端，每 80 ms 决策轮次与打断，并发布 EmiliaDuplex 语料。
 
 </details>
 

@@ -20103,8 +20103,7 @@
           "scope": "Repository (dataset landing page, no training code)",
           "terms": "MIT",
           "sources": [
-            "https://github.com/HLTSingapore/Emotional-Speech-Data",
-            "https://api.github.com/repos/HLTSingapore/Emotional-Speech-Data"
+            "https://github.com/HLTSingapore/Emotional-Speech-Data"
           ],
           "note": "The MIT licence covers the repository contents only, not the audio."
         },
@@ -24346,6 +24345,427 @@
           "scope": "Baseline checkpoints not distributed with the dataset card",
           "terms": null,
           "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "WenetSpeech4TTS audio and annotations",
+          "terms": "Non-commercial research access; dataset card metadata says CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS"
+          ],
+          "note": "Access terms and the CC BY 4.0 metadata conflict; confirm before use."
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/68/",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "MAGICDATA Mandarin Chinese Read Speech Corpus audio and annotations",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://www.openslr.org/68/"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/KeSpeech/KeSpeech",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "KeSpeech audio and annotations",
+          "terms": "Custom non-commercial licence; no redistribution or adaptation",
+          "sources": [
+            "https://github.com/KeSpeech/KeSpeech"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/100/",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Multilingual TEDx audio and annotations",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://www.openslr.org/100/"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VoxLingua107 audio and annotations",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/"
+          ],
+          "note": "Copyright in the source videos remains with their owners."
+        }
+      ]
+    },
+    {
+      "url": "https://voxblink2.github.io/",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "VoxBlink2 audio and annotations",
+          "terms": "Annotation-only release; source YouTube terms apply",
+          "sources": [
+            "https://voxblink2.github.io/"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google-research-datasets/cvss",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Corpus preparation code and baselines",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/google-research-datasets/cvss"
+          ],
+          "note": "Repository licence recorded for the preparation code and manifests."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "CVSS (Massively Multilingual Speech-to-Speech Translation Corpus) audio and annotations",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/google-research-datasets/cvss",
+            "https://arxiv.org/abs/2201.03713"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.mllp.upv.es/europarl-st/",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Europarl-ST audio and annotations",
+          "terms": null,
+          "sources": [
+            "https://www.mllp.upv.es/europarl-st/"
+          ],
+          "note": "The download page states no licence; European Parliament source-material terms apply."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/MLCommons/peoples_speech",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "The People's Speech audio and annotations",
+          "terms": "CC-BY-SA-4.0 (with a CC-BY subset)",
+          "sources": [
+            "https://huggingface.co/datasets/MLCommons/peoples_speech"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/kensho/spgispeech",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "SPGISpeech audio and annotations",
+          "terms": "Kensho terms; non-commercial use",
+          "sources": [
+            "https://huggingface.co/datasets/kensho/spgispeech"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://groups.inf.ed.ac.uk/ami/icsi/",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "ICSI Meeting Corpus audio and annotations",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://groups.inf.ed.ac.uk/ami/icsi/"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.aishelltech.com/aishell_2",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "AISHELL-2 audio and annotations",
+          "terms": "Free for academic use; application required",
+          "sources": [
+            "https://www.aishelltech.com/aishell_2"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OFA-Sys/AIR-Bench",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Corpus preparation code and baselines",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OFA-Sys/AIR-Bench#license"
+          ],
+          "note": "README declares Apache-2.0; no standalone LICENSE file was present."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "AIR-Bench audio and annotations",
+          "terms": null,
+          "sources": [
+            "https://github.com/OFA-Sys/AIR-Bench"
+          ],
+          "note": "Benchmark audio and annotations have no separate licence statement in the repository."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/dynamic-superb/dynamic-superb",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Corpus preparation code and baselines",
+          "terms": null,
+          "sources": [
+            "https://github.com/dynamic-superb/dynamic-superb"
+          ],
+          "note": "No licence file or licence section found."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Dynamic-SUPERB audio and annotations",
+          "terms": null,
+          "sources": [
+            "https://github.com/dynamic-superb/dynamic-superb"
+          ],
+          "note": "Contributed tasks keep their own terms."
         }
       ]
     }
