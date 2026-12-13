@@ -9,6 +9,7 @@
 | Add live captions | [Streaming ASR](../README.md#asr--real-time--streaming) | Time the first and final text; check how often partial text changes. |
 | Identify who spoke | [Speaker diarization](../README.md#asr--speaker-diarization) | Test overlapping speech and short backchannels; report diarization error rate with the collar used. |
 | Label emotion in speech | [Speech emotion recognition](../README.md#speech-emotion-recognition) | Fix the label set and language first; categorical and dimensional outputs are not interchangeable. |
+| Translate speech | [Speech translation](../README.md#asr--speech-translation) | Decide whether you need text or synthesized speech; check latency separately from translation quality. |
 | Build a voice assistant | [Turn-taking](../README.md#speech-llm--turn-taking--ecosystem-components) | Try a long pause, a quick “mm-hm,” and an interruption. Check for false cutoffs. |
 | Build a full-duplex agent | [Full-duplex systems](../README.md#speech-llm--full-duplex-dialogue-systems) | Check whether the model emits audio, whether it can be interrupted, and what runs locally. |
 | Fix a recording | [Audio enhancement](../README.md#audio-enhancement) | Decide whether the problem is noise, echo, or another speaker. |
