@@ -10,11 +10,14 @@
     "lint:awesome": "awesome-lint README.md",
     "check:readme-structure": "node scripts/check-readme-structure.mjs",
     "check:readme-entries": "node scripts/check-readme-entries.mjs",
+    "check:papers": "node scripts/check-papers.mjs",
     "check:public-boundary": "node scripts/check-public-boundary.mjs",
     "render:offline-speech": "node scripts/sync-offline-chinese-speech.mjs --write",
     "check:offline-speech": "node scripts/sync-offline-chinese-speech.mjs --check",
     "check:license-audit": "node scripts/check-license-audit.mjs",
-    "validate": "node scripts/validate-maintenance.mjs"
+    "validate": "node scripts/validate-maintenance.mjs",
+    "render:license-summary": "node scripts/render-license-summary.mjs",
+    "check:license-summary": "node scripts/render-license-summary.mjs --check"
   },
   "devDependencies": {
     "awesome-lint": "^2.2.3"

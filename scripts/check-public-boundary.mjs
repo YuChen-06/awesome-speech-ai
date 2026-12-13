@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 
-const privatePathPattern = /^(?:\.codex\/|\.playwright-mcp\/|\.claude\/|RULES\.md$|lychee(?:\/|[-.]))/;
+const privatePathPattern = /^(?:\.codex\/|\.playwright-mcp\/|\.claude\/|\.references\/|RULES\.md$|lychee(?:\/|[-.]))/;
 
 function gitLines(args) {
   return execFileSync('git', args, { encoding: 'utf8' })

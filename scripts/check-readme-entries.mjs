@@ -1,7 +1,12 @@
 import { readFile } from 'node:fs/promises';
 
 const files = ['README.md', 'README.zh.md'];
-const entryPattern = /^- \[([^\]]+)\]\(([^)]+)\)/;
+const entryPattern = /^- \[([^\]]+)\]\((https?:\/\/[^)]+)\)/;
+
+const archived = await readFile('docs/archived.md', 'utf8');
+const archivedUrls = new Set(
+  archived.split(/\r?\n/).map((line) => line.match(entryPattern)?.[2]?.trim().toLowerCase()).filter(Boolean),
+);
 
 for (const file of files) {
   const text = await readFile(file, 'utf8');
@@ -15,11 +20,16 @@ for (const file of files) {
     }
 
     const title = match[1].trim().toLowerCase();
-    const url = match[2].trim().toLowerCase();
+    const url = match[2].trim().toLowerCase().replace(/#.*$/u, '').replace(/\/+$/u, '');
     const lineNumber = index + 1;
 
     byTitle.set(title, [...(byTitle.get(title) ?? []), lineNumber]);
     byUrl.set(url, [...(byUrl.get(url) ?? []), lineNumber]);
+
+    if (archivedUrls.has(url)) {
+      console.error(`Archived resource is listed again in ${file}:${lineNumber}: ${url}`);
+      process.exitCode = 1;
+    }
   }
 
   const titleDuplicates = [...byTitle.entries()].filter(([, lines]) => lines.length > 1);

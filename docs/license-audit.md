@@ -1,6 +1,6 @@
 # Third-party license audit / 第三方许可核对
 
-[Machine-readable audit records / 机器可读核对记录](license-audit.json)
+[Machine-readable audit records / 机器可读核对记录](license-audit.json) · [Generated per-entry summary / 自动生成的逐条摘要](license-summary.md)
 
 ## What is covered
 
