@@ -24609,7 +24609,7 @@
           "kind": "data",
           "status": "declared",
           "scope": "The People's Speech audio and annotations",
-          "terms": "CC-BY-SA-4.0 (with a CC-BY subset)",
+          "terms": "Mixed CC-BY and CC-BY-SA variants (2.0 through 4.0)",
           "sources": [
             "https://huggingface.co/datasets/MLCommons/peoples_speech"
           ]
