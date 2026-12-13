@@ -225,7 +225,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Thonburian Whisper](https://github.com/biodatlab/thonburian-whisper) | MIT | Apache-2.0 | Not reviewed | — |
 | [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [gipformer](https://github.com/ggroup-ai-lab/gipformer) | Unclear | MIT | Not reviewed | — |
-| [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) | Apache-2.0 | Apache-2.0 | Unclear | — |
+| [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) | Apache-2.0 | Apache-2.0 | Per-subset terms (dataset card licence: other) † | — |
 | [inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter) | MIT | Unclear | Not reviewed | — |
 | [Silero VAD](https://github.com/snakers4/silero-vad) | MIT | MIT | Not reviewed | — |
 | [WebRTC VAD](https://github.com/wiseman/py-webrtcvad) | Python wrapper: MIT; Bundled WebRTC C VAD under cbits/webrtc: BSD-3-Clause | Not reviewed | Not reviewed | — |
