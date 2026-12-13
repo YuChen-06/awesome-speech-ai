@@ -15,6 +15,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [Mimic 3](https://github.com/MycroftAI/mimic3) - Local neural text-to-speech engine that is no longer maintained; upstream recommends Piper.
 - [VALL-E X](https://github.com/Plachtaa/VALL-E-X) - Zero-shot TTS reproduction (unofficial) supporting cross-lingual voice cloning.
+- [Supertonic](https://github.com/supertone-oss-archive/supertonic) - On-device ONNX text-to-speech; the official repository was archived in 2026 and the published weights remain on Hugging Face.
 
 ### Voice Cloning
 
@@ -53,6 +54,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [Mimic 3](https://github.com/MycroftAI/mimic3) - 已停止维护的本地神经语音合成引擎；上游推荐使用 Piper。
 - [VALL-E X](https://github.com/Plachtaa/VALL-E-X) - 零样本 TTS 复现（非官方），支持跨语言语音克隆。
+- [Supertonic](https://github.com/supertone-oss-archive/supertonic) - 端侧 ONNX 文本转语音；官方仓库已于 2026 年归档，已发布权重仍保留在 Hugging Face。
 
 ### 声音克隆
 
