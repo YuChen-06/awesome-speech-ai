@@ -10,6 +10,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [fairseq](https://github.com/facebookresearch/fairseq) - Sequence modeling toolkit that includes common speech SSL implementations (e.g., wav2vec 2.0 / HuBERT).
 - [UniSpeech](https://github.com/microsoft/UniSpeech) - Microsoft speech SSL research codebase (UniSpeech / UniSpeech-SAT); archived upstream in 2024.
+- [SpeechT5](https://github.com/microsoft/SpeechT5) - Unified speech-text pretraining codebase; the repository was archived in 2024, while the paper and published checkpoints remain available.
 
 ### Text-to-Speech (TTS)
 
@@ -49,6 +50,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [fairseq](https://github.com/facebookresearch/fairseq) - 序列建模工具箱，包含常用语音 SSL 实现（如 wav2vec 2.0 / HuBERT）。
 - [UniSpeech](https://github.com/microsoft/UniSpeech) - 微软语音自监督研究代码库（UniSpeech / UniSpeech-SAT）；上游已于 2024 年归档。
+- [SpeechT5](https://github.com/microsoft/SpeechT5) - 统一的语音-文本预训练代码库；仓库已于 2024 年归档，论文与已发布检查点仍可用。
 
 ### 文本转语音 TTS
 
