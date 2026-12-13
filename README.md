@@ -405,6 +405,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [MeanVC2](https://github.com/ASLP-lab/MeanVC2) - Streaming zero-shot voice converter using conditional flow matching, reporting 110 ms end-to-end latency at 40 ms chunks with an 18M-parameter model.
 - [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) - Real-time streaming voice conversion for speaker anonymization, conditioned on a reference utterance, with released training code and checkpoints.
 - [kNN-VC](https://github.com/bshall/knn-vc) - Training-free any-to-any voice conversion that matches WavLM features to target-speaker frames and resynthesizes with HiFi-GAN; three checkpoints are published in GitHub releases (MIT code).
+- [FreeVC](https://github.com/OlaWod/FreeVC) - Text-free one-shot voice conversion using WavLM content features and a VITS-style decoder, with training code and separately hosted pretrained checkpoints (MIT code).
 
 ### Voice Cloning > Few-Shot Fine-tuning
 
@@ -707,6 +708,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [ST-CMDS](https://www.openslr.org/38) - Mandarin corpus with 855 speakers and 102,600 utterances released for non-commercial use under CC BY-NC-ND 4.0.
 - [JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - Single-speaker Japanese TTS corpus of about 10 hours; audio is limited to research and personal use with separate commercial contact, while text components carry their own terms.
 - [JVS Corpus](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - Japanese multi-speaker corpus of about 30 hours from 100 professional speakers, covering normal, whisper, and falsetto styles; audio and text have separate terms.
+- [Primewords Chinese Corpus Set 1](https://www.openslr.org/47) - 100 hours of Mandarin read speech with transcripts, released by Shanghai Primewords under CC BY-NC-ND 4.0.
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -1118,6 +1120,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **AUTOVC: Zero-Shot Voice Style Transfer with Only Autoencoder Loss** (2019), Qian et al. [pdf](https://arxiv.org/abs/1905.05879) [code](https://github.com/auspicious3000/autovc) - Autoencoder-based any-to-any voice conversion that separates content from speaker style through a bottleneck and a pretrained speaker encoder, without parallel data.
 - **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - StarGAN-based many-to-many voice conversion that shares one generator across speaker pairs and conditions it on target speaker attributes.
 - **Voice Conversion With Just Nearest Neighbors** (2023), Baas et al. [pdf](https://arxiv.org/abs/2305.18975) [code](https://github.com/bshall/knn-vc) - Training-free voice conversion that replaces WavLM features of the source with nearest-neighbour frames from the target speaker and resynthesizes with a HiFi-GAN vocoder.
+- **FreeVC: Towards High-Quality Text-Free One-Shot Voice Conversion** (2023), Li et al. [pdf](https://arxiv.org/abs/2210.15418) [code](https://github.com/OlaWod/FreeVC) - One-shot voice conversion without text annotations, combining WavLM content features with a VITS-based decoder and a data augmentation strategy.
 
 </details>
 

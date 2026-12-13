@@ -25970,6 +25970,67 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://www.openslr.org/47",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific code released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Primewords Chinese Corpus Set 1 audio and transcripts",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://www.openslr.org/47"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OlaWod/FreeVC",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FreeVC training and inference code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/OlaWod/FreeVC/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "OneDrive-hosted pretrained FreeVC checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/OlaWod/FreeVC#readme"
+          ],
+          "note": "The repository licence covers code; checkpoint assets carry no separate licence statement."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "VCTK and other training/evaluation speech",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
