@@ -177,6 +177,7 @@
 - [Distil-Whisper](https://github.com/huggingface/distil-whisper) ![stars](https://img.shields.io/github/stars/huggingface/distil-whisper.svg?cacheSeconds=86400) - Distilled Whisper variants that are about 6x faster and 50% smaller within 1% WER.
 - [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) - Open-weight 2B English ASR model (Qwen3-ASR architecture, CC BY-NC 4.0) with 5.52% Open ASR v1.16.3 average WER and BF16, GGUF, ONNX, and MLX weights.
 - [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - Speech recognition model with prompt-selectable speaker-attributed transcription or word-level timestamps (Apache-2.0 weights).
+- [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) - NVIDIA speech-augmented language model that pairs a FastConformer encoder with a Qwen decoder for English transcription, released with NeMo inference code.
 
 ### ASR > Real-time / Streaming
 
@@ -194,6 +195,7 @@
 - [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - Streaming English transcription and simultaneous speech-to-text translation from English to Japanese, German, or Russian, and from Japanese to English.
 - [sys2txt](https://github.com/Joe-Heffer/sys2txt) ![stars](https://img.shields.io/github/stars/Joe-Heffer/sys2txt.svg?cacheSeconds=86400) - Linux CLI for local Whisper transcription of system audio through PulseAudio or PipeWire, in one shot or in chunks.
 - [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - Cache-aware RNN-T streaming recognition for 32 language locales out of the box and eight more with fine-tuning (OpenMDW-1.1 weights).
+- [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - Streaming speech-to-text family with a 1B English-French model at 0.5 s delay and a 2.6B English model, built on Mimi audio tokens and semantic VAD.
 
 ### ASR > On-Device / Edge
 

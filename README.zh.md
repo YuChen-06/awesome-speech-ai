@@ -177,6 +177,7 @@
 - [Distil-Whisper](https://github.com/huggingface/distil-whisper) ![stars](https://img.shields.io/github/stars/huggingface/distil-whisper.svg?cacheSeconds=86400) - Whisper 蒸馏版本，速度约快 6 倍、体积减半，WER 差距在 1% 以内。
 - [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) - 2B 参数英语语音识别开放权重模型（Qwen3-ASR 架构，CC BY-NC 4.0），在 Open ASR v1.16.3 上取得 5.52% 平均 WER，提供 BF16、GGUF、ONNX 与 MLX 权重。
 - [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - 支持通过提示词切换带说话人标签的转写或词级时间戳（权重为 Apache-2.0）。
+- [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) - NVIDIA 语音增强语言模型，将 FastConformer 编码器与 Qwen 解码器结合用于英语转写，并提供 NeMo 推理代码。
 
 ### ASR > 实时/流式
 
@@ -194,6 +195,7 @@
 - [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - 支持英语流式转写，以及英译日、德、俄和日译英的同声语音到文本翻译。
 - [sys2txt](https://github.com/Joe-Heffer/sys2txt) ![stars](https://img.shields.io/github/stars/Joe-Heffer/sys2txt.svg?cacheSeconds=86400) - 通过 PulseAudio 或 PipeWire 捕获 Linux 系统音频并用本地 Whisper 转写的命令行工具，支持一次性或分段转写。
 - [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - 带缓存的 RNN-T 流式语音识别模型，32 个语言区域可直接转写，另有 8 个需微调（权重为 OpenMDW-1.1）。
+- [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - 流式语音转写模型系列：1B 英法双语模型延迟 0.5 秒，另有 2.6B 英语模型，基于 Mimi 音频 token 与语义 VAD。
 
 ### ASR > 端侧优化
 

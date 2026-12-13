@@ -21974,6 +21974,73 @@
           "terms": null
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/kyutai/stt-1b-en_fr",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "delayed-streams-modeling training and inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "stt-1b-en_fr and stt-2.6b-en checkpoints",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/stt-1b-en_fr"
+          ],
+          "note": "Publisher model card declares CC BY 4.0 for the weights."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training audio",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/canary-qwen-2.5b",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NeMo toolkit inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NVIDIA-NeMo/NeMo/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "canary-qwen-2.5b checkpoint",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/nvidia/canary-qwen-2.5b"
+          ],
+          "note": "Publisher model card declares CC BY 4.0 for this release."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training corpora listed on the model card",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/nvidia/canary-qwen-2.5b"
+          ],
+          "note": "The card lists many public and proprietary corpora; their terms were not audited here."
+        }
+      ]
     }
   ]
 }
