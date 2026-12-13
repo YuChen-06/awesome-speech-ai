@@ -8,14 +8,16 @@ Use the upstream project, paper, or release as the main link. Add a second offic
 
 For regular catalog additions, add a [license audit record](docs/license-audit.md) in the same PR. Check the specific code, weights, data, or access terms; if the sources conflict, record what they say. Do not fill an unknown field with the repository license. Remove the matching record when dropping an entry.
 
+After changing the ledger, run `npm run render:license-summary` and commit [the generated summary](docs/license-summary.md). Do not edit that file by hand.
+
 ## Write both entries
 
 ```markdown
-- [Project Name](https://github.com/owner/repo) ![stars](https://img.shields.io/github/stars/owner/repo.svg?cacheSeconds=86400) - One concrete sentence.
+- [Project Name](https://github.com/owner/repo) - One concrete sentence.
 - **Paper Title** (Year), Authors et al. [pdf](link) [code](optional)
 ```
 
-Use badges only for GitHub repositories, not papers, websites, or model and dataset cards. Start descriptions with a capital letter in English. Mark archived projects `(archived)`.
+Keep catalog entries text-only; do not add per-entry star or download badges. Start descriptions with a capital letter in English. Mark archived projects `(archived)`.
 
 Make additions, removals, and moves in both READMEs together. Keep their section order and primary URLs aligned. Discuss a new section in an issue first; then update both headings, the Contents lists for level-two sections, and `zhToCanonical` in [the structure check](scripts/check-readme-structure.mjs).
 

@@ -1,5 +1,5 @@
 name: Suggest an entry
-description: Propose an open-source Speech AI project, model, dataset, or paper for the list.
+description: Propose a publicly released Speech AI project, model, dataset, or paper for the list.
 title: "[Entry] "
 labels: ["enhancement"]
 body:

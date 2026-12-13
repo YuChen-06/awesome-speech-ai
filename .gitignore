@@ -54,3 +54,6 @@ lychee/
 
 # Local-only rules
 RULES.md
+
+# Local reference repositories
+.references/

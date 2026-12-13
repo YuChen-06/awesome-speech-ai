@@ -17,4 +17,4 @@
 
 ## Before reusing a release
 
-Check the exact release in the [license audit](license-audit.md). Code, weights, voices and training data can have different terms.
+Check the exact release in the [license summary](license-summary.md) and the [audit method](license-audit.md). Code, weights, voices and training data can have different terms.

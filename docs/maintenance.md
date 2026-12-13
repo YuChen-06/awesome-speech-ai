@@ -16,7 +16,14 @@ Run `npm run render:offline-speech` and commit the options file with both Markdo
 
 ## License records
 
-Keep release evidence in the [license ledger](license-audit.md), not in duplicate tables.
+Keep release evidence in the [license ledger](license-audit.md), not in duplicate tables. The user-facing [license summary](license-summary.md) is generated from the ledger and the English README:
+
+```sh
+npm run render:license-summary
+npm run check:license-summary
+```
+
+The validation run checks that the generated summary is current.
 
 ## After merging
 

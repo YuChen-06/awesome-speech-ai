@@ -1,10 +1,17 @@
-# Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![quality](https://github.com/YuChen-06/awesome-speech-ai/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/YuChen-06/awesome-speech-ai/actions/workflows/quality.yml)
 
-- 简体中文 | [English](./README.md)
+简体中文 | [English](./README.md)
 
-> 收录语音转写、语音合成和音频修复工具，也整理相关模型、数据集与论文。
+> 面向本地推理、研究复现与实时语音系统的 Speech AI 工具、模型、框架、数据集与论文目录。
 
-[按任务选工具](docs/catalog-guide.zh.md) · [中文离线语音](docs/offline-chinese-speech.zh.md) · [第三方许可核对](docs/license-audit.md)
+目录同时收录公开代码、已发布权重与研究发布物；部分条目带非商业、仅限研究或需申请访问等条款。目录本身为 CC0-1.0，第三方代码、权重、数据与访问条件各自独立，统一记录在[许可台账](docs/license-audit.md)。
+
+| 想做什么           | 从这里开始                                       |
+| -------------- | ------------------------------------------- |
+| 按任务选工具         | [场景指南](docs/catalog-guide.zh.md)            |
+| 离线运行普通话或中英混说语音 | [中文离线语音](docs/offline-chinese-speech.zh.md) |
+| 查代码、权重、数据或访问条款 | [许可摘要](docs/license-summary.md)             |
+| 查看已移除或停止维护的项目  | [归档目录](docs/archived.md)                    |
 
 ## Contents
 
@@ -25,19 +32,19 @@
 
 ### 端到端工具箱
 
-- [ESPnet](https://github.com/espnet/espnet) ![stars](https://img.shields.io/github/stars/espnet/espnet.svg?cacheSeconds=86400) - 端到端语音处理工具箱（ASR/TTS/翻译/增强）。
-- [FunASR](https://github.com/modelscope/FunASR) ![stars](https://img.shields.io/github/stars/modelscope/FunASR.svg?cacheSeconds=86400) - 端到端语音工具箱，覆盖 ASR、VAD、标点恢复、说话人分段与部署流程。
-- [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Speech.svg?cacheSeconds=86400) - NVIDIA Speech AI 框架（训练+部署：ASR/TTS/说话人等）。
-- [SpeechBrain](https://github.com/speechbrain/speechbrain) ![stars](https://img.shields.io/github/stars/speechbrain/speechbrain.svg?cacheSeconds=86400) - 基于 PyTorch 的语音工具箱（ASR/说话人/增强/分离等）。
-- [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) ![stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleSpeech.svg?cacheSeconds=86400) - 语音工具箱，覆盖 ASR/TTS/说话人/KWS，提供 recipes 与部署工具。
-- [Izwi](https://github.com/izwi-ai/izwi) ![stars](https://img.shields.io/github/stars/izwi-ai/izwi.svg?cacheSeconds=86400) - 本地语音工具箱，支持转写、说话人分段和语音合成，并提供可自托管的 OpenAI 兼容 API。
-- [audio.cpp](https://github.com/0xShug0/audio.cpp) ![stars](https://img.shields.io/github/stars/0xShug0/audio.cpp.svg?cacheSeconds=86400) - 基于 C++ 和 ggml 的本地语音推理框架，支持语音识别、合成和活动检测（代码为 Apache-2.0，模型许可各异）。
-- [SLAM-LLM](https://github.com/X-LANCE/SLAM-LLM) ![stars](https://img.shields.io/github/stars/X-LANCE/SLAM-LLM.svg?cacheSeconds=86400) - 面向语音、音频与音乐大模型的训练推理框架，提供 ASR、语音翻译与语音到语音模型配方。
+- [ESPnet](https://github.com/espnet/espnet) - 端到端语音处理工具箱（ASR/TTS/翻译/增强）。
+- [FunASR](https://github.com/modelscope/FunASR) - 端到端语音工具箱，覆盖 ASR、VAD、标点恢复、说话人分段与部署流程。
+- [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA Speech AI 框架（训练+部署：ASR/TTS/说话人等）。
+- [SpeechBrain](https://github.com/speechbrain/speechbrain) - 基于 PyTorch 的语音工具箱（ASR/说话人/增强/分离等）。
+- [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) - 语音工具箱，覆盖 ASR/TTS/说话人/KWS，提供 recipes 与部署工具。
+- [Izwi](https://github.com/izwi-ai/izwi) - 本地语音工具箱，支持转写、说话人分段和语音合成，并提供可自托管的 OpenAI 兼容 API。
+- [audio.cpp](https://github.com/0xShug0/audio.cpp) - 基于 C++ 和 ggml 的本地语音推理框架，支持语音识别、合成和活动检测（代码为 Apache-2.0，模型许可各异）。
+- [SLAM-LLM](https://github.com/X-LANCE/SLAM-LLM) - 面向语音、音频与音乐大模型的训练推理框架，提供 ASR、语音翻译与语音到语音模型配方。
 
 ### 自监督预训练
 
-- [S3PRL](https://github.com/s3prl/s3prl) ![stars](https://img.shields.io/github/stars/s3prl/s3prl.svg?cacheSeconds=86400) - 自监督语音预训练与表征学习工具链。
-- [WavLM（UniLM 仓库内）](https://github.com/microsoft/unilm/tree/master/wavlm) ![stars](https://img.shields.io/github/stars/microsoft/unilm.svg?cacheSeconds=86400) - WavLM 相关代码与资源（位于 UniLM 仓库）。
+- [S3PRL](https://github.com/s3prl/s3prl) - 自监督语音预训练与表征学习工具链。
+- [WavLM（UniLM 仓库内）](https://github.com/microsoft/unilm/tree/master/wavlm) - WavLM 相关代码与资源（位于 UniLM 仓库）。
 - [HuBERT (HF checkpoints)](https://huggingface.co/facebook/hubert-large-ls960-ft) - 在 LibriSpeech 960 小时上微调的 HuBERT-Large 语音识别检查点，通过 Transformers 分发；基础模型为掩码预测语音编码器。
 - [wav2vec 2.0 (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self) - 在 LibriSpeech 960 小时上自训练并微调为英语 ASR 的 wav2vec2-large 检查点，可用于 Transformers 流水线。
 - [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) - 300M 跨语言 wav2vec 2.0 编码器，在多语种音频上预训练，可用于低资源 ASR、翻译与说话人任务微调。
@@ -48,158 +55,158 @@
 
 ### TTS > 基础模型
 
-- [Chatterbox](https://github.com/resemble-ai/chatterbox) ![stars](https://img.shields.io/github/stars/resemble-ai/chatterbox.svg?cacheSeconds=86400) - Resemble AI 开源的 TTS 模型族，支持多语言、零样本克隆与副语言标签控制。
-- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) ![stars](https://img.shields.io/github/stars/idiap/coqui-ai-TTS.svg?cacheSeconds=86400) - 由 Idiap 维护的 Coqui 语音合成工具分支，支持训练和推理（代码为 MPL-2.0，模型许可证各异）。
-- [Bark](https://github.com/suno-ai/bark) ![stars](https://img.shields.io/github/stars/suno-ai/bark.svg?cacheSeconds=86400) - 文本提示驱动的语音/音频生成模型。
-- [StyleTTS 2](https://github.com/yl4579/StyleTTS2) ![stars](https://img.shields.io/github/stars/yl4579/StyleTTS2.svg?cacheSeconds=86400) - 基于 style diffusion + adversarial training 的 TTS 实现。
-- [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) ![stars](https://img.shields.io/github/stars/neonbjb/tortoise-tts.svg?cacheSeconds=86400) - 多说话人 TTS 参考实现（推理速度相对较慢）。
-- [Amphion](https://github.com/open-mmlab/Amphion) ![stars](https://img.shields.io/github/stars/open-mmlab/Amphion.svg?cacheSeconds=86400) - 音频/音乐/语音生成工具箱，含多种 TTS 配方和模型。
-- [CosyVoice](https://github.com/QwenAudio/CosyVoice) ![stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice.svg?cacheSeconds=86400) - 基于 LLM 的多语言/流式 TTS 全栈（训练/推理/部署）。
-- [Parler-TTS](https://github.com/huggingface/parler-tts) ![stars](https://img.shields.io/github/stars/huggingface/parler-tts.svg?cacheSeconds=86400) - 自然语言提示控制的 TTS 实现。
-- [MeloTTS](https://github.com/myshell-ai/MeloTTS) ![stars](https://img.shields.io/github/stars/myshell-ai/MeloTTS.svg?cacheSeconds=86400) - 多语言 TTS 库。
-- [Fish Speech](https://github.com/fishaudio/fish-speech) ![stars](https://img.shields.io/github/stars/fishaudio/fish-speech.svg?cacheSeconds=86400) - 多语言表现力语音合成工具；当前代码和 Drama 3 权重的许可文件是自定义社区协议，S2-Pro 权重另用研究协议。
-- [KittenTTS](https://github.com/KittenML/KittenTTS) ![stars](https://img.shields.io/github/stars/KittenML/KittenTTS.svg?cacheSeconds=86400) - 适合 CPU 运行的 TTS 库，提供 KittenTTS 2 Mini、Nano 和 Pico 多语种 ONNX 模型（仓库代码为 Apache-2.0；模型条款需分别核对，完整 KittenTTS 2 权重采用 Stellon Labs Community License）。
-- [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) ![stars](https://img.shields.io/github/stars/canopyai/orpheus-tts.svg?cacheSeconds=86400) - 基于 Llama-3b 的 TTS，支持情感控制与流式推理.
-- [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTSD.svg?cacheSeconds=86400) - 长时对话语音生成模型，支持多说话人表达式合成与零样本语音克隆。
-- [CSM](https://github.com/SesameAILabs/csm) ![stars](https://img.shields.io/github/stars/SesameAILabs/csm.svg?cacheSeconds=86400) - Sesame 对话式语音生成模型，基于文本与语音上下文，采用 Llama 主干和 Mimi 音频解码器。
-- [Dia](https://github.com/nari-labs/dia) ![stars](https://img.shields.io/github/stars/nari-labs/dia.svg?cacheSeconds=86400) - Nari Labs 1.6B TTS 模型，支持带音频条件与非语言标签的多说话人对话生成。
-- [Kokoro](https://github.com/hexgrad/kokoro) ![stars](https://img.shields.io/github/stars/hexgrad/kokoro.svg?cacheSeconds=86400) - 轻量级 82M 开放权重 TTS 模型与推理库，采用 Apache 许可，适合高效部署。
-- [Higgs Audio](https://github.com/boson-ai/higgs-audio) ![stars](https://img.shields.io/github/stars/boson-ai/higgs-audio.svg?cacheSeconds=86400) - Boson AI 文本-音频基础模型，支持富表现力 TTS、多说话人对话与零样本音色克隆。
-- [MegaTTS3](https://github.com/bytedance/MegaTTS3) ![stars](https://img.shields.io/github/stars/bytedance/MegaTTS3.svg?cacheSeconds=86400) - 字节跳动轻量级扩散 Transformer TTS，支持口音强度控制与零样本音色克隆。
-- [FireRedTTS-1S](https://github.com/FireRedTeam/FireRedTTS) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedTTS.svg?cacheSeconds=86400) - 仓库默认分支上的可流式 LLM TTS 系统；原 FireRedTTS v1 代码保留在独立分支。
-- [OuteTTS](https://github.com/edwko/OuteTTS) ![stars](https://img.shields.io/github/stars/edwko/OuteTTS.svg?cacheSeconds=86400) - 纯语言模型 TTS，支持音色克隆，提供 llama.cpp / Transformers / vLLM 等推理后端。
-- [Llasa](https://github.com/zhenye234/LLaSA_training) ![stars](https://img.shields.io/github/stars/zhenye234/LLaSA_training.svg?cacheSeconds=86400) - 基于 LLaMA 与单码本 X-Codec2 token 的 TTS，研究训练与推理阶段的计算扩展。
-- [SoulX-Podcast](https://github.com/Soul-AILab/SoulX-Podcast) ![stars](https://img.shields.io/github/stars/Soul-AILab/SoulX-Podcast.svg?cacheSeconds=86400) - 多说话人、多方言的播客式长对话语音生成。
-- [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) ![stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio-EditX.svg?cacheSeconds=86400) - 3B 参数大模型音频编辑模型，可编辑情感、说话风格与副语言特征，并支持零样本 TTS。
-- [Inflect v3](https://github.com/owenawsong/Inflect) ![stars](https://img.shields.io/github/stars/owenawsong/Inflect.svg?cacheSeconds=86400) - 面向本地推理的轻量英语语音合成模型族，提供三种模型规模，Mini 支持 CPU 和 CUDA。
-- [Ninada](https://github.com/hemanth/ninada) ![stars](https://img.shields.io/github/stars/hemanth/ninada.svg?cacheSeconds=86400) - 支持古典梵语、印度英语及另外十种印度语言的本地 ONNX 语音合成模型，提供浏览器、Node.js 和 Python 运行方式。
-- [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) ![stars](https://img.shields.io/github/stars/ekambrar100/Libra-TTS.svg?cacheSeconds=86400) - 基于 Qwen3-TTS 蒸馏，支持 16 种语言和 8 种预设音色，可通过 ONNX、MLX 或 CUDA 本地推理（权重为 Apache-2.0）。
-- [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) ![stars](https://img.shields.io/github/stars/lowkeytea/scyllasband.svg?cacheSeconds=86400) - 本地可控语音合成模型，提供 14 种预设音色，支持多语言朗读和按乐谱合成英语歌唱。
-- [tiny-voca](https://github.com/n4ze3m/tiny-voca) ![stars](https://img.shields.io/github/stars/n4ze3m/tiny-voca.svg?cacheSeconds=86400) - 拥有 450 万参数的美式英语 TTS，提供两种合成音色，支持 CPU 和浏览器推理并公开训练方案。
+- [Chatterbox](https://github.com/resemble-ai/chatterbox) - Resemble AI 开源的 TTS 模型族，支持多语言、零样本克隆与副语言标签控制。
+- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) - 由 Idiap 维护的 Coqui 语音合成工具分支，支持训练和推理（代码为 MPL-2.0，模型许可证各异）。
+- [Bark](https://github.com/suno-ai/bark) - 文本提示驱动的语音/音频生成模型。
+- [StyleTTS 2](https://github.com/yl4579/StyleTTS2) - 基于 style diffusion + adversarial training 的 TTS 实现。
+- [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) - 多说话人 TTS 参考实现（推理速度相对较慢）。
+- [Amphion](https://github.com/open-mmlab/Amphion) - 音频/音乐/语音生成工具箱，含多种 TTS 配方和模型。
+- [CosyVoice](https://github.com/QwenAudio/CosyVoice) - 基于 LLM 的多语言/流式 TTS 全栈（训练/推理/部署）。
+- [Parler-TTS](https://github.com/huggingface/parler-tts) - 自然语言提示控制的 TTS 实现。
+- [MeloTTS](https://github.com/myshell-ai/MeloTTS) - 多语言 TTS 库。
+- [Fish Speech](https://github.com/fishaudio/fish-speech) - 多语言表现力语音合成工具；当前代码和 Drama 3 权重的许可文件是自定义社区协议，S2-Pro 权重另用研究协议。
+- [KittenTTS](https://github.com/KittenML/KittenTTS) - 适合 CPU 运行的 TTS 库，提供 KittenTTS 2 Mini、Nano 和 Pico 多语种 ONNX 模型（仓库代码为 Apache-2.0；模型条款需分别核对，完整 KittenTTS 2 权重采用 Stellon Labs Community License）。
+- [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) - 基于 Llama-3b 的 TTS，支持情感控制与流式推理.
+- [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) - 长时对话语音生成模型，支持多说话人表达式合成与零样本语音克隆。
+- [CSM](https://github.com/SesameAILabs/csm) - Sesame 对话式语音生成模型，基于文本与语音上下文，采用 Llama 主干和 Mimi 音频解码器。
+- [Dia](https://github.com/nari-labs/dia) - Nari Labs 1.6B TTS 模型，支持带音频条件与非语言标签的多说话人对话生成。
+- [Kokoro](https://github.com/hexgrad/kokoro) - 轻量级 82M 开放权重 TTS 模型与推理库，采用 Apache 许可，适合高效部署。
+- [Higgs Audio](https://github.com/boson-ai/higgs-audio) - Boson AI 文本-音频基础模型，支持富表现力 TTS、多说话人对话与零样本音色克隆。
+- [MegaTTS3](https://github.com/bytedance/MegaTTS3) - 字节跳动轻量级扩散 Transformer TTS，支持口音强度控制与零样本音色克隆。
+- [FireRedTTS-1S](https://github.com/FireRedTeam/FireRedTTS) - 仓库默认分支上的可流式 LLM TTS 系统；原 FireRedTTS v1 代码保留在独立分支。
+- [OuteTTS](https://github.com/edwko/OuteTTS) - 纯语言模型 TTS，支持音色克隆，提供 llama.cpp / Transformers / vLLM 等推理后端。
+- [Llasa](https://github.com/zhenye234/LLaSA_training) - 基于 LLaMA 与单码本 X-Codec2 token 的 TTS，研究训练与推理阶段的计算扩展。
+- [SoulX-Podcast](https://github.com/Soul-AILab/SoulX-Podcast) - 多说话人、多方言的播客式长对话语音生成。
+- [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) - 3B 参数大模型音频编辑模型，可编辑情感、说话风格与副语言特征，并支持零样本 TTS。
+- [Inflect v3](https://github.com/owenawsong/Inflect) - 面向本地推理的轻量英语语音合成模型族，提供三种模型规模，Mini 支持 CPU 和 CUDA。
+- [Ninada](https://github.com/hemanth/ninada) - 支持古典梵语、印度英语及另外十种印度语言的本地 ONNX 语音合成模型，提供浏览器、Node.js 和 Python 运行方式。
+- [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) - 基于 Qwen3-TTS 蒸馏，支持 16 种语言和 8 种预设音色，可通过 ONNX、MLX 或 CUDA 本地推理（权重为 Apache-2.0）。
+- [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) - 本地可控语音合成模型，提供 14 种预设音色，支持多语言朗读和按乐谱合成英语歌唱。
+- [tiny-voca](https://github.com/n4ze3m/tiny-voca) - 拥有 450 万参数的美式英语 TTS，提供两种合成音色，支持 CPU 和浏览器推理并公开训练方案。
 - [MagpieTTS Multilingual 357M](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) - NVIDIA 多语言语音合成模型，覆盖 12 种语言和 5 种预设音色，支持长文本合成（权重采用 NVIDIA Open Model License）。
-- [FireRedTTS3](https://github.com/FireRedTeam/FireRedTTS3) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedTTS3.svg?cacheSeconds=86400) - 统一的语音生成与编辑模型，支持 24 种语言和 21 种中文方言的零样本克隆，以及指令引导的音色设计。
-- [dots.tts](https://github.com/studio-dots-ai/dots.tts) ![stars](https://img.shields.io/github/stars/studio-dots-ai/dots.tts.svg?cacheSeconds=86400) - 全连续 2B 参数自回归 TTS，基于 48 kHz AudioVAE，提供预训练、MeanFlow 蒸馏与流式检查点。
-- [ChatTTS](https://github.com/2noise/ChatTTS) ![stars](https://img.shields.io/github/stars/2noise/ChatTTS.svg?cacheSeconds=86400) - 面向对话场景的中英文 TTS，可建模笑声、停顿和语气词等韵律特征；代码为 AGPL-3.0，发布权重限非商业使用。
-- [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) ![stars](https://img.shields.io/github/stars/litagin02/Style-Bert-VITS2.svg?cacheSeconds=86400) - 日文 Bert-VITS2 变体，通过 BERT 条件控制情感强度，含训练代码、ONNX 转换与 CPU 推理。
-- [Silero Models](https://github.com/snakers4/silero-models) ![stars](https://img.shields.io/github/stars/snakers4/silero-models.svg?cacheSeconds=86400) - 面向 CPU 的多语言 TTS，支持 PyTorch Hub 与 pip 调用，含俄语重音处理和 CIS/印度语种音色。
-- [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) ![stars](https://img.shields.io/github/stars/Aratako/Irodori-TTS.svg?cacheSeconds=86400) - 日语流匹配 TTS（在 DACVAE 隐变量上使用整流流 DiT），v5-Small 支持文本描述音色设计、参考音频克隆，单次最长生成 60 秒。
+- [FireRedTTS3](https://github.com/FireRedTeam/FireRedTTS3) - 统一的语音生成与编辑模型，支持 24 种语言和 21 种中文方言的零样本克隆，以及指令引导的音色设计。
+- [dots.tts](https://github.com/studio-dots-ai/dots.tts) - 全连续 2B 参数自回归 TTS，基于 48 kHz AudioVAE，提供预训练、MeanFlow 蒸馏与流式检查点。
+- [ChatTTS](https://github.com/2noise/ChatTTS) - 面向对话场景的中英文 TTS，可建模笑声、停顿和语气词等韵律特征；代码为 AGPL-3.0，发布权重限非商业使用。
+- [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - 日文 Bert-VITS2 变体，通过 BERT 条件控制情感强度，含训练代码、ONNX 转换与 CPU 推理。
+- [Silero Models](https://github.com/snakers4/silero-models) - 面向 CPU 的多语言 TTS，支持 PyTorch Hub 与 pip 调用，含俄语重音处理和 CIS/印度语种音色。
+- [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) - 日语流匹配 TTS（在 DACVAE 隐变量上使用整流流 DiT），v5-Small 支持文本描述音色设计、参考音频克隆，单次最长生成 60 秒。
 - [Maya-1](https://huggingface.co/maya-research/maya1) - 33 亿参数的 Llama 式 TTS 模型，根据文本与自然语言音色描述预测 SNAC 24 kHz 音频码，模型仓库内含参考推理代码。
 
 ### TTS > 零样本/少样本
 
-- [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-TTS.svg?cacheSeconds=86400) - 开源 TTS 模型，支持语音克隆与流式/推理工具链.
-- [Zonos](https://github.com/Zyphra/Zonos) ![stars](https://img.shields.io/github/stars/Zyphra/Zonos.svg?cacheSeconds=86400) - 开源多语言 TTS，表现力强。
-- [Index-TTS](https://github.com/index-tts/index-tts) ![stars](https://img.shields.io/github/stars/index-tts/index-tts.svg?cacheSeconds=86400) - 工业级可控零样本 TTS。
-- [VoxCPM](https://github.com/OpenBMB/VoxCPM) ![stars](https://img.shields.io/github/stars/OpenBMB/VoxCPM.svg?cacheSeconds=86400) - 无 tokenizer TTS：连续空间建模，5 秒语音克隆.
-- [GLM-TTS](https://github.com/zai-org/GLM-TTS) ![stars](https://img.shields.io/github/stars/zai-org/GLM-TTS.svg?cacheSeconds=86400) - 可控/情感表达零样本 TTS（多奖励 RL），支持流式推理.
-- [Sopro](https://github.com/samuel-vitorino/sopro) ![stars](https://img.shields.io/github/stars/samuel-vitorino/sopro.svg?cacheSeconds=86400) - 轻量级实时 TTS + 零样本语音克隆。
+- [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - 开源 TTS 模型，支持语音克隆与流式/推理工具链.
+- [Zonos](https://github.com/Zyphra/Zonos) - 开源多语言 TTS，表现力强。
+- [Index-TTS](https://github.com/index-tts/index-tts) - 工业级可控零样本 TTS。
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - 无 tokenizer TTS：连续空间建模，5 秒语音克隆.
+- [GLM-TTS](https://github.com/zai-org/GLM-TTS) - 可控/情感表达零样本 TTS（多奖励 RL），支持流式推理.
+- [Sopro](https://github.com/samuel-vitorino/sopro) - 轻量级实时 TTS + 零样本语音克隆。
 - [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - 支持 23 种语言的 0.6B 零样本 TTS 模型（此版本权重为 Apache-2.0）。
-- [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) ![stars](https://img.shields.io/github/stars/zeroweight-ai/ZeroTTS.svg?cacheSeconds=86400) - 面向越南语的零样本语音合成模型，支持 CPU 上的 ONNX 流式推理。
-- [VoiceCraft](https://github.com/jasonppy/VoiceCraft) ![stars](https://img.shields.io/github/stars/jasonppy/VoiceCraft.svg?cacheSeconds=86400) - 用于零样本语音编辑与 TTS 的 token infilling codec 语言模型；代码为 CC BY-NC-SA 4.0，发布权重采用非商业的 Coqui Public Model License。
-- [IndicF5](https://github.com/AI4Bharat/IndicF5) ![stars](https://img.shields.io/github/stars/AI4Bharat/IndicF5.svg?cacheSeconds=86400) - 面向 11 种印度语言的零样本 TTS，使用 1,417 小时印度语语音训练，需参考音频及其转写文本。
-- [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) ![stars](https://img.shields.io/github/stars/pnnbao97/VieNeu-TTS.svg?cacheSeconds=86400) - 越南语端侧 TTS，支持即时声音克隆、48 kHz 输出与 25 个预设音色；v3 Turbo 是最新开源版本（权重 Apache-2.0），v4 仅提供 API。
+- [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) - 面向越南语的零样本语音合成模型，支持 CPU 上的 ONNX 流式推理。
+- [VoiceCraft](https://github.com/jasonppy/VoiceCraft) - 用于零样本语音编辑与 TTS 的 token infilling codec 语言模型；代码为 CC BY-NC-SA 4.0，发布权重采用非商业的 Coqui Public Model License。
+- [IndicF5](https://github.com/AI4Bharat/IndicF5) - 面向 11 种印度语言的零样本 TTS，使用 1,417 小时印度语语音训练，需参考音频及其转写文本。
+- [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) - 越南语端侧 TTS，支持即时声音克隆、48 kHz 输出与 25 个预设音色；v3 Turbo 是最新开源版本（权重 Apache-2.0），v4 仅提供 API。
 
 ### TTS > 扩散/流匹配方法
 
-- [F5-TTS](https://github.com/SWivid/F5-TTS) ![stars](https://img.shields.io/github/stars/SWivid/F5-TTS.svg?cacheSeconds=86400) - 基于流匹配的语音合成（代码：MIT；官方预训练权重：CC BY-NC 4.0）。
-- [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) ![stars](https://img.shields.io/github/stars/shivammehta25/Matcha-TTS.svg?cacheSeconds=86400) - Conditional flow matching TTS（ICASSP 2024 官方实现）。
-- [Grad-TTS](https://github.com/WelkinYang/GradTTS) ![stars](https://img.shields.io/github/stars/WelkinYang/GradTTS.svg?cacheSeconds=86400) - 扩散式 TTS（Grad-TTS）PyTorch 实现.
-- [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) ![stars](https://img.shields.io/github/stars/naver-ai/RapFlow-TTS.svg?cacheSeconds=86400) - Interspeech 2025 官方 TTS 实现，采用改进的一致性 flow matching，以更少步数实现快速高保真合成。
+- [F5-TTS](https://github.com/SWivid/F5-TTS) - 基于流匹配的语音合成（代码：MIT；官方预训练权重：CC BY-NC 4.0）。
+- [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) - Conditional flow matching TTS（ICASSP 2024 官方实现）。
+- [Grad-TTS](https://github.com/WelkinYang/GradTTS) - 扩散式 TTS（Grad-TTS）PyTorch 实现.
+- [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) - Interspeech 2025 官方 TTS 实现，采用改进的一致性 flow matching，以更少步数实现快速高保真合成。
 
 ### TTS > 声码器
 
-- [HiFi-GAN](https://github.com/jik876/hifi-gan) ![stars](https://img.shields.io/github/stars/jik876/hifi-gan.svg?cacheSeconds=86400) - 基于 GAN 的神经声码器，高效生成高保真语音。
-- [BigVGAN](https://github.com/NVIDIA/BigVGAN) ![stars](https://img.shields.io/github/stars/NVIDIA/BigVGAN.svg?cacheSeconds=86400) - NVIDIA 大规模训练的通用神经声码器，对分布外音频鲁棒（ICLR 2023）。
-- [Vocos](https://github.com/gemelo-ai/vocos) ![stars](https://img.shields.io/github/stars/gemelo-ai/vocos.svg?cacheSeconds=86400) - 基于傅里叶频谱系数预测的神经声码器，快速且高质量。
-- [Parallel WaveGAN](https://github.com/kan-bayashi/ParallelWaveGAN) ![stars](https://img.shields.io/github/stars/kan-bayashi/ParallelWaveGAN.svg?cacheSeconds=86400) - 与 ESPnet 配方配套的 PyTorch 声码器代码库，实现 Parallel WaveGAN 以及 MelGAN、多频带 MelGAN、HiFi-GAN 和 StyleMelGAN，README 提供 LJSpeech 预训练检查点。
-- [MelGAN](https://github.com/descriptinc/melgan-neurips) ![stars](https://img.shields.io/github/stars/descriptinc/melgan-neurips.svg?cacheSeconds=86400) - Descript 官方 MelGAN 仓库，torch.hub 入口可直接加载 `linda_johnson` 与 `multi_speaker` 两个预训练声码器用于梅尔频谱反演。
-- [WaveGlow](https://github.com/NVIDIA/waveglow) ![stars](https://img.shields.io/github/stars/NVIDIA/waveglow.svg?cacheSeconds=86400) - NVIDIA 的基于流的梅尔频谱声码器，用单个非自回归网络生成波形；README 发布了基于 LJSpeech 的 256 通道检查点 `waveglow_256channels.pt`。
-- [WaveRNN](https://github.com/fatchord/WaveRNN) ![stars](https://img.shields.io/github/stars/fatchord/WaveRNN.svg?cacheSeconds=86400) - DeepMind WaveRNN 的 PyTorch 实现并附带 Tacotron 前端；仓库 `pretrained/` 目录内置两个 LJSpeech 预训练模型（80 万步的 MoL 输出 WaveRNN 与 18 万步的 Tacotron）。
-- [DiffWave](https://github.com/lmnt-com/diffwave) ![stars](https://img.shields.io/github/stars/lmnt-com/diffwave.svg?cacheSeconds=86400) - LMNT 的扩散声码器，提供可 pip 安装的包和 31 MB 的 22.05 kHz LJSpeech 检查点；README 称发布模型的实时因子为 0.87。
+- [HiFi-GAN](https://github.com/jik876/hifi-gan) - 基于 GAN 的神经声码器，高效生成高保真语音。
+- [BigVGAN](https://github.com/NVIDIA/BigVGAN) - NVIDIA 大规模训练的通用神经声码器，对分布外音频鲁棒（ICLR 2023）。
+- [Vocos](https://github.com/gemelo-ai/vocos) - 基于傅里叶频谱系数预测的神经声码器，快速且高质量。
+- [Parallel WaveGAN](https://github.com/kan-bayashi/ParallelWaveGAN) - 与 ESPnet 配方配套的 PyTorch 声码器代码库，实现 Parallel WaveGAN 以及 MelGAN、多频带 MelGAN、HiFi-GAN 和 StyleMelGAN，README 提供 LJSpeech 预训练检查点。
+- [MelGAN](https://github.com/descriptinc/melgan-neurips) - Descript 官方 MelGAN 仓库，torch.hub 入口可直接加载 `linda_johnson` 与 `multi_speaker` 两个预训练声码器用于梅尔频谱反演。
+- [WaveGlow](https://github.com/NVIDIA/waveglow) - NVIDIA 的基于流的梅尔频谱声码器，用单个非自回归网络生成波形；README 发布了基于 LJSpeech 的 256 通道检查点 `waveglow_256channels.pt`。
+- [WaveRNN](https://github.com/fatchord/WaveRNN) - DeepMind WaveRNN 的 PyTorch 实现并附带 Tacotron 前端；仓库 `pretrained/` 目录内置两个 LJSpeech 预训练模型（80 万步的 MoL 输出 WaveRNN 与 18 万步的 Tacotron）。
+- [DiffWave](https://github.com/lmnt-com/diffwave) - LMNT 的扩散声码器，提供可 pip 安装的包和 31 MB 的 22.05 kHz LJSpeech 检查点；README 称发布模型的实时因子为 0.87。
 
 ### TTS > 低延迟/实时
 
-- [Kyutai pocket-tts](https://github.com/kyutai-labs/pocket-tts) ![stars](https://img.shields.io/github/stars/kyutai-labs/pocket-tts.svg?cacheSeconds=86400) - CPU 友好的小型 TTS，适合端侧/低资源实时播放.
-- [Kyutai delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) ![stars](https://img.shields.io/github/stars/kyutai-labs/delayed-streams-modeling.svg?cacheSeconds=86400) - 延迟流建模（DSM）：统一流式 STT/TTS 框架.
-- [Kyutai unmute](https://github.com/kyutai-labs/unmute) ![stars](https://img.shields.io/github/stars/kyutai-labs/unmute.svg?cacheSeconds=86400) - 语音接口层，为文本 LLM 添加听/说能力.
-- [LLMVoX](https://github.com/mbzuai-oryx/LLMVoX) ![stars](https://img.shields.io/github/stars/mbzuai-oryx/LLMVoX.svg?cacheSeconds=86400) - 面向 LLM 输出的自回归流式 TTS，支持 multi-queue 连续生成，端到端延迟低至 300ms。
-- [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#moss-tts-realtime) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTS.svg?cacheSeconds=86400) - 面向低延迟语音 Agent 的多轮上下文感知实时流式 TTS，采用增量合成，TTFB 约 180ms。
-- [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeTTS.svg?cacheSeconds=86400) - 低延迟流式 TTS 库，封装多种本地与云端引擎。
+- [Kyutai pocket-tts](https://github.com/kyutai-labs/pocket-tts) - CPU 友好的小型 TTS，适合端侧/低资源实时播放.
+- [Kyutai delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) - 延迟流建模（DSM）：统一流式 STT/TTS 框架.
+- [Kyutai unmute](https://github.com/kyutai-labs/unmute) - 语音接口层，为文本 LLM 添加听/说能力.
+- [LLMVoX](https://github.com/mbzuai-oryx/LLMVoX) - 面向 LLM 输出的自回归流式 TTS，支持 multi-queue 连续生成，端到端延迟低至 300ms。
+- [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#moss-tts-realtime) - 面向低延迟语音 Agent 的多轮上下文感知实时流式 TTS，采用增量合成，TTFB 约 180ms。
+- [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) - 低延迟流式 TTS 库，封装多种本地与云端引擎。
 - [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - 单音色英语流式语音合成模型，支持本地 CPU、GPU 和浏览器推理。
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - 约 760 万参数的单音色土耳其语合成模型，支持本地 CPU 或浏览器推理。
-- [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) ![stars](https://img.shields.io/github/stars/gradium-ai/xn-ptts.svg?cacheSeconds=86400) - 面向 CPU 和浏览器的 Rust 流式英语 TTS 运行时（31M 英语权重为 Apache-2.0）。
-- [Flock Speech](https://github.com/flockspeech/flockspeech) ![stars](https://img.shields.io/github/stars/flockspeech/flockspeech.svg?cacheSeconds=86400) - 使用 ONNX 模型在 CPU 本地合成语音，提供两种美式英语音色，适用于旁白和对话。
-- [Paradee 8M](https://github.com/sahilmahendrakar/paradee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/paradee.svg?cacheSeconds=86400) - 基于 Kokoro-82M 蒸馏的轻量端侧模型，8.5 MB INT8 ONNX 权重支持四种语言和八种预设音色。
-- [sanoTTS](https://github.com/Ampixa/sanoTTS) ![stars](https://img.shields.io/github/stars/Ampixa/sanoTTS.svg?cacheSeconds=86400) - 微型端侧语音合成模型族，可在支持的 ESP32-S3 配置和浏览器 WebAssembly 中离线推理。
-- [Maya 2 Native](https://github.com/MayaResearch/maya2-native) ![stars](https://img.shields.io/github/stars/MayaResearch/maya2-native.svg?cacheSeconds=86400) - 支持 11 种印度语言和英语的流式 TTS，提供 20 种内置音色和 WebSocket 接口。
-- [canto-tts](https://github.com/typangaa/canto-tts) ![stars](https://img.shields.io/github/stars/typangaa/canto-tts.svg?cacheSeconds=86400) - 粤语（香港）TTS SDK，基于 ONNX Runtime 在 CPU 运行，使用粤拼音素输入和 0.1B MOSS-TTS-Nano 主干。
-- [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) ![stars](https://img.shields.io/github/stars/HoppouAI/Breeze-TTS-2.cpp.svg?cacheSeconds=86400) - Breeze TTS 2 的 C++/ggml 运行时，支持 GGUF 权重、Vulkan 或 CPU 推理、音色设计与克隆及流式 HTTP/WebSocket 服务。
-- [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) ![stars](https://img.shields.io/github/stars/thewh1teagle/kokoro-onnx.svg?cacheSeconds=86400) - Kokoro-82M 的 ONNX Runtime 实现，在 GitHub Release 发布约 300 MB 的 fp32 模型与约 80 MB 的量化模型，提供 pip 包，CPU 上接近实时。
+- [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) - 面向 CPU 和浏览器的 Rust 流式英语 TTS 运行时（31M 英语权重为 Apache-2.0）。
+- [Flock Speech](https://github.com/flockspeech/flockspeech) - 使用 ONNX 模型在 CPU 本地合成语音，提供两种美式英语音色，适用于旁白和对话。
+- [Paradee 8M](https://github.com/sahilmahendrakar/paradee) - 基于 Kokoro-82M 蒸馏的轻量端侧模型，8.5 MB INT8 ONNX 权重支持四种语言和八种预设音色。
+- [sanoTTS](https://github.com/Ampixa/sanoTTS) - 微型端侧语音合成模型族，可在支持的 ESP32-S3 配置和浏览器 WebAssembly 中离线推理。
+- [Maya 2 Native](https://github.com/MayaResearch/maya2-native) - 支持 11 种印度语言和英语的流式 TTS，提供 20 种内置音色和 WebSocket 接口。
+- [canto-tts](https://github.com/typangaa/canto-tts) - 粤语（香港）TTS SDK，基于 ONNX Runtime 在 CPU 运行，使用粤拼音素输入和 0.1B MOSS-TTS-Nano 主干。
+- [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) - Breeze TTS 2 的 C++/ggml 运行时，支持 GGUF 权重、Vulkan 或 CPU 推理、音色设计与克隆及流式 HTTP/WebSocket 服务。
+- [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) - Kokoro-82M 的 ONNX Runtime 实现，在 GitHub Release 发布约 300 MB 的 fp32 模型与约 80 MB 的量化模型，提供 pip 包，CPU 上接近实时。
 
 ### TTS > 服务端与部署
 
-- [parler-tts-server](https://github.com/fedirz/parler-tts-server) ![stars](https://img.shields.io/github/stars/fedirz/parler-tts-server.svg?cacheSeconds=86400) - Parler-TTS 的 OpenAI 兼容 TTS API 服务（Docker 可部署）。
-- [parler-tts-fastapi](https://github.com/parisneo/parler-tts-fastapi) ![stars](https://img.shields.io/github/stars/parisneo/parler-tts-fastapi.svg?cacheSeconds=86400) - Parler-TTS 的 FastAPI 服务（含流式响应）。
-- [Qwen3-TTS OpenAI FastAPI](https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi) ![stars](https://img.shields.io/github/stars/groxaxo/Qwen3-TTS-Openai-Fastapi.svg?cacheSeconds=86400) - Qwen3-TTS 的 OpenAI 兼容接口服务端（FastAPI）。
-- [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) ![stars](https://img.shields.io/github/stars/andimarafioti/faster-qwen3-tts.svg?cacheSeconds=86400) - Qwen3-TTS 的实时推理加速实现（CUDA Graph，MIT）。
-- [Wyoming Piper](https://github.com/OHF-Voice/wyoming-piper) ![stars](https://img.shields.io/github/stars/OHF-Voice/wyoming-piper.svg?cacheSeconds=86400) - Piper 的 Wyoming 协议服务端（Home Assistant 集成）。
-- [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) ![stars](https://img.shields.io/github/stars/rsxdalv/TTS-WebUI.svg?cacheSeconds=86400) - 单一 WebUI 聚合多种 TTS/VC/Audio 模型（扩展式）。
-- [Piper (维护版)](https://github.com/OHF-Voice/piper1-gpl) ![stars](https://img.shields.io/github/stars/OHF-Voice/piper1-gpl.svg?cacheSeconds=86400) - 快速本地神经语音合成引擎，代码采用 GPL-3.0-or-later；音色模型须分别核对使用条款。
-- [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) ![stars](https://img.shields.io/github/stars/MrHryhorii/SmartStack.svg?cacheSeconds=86400) - 本地 C#/.NET TTS 服务端，结合 Piper 语音合成与 OpenVoice V2 声音克隆，支持实时流式输出、OpenAI 兼容 API，并可在 Windows 和 Linux 上运行。
-- [VibeVoice](https://github.com/microsoft/VibeVoice) ![stars](https://img.shields.io/github/stars/microsoft/VibeVoice.svg?cacheSeconds=86400) - 语音研究工具库，Realtime-0.5B 支持流式文本输入；原版长对话多说话人 TTS 代码已移除。
-- [Parler-tts-streaming (SSE)](https://github.com/inferless/Parler-tts-streaming) ![stars](https://img.shields.io/github/stars/inferless/Parler-tts-streaming.svg?cacheSeconds=86400) - Parler-TTS 的 SSE 流式音频输出示例。
-- [Home Assistant Piper Add-on](https://github.com/home-assistant/app-piper) ![stars](https://img.shields.io/github/stars/home-assistant/app-piper.svg?cacheSeconds=86400) - Home Assistant 官方 Piper 插件。
-- [StyleTTS-WebUI](https://github.com/JarodMica/StyleTTS-WebUI) ![stars](https://img.shields.io/github/stars/JarodMica/StyleTTS-WebUI.svg?cacheSeconds=86400) - StyleTTS2 的 WebUI 封装。
-- [StyleTTS2_GUI](https://github.com/effusiveperiscope/StyleTTS2_GUI) ![stars](https://img.shields.io/github/stars/effusiveperiscope/StyleTTS2_GUI.svg?cacheSeconds=86400) - StyleTTS2 的 Windows GUI 打包（仓库无许可证文件）。
-- [SilentVoice](https://github.com/blaite164/SilentVoice-TTS) ![stars](https://img.shields.io/github/stars/blaite164/SilentVoice-TTS.svg?cacheSeconds=86400) - Windows 实时语音合成桌面应用，集成本地 CPU/GPU 模型、OpenVoice v2 和云端 TTS API，支持本地或云端大模型纠错、游戏内浮层和 OBS 字幕。
-- [any-tts](https://github.com/Rheosoph/any-tts) ![stars](https://img.shields.io/github/stars/Rheosoph/any-tts.svg?cacheSeconds=86400) - 通过统一接口在本地运行 Kokoro、Qwen3-TTS 等模型的 Rust 推理库（模型许可各异）。
-- [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - 支持逐词同步高亮和命令行批量转换的离线桌面朗读工具，使用 Kokoro-82M 模型。
-- [Inknarrate](https://github.com/NadirWeb-App/Inknarrate-OS) ![stars](https://img.shields.io/github/stars/NadirWeb-App/Inknarrate-OS.svg?cacheSeconds=86400) - 在浏览器本地运行的语音合成工作台，支持逐句编辑、导入文档并导出 WAV、MP3 或字幕。
-- [Abogen](https://github.com/denizsafak/abogen) ![stars](https://img.shields.io/github/stars/denizsafak/abogen.svg?cacheSeconds=86400) - 基于 Kokoro 的有声书转换工具，支持 EPUB、PDF 和文本输入，可导出分章节 M4B 及同步字幕。
-- [Chickadee](https://github.com/sahilmahendrakar/chickadee) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/chickadee.svg?cacheSeconds=86400) - 在 Chromium 浏览器内运行的网页朗读扩展，支持原页面逐句高亮，内置 CPU 版 Paradee，可选用 WebGPU 运行 Kokoro。
-- [RHVoice](https://github.com/RHVoice/RHVoice) ![stars](https://img.shields.io/github/stars/RHVoice/RHVoice.svg?cacheSeconds=86400) - 多语言语音合成器，可接入 NVDA、Speech Dispatcher、SAPI5 和 Android TTS（音色许可各异）。
-- [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine) ![stars](https://img.shields.io/github/stars/VOICEVOX/voicevox_engine.svg?cacheSeconds=86400) - 供 VOICEVOX 编辑器使用的本地日语语音合成 HTTP 引擎（代码可按 LGPL-3.0 使用，音色许可各异）。
-- [mlx-audio](https://github.com/Neywa-Labs/mlx-audio) ![stars](https://img.shields.io/github/stars/Neywa-Labs/mlx-audio.svg?cacheSeconds=86400) - Apple Silicon 上的 MLX 库，通过 OpenAI 兼容 API 服务和网页界面运行 TTS、STT 与语音转换模型。
-- [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) ![stars](https://img.shields.io/github/stars/remsky/Kokoro-FastAPI.svg?cacheSeconds=86400) - 面向 Kokoro-82M 的 Docker 化 OpenAI 兼容 `/v1/audio/speech` 服务，在 GHCR 发布 CPU、CUDA 与 ROCm 镜像，并对模型下载做哈希校验。
-- [Chatterbox TTS Server](https://github.com/devnen/Chatterbox-TTS-Server) ![stars](https://img.shields.io/github/stars/devnen/Chatterbox-TTS-Server.svg?cacheSeconds=86400) - 围绕 Chatterbox 系列的自托管 Web UI 与 OpenAI 兼容 API，支持 23 语言的 Multilingual 模型以及带副语言标签的 350M Turbo 模型。
-- [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) ![stars](https://img.shields.io/github/stars/DrewThomasson/ebook2audiobook.svg?cacheSeconds=86400) - 通过可插拔 TTS 引擎把 EPUB、PDF 和文本转换为分章 M4B 有声书，提供 GUI、命令行与 Docker 入口，可选声音克隆。
-- [Audiblez](https://github.com/santinic/audiblez) ![stars](https://img.shields.io/github/stars/santinic/audiblez.svg?cacheSeconds=86400) - 可 pip 安装的 EPUB 转 M4B 有声书工具，基于 Kokoro-82M，v4 提供图形界面并可选 CUDA 加速。
-- [Speech Note (dsnote)](https://github.com/mkiol/dsnote) ![stars](https://img.shields.io/github/stars/mkiol/dsnote.svg?cacheSeconds=86400) - 面向 Linux 与 Sailfish OS 的离线语音转写、语音合成与翻译桌面应用，以 `net.mkiol.SpeechNote` Flatpak 分发，支持 Coqui、Parler-TTS、F5-TTS 与 Qwen3-TTS 引擎。
-- [Voice-Pro](https://github.com/abus-aikorea/voice-pro) ![stars](https://img.shields.io/github/stars/abus-aikorea/voice-pro.svg?cacheSeconds=86400) - 用于多语种配音与翻译的 Gradio WebUI，整合 Whisper 转写、Demucs 分离，以及 Edge-TTS、Kokoro、F5-TTS、CosyVoice、VoxCPM2 等合成与克隆引擎。
+- [parler-tts-server](https://github.com/fedirz/parler-tts-server) - Parler-TTS 的 OpenAI 兼容 TTS API 服务（Docker 可部署）。
+- [parler-tts-fastapi](https://github.com/parisneo/parler-tts-fastapi) - Parler-TTS 的 FastAPI 服务（含流式响应）。
+- [Qwen3-TTS OpenAI FastAPI](https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi) - Qwen3-TTS 的 OpenAI 兼容接口服务端（FastAPI）。
+- [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) - Qwen3-TTS 的实时推理加速实现（CUDA Graph，MIT）。
+- [Wyoming Piper](https://github.com/OHF-Voice/wyoming-piper) - Piper 的 Wyoming 协议服务端（Home Assistant 集成）。
+- [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) - 单一 WebUI 聚合多种 TTS/VC/Audio 模型（扩展式）。
+- [Piper (维护版)](https://github.com/OHF-Voice/piper1-gpl) - 快速本地神经语音合成引擎，代码采用 GPL-3.0-or-later；音色模型须分别核对使用条款。
+- [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) - 本地 C#/.NET TTS 服务端，结合 Piper 语音合成与 OpenVoice V2 声音克隆，支持实时流式输出、OpenAI 兼容 API，并可在 Windows 和 Linux 上运行。
+- [VibeVoice](https://github.com/microsoft/VibeVoice) - 语音研究工具库，Realtime-0.5B 支持流式文本输入；原版长对话多说话人 TTS 代码已移除。
+- [Parler-tts-streaming (SSE)](https://github.com/inferless/Parler-tts-streaming) - Parler-TTS 的 SSE 流式音频输出示例。
+- [Home Assistant Piper Add-on](https://github.com/home-assistant/app-piper) - Home Assistant 官方 Piper 插件。
+- [StyleTTS-WebUI](https://github.com/JarodMica/StyleTTS-WebUI) - StyleTTS2 的 WebUI 封装。
+- [StyleTTS2_GUI](https://github.com/effusiveperiscope/StyleTTS2_GUI) - StyleTTS2 的 Windows GUI 打包（仓库无许可证文件）。
+- [SilentVoice](https://github.com/blaite164/SilentVoice-TTS) - Windows 实时语音合成桌面应用，集成本地 CPU/GPU 模型、OpenVoice v2 和云端 TTS API，支持本地或云端大模型纠错、游戏内浮层和 OBS 字幕。
+- [any-tts](https://github.com/Rheosoph/any-tts) - 通过统一接口在本地运行 Kokoro、Qwen3-TTS 等模型的 Rust 推理库（模型许可各异）。
+- [Minimal TTS](https://github.com/alirezazd/minimal-tts) - 支持逐词同步高亮和命令行批量转换的离线桌面朗读工具，使用 Kokoro-82M 模型。
+- [Inknarrate](https://github.com/NadirWeb-App/Inknarrate-OS) - 在浏览器本地运行的语音合成工作台，支持逐句编辑、导入文档并导出 WAV、MP3 或字幕。
+- [Abogen](https://github.com/denizsafak/abogen) - 基于 Kokoro 的有声书转换工具，支持 EPUB、PDF 和文本输入，可导出分章节 M4B 及同步字幕。
+- [Chickadee](https://github.com/sahilmahendrakar/chickadee) - 在 Chromium 浏览器内运行的网页朗读扩展，支持原页面逐句高亮，内置 CPU 版 Paradee，可选用 WebGPU 运行 Kokoro。
+- [RHVoice](https://github.com/RHVoice/RHVoice) - 多语言语音合成器，可接入 NVDA、Speech Dispatcher、SAPI5 和 Android TTS（音色许可各异）。
+- [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine) - 供 VOICEVOX 编辑器使用的本地日语语音合成 HTTP 引擎（代码可按 LGPL-3.0 使用，音色许可各异）。
+- [mlx-audio](https://github.com/Neywa-Labs/mlx-audio) - Apple Silicon 上的 MLX 库，通过 OpenAI 兼容 API 服务和网页界面运行 TTS、STT 与语音转换模型。
+- [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) - 面向 Kokoro-82M 的 Docker 化 OpenAI 兼容 `/v1/audio/speech` 服务，在 GHCR 发布 CPU、CUDA 与 ROCm 镜像，并对模型下载做哈希校验。
+- [Chatterbox TTS Server](https://github.com/devnen/Chatterbox-TTS-Server) - 围绕 Chatterbox 系列的自托管 Web UI 与 OpenAI 兼容 API，支持 23 语言的 Multilingual 模型以及带副语言标签的 350M Turbo 模型。
+- [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) - 通过可插拔 TTS 引擎把 EPUB、PDF 和文本转换为分章 M4B 有声书，提供 GUI、命令行与 Docker 入口，可选声音克隆。
+- [Audiblez](https://github.com/santinic/audiblez) - 可 pip 安装的 EPUB 转 M4B 有声书工具，基于 Kokoro-82M，v4 提供图形界面并可选 CUDA 加速。
+- [Speech Note (dsnote)](https://github.com/mkiol/dsnote) - 面向 Linux 与 Sailfish OS 的离线语音转写、语音合成与翻译桌面应用，以 `net.mkiol.SpeechNote` Flatpak 分发，支持 Coqui、Parler-TTS、F5-TTS 与 Qwen3-TTS 引擎。
+- [Voice-Pro](https://github.com/abus-aikorea/voice-pro) - 用于多语种配音与翻译的 Gradio WebUI，整合 Whisper 转写、Demucs 分离，以及 Edge-TTS、Kokoro、F5-TTS、CosyVoice、VoxCPM2 等合成与克隆引擎。
 
 ### TTS > 文本前端（G2P/文本归一化）
 
-- [eSpeak NG](https://github.com/espeak-ng/espeak-ng) ![stars](https://img.shields.io/github/stars/espeak-ng/espeak-ng.svg?cacheSeconds=86400) - 支持 100+ 种语言的紧凑共振峰合成器，常用作神经 TTS 的音素化后端。
-- [phonemizer](https://github.com/bootphon/phonemizer) ![stars](https://img.shields.io/github/stars/bootphon/phonemizer.svg?cacheSeconds=86400) - 多语言文本转音素 Python 库，支持 eSpeak、Festival 等后端。
-- [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) ![stars](https://img.shields.io/github/stars/wenet-e2e/WeTextProcessing.svg?cacheSeconds=86400) - 基于 WFST 的文本归一化与逆文本归一化（中文/英文/日文）。
-- [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-text-processing.svg?cacheSeconds=86400) - NVIDIA 基于 WFST 的文本归一化与逆文本归一化工具，服务 ASR 与 TTS。
-- [Misaki](https://github.com/hexgrad/misaki) ![stars](https://img.shields.io/github/stars/hexgrad/misaki.svg?cacheSeconds=86400) - 为 Kokoro TTS 设计的字素转音素工具，提供按语言区分的音素转换。
-- [RenikudPlus](https://github.com/maxmelichov/RenikudPlus) ![stars](https://img.shields.io/github/stars/maxmelichov/RenikudPlus.svg?cacheSeconds=86400) - 希伯来语文本前端，支持带重音标记的 IPA 和可选元音符号。
-- [yomi](https://github.com/hdae/yomi) ![stars](https://img.shields.io/github/stars/hdae/yomi.svg?cacheSeconds=86400) - 可在浏览器本地运行的 TypeScript 日语字素转音素前端，可输出音高重音位置和重音短语边界。
-- [dizione](https://github.com/n4ze3m/dizione) ![stars](https://img.shields.io/github/stars/n4ze3m/dizione.svg?cacheSeconds=86400) - 结合发音词典、文本规则和小模型的英语音素转换工具，可处理词典未收录的词。
-- [pyopenjtalk-plus](https://github.com/tsukumijima/pyopenjtalk-plus) ![stars](https://img.shields.io/github/stars/tsukumijima/pyopenjtalk-plus.svg?cacheSeconds=86400) - 基于 Open JTalk 的 Python 日语文本前端，支持音素转换和音高重音分析，提供改进的词典及预编译安装包。
-- [Libtashkeel](https://github.com/mush42/libtashkeel) ![stars](https://img.shields.io/github/stars/mush42/libtashkeel.svg?cacheSeconds=86400) - 为阿拉伯语文本恢复元音及其他附加符号的 Rust 库和命令行工具，提供 Python 绑定用于文本预处理。
-- [SEA-G2P](https://github.com/pnnbao97/sea-g2p) ![stars](https://img.shields.io/github/stars/pnnbao97/sea-g2p.svg?cacheSeconds=86400) - 基于 Rust 的文本转音素工具，覆盖越南语、泰语和印尼语并支持英语混读，提供 Python 与 C 接口，也是 VieNeu-TTS 的音素前端。
-- [CharsiuG2P](https://github.com/lingjzhu/CharsiuG2P) ![stars](https://img.shields.io/github/stars/lingjzhu/CharsiuG2P.svg?cacheSeconds=86400) - 基于 ByT5 的多语种 G2P，通过 Hugging Face 检查点 `charsiu/g2p_multilingual_byT5_tiny_16_layers_100` 覆盖 100 种语言；README 明确提示其乌兹别克语词典有误。
-- [Epitran](https://github.com/dmort27/epitran) ![stars](https://img.shields.io/github/stars/dmort27/epitran.svg?cacheSeconds=86400) - 基于规则的文字转 IPA 音标库，包含多种语言（含低资源语言）的映射表；中文与粤语需另配 CC-CEDICT/CC-Canto 词典，因授权限制不随包分发。
-- [num2words](https://github.com/savoirfairelinux/num2words) ![stars](https://img.shields.io/github/stars/savoirfairelinux/num2words.svg?cacheSeconds=86400) - 用于 TTS 文本规整的数字转写库，可通过 Python API 或 `num2words` 命令转换基数词、序数词和小数；最新版本为 0.5.14（2024 年 12 月）。
-- [pypinyin](https://github.com/mozillazg/python-pinyin) ![stars](https://img.shields.io/github/stars/mozillazg/python-pinyin.svg?cacheSeconds=86400) - 汉字转拼音工具，按词组选择读音以消解多音字，并支持注音与威妥玛拼音，常用于为普通话 TTS 前端准备文本。
+- [eSpeak NG](https://github.com/espeak-ng/espeak-ng) - 支持 100+ 种语言的紧凑共振峰合成器，常用作神经 TTS 的音素化后端。
+- [phonemizer](https://github.com/bootphon/phonemizer) - 多语言文本转音素 Python 库，支持 eSpeak、Festival 等后端。
+- [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) - 基于 WFST 的文本归一化与逆文本归一化（中文/英文/日文）。
+- [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) - NVIDIA 基于 WFST 的文本归一化与逆文本归一化工具，服务 ASR 与 TTS。
+- [Misaki](https://github.com/hexgrad/misaki) - 为 Kokoro TTS 设计的字素转音素工具，提供按语言区分的音素转换。
+- [RenikudPlus](https://github.com/maxmelichov/RenikudPlus) - 希伯来语文本前端，支持带重音标记的 IPA 和可选元音符号。
+- [yomi](https://github.com/hdae/yomi) - 可在浏览器本地运行的 TypeScript 日语字素转音素前端，可输出音高重音位置和重音短语边界。
+- [dizione](https://github.com/n4ze3m/dizione) - 结合发音词典、文本规则和小模型的英语音素转换工具，可处理词典未收录的词。
+- [pyopenjtalk-plus](https://github.com/tsukumijima/pyopenjtalk-plus) - 基于 Open JTalk 的 Python 日语文本前端，支持音素转换和音高重音分析，提供改进的词典及预编译安装包。
+- [Libtashkeel](https://github.com/mush42/libtashkeel) - 为阿拉伯语文本恢复元音及其他附加符号的 Rust 库和命令行工具，提供 Python 绑定用于文本预处理。
+- [SEA-G2P](https://github.com/pnnbao97/sea-g2p) - 基于 Rust 的文本转音素工具，覆盖越南语、泰语和印尼语并支持英语混读，提供 Python 与 C 接口，也是 VieNeu-TTS 的音素前端。
+- [CharsiuG2P](https://github.com/lingjzhu/CharsiuG2P) - 基于 ByT5 的多语种 G2P，通过 Hugging Face 检查点 `charsiu/g2p_multilingual_byT5_tiny_16_layers_100` 覆盖 100 种语言；README 明确提示其乌兹别克语词典有误。
+- [Epitran](https://github.com/dmort27/epitran) - 基于规则的文字转 IPA 音标库，包含多种语言（含低资源语言）的映射表；中文与粤语需另配 CC-CEDICT/CC-Canto 词典，因授权限制不随包分发。
+- [num2words](https://github.com/savoirfairelinux/num2words) - 用于 TTS 文本规整的数字转写库，可通过 Python API 或 `num2words` 命令转换基数词、序数词和小数；最新版本为 0.5.14（2024 年 12 月）。
+- [pypinyin](https://github.com/mozillazg/python-pinyin) - 汉字转拼音工具，按词组选择读音以消解多音字，并支持注音与威妥玛拼音，常用于为普通话 TTS 前端准备文本。
 
 ## 自动语音识别 ASR
 
 ### ASR > 基础模型
 
-- [Whisper](https://github.com/openai/whisper) ![stars](https://img.shields.io/github/stars/openai/whisper.svg?cacheSeconds=86400) - 通用 ASR 基础模型，支持多语言和翻译能力.
+- [Whisper](https://github.com/openai/whisper) - 通用 ASR 基础模型，支持多语言和翻译能力.
 - [Canary-1B-v2](https://huggingface.co/nvidia/canary-1b-v2) - NVIDIA 官方多语言 ASR + 语音翻译基础模型，支持词级时间戳与语言识别。
-- [SenseVoice](https://github.com/QwenAudio/SenseVoice) ![stars](https://img.shields.io/github/stars/QwenAudio/SenseVoice.svg?cacheSeconds=86400) - 语音基础模型，支持多语言 ASR、语种识别、情感识别与音频事件检测，并强调低延迟推理。
-- [Kaldi](https://github.com/kaldi-asr/kaldi) ![stars](https://img.shields.io/github/stars/kaldi-asr/kaldi.svg?cacheSeconds=86400) - 经典 ASR 工具箱，学术/工业生态丰富.
-- [WeNet](https://github.com/wenet-e2e/wenet) ![stars](https://img.shields.io/github/stars/wenet-e2e/wenet.svg?cacheSeconds=86400) - 面向生产的端到端 ASR 工具箱，覆盖流式/非流式配方.
-- [Vosk](https://github.com/alphacep/vosk-api) ![stars](https://img.shields.io/github/stars/alphacep/vosk-api.svg?cacheSeconds=86400) - 支持多语模型和流式识别的离线 ASR 接口（接口代码：Apache-2.0；模型条款各不相同）。
+- [SenseVoice](https://github.com/QwenAudio/SenseVoice) - 语音基础模型，支持多语言 ASR、语种识别、情感识别与音频事件检测，并强调低延迟推理。
+- [Kaldi](https://github.com/kaldi-asr/kaldi) - 经典 ASR 工具箱，学术/工业生态丰富.
+- [WeNet](https://github.com/wenet-e2e/wenet) - 面向生产的端到端 ASR 工具箱，覆盖流式/非流式配方.
+- [Vosk](https://github.com/alphacep/vosk-api) - 支持多语模型和流式识别的离线 ASR 接口（接口代码：Apache-2.0；模型条款各不相同）。
 - [Voxtral Mini 3B](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - Mistral 开源音频语言模型，支持多语言转写、翻译、长音频理解与语音驱动的 function calling。
 - [VibeVoice-ASR](https://huggingface.co/microsoft/VibeVoice-ASR) - Microsoft 长音频语音识别模型，支持结构化的 Who/When/What 转写、多语言和自定义上下文。
-- [FireRedASR2S](https://github.com/FireRedTeam/FireRedASR2S) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedASR2S.svg?cacheSeconds=86400) - 一体化 ASR 系统，公开 ASR、VAD、语种识别与标点模块，提供可下载权重并覆盖多种中文方言/口音。
-- [FireRedASR](https://github.com/FireRedTeam/FireRedASR) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedASR.svg?cacheSeconds=86400) - 工业级普通话、中文方言与英语 ASR 模型（AED 与 LLM 两种结构），并支持歌词识别。
-- [Distil-Whisper](https://github.com/huggingface/distil-whisper) ![stars](https://img.shields.io/github/stars/huggingface/distil-whisper.svg?cacheSeconds=86400) - Whisper 蒸馏版本，速度约快 6 倍、体积减半，WER 差距在 1% 以内。
+- [FireRedASR2S](https://github.com/FireRedTeam/FireRedASR2S) - 一体化 ASR 系统，公开 ASR、VAD、语种识别与标点模块，提供可下载权重并覆盖多种中文方言/口音。
+- [FireRedASR](https://github.com/FireRedTeam/FireRedASR) - 工业级普通话、中文方言与英语 ASR 模型（AED 与 LLM 两种结构），并支持歌词识别。
+- [Distil-Whisper](https://github.com/huggingface/distil-whisper) - Whisper 蒸馏版本，速度约快 6 倍、体积减半，WER 差距在 1% 以内。
 - [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) - 2B 参数英语语音识别开放权重模型（Qwen3-ASR 架构，CC BY-NC 4.0），在 Open ASR v1.16.3 上取得 5.52% 平均 WER，提供 BF16、GGUF、ONNX 与 MLX 权重。
 - [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - 支持通过提示词切换带说话人标签的转写或词级时间戳（权重为 Apache-2.0）。
 - [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) - NVIDIA 语音增强语言模型，将 FastConformer 编码器与 Qwen 解码器结合用于英语转写，并提供 NeMo 推理代码。
@@ -207,408 +214,408 @@
 
 ### ASR > 实时/流式
 
-- [Earlybird](https://github.com/sahilmahendrakar/earlybird) ![stars](https://img.shields.io/github/stars/sahilmahendrakar/earlybird.svg?cacheSeconds=86400) - 基于截断音频训练的轻量英语流式识别模型，可预测尚未说完的词并给出置信度（代码与权重均为 MIT）。
-- [Kyutai Hibiki](https://github.com/kyutai-labs/hibiki) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki.svg?cacheSeconds=86400) - 流式语音到语音翻译（S2ST）系统.
-- [Hibiki-Zero](https://github.com/kyutai-labs/hibiki-zero) ![stars](https://img.shields.io/github/stars/kyutai-labs/hibiki-zero.svg?cacheSeconds=86400) - 将法语、西班牙语、葡萄牙语和德语实时译为英语，支持音色迁移并输出文本（代码为 MIT，模型权重为 CC BY-NC-SA 4.0）。
-- [NAST-S2x](https://github.com/ictnlp/NAST-S2x) ![stars](https://img.shields.io/github/stars/ictnlp/NAST-S2x.svg?cacheSeconds=86400) - 非自回归端到端同时同传模型（S2S & S2T）。
-- [SimulStreaming](https://github.com/ufal/SimulStreaming) ![stars](https://img.shields.io/github/stars/ufal/SimulStreaming.svg?cacheSeconds=86400) - 基于 Whisper 的增量转写与翻译，可选接入 EuroLLM 翻译；为 [WhisperStreaming](https://github.com/ufal/whisper_streaming) 的后续项目。
-- [sherpa](https://github.com/k2-fsa/sherpa) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa.svg?cacheSeconds=86400) - 流式 ASR 推理/服务框架（PyTorch，部署友好）。
+- [Earlybird](https://github.com/sahilmahendrakar/earlybird) - 基于截断音频训练的轻量英语流式识别模型，可预测尚未说完的词并给出置信度（代码与权重均为 MIT）。
+- [Kyutai Hibiki](https://github.com/kyutai-labs/hibiki) - 流式语音到语音翻译（S2ST）系统.
+- [Hibiki-Zero](https://github.com/kyutai-labs/hibiki-zero) - 将法语、西班牙语、葡萄牙语和德语实时译为英语，支持音色迁移并输出文本（代码为 MIT，模型权重为 CC BY-NC-SA 4.0）。
+- [NAST-S2x](https://github.com/ictnlp/NAST-S2x) - 非自回归端到端同时同传模型（S2S & S2T）。
+- [SimulStreaming](https://github.com/ufal/SimulStreaming) - 基于 Whisper 的增量转写与翻译，可选接入 EuroLLM 翻译；为 [WhisperStreaming](https://github.com/ufal/whisper_streaming) 的后续项目。
+- [sherpa](https://github.com/k2-fsa/sherpa) - 流式 ASR 推理/服务框架（PyTorch，部署友好）。
 - [Nemotron Speech ASR (weights)](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b) - 超低延迟流式 ASR 权重。
-- [StreamSpeech](https://github.com/ictnlp/StreamSpeech) ![stars](https://img.shields.io/github/stars/ictnlp/StreamSpeech.svg?cacheSeconds=86400) - “All-in-One” 流式模型：ASR+ST+TTS（同声传译方向）。
-- [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) ![stars](https://img.shields.io/github/stars/KoljaB/RealtimeSTT.svg?cacheSeconds=86400) - 低延迟语音转文字库，内置 VAD、唤醒词激活与即时转写。
-- [WhisperLive](https://github.com/collabora/WhisperLive) ![stars](https://img.shields.io/github/stars/collabora/WhisperLive.svg?cacheSeconds=86400) - 近实时 Whisper 转写服务端与客户端，支持 faster-whisper / TensorRT 后端。
+- [StreamSpeech](https://github.com/ictnlp/StreamSpeech) - “All-in-One” 流式模型：ASR+ST+TTS（同声传译方向）。
+- [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) - 低延迟语音转文字库，内置 VAD、唤醒词激活与即时转写。
+- [WhisperLive](https://github.com/collabora/WhisperLive) - 近实时 Whisper 转写服务端与客户端，支持 faster-whisper / TensorRT 后端。
 - [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) - 支持 13 种语言的原生流式转写模型，解码延迟可配置（权重为 Apache-2.0）。
-- [Hikari](https://github.com/sbintuitions/hikari) ![stars](https://img.shields.io/github/stars/sbintuitions/hikari.svg?cacheSeconds=86400) - 支持英语流式转写，以及英译日、德、俄和日译英的同声语音到文本翻译。
-- [sys2txt](https://github.com/Joe-Heffer/sys2txt) ![stars](https://img.shields.io/github/stars/Joe-Heffer/sys2txt.svg?cacheSeconds=86400) - 通过 PulseAudio 或 PipeWire 捕获 Linux 系统音频并用本地 Whisper 转写的命令行工具，支持一次性或分段转写。
+- [Hikari](https://github.com/sbintuitions/hikari) - 支持英语流式转写，以及英译日、德、俄和日译英的同声语音到文本翻译。
+- [sys2txt](https://github.com/Joe-Heffer/sys2txt) - 通过 PulseAudio 或 PipeWire 捕获 Linux 系统音频并用本地 Whisper 转写的命令行工具，支持一次性或分段转写。
 - [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - 带缓存的 RNN-T 流式语音识别模型，32 个语言区域可直接转写，另有 8 个需微调（权重为 OpenMDW-1.1）。
 - [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - 流式语音转写模型系列：1B 英法双语模型延迟 0.5 秒，另有 2.6B 英语模型，基于 Mimi 音频 token 与语义 VAD。
 
 ### ASR > 端侧优化
 
-- [whisper.cpp](https://github.com/ggml-org/whisper.cpp) ![stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp.svg?cacheSeconds=86400) - C/C++ 端侧 Whisper 推理，CPU/Metal 支持，含实时麦克风示例.
-- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) ![stars](https://img.shields.io/github/stars/argmaxinc/argmax-oss-swift.svg?cacheSeconds=86400) - 面向 Apple Silicon 的端侧语音 AI 工具栈，提供 WhisperKit 转写、本地流式推理与基于 CoreML 的部署能力。
-- [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-onnx.svg?cacheSeconds=86400) - 端侧/离线/流式 ASR+TTS+VAD+增强一体化（ONNX，无需联网）。
-- [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) ![stars](https://img.shields.io/github/stars/k2-fsa/sherpa-ncnn.svg?cacheSeconds=86400) - 端侧实时 ASR + VAD + TTS（ncnn，移动端友好，无需联网）。
-- [Moonshine](https://github.com/moonshine-ai/moonshine) ![stars](https://img.shields.io/github/stars/moonshine-ai/moonshine.svg?cacheSeconds=86400) - 面向端侧设备优化的语音识别模型与工具（识别代码与权重默认 MIT；部分旧版非英语非流式权重另有限制）。
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - C/C++ 端侧 Whisper 推理，CPU/Metal 支持，含实时麦克风示例.
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) - 面向 Apple Silicon 的端侧语音 AI 工具栈，提供 WhisperKit 转写、本地流式推理与基于 CoreML 的部署能力。
+- [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - 端侧/离线/流式 ASR+TTS+VAD+增强一体化（ONNX，无需联网）。
+- [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) - 端侧实时 ASR + VAD + TTS（ncnn，移动端友好，无需联网）。
+- [Moonshine](https://github.com/moonshine-ai/moonshine) - 面向端侧设备优化的语音识别模型与工具（识别代码与权重默认 MIT；部分旧版非英语非流式权重另有限制）。
 - [speech.cpp](https://github.com/nyosegawa/speech.cpp) - 基于 C++/ggml 的 MIT 许可本地运行时，支持 CPU、Metal 与 Vulkan 上的 TTS、ASR、VAD、说话人分离和增强，并提供 OpenAI 兼容服务；具体模型条款另行核对。
-- [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) ![stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Speech.cpp.svg?cacheSeconds=86400) - 原生 C++ 推理运行时，可在本地运行受支持的 Nemotron 和 Parakeet 语音模型。
-- [Handy](https://github.com/cjpais/Handy) ![stars](https://img.shields.io/github/stars/cjpais/Handy.svg?cacheSeconds=86400) - 支持 Windows、macOS 和 Linux 的离线桌面听写应用，可将转写结果输入当前文本框。
-- [FluidAudio](https://github.com/FluidInference/FluidAudio) ![stars](https://img.shields.io/github/stars/FluidInference/FluidAudio.svg?cacheSeconds=86400) - 面向 Apple 设备的 Swift 和 Core ML 工具包，支持端侧转写、语音活动检测和说话人分段。
+- [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) - 原生 C++ 推理运行时，可在本地运行受支持的 Nemotron 和 Parakeet 语音模型。
+- [Handy](https://github.com/cjpais/Handy) - 支持 Windows、macOS 和 Linux 的离线桌面听写应用，可将转写结果输入当前文本框。
+- [FluidAudio](https://github.com/FluidInference/FluidAudio) - 面向 Apple 设备的 Swift 和 Core ML 工具包，支持端侧转写、语音活动检测和说话人分段。
 - [Google AI Edge Gallery / LiteRT Speech](https://github.com/google-ai-edge/gallery)（[LiteRT](https://github.com/google-ai-edge/LiteRT)，[语音样例](https://github.com/google-ai-edge/litert-samples)）- 面向端侧的语音演示与运行时，覆盖 Parakeet、PocketTTS、Kokoro、Phonon 等 ASR/TTS bundle；Gallery/LiteRT 代码为 Apache-2.0，各模型 bundle 仍按自身条款执行。
-- [Myna](https://github.com/canonical/myna) ![stars](https://img.shields.io/github/stars/canonical/myna.svg?cacheSeconds=86400) - Ubuntu 桌面语音听写技术预览，支持快捷键输入和本地 Whisper、Parakeet 或 FunASR 引擎。
-- [Transcriptor](https://github.com/shimadachi/transcriptor) ![stars](https://img.shields.io/github/stars/shimadachi/transcriptor.svg?cacheSeconds=86400) - 本地桌面录音与转写工具，支持说话人分段、词级时间戳和本地语言模型摘要（代码为 MIT）。
-- [Hush (khawkins98)](https://github.com/khawkins98/Hush) ![stars](https://img.shields.io/github/stars/khawkins98/Hush.svg?cacheSeconds=86400) - 本地按键听写与会议转写工具，macOS 可同时采集麦克风和系统音频（上游称 Apache-2.0 许可仍待最终确认）。
-- [OSTT](https://github.com/kristoferlund/ostt) ![stars](https://img.shields.io/github/stars/kristoferlund/ostt.svg?cacheSeconds=86400) - 面向 Linux 和 macOS 的终端听写工具，支持本地 Parakeet 或 Whisper，并可配置转写结果的输出位置。
-- [CrispASR](https://github.com/CrispStrobe/CrispASR) ![stars](https://img.shields.io/github/stars/CrispStrobe/CrispASR.svg?cacheSeconds=86400) - 基于 whisper.cpp 分支的 C++ ggml 运行时，用单一二进制运行 Whisper、Parakeet、Canary、Voxtral、Qwen3 等 ASR 后端，并可编译为 WebAssembly；v0.8.59 于 2026-12-11 发布（代码 MIT）。
-- [Transformers.js](https://github.com/huggingface/transformers.js) ![stars](https://img.shields.io/github/stars/huggingface/transformers.js.svg?cacheSeconds=86400) - 在浏览器中通过 ONNX Runtime WebAssembly/WebGPU 运行 Transformers 模型的 JavaScript 库，包含自动语音识别流水线；v4.3.2 于 2026-10-28 发布（Apache-2.0）。
-- [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) ![stars](https://img.shields.io/github/stars/cmusphinx/pocketsphinx.svg?cacheSeconds=86400) - 紧凑的 C 语音识别器，提供识别、实时与对齐模式，适合资源受限设备；v5.1.1 于 2026-06-06 发布（BSD-2-Clause）。
-- [text-processing-rs](https://github.com/FluidInference/text-processing-rs) ![stars](https://img.shields.io/github/stars/FluidInference/text-processing-rs.svg?cacheSeconds=86400) - NVIDIA NeMo Text Processing 的 Rust 移植，用于逆文本归一化与文本归一化；可选 NeMo WFST 语法在 en、de、es、fr、hi、ja、zh 上与 NeMo 输出一致；v0.3.5 于 2026-12-12 发布（Apache-2.0）。
-- [Buzz](https://github.com/chidiwilliams/buzz) ![stars](https://img.shields.io/github/stars/chidiwilliams/buzz.svg?cacheSeconds=86400) - 离线桌面 Whisper 转写应用，可导出 SRT 与 VTT 字幕，并支持麦克风实时输入（v1.4.5，MIT）。
+- [Myna](https://github.com/canonical/myna) - Ubuntu 桌面语音听写技术预览，支持快捷键输入和本地 Whisper、Parakeet 或 FunASR 引擎。
+- [Transcriptor](https://github.com/shimadachi/transcriptor) - 本地桌面录音与转写工具，支持说话人分段、词级时间戳和本地语言模型摘要（代码为 MIT）。
+- [Hush (khawkins98)](https://github.com/khawkins98/Hush) - 本地按键听写与会议转写工具，macOS 可同时采集麦克风和系统音频（上游称 Apache-2.0 许可仍待最终确认）。
+- [OSTT](https://github.com/kristoferlund/ostt) - 面向 Linux 和 macOS 的终端听写工具，支持本地 Parakeet 或 Whisper，并可配置转写结果的输出位置。
+- [CrispASR](https://github.com/CrispStrobe/CrispASR) - 基于 whisper.cpp 分支的 C++ ggml 运行时，用单一二进制运行 Whisper、Parakeet、Canary、Voxtral、Qwen3 等 ASR 后端，并可编译为 WebAssembly；v0.8.59 于 2026-12-11 发布（代码 MIT）。
+- [Transformers.js](https://github.com/huggingface/transformers.js) - 在浏览器中通过 ONNX Runtime WebAssembly/WebGPU 运行 Transformers 模型的 JavaScript 库，包含自动语音识别流水线；v4.3.2 于 2026-10-28 发布（Apache-2.0）。
+- [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) - 紧凑的 C 语音识别器，提供识别、实时与对齐模式，适合资源受限设备；v5.1.1 于 2026-06-06 发布（BSD-2-Clause）。
+- [text-processing-rs](https://github.com/FluidInference/text-processing-rs) - NVIDIA NeMo Text Processing 的 Rust 移植，用于逆文本归一化与文本归一化；可选 NeMo WFST 语法在 en、de、es、fr、hi、ja、zh 上与 NeMo 输出一致；v0.3.5 于 2026-12-12 发布（Apache-2.0）。
+- [Buzz](https://github.com/chidiwilliams/buzz) - 离线桌面 Whisper 转写应用，可导出 SRT 与 VTT 字幕，并支持麦克风实时输入（v1.4.5，MIT）。
 
 ### ASR > 多语言
 
 - [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) - 粤语语音识别微调权重，论文分别报告朗读和自发对话结果（权重：Apache-2.0；下载需经 Hugging Face 授权流程）。
-- [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) ![stars](https://img.shields.io/github/stars/facebookresearch/omnilingual-asr.svg?cacheSeconds=86400) - 面向 1600+ 语种的开源多语言 ASR 框架，提供 CTC/LLM-ASR 模型与推理工具。
+- [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) - 面向 1600+ 语种的开源多语言 ASR 框架，提供 CTC/LLM-ASR 模型与推理工具。
 - [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) - 面向 25 种欧洲语言的官方多语种语音转文本模型，支持自动语种识别与时间戳输出。
-- [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-ASR.svg?cacheSeconds=86400) - 面向 52 种语言与方言的开源多语言 ASR 模型，支持语种识别、强制对齐，以及流式与离线统一推理。
+- [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) - 面向 52 种语言与方言的开源多语言 ASR 模型，支持语种识别、强制对齐，以及流式与离线统一推理。
 - [OWSM-CTC v4](https://huggingface.co/espnet/owsm_ctc_v4_1B) - 官方 open Whisper-style encoder-only 多语言 ASR 模型，采用非自回归 CTC 解码，并支持 ST/LID。
-- [SeamlessM4T](https://github.com/facebookresearch/seamless_communication) ![stars](https://img.shields.io/github/stars/facebookresearch/seamless_communication.svg?cacheSeconds=86400) - 多语言多模态翻译模型，支持语音到文本和语音到语音.
+- [SeamlessM4T](https://github.com/facebookresearch/seamless_communication) - 多语言多模态翻译模型，支持语音到文本和语音到语音.
 - [sherpa-onnx omnilingual ASR](https://huggingface.co/csukuangfj2/sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-v2-2026-02-05) - sherpa-onnx 1600+ 语种 ASR 权重（端侧/离线推理）。
 
 多语言 ASR 基础模型请参见上方的 Whisper 与 Vosk。
-- [Dolphin](https://github.com/DataoceanAI/Dolphin) ![stars](https://img.shields.io/github/stars/DataoceanAI/Dolphin.svg?cacheSeconds=86400) - 多语言多任务 ASR 模型，侧重东方语言与中国方言。
+- [Dolphin](https://github.com/DataoceanAI/Dolphin) - 多语言多任务 ASR 模型，侧重东方语言与中国方言。
 - [GigaAM Multilingual](https://huggingface.co/ai-sage/GigaAM-Multilingual) - 基于 Conformer-CTC 的语音识别模型族，含 220M 与 600M 版本，在俄语、哈萨克语、吉尔吉斯语和乌兹别克语上提供评测（权重为 MIT）。
 - [GigaAM Multilingual v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2) - 覆盖 21 种语言的 776M RNN-T 语音识别模型，支持全上下文和流式识别，可输出原始或格式化转写（权重为 MIT）。
-- [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) ![stars](https://img.shields.io/github/stars/ufakai/ufakzeka-kulak.svg?cacheSeconds=86400) - 小型土耳其语识别模型，支持 CPU 离线推理和 NeMo、ONNX、GGUF、MLX 格式。
-- [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) ![stars](https://img.shields.io/github/stars/reazon-research/ReazonSpeech.svg?cacheSeconds=86400) - 日语识别工具和预训练模型，支持 sherpa-onnx、NeMo 和 ESPnet。
-- [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) ![stars](https://img.shields.io/github/stars/VinAIResearch/PhoWhisper.svg?cacheSeconds=86400) - 基于 Whisper 微调的越南语语音识别模型，训练语音覆盖多种越南语口音。
+- [ufakzeka-kulak](https://github.com/ufakai/ufakzeka-kulak) - 小型土耳其语识别模型，支持 CPU 离线推理和 NeMo、ONNX、GGUF、MLX 格式。
+- [ReazonSpeech](https://github.com/reazon-research/ReazonSpeech) - 日语识别工具和预训练模型，支持 sherpa-onnx、NeMo 和 ESPnet。
+- [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) - 基于 Whisper 微调的越南语语音识别模型，训练语音覆盖多种越南语口音。
 - [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) - 基于 Whisper Small 微调，使用人工转写语音训练，输出拉丁字母书写的乌兹别克语文本（权重为 Apache-2.0）。
-- [BuzzASR](https://github.com/lemn-lab/buzzasr-code) ![stars](https://img.shields.io/github/stars/lemn-lab/buzzasr-code.svg?cacheSeconds=86400) - 覆盖 FLEURS 102 种语言的 Whisper large-v3 单语微调模型集合，并提供训练与评测代码。
+- [BuzzASR](https://github.com/lemn-lab/buzzasr-code) - 覆盖 FLEURS 102 种语言的 Whisper large-v3 单语微调模型集合，并提供训练与评测代码。
 - [Klang Pianissimo](https://klang.ai/pianissimo/) - 面向瑞典语、丹麦语和挪威语（书面挪威语与新挪威语）的 Parakeet v3 微调模型，支持词级时间戳（所列权重：CC BY 4.0）。
 - [Cohere Transcribe 2 / 2 Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)（[Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano)）- Cohere Labs 的 14 语言 ASR 模型，提供 2B 与 0.5B 版本，支持词级时间戳和自动语言识别（权重为 Apache-2.0）。
 - [Breeze-ASR-26 (Taigi)](https://huggingface.co/MediaTek-Research/Breeze-ASR-26) - 基于 Whisper-large-v2 微调的台湾闽南语 ASR 模型，使用约 1 万小时合成台语语音训练，输出中文汉字转写（权重 Apache-2.0）。
 - [Breeze-ASR-25](https://huggingface.co/MediaTek-Research/Breeze-ASR-25) - 基于 Whisper-large-v2 微调，面向台湾国语与中英混说场景，并增强时间戳对齐以便字幕生成（权重 Apache-2.0；代码 MIT）。
 - [MMS-LID-256](https://huggingface.co/facebook/mms-lid-256) - MMS 语种识别检查点，输出 256 个语种类别，由 1B 参数 MMS Wav2Vec2 模型微调（CC-BY-NC 4.0）。
 - [VoxLingua107 ECAPA LID](https://huggingface.co/speechbrain/lang-id-voxlingua107-ecapa) - SpeechBrain 的 ECAPA-TDNN 口语语种分类器，覆盖 107 种语言，在 VoxLingua107 开发集上错误率为 6.7%（Apache-2.0）。
-- [IndicConformer](https://github.com/AI4Bharat/IndicConformerASR) ![stars](https://img.shields.io/github/stars/AI4Bharat/IndicConformerASR.svg?cacheSeconds=86400) - AI4Bharat 的 600M 参数混合 RNNT IndicConformer，覆盖印度全部 22 种官方语言，代码与权重均为 MIT 许可。
+- [IndicConformer](https://github.com/AI4Bharat/IndicConformerASR) - AI4Bharat 的 600M 参数混合 RNNT IndicConformer，覆盖印度全部 22 种官方语言，代码与权重均为 MIT 许可。
 - [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026) - Cohere Labs 的 Apache-2.0 阿拉伯语/英语 ASR 检查点，由 cohere-transcribe-03-2026 微调，带有 `arabic-dialect` 元数据标签；下载需申请访问。
-- [Thonburian Whisper](https://github.com/biodatlab/thonburian-whisper) ![stars](https://img.shields.io/github/stars/biodatlab/thonburian-whisper.svg?cacheSeconds=86400) - 泰语 Whisper 微调模型，训练数据包括 Common Voice 13、Gowajee、Thai Elderly Speech 与 Thai Dialect 语料，代码 MIT、权重 Apache-2.0。
+- [Thonburian Whisper](https://github.com/biodatlab/thonburian-whisper) - 泰语 Whisper 微调模型，训练数据包括 Common Voice 13、Gowajee、Thai Elderly Speech 与 Thai Dialect 语料，代码 MIT、权重 Apache-2.0。
 - [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) - Sunbird 的 Apache-2.0 ASR 检查点，覆盖 51 种非洲语言，以 safetensors 格式发布并需申请访问。
 
 ### ASR > VAD 与语音活动检测
 
-- [inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter) ![stars](https://img.shields.io/github/stars/ina-foss/inaSpeechSegmenter.svg?cacheSeconds=86400) - 面向 VAD 与媒体音频切分的 CNN 语音/音乐/噪声分段工具。
-- [Silero VAD](https://github.com/snakers4/silero-vad) ![stars](https://img.shields.io/github/stars/snakers4/silero-vad.svg?cacheSeconds=86400) - 轻量高质量 VAD（PyTorch/ONNX），适合流式切分（含 v5 版本）。
-- [WebRTC VAD](https://github.com/wiseman/py-webrtcvad) ![stars](https://img.shields.io/github/stars/wiseman/py-webrtcvad.svg?cacheSeconds=86400) - 经典高性能 VAD（WebRTC 实现），适合端侧/流式切分.
+- [inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter) - 面向 VAD 与媒体音频切分的 CNN 语音/音乐/噪声分段工具。
+- [Silero VAD](https://github.com/snakers4/silero-vad) - 轻量高质量 VAD（PyTorch/ONNX），适合流式切分（含 v5 版本）。
+- [WebRTC VAD](https://github.com/wiseman/py-webrtcvad) - 经典高性能 VAD（WebRTC 实现），适合端侧/流式切分.
 - [Frame-VAD Multilingual MarbleNet v2.0](https://huggingface.co/nvidia/Frame_VAD_Multilingual_MarbleNet_v2.0) - NVIDIA 的语音活动检测模型，以 20 毫秒为一帧输出语音概率，支持 PyTorch 推理和 ONNX 导出（权重采用 NVIDIA Open Model License）。
-- [extract-speech](https://github.com/RustedBytes/extract-speech) ![stars](https://img.shields.io/github/stars/RustedBytes/extract-speech.svg?cacheSeconds=86400) - Rust 库和可选命令行工具，支持多种 VAD 模型，可定位语音区间并导出纯语音片段（代码声明为 MIT AND Apache-2.0，模型许可各异）。
+- [extract-speech](https://github.com/RustedBytes/extract-speech) - Rust 库和可选命令行工具，支持多种 VAD 模型，可定位语音区间并导出纯语音片段（代码声明为 MIT AND Apache-2.0，模型许可各异）。
 - [Brouhaha](https://huggingface.co/pyannote/brouhaha) - 联合估计语音活动、语音信噪比和 C50 房间清晰度（OpenRAIL 权重需接受访问条件）。
-- [FireRedVAD](https://github.com/FireRedTeam/FireRedVAD) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedVAD.svg?cacheSeconds=86400) - 独立发布的 DFSMN 语音活动与音频事件检测器，含模型权重，支持流式/非流式 VAD 及语音、歌声、音乐检测（代码与权重均为 Apache-2.0）。
-- [@ricky0123/vad](https://github.com/ricky0123/vad) ![stars](https://img.shields.io/github/stars/ricky0123/vad.svg?cacheSeconds=86400) - 浏览器与 Node 端 VAD 包，通过 ONNX Runtime Web/Node 运行 Silero VAD 并回调语音段；vad-web v0.0.31 于 2026-09-12 发布（代码 ISC；Silero VAD 权重 MIT）。
-- [auditok](https://github.com/amsehili/auditok) ![stars](https://img.shields.io/github/stars/amsehili/auditok.svg?cacheSeconds=86400) - 轻量音频活动检测库，通过能量阈值将音频流切分为事件，并可选用 WebRTC VAD 针对语音检测（v0.5.2，MIT）。
+- [FireRedVAD](https://github.com/FireRedTeam/FireRedVAD) - 独立发布的 DFSMN 语音活动与音频事件检测器，含模型权重，支持流式/非流式 VAD 及语音、歌声、音乐检测（代码与权重均为 Apache-2.0）。
+- [@ricky0123/vad](https://github.com/ricky0123/vad) - 浏览器与 Node 端 VAD 包，通过 ONNX Runtime Web/Node 运行 Silero VAD 并回调语音段；vad-web v0.0.31 于 2026-09-12 发布（代码 ISC；Silero VAD 权重 MIT）。
+- [auditok](https://github.com/amsehili/auditok) - 轻量音频活动检测库，通过能量阈值将音频流切分为事件，并可选用 WebRTC VAD 针对语音检测（v0.5.2，MIT）。
 
 ### ASR > 唤醒词/关键词检测
 
-- [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - 唤醒词与短语检测框架，提供预训练模型并支持自定义训练（代码：Apache-2.0；随附权重：CC BY-NC-SA 4.0）。
-- [microWakeWord](https://github.com/kahrendt/microWakeWord) ![stars](https://img.shields.io/github/stars/kahrendt/microWakeWord.svg?cacheSeconds=86400) - 面向资源受限微控制器的端侧唤醒词训练工具，支持与 ESPHome 集成。
-- [Rustpotter](https://github.com/GiviMAD/rustpotter) ![stars](https://img.shields.io/github/stars/GiviMAD/rustpotter.svg?cacheSeconds=86400) - Rust 唤醒词检测库，支持与参考录音匹配，也可训练自定义神经网络分类器（代码为 Apache-2.0）。
-- [ESP-SR](https://github.com/espressif/esp-sr) ![stars](https://img.shields.io/github/stars/espressif/esp-sr.svg?cacheSeconds=86400) - 乐鑫端侧语音框架，包含 WakeNet 唤醒词、MultiNet 命令词识别与 VADNet；ESP-SR 2.6.2 于 2026-11-11 发布到 ESP 组件仓库（ESPRESSIF MIT 许可，授权范围限定于乐鑫产品）。
-- [WeKws](https://github.com/wenet-e2e/wekws) ![stars](https://img.shields.io/github/stars/wenet-e2e/wekws.svg?cacheSeconds=86400) - WeNet 的端到端关键词唤醒工具包，面向 IoT 设备流式唤醒词检测，提供单唤醒词、多唤醒词、可定制与个性化配方（Apache-2.0）。
+- [openWakeWord](https://github.com/dscripka/openWakeWord) - 唤醒词与短语检测框架，提供预训练模型并支持自定义训练（代码：Apache-2.0；随附权重：CC BY-NC-SA 4.0）。
+- [microWakeWord](https://github.com/kahrendt/microWakeWord) - 面向资源受限微控制器的端侧唤醒词训练工具，支持与 ESPHome 集成。
+- [Rustpotter](https://github.com/GiviMAD/rustpotter) - Rust 唤醒词检测库，支持与参考录音匹配，也可训练自定义神经网络分类器（代码为 Apache-2.0）。
+- [ESP-SR](https://github.com/espressif/esp-sr) - 乐鑫端侧语音框架，包含 WakeNet 唤醒词、MultiNet 命令词识别与 VADNet；ESP-SR 2.6.2 于 2026-11-11 发布到 ESP 组件仓库（ESPRESSIF MIT 许可，授权范围限定于乐鑫产品）。
+- [WeKws](https://github.com/wenet-e2e/wekws) - WeNet 的端到端关键词唤醒工具包，面向 IoT 设备流式唤醒词检测，提供单唤醒词、多唤醒词、可定制与个性化配方（Apache-2.0）。
 
 ### ASR > 说话人分离与 Diarization
 
-- [pyannote-audio](https://github.com/pyannote/pyannote-audio) ![stars](https://img.shields.io/github/stars/pyannote/pyannote-audio.svg?cacheSeconds=86400) - 用 Python 标注谁在何时说话，可检测语音活动、说话人切换和语音重叠。
-- [diart](https://github.com/juanmc2005/diart) ![stars](https://img.shields.io/github/stars/juanmc2005/diart.svg?cacheSeconds=86400) - 随音频流实时标注说话人。
-- [simple_diarizer](https://github.com/cvqluu/simple_diarizer) ![stars](https://img.shields.io/github/stars/cvqluu/simple_diarizer.svg?cacheSeconds=86400) - 用预训练的语音检测和说话人嵌入模型，为音频文件标注说话人时间段（GPL-3.0）。
-- [diarize](https://github.com/notch-up/diarize) ![stars](https://img.shields.io/github/stars/notch-up/diarize.svg?cacheSeconds=86400) - 在 CPU 上用 ONNX 标注说话人。每段只标一人，不处理多人同时说话。
-- [3D-Speaker / CAM++](https://github.com/modelscope/3D-Speaker) ![stars](https://img.shields.io/github/stars/modelscope/3D-Speaker.svg?cacheSeconds=86400) - 提供说话人分段示例和 CAM++、ERes2Net 声纹验证模型，另有单独发布的语音语料库。
-- [DiariZen](https://github.com/BUTSpeechFIT/DiariZen) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/DiariZen.svg?cacheSeconds=86400) - BUT 开源的说话人分段工具包，基于 Pyannote 3.1，使用 WavLM 驱动的局部端到端神经 diarization，并提供模型剪枝配方。
-- [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?cacheSeconds=86400) - 用 Whisper 转写录音，并在转写稿里标出每段是谁说的。
+- [pyannote-audio](https://github.com/pyannote/pyannote-audio) - 用 Python 标注谁在何时说话，可检测语音活动、说话人切换和语音重叠。
+- [diart](https://github.com/juanmc2005/diart) - 随音频流实时标注说话人。
+- [simple_diarizer](https://github.com/cvqluu/simple_diarizer) - 用预训练的语音检测和说话人嵌入模型，为音频文件标注说话人时间段（GPL-3.0）。
+- [diarize](https://github.com/notch-up/diarize) - 在 CPU 上用 ONNX 标注说话人。每段只标一人，不处理多人同时说话。
+- [3D-Speaker / CAM++](https://github.com/modelscope/3D-Speaker) - 提供说话人分段示例和 CAM++、ERes2Net 声纹验证模型，另有单独发布的语音语料库。
+- [DiariZen](https://github.com/BUTSpeechFIT/DiariZen) - BUT 开源的说话人分段工具包，基于 Pyannote 3.1，使用 WavLM 驱动的局部端到端神经 diarization，并提供模型剪枝配方。
+- [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) - 用 Whisper 转写录音，并在转写稿里标出每段是谁说的。
 - [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) - NVIDIA NeMo 流式说话人分段模型（最多 4 人），使用按到达顺序排列的说话人缓存（CC-BY-4.0）。
 - [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) - 可本地运行的说话人分段流水线，模型权重为 CC BY 4.0；下载前须接受 Hugging Face 的访问条件。
 - [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) - 支持流式与离线说话人分段，最多区分 8 位说话人（权重为 OpenMDW-1.1）。
 - [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) - 基于 Whisper large-v3 微调，输出带说话人标签和词级时间戳的转写，并标注非语音事件（代码与权重均为 MIT）。
-- [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Transcribe-Diarize.svg?cacheSeconds=86400) - 联合完成长音频多语言转写和说话人分段，并输出时间戳（代码与权重均为 Apache-2.0）。
-- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - 输入英语会议录音和已有的说话人分段，输出按说话人标注的带时间戳文本（权重为 CC BY 4.0）。
-- [VBx](https://github.com/BUTSpeechFIT/VBx) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/VBx.svg?cacheSeconds=86400) - 说话人分段参考实现，使用变分贝叶斯隐马尔可夫模型对说话人 x-vector 进行聚类（上游 README 声明 Apache-2.0，仓库无独立许可证文件）。
-- [Sommelier](https://github.com/naver-ai/sommelier) ![stars](https://img.shields.io/github/stars/naver-ai/sommelier.svg?cacheSeconds=86400) - 面向播客与会议的音频流水线，组合 Sortformer 说话人分离、Whisper 系列 ASR（ROVER 投票）与基于 Demucs 的背景音乐去除。
-- [aTrain](https://github.com/aTrainTranscription/aTrain) ![stars](https://img.shields.io/github/stars/aTrainTranscription/aTrain.svg?cacheSeconds=86400) - 基于 faster-whisper 的离线转写 GUI，提供基于 pyannote.audio 的说话人检测模式；v1.5.0 于 2026-12-11 发布（AGPL-3.0）。
+- [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) - 联合完成长音频多语言转写和说话人分段，并输出时间戳（代码与权重均为 Apache-2.0）。
+- [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) - 输入英语会议录音和已有的说话人分段，输出按说话人标注的带时间戳文本（权重为 CC BY 4.0）。
+- [VBx](https://github.com/BUTSpeechFIT/VBx) - 说话人分段参考实现，使用变分贝叶斯隐马尔可夫模型对说话人 x-vector 进行聚类（上游 README 声明 Apache-2.0，仓库无独立许可证文件）。
+- [Sommelier](https://github.com/naver-ai/sommelier) - 面向播客与会议的音频流水线，组合 Sortformer 说话人分离、Whisper 系列 ASR（ROVER 投票）与基于 Demucs 的背景音乐去除。
+- [aTrain](https://github.com/aTrainTranscription/aTrain) - 基于 faster-whisper 的离线转写 GUI，提供基于 pyannote.audio 的说话人检测模式；v1.5.0 于 2026-12-11 发布（AGPL-3.0）。
 - [Sortformer 4spk v1 (offline)](https://huggingface.co/nvidia/diar_sortformer_4spk-v1) - NVIDIA 的 123M 参数离线 Sortformer 说话人分离模型，按到达顺序解决说话人排列问题，最多支持 4 位说话人（权重 CC-BY-NC 4.0）。
 - [pyannote/segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) - MIT 许可的 pyannote 分割检查点，任务标签覆盖说话人分割、说话人切换与重叠语音检测以及重分割；下载需申请访问。
-- [senko](https://github.com/narcotic-sh/senko) ![stars](https://img.shields.io/github/stars/narcotic-sh/senko.svg?cacheSeconds=86400) - MIT 许可的说话人分离流水线，内置 CAM++ 说话人嵌入与 pyannote segmentation 3.0，在 VoxConverse 上报告 13.5% DER（PyPI 0.2.2）。
-- [FASTDIAR](https://github.com/microsoft/fastdiar) ![stars](https://img.shields.io/github/stars/microsoft/fastdiar.svg?cacheSeconds=86400) - 微软的流式说话人分离器，采用置信度门控在线聚类，固定延迟 960 毫秒；v0.1.0 发布 2.4M、4.6M 与 10.4M 参数检查点（MIT）。
+- [senko](https://github.com/narcotic-sh/senko) - MIT 许可的说话人分离流水线，内置 CAM++ 说话人嵌入与 pyannote segmentation 3.0，在 VoxConverse 上报告 13.5% DER（PyPI 0.2.2）。
+- [FASTDIAR](https://github.com/microsoft/fastdiar) - 微软的流式说话人分离器，采用置信度门控在线聚类，固定延迟 960 毫秒；v0.1.0 发布 2.4M、4.6M 与 10.4M 参数检查点（MIT）。
 
 ### ASR > 说话人验证/识别
 
-- [WeSpeaker](https://github.com/wenet-e2e/wespeaker) ![stars](https://img.shields.io/github/stars/wenet-e2e/wespeaker.svg?cacheSeconds=86400) - 面向研究与生产的说话人验证、识别与分段工具箱。
-- [Resemblyzer](https://github.com/resemble-ai/Resemblyzer) ![stars](https://img.shields.io/github/stars/resemble-ai/Resemblyzer.svg?cacheSeconds=86400) - 提取说话人嵌入以比较与分析声音的 Python 库（上游自 2023 年起无新提交）。
+- [WeSpeaker](https://github.com/wenet-e2e/wespeaker) - 面向研究与生产的说话人验证、识别与分段工具箱。
+- [Resemblyzer](https://github.com/resemble-ai/Resemblyzer) - 提取说话人嵌入以比较与分析声音的 Python 库（上游自 2023 年起无新提交）。
 - [TitaNet-Large (NeMo)](https://huggingface.co/nvidia/speakerverification_en_titanet_large) - NVIDIA NeMo 的 TitaNet-Large 英文说话人嵌入检查点，用于说话人确认与说话人分段；模型卡列出 VoxCeleb、Fisher、Switchboard、LibriSpeech 与 SRE 训练数据（权重 CC BY 4.0）。
 - [WeSpeaker ResNet34 (pyannote)](https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM) - pyannote.audio 对 WeSpeaker wespeaker-voxceleb-resnet34-LM 说话人嵌入模型的封装，需 pyannote.audio 3.1+，可用于余弦距离说话人比对（权重 CC BY 4.0）。
-- [ReDimNet2](https://github.com/PalabraAI/redimnet2) ![stars](https://img.shields.io/github/stars/PalabraAI/redimnet2.svg?cacheSeconds=86400) - ReDimNet2 说话人确认官方实现，v1.0.0 GitHub Release 提供 B0–B6 预训练检查点；在 ReDimNet 基础上加入时间池化维度重塑（代码 MIT）。
+- [ReDimNet2](https://github.com/PalabraAI/redimnet2) - ReDimNet2 说话人确认官方实现，v1.0.0 GitHub Release 提供 B0–B6 预训练检查点；在 ReDimNet 基础上加入时间池化维度重塑（代码 MIT）。
 - [ECAPA-TDNN VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) - 预训练 ECAPA-TDNN 说话人嵌入模型，在 VoxCeleb 1+2 上训练，清洗后的 VoxCeleb1 测试集 EER 为 0.80%（Apache-2.0）。
 - [x-vector VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-xvect-voxceleb) - SpeechBrain 的 x-vector 说话人嵌入检查点（TDNN + 统计池化），在 VoxCeleb 1+2 上训练，VoxCeleb1 测试集 EER 为 3.2%（Apache-2.0）。
 - [pyannote/embedding](https://huggingface.co/pyannote/embedding) - pyannote 的说话人嵌入检查点（pytorch_model.bin），在 VoxCeleb 上训练，用于说话人验证与识别；MIT 许可，但需在 Hugging Face 申请访问。
 
 ### ASR > 服务端/部署工具
 
-- [WhisperX](https://github.com/m-bain/whisperX) ![stars](https://img.shields.io/github/stars/m-bain/whisperX.svg?cacheSeconds=86400) - Whisper 对齐增强，词级时间戳 + 可选说话人分段。
-- [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) ![stars](https://img.shields.io/github/stars/linto-ai/whisper-timestamped.svg?cacheSeconds=86400) - Whisper 词级时间戳与置信度。
-- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ![stars](https://img.shields.io/github/stars/SYSTRAN/faster-whisper.svg?cacheSeconds=86400) - Whisper 加速推理，CTranslate2 实现，高效部署.
-- [speaches](https://github.com/speaches-ai/speaches) ![stars](https://img.shields.io/github/stars/speaches-ai/speaches.svg?cacheSeconds=86400) - OpenAI API 兼容服务端，支持流式转写/翻译（STT 由 faster-whisper 驱动）。
-- [whisper-websocket-server](https://github.com/rpdrewes/whisper-websocket-server) ![stars](https://img.shields.io/github/stars/rpdrewes/whisper-websocket-server.svg?cacheSeconds=86400) - Whisper WebSocket 语音识别服务，适合端到端语音助手.
-- [whisper-cpp-server](https://github.com/litongjava/whisper-cpp-server) ![stars](https://img.shields.io/github/stars/litongjava/whisper-cpp-server.svg?cacheSeconds=86400) - 基于 whisper.cpp 的服务端（C++推理，浏览器展示）。
-- [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) ![stars](https://img.shields.io/github/stars/Vaibhavs10/insanely-fast-whisper.svg?cacheSeconds=86400) - 基于 Transformers、批处理与 Flash Attention 的高速 Whisper 转写命令行工具。
-- [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) ![stars](https://img.shields.io/github/stars/QuentinFuxa/WhisperLiveKit.svg?cacheSeconds=86400) - 可自托管的 WebSocket 流式转写服务，支持可选的说话人分段和翻译。
-- [Wyoming Faster Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper) ![stars](https://img.shields.io/github/stars/OHF-Voice/wyoming-faster-whisper.svg?cacheSeconds=86400) - 通过 Wyoming 协议把 faster-whisper 语音转写提供给 Home Assistant 等客户端的服务端；v3.12.0 于 2026-12-08 发布（MIT）。
+- [WhisperX](https://github.com/m-bain/whisperX) - Whisper 对齐增强，词级时间戳 + 可选说话人分段。
+- [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) - Whisper 词级时间戳与置信度。
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Whisper 加速推理，CTranslate2 实现，高效部署.
+- [speaches](https://github.com/speaches-ai/speaches) - OpenAI API 兼容服务端，支持流式转写/翻译（STT 由 faster-whisper 驱动）。
+- [whisper-websocket-server](https://github.com/rpdrewes/whisper-websocket-server) - Whisper WebSocket 语音识别服务，适合端到端语音助手.
+- [whisper-cpp-server](https://github.com/litongjava/whisper-cpp-server) - 基于 whisper.cpp 的服务端（C++推理，浏览器展示）。
+- [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) - 基于 Transformers、批处理与 Flash Attention 的高速 Whisper 转写命令行工具。
+- [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) - 可自托管的 WebSocket 流式转写服务，支持可选的说话人分段和翻译。
+- [Wyoming Faster Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper) - 通过 Wyoming 协议把 faster-whisper 语音转写提供给 Home Assistant 等客户端的服务端；v3.12.0 于 2026-12-08 发布（MIT）。
 - [punct_cap_seg_47_language](https://huggingface.co/1-800-BAD-CODE/punct_cap_seg_47_language) - 面向 47 种语言的标点恢复、大小写还原与句子边界检测 ONNX 模型，配套 punctuators 推理包（Apache-2.0）。
 
 ### ASR > 强制对齐
 
-- [Montreal Forced Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) ![stars](https://img.shields.io/github/stars/MontrealCorpusTools/Montreal-Forced-Aligner.svg?cacheSeconds=86400) - 基于 Kaldi 的命令行强制对齐工具，输出词级与音素级时间戳。
-- [ctc-forced-aligner](https://github.com/MahmoudAshraf97/ctc-forced-aligner) ![stars](https://img.shields.io/github/stars/MahmoudAshraf97/ctc-forced-aligner.svg?cacheSeconds=86400) - 基于 CTC 强制对齐的文本-语音对齐工具，支持多语言 wav2vec2 / MMS 模型。
-- [easyaligner](https://github.com/kb-labb/easyaligner) ![stars](https://img.shields.io/github/stars/kb-labb/easyaligner.svg?cacheSeconds=86400) - 支持 GPU 加速的语音与转写文本强制对齐，提供 wav2vec2 批量推理及可逆文本规范化（代码为 MIT，权重许可因模型而异）。
-- [ctc-segmentation](https://github.com/lumaku/ctc-segmentation) ![stars](https://img.shields.io/github/stars/lumaku/ctc-segmentation.svg?cacheSeconds=86400) - 使用 CTC 模型输出将语句与长录音对齐的 Python 库。
-- [Batchalign](https://github.com/TalkBank/batchalign) ![stars](https://img.shields.io/github/stars/TalkBank/batchalign.svg?cacheSeconds=86400) - TalkBank 的录音转写与标注工具，为 CHAT 格式的转写稿添加词级强制对齐时间戳（BSD-3-Clause）。
-- [Subaligner](https://github.com/baxtree/subaligner) ![stars](https://img.shields.io/github/stars/baxtree/subaligner.svg?cacheSeconds=86400) - 字幕对齐工具，可用预训练 DNN、强制对齐与 Whisper 转写同步或生成字幕；v0.3.15 于 2026-06-01 发布（MIT）。
+- [Montreal Forced Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) - 基于 Kaldi 的命令行强制对齐工具，输出词级与音素级时间戳。
+- [ctc-forced-aligner](https://github.com/MahmoudAshraf97/ctc-forced-aligner) - 基于 CTC 强制对齐的文本-语音对齐工具，支持多语言 wav2vec2 / MMS 模型。
+- [easyaligner](https://github.com/kb-labb/easyaligner) - 支持 GPU 加速的语音与转写文本强制对齐，提供 wav2vec2 批量推理及可逆文本规范化（代码为 MIT，权重许可因模型而异）。
+- [ctc-segmentation](https://github.com/lumaku/ctc-segmentation) - 使用 CTC 模型输出将语句与长录音对齐的 Python 库。
+- [Batchalign](https://github.com/TalkBank/batchalign) - TalkBank 的录音转写与标注工具，为 CHAT 格式的转写稿添加词级强制对齐时间戳（BSD-3-Clause）。
+- [Subaligner](https://github.com/baxtree/subaligner) - 字幕对齐工具，可用预训练 DNN、强制对齐与 Whisper 转写同步或生成字幕；v0.3.15 于 2026-06-01 发布（MIT）。
 
 ### ASR > 语音翻译
 
-- [VideoLingo](https://github.com/Huanshere/VideoLingo) ![stars](https://img.shields.io/github/stars/Huanshere/VideoLingo.svg?cacheSeconds=86400) - 自动化视频字幕切分、翻译、对齐与配音流水线。
-- [pyvideotrans](https://github.com/jianchang512/pyvideotrans) ![stars](https://img.shields.io/github/stars/jianchang512/pyvideotrans.svg?cacheSeconds=86400) - 视频翻译工具，可完成语音识别、翻译、配音并嵌入字幕（GPL-3.0）。
-- [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) ![stars](https://img.shields.io/github/stars/timekettle/Babelfish-SimulST.svg?cacheSeconds=86400) - 中英双向同声语音翻译，输出只追加的译文；支持 vLLM 与打补丁的 llama.cpp（代码及权重：Apache-2.0）。
-- [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) ![stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-SimulMT.svg?cacheSeconds=86400) - 中英同声语音翻译；SGLang-Omni 的 BF16 路径输出译文，语音需另接 TTS（公开推理代码及权重：Apache-2.0）。
+- [VideoLingo](https://github.com/Huanshere/VideoLingo) - 自动化视频字幕切分、翻译、对齐与配音流水线。
+- [pyvideotrans](https://github.com/jianchang512/pyvideotrans) - 视频翻译工具，可完成语音识别、翻译、配音并嵌入字幕（GPL-3.0）。
+- [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) - 中英双向同声语音翻译，输出只追加的译文；支持 vLLM 与打补丁的 llama.cpp（代码及权重：Apache-2.0）。
+- [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) - 中英同声语音翻译；SGLang-Omni 的 BF16 路径输出译文，语音需另接 TTS（公开推理代码及权重：Apache-2.0）。
 - [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) - NVIDIA NeMo FastConformer 语音识别与语音翻译模型，支持英语、德语、西班牙语和法语，模型卡给出 FLEURS 英→德翻译结果（权重 CC BY 4.0）。
-- [whisper_streaming](https://github.com/ufal/whisper_streaming) ![stars](https://img.shields.io/github/stars/ufal/whisper_streaming.svg?cacheSeconds=86400) - 基于 LocalAgreement 策略的实时 Whisper 流水线，可从麦克风或文件进行流式转写与语音翻译，附演示服务与命令行工具。
+- [whisper_streaming](https://github.com/ufal/whisper_streaming) - 基于 LocalAgreement 策略的实时 Whisper 流水线，可从麦克风或文件进行流式转写与语音翻译，附演示服务与命令行工具。
 
 ### ASR > 训练与配方
 
-- [k2](https://github.com/k2-fsa/k2) ![stars](https://img.shields.io/github/stars/k2-fsa/k2.svg?cacheSeconds=86400) - 可微 FSA/FST 算法库（PyTorch 兼容），ASR recipes 基础组件.
-- [icefall](https://github.com/k2-fsa/icefall) ![stars](https://img.shields.io/github/stars/k2-fsa/icefall.svg?cacheSeconds=86400) - 基于 k2 + lhotse 的语音 recipes 集合（含流式 transducer/zipformer 等）。
-- [lhotse](https://github.com/lhotse-speech/lhotse) ![stars](https://img.shields.io/github/stars/lhotse-speech/lhotse.svg?cacheSeconds=86400) - 面向 ASR 训练的语音数据准备工具箱，提供 manifests、CutSet 抽象、dataset recipes 与采样工具。
-- [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Curator.svg?cacheSeconds=86400) - 可扩展的语音训练数据处理工具，支持转写、筛选及生成训练数据清单。
-- [pyctcdecode](https://github.com/kensho-technologies/pyctcdecode) ![stars](https://img.shields.io/github/stars/kensho-technologies/pyctcdecode.svg?cacheSeconds=86400) - 支持接入 KenLM 和热词加权的 Python CTC 束搜索解码器。
-- [kaldifst](https://github.com/k2-fsa/kaldifst) ![stars](https://img.shields.io/github/stars/k2-fsa/kaldifst.svg?cacheSeconds=86400) - OpenFST 与 Kaldi FST 扩展的 Python 绑定，用于构建解码图并读写 Kaldi ark/scp 文件。
+- [k2](https://github.com/k2-fsa/k2) - 可微 FSA/FST 算法库（PyTorch 兼容），ASR recipes 基础组件.
+- [icefall](https://github.com/k2-fsa/icefall) - 基于 k2 + lhotse 的语音 recipes 集合（含流式 transducer/zipformer 等）。
+- [lhotse](https://github.com/lhotse-speech/lhotse) - 面向 ASR 训练的语音数据准备工具箱，提供 manifests、CutSet 抽象、dataset recipes 与采样工具。
+- [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) - 可扩展的语音训练数据处理工具，支持转写、筛选及生成训练数据清单。
+- [pyctcdecode](https://github.com/kensho-technologies/pyctcdecode) - 支持接入 KenLM 和热词加权的 Python CTC 束搜索解码器。
+- [kaldifst](https://github.com/k2-fsa/kaldifst) - OpenFST 与 Kaldi FST 扩展的 Python 绑定，用于构建解码图并读写 Kaldi ark/scp 文件。
 
 ## 声音克隆 Voice Cloning
 
 ### Voice Cloning > 零样本
 
-- [MeanVC](https://github.com/ASLP-lab/MeanVC) ![stars](https://img.shields.io/github/stars/ASLP-lab/MeanVC.svg?cacheSeconds=86400) - 轻量流式零样本语音转换系统，支持实时音色迁移与高效单步推理。
-- [NeuTTS](https://github.com/neuphonic/neutts) ![stars](https://img.shields.io/github/stars/neuphonic/neutts.svg?cacheSeconds=86400) - 面向端侧的 TTS 模型集合，支持 instant voice cloning、多语言变体与本地实时推理工作流。
-- [OpenVoice](https://github.com/myshell-ai/OpenVoice) ![stars](https://img.shields.io/github/stars/myshell-ai/OpenVoice.svg?cacheSeconds=86400) - 零样本跨语言语音克隆（风格可控）。
-- [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) ![stars](https://img.shields.io/github/stars/CorentinJ/Real-Time-Voice-Cloning.svg?cacheSeconds=86400) - 用几秒参考音频完成声音克隆并生成任意文本语音；上游现已提示用户转向更新的研究。
-- [ZipVoice](https://github.com/k2-fsa/ZipVoice) ![stars](https://img.shields.io/github/stars/k2-fsa/ZipVoice.svg?cacheSeconds=86400) - 轻量高速的零样本语音克隆与 TTS，强调说话人相似度，并提供跨语言生成 demo。
-- [ZeroVOX](https://github.com/gooofy/zerovox) ![stars](https://img.shields.io/github/stars/gooofy/zerovox.svg?cacheSeconds=86400) - 零样本实时 TTS 系统，完全离线。
-- [X-VC](https://github.com/Jerrister/X-VC) ![stars](https://img.shields.io/github/stars/Jerrister/X-VC.svg?cacheSeconds=86400) - 在编解码器空间执行的零样本流式声音转换，公开训练代码、检查点与在线实时演示。
-- [MeanVC2](https://github.com/ASLP-lab/MeanVC2) ![stars](https://img.shields.io/github/stars/ASLP-lab/MeanVC2.svg?cacheSeconds=86400) - 基于条件流匹配的流式零样本声音转换，报告 40 ms 分块下 110 ms 端到端延迟，参数量 18M。
-- [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) ![stars](https://img.shields.io/github/stars/Plachtaa/StreamVoiceAnon.svg?cacheSeconds=86400) - 面向说话人匿名化的实时流式声音转换，以参考语音为条件，公开训练代码与检查点。
+- [MeanVC](https://github.com/ASLP-lab/MeanVC) - 轻量流式零样本语音转换系统，支持实时音色迁移与高效单步推理。
+- [NeuTTS](https://github.com/neuphonic/neutts) - 面向端侧的 TTS 模型集合，支持 instant voice cloning、多语言变体与本地实时推理工作流。
+- [OpenVoice](https://github.com/myshell-ai/OpenVoice) - 零样本跨语言语音克隆（风格可控）。
+- [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - 用几秒参考音频完成声音克隆并生成任意文本语音；上游现已提示用户转向更新的研究。
+- [ZipVoice](https://github.com/k2-fsa/ZipVoice) - 轻量高速的零样本语音克隆与 TTS，强调说话人相似度，并提供跨语言生成 demo。
+- [ZeroVOX](https://github.com/gooofy/zerovox) - 零样本实时 TTS 系统，完全离线。
+- [X-VC](https://github.com/Jerrister/X-VC) - 在编解码器空间执行的零样本流式声音转换，公开训练代码、检查点与在线实时演示。
+- [MeanVC2](https://github.com/ASLP-lab/MeanVC2) - 基于条件流匹配的流式零样本声音转换，报告 40 ms 分块下 110 ms 端到端延迟，参数量 18M。
+- [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) - 面向说话人匿名化的实时流式声音转换，以参考语音为条件，公开训练代码与检查点。
 
 ### Voice Cloning > 少样本微调
 
-- [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) ![stars](https://img.shields.io/github/stars/RVC-Boss/GPT-SoVITS.svg?cacheSeconds=86400) - 少样本 TTS/VC WebUI，支持快速声音克隆与跨语言克隆.
-- [MetaVoice-1B](https://github.com/metavoiceio/metavoice-src) ![stars](https://img.shields.io/github/stars/metavoiceio/metavoice-src.svg?cacheSeconds=86400) - 支持少样本微调与分钟级适配的语音克隆模型，并覆盖零样本克隆与跨语言克隆工作流。
-- [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-TTS-Nano.svg?cacheSeconds=86400) - 多语言小型语音生成模型，支持语音克隆、finetuning、低延迟 CPU 友好推理与长文本分块 voice cloning。
+- [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - 少样本 TTS/VC WebUI，支持快速声音克隆与跨语言克隆.
+- [MetaVoice-1B](https://github.com/metavoiceio/metavoice-src) - 支持少样本微调与分钟级适配的语音克隆模型，并覆盖零样本克隆与跨语言克隆工作流。
+- [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) - 多语言小型语音生成模型，支持语音克隆、finetuning、低延迟 CPU 友好推理与长文本分块 voice cloning。
 - [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) - 无 tokenizer 多语言 TTS，支持可控语音克隆、SFT/LoRA 微调，以及 5-10 分钟音频级说话人适配。
 
 ### Voice Cloning > 跨语言
 
-- [OmniVoice](https://github.com/k2-fsa/OmniVoice) ![stars](https://img.shields.io/github/stars/k2-fsa/OmniVoice.svg?cacheSeconds=86400) - 支持 600+ 语言的大规模多语言零样本 TTS 模型，具备语音克隆与跨语种语音生成能力。
-- [Spark-TTS](https://github.com/SparkAudio/Spark-TTS) ![stars](https://img.shields.io/github/stars/SparkAudio/Spark-TTS.svg?cacheSeconds=86400) - 支持零样本跨语言语音克隆与 code-switching 语音生成，并提供官方 voice-cloning demo。
+- [OmniVoice](https://github.com/k2-fsa/OmniVoice) - 支持 600+ 语言的大规模多语言零样本 TTS 模型，具备语音克隆与跨语种语音生成能力。
+- [Spark-TTS](https://github.com/SparkAudio/Spark-TTS) - 支持零样本跨语言语音克隆与 code-switching 语音生成，并提供官方 voice-cloning demo。
 - [XTTS v2](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) - 支持 17 种语言的跨语言语音克隆和流式推理（权重采用限非商业用途的 Coqui Public Model License）。
-- [YourTTS](https://github.com/Edresson/YourTTS) ![stars](https://img.shields.io/github/stars/Edresson/YourTTS.svg?cacheSeconds=86400) - 多语种零样本多说话人 TTS 与零样本语音转换模型，适合低资源跨语言说话人迁移。
+- [YourTTS](https://github.com/Edresson/YourTTS) - 多语种零样本多说话人 TTS 与零样本语音转换模型，适合低资源跨语言说话人迁移。
 
 更多跨语言语音克隆选项请参见上方的 OpenVoice 与 GPT-SoVITS。
 
 ### Voice Cloning > 歌声转换
 
-- [RVC WebUI](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) ![stars](https://img.shields.io/github/stars/rvc-project/retrieval-based-voice-conversion-webui.svg?cacheSeconds=86400) - 基于检索的语音转换：训练 + 实时变声/歌声转换 WebUI.
-- [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) ![stars](https://img.shields.io/github/stars/yxlllc/DDSP-SVC.svg?cacheSeconds=86400) - 基于 DDSP 的端到端实时歌声转换系统，强调较低硬件成本。
-- [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) ![stars](https://img.shields.io/github/stars/thuhcsi/NeuCoSVC.svg?cacheSeconds=86400) - 官方 any-to-any 歌声转换系统，结合 neural concatenative 建模与基于 WavLM 的特征匹配。
-- [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) ![stars](https://img.shields.io/github/stars/Soul-AILab/SoulX-Singer.svg?cacheSeconds=86400) - 零样本歌声转换模型，支持多语言音色/风格迁移与免转录 audio-to-audio 推理。
-- [HQ-SVC](https://github.com/ShawnPi233/HQ-SVC) ![stars](https://img.shields.io/github/stars/ShawnPi233/HQ-SVC.svg?cacheSeconds=86400) - 零样本歌声转换，面向单张消费级 GPU、少于 80 小时数据的低资源训练（AAAI 2026），提供推理代码与权重。
+- [RVC WebUI](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) - 基于检索的语音转换：训练 + 实时变声/歌声转换 WebUI.
+- [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) - 基于 DDSP 的端到端实时歌声转换系统，强调较低硬件成本。
+- [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) - 官方 any-to-any 歌声转换系统，结合 neural concatenative 建模与基于 WavLM 的特征匹配。
+- [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) - 零样本歌声转换模型，支持多语言音色/风格迁移与免转录 audio-to-audio 推理。
+- [HQ-SVC](https://github.com/ShawnPi233/HQ-SVC) - 零样本歌声转换，面向单张消费级 GPU、少于 80 小时数据的低资源训练（AAAI 2026），提供推理代码与权重。
 
 ## 音频增强
 
 ### 音频增强 > 去噪/降噪
 
-- [RNNoise](https://github.com/xiph/rnnoise) ![stars](https://img.shields.io/github/stars/xiph/rnnoise.svg?cacheSeconds=86400) - 经典实时语音降噪库（C 实现，端侧友好）。
-- [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) ![stars](https://img.shields.io/github/stars/Rikorose/DeepFilterNet.svg?cacheSeconds=86400) - 基于深度滤波的噪声抑制模型.
-- [DCCRN](https://github.com/wangtianrui/DCCRN) ![stars](https://img.shields.io/github/stars/wangtianrui/DCCRN.svg?cacheSeconds=86400) - 相位感知语音增强（Deep Complex CRN）参考实现.
-- [MP-SENet](https://github.com/yxlu-0102/MP-SENet) ![stars](https://img.shields.io/github/stars/yxlu-0102/MP-SENet.svg?cacheSeconds=86400) - 面向高质量单通道语音增强的并行幅度谱与相位谱去噪模型。
-- [FullSubNet+](https://github.com/RookieJunChen/FullSubNet-plus) ![stars](https://img.shields.io/github/stars/RookieJunChen/FullSubNet-plus.svg?cacheSeconds=86400) - 带通道注意力的 FullSubNet 语音增强模型，提供训练、推理与评测工具，适用于带噪语音恢复。
-- [CleanUNet](https://github.com/NVIDIA/CleanUNet) ![stars](https://img.shields.io/github/stars/NVIDIA/CleanUNet.svg?cacheSeconds=86400) - 波形域语音去噪模型（ICASSP 2022）。
-- [Enhanced-RNNoise](https://github.com/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression) ![stars](https://img.shields.io/github/stars/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression.svg?cacheSeconds=86400) - 增强版 RNNoise（反馈抑制+去混响+降噪）。
-- [FastEnhancer](https://github.com/aask1357/fastenhancer) ![stars](https://img.shields.io/github/stars/aask1357/fastenhancer.svg?cacheSeconds=86400) - 速度优化的流式神经语音增强网络。
-- [GTCRN](https://github.com/Xiaobin-Rong/gtcrn) ![stars](https://img.shields.io/github/stars/Xiaobin-Rong/gtcrn.svg?cacheSeconds=86400) - 面向实时降噪的超轻量语音增强模型，在低算力条件下表现强劲。
-- [noisereduce](https://github.com/timsainb/noisereduce) ![stars](https://img.shields.io/github/stars/timsainb/noisereduce.svg?cacheSeconds=86400) - 基于频谱门控的 Python 降噪工具，支持稳态及非稳态降噪，可用于语音和其他音频。
-- [DPDFNet](https://github.com/ceva-ip/DPDFNet) ![stars](https://img.shields.io/github/stars/ceva-ip/DPDFNet.svg?cacheSeconds=86400) - 流式语音降噪模型，提供 8、16 和 48 kHz 预训练权重及 ONNX/TFLite 推理导出。
-- [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) ![stars](https://img.shields.io/github/stars/inworld-ai/voice-isolator.svg?cacheSeconds=86400) - 48 kHz 语音降噪模型，分别提供面向离线录音和实时流式处理的预训练权重。
-- [pb_bss](https://github.com/fgnt/pb_bss) ![stars](https://img.shields.io/github/stars/fgnt/pb_bss.svg?cacheSeconds=86400) - 面向多通道录音的 EM 盲源分离工具箱，可将 Deep Clustering 与概率空间混合模型结合（Interspeech 2017）；以 pb-bss 发布于 PyPI（MIT）。
-- [UL-UNAS](https://github.com/Xiaobin-Rong/UL-UNAS) ![stars](https://img.shields.io/github/stars/Xiaobin-Rong/UL-UNAS.svg?cacheSeconds=86400) - IEEE TASLP 官方实现：用网络结构搜索得到的超轻量 U-Net 语音增强模型，附带已发布检查点（2026-02-01）与 ONNX 流式推理代码（2026-02-13）。
-- [SEMamba](https://github.com/RoyChao19477/SEMamba) ![stars](https://img.shields.io/github/stars/RoyChao19477/SEMamba.svg?cacheSeconds=86400) - IEEE SLT 2024 的 Mamba 语音增强模型，仓库内提供在 VCTK-DEMAND 与 DNS-2020 上训练的 ckpts/vd.pth 检查点及训练/评测脚本（MIT）。
+- [RNNoise](https://github.com/xiph/rnnoise) - 经典实时语音降噪库（C 实现，端侧友好）。
+- [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - 基于深度滤波的噪声抑制模型.
+- [DCCRN](https://github.com/wangtianrui/DCCRN) - 相位感知语音增强（Deep Complex CRN）参考实现.
+- [MP-SENet](https://github.com/yxlu-0102/MP-SENet) - 面向高质量单通道语音增强的并行幅度谱与相位谱去噪模型。
+- [FullSubNet+](https://github.com/RookieJunChen/FullSubNet-plus) - 带通道注意力的 FullSubNet 语音增强模型，提供训练、推理与评测工具，适用于带噪语音恢复。
+- [CleanUNet](https://github.com/NVIDIA/CleanUNet) - 波形域语音去噪模型（ICASSP 2022）。
+- [Enhanced-RNNoise](https://github.com/tannu64/Enhanced-RNNoise-Real-time-Audio-Noise-Suppression) - 增强版 RNNoise（反馈抑制+去混响+降噪）。
+- [FastEnhancer](https://github.com/aask1357/fastenhancer) - 速度优化的流式神经语音增强网络。
+- [GTCRN](https://github.com/Xiaobin-Rong/gtcrn) - 面向实时降噪的超轻量语音增强模型，在低算力条件下表现强劲。
+- [noisereduce](https://github.com/timsainb/noisereduce) - 基于频谱门控的 Python 降噪工具，支持稳态及非稳态降噪，可用于语音和其他音频。
+- [DPDFNet](https://github.com/ceva-ip/DPDFNet) - 流式语音降噪模型，提供 8、16 和 48 kHz 预训练权重及 ONNX/TFLite 推理导出。
+- [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) - 48 kHz 语音降噪模型，分别提供面向离线录音和实时流式处理的预训练权重。
+- [pb_bss](https://github.com/fgnt/pb_bss) - 面向多通道录音的 EM 盲源分离工具箱，可将 Deep Clustering 与概率空间混合模型结合（Interspeech 2017）；以 pb-bss 发布于 PyPI（MIT）。
+- [UL-UNAS](https://github.com/Xiaobin-Rong/UL-UNAS) - IEEE TASLP 官方实现：用网络结构搜索得到的超轻量 U-Net 语音增强模型，附带已发布检查点（2026-02-01）与 ONNX 流式推理代码（2026-02-13）。
+- [SEMamba](https://github.com/RoyChao19477/SEMamba) - IEEE SLT 2024 的 Mamba 语音增强模型，仓库内提供在 VCTK-DEMAND 与 DNS-2020 上训练的 ckpts/vd.pth 检查点及训练/评测脚本（MIT）。
 
 ### 音频增强 > 音乐源分离
 
-- [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) ![stars](https://img.shields.io/github/stars/Anjok07/ultimatevocalremovergui.svg?cacheSeconds=86400) - 人声/伴奏分离 GUI（集成 Demucs/MDX/VR 等模型生态）。
-- [Demucs](https://github.com/adefossez/demucs) ![stars](https://img.shields.io/github/stars/adefossez/demucs.svg?cacheSeconds=86400) - 混合时域/频域音乐源分离模型，提供预训练模型与训练代码（MIT）。
-- [Open-Unmix](https://github.com/sigsep/open-unmix-pytorch) ![stars](https://img.shields.io/github/stars/sigsep/open-unmix-pytorch.svg?cacheSeconds=86400) - MUSDB18 经典基线源分离实现.
-- [Asteroid](https://github.com/asteroid-team/asteroid) ![stars](https://img.shields.io/github/stars/asteroid-team/asteroid.svg?cacheSeconds=86400) - 基于 PyTorch 的音频源分离工具箱，提供 recipes 与预训练模型.
-- [Spleeter](https://github.com/deezer/spleeter) ![stars](https://img.shields.io/github/stars/deezer/spleeter.svg?cacheSeconds=86400) - 经典源分离工具（2/4/5 stems；依赖偏旧，作为可选项）。
-- [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) ![stars](https://img.shields.io/github/stars/nomadkaraoke/python-audio-separator.svg?cacheSeconds=86400) - 多模型 stem 分离 CLI/库（UVR 模型生态聚合，便于工程集成）。
-- [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) ![stars](https://img.shields.io/github/stars/ZFTurbo/Music-Source-Separation-Training.svg?cacheSeconds=86400) - 音乐源分离通用训练代码，可切换 MDX23C、Demucs4HT、BS-RoFormer、Mel-Band RoFormer 等架构，并维护预训练检查点清单。
+- [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) - 人声/伴奏分离 GUI（集成 Demucs/MDX/VR 等模型生态）。
+- [Demucs](https://github.com/adefossez/demucs) - 混合时域/频域音乐源分离模型，提供预训练模型与训练代码（MIT）。
+- [Open-Unmix](https://github.com/sigsep/open-unmix-pytorch) - MUSDB18 经典基线源分离实现.
+- [Asteroid](https://github.com/asteroid-team/asteroid) - 基于 PyTorch 的音频源分离工具箱，提供 recipes 与预训练模型.
+- [Spleeter](https://github.com/deezer/spleeter) - 经典源分离工具（2/4/5 stems；依赖偏旧，作为可选项）。
+- [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - 多模型 stem 分离 CLI/库（UVR 模型生态聚合，便于工程集成）。
+- [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - 音乐源分离通用训练代码，可切换 MDX23C、Demucs4HT、BS-RoFormer、Mel-Band RoFormer 等架构，并维护预训练检查点清单。
 
 ### 音频增强 > 语音增强/超分
 
-- [VoiceFixer](https://github.com/haoheliu/voicefixer) ![stars](https://img.shields.io/github/stars/haoheliu/voicefixer.svg?cacheSeconds=86400) - 通用语音修复/增强，适合历史音频/老录音修复。
-- [Resemble Enhance](https://github.com/resemble-ai/resemble-enhance) ![stars](https://img.shields.io/github/stars/resemble-ai/resemble-enhance.svg?cacheSeconds=86400) - 面向语音降噪、失真修复与带宽扩展的 AI 语音增强工具。
-- [NovaSR](https://github.com/ysharma3501/NovaSR) ![stars](https://img.shields.io/github/stars/ysharma3501/NovaSR.svg?cacheSeconds=86400) - 音频超分模型（16kHz->48kHz，超轻量级）。
-- [AP-BWE](https://github.com/yxlu-0102/AP-BWE) ![stars](https://img.shields.io/github/stars/yxlu-0102/AP-BWE.svg?cacheSeconds=86400) - 幅度与相位感知带宽扩展（BWE）用于音频超分.
-- [BAE-Net](https://github.com/yuguochencuc/BAE-Net) ![stars](https://img.shields.io/github/stars/yuguochencuc/BAE-Net.svg?cacheSeconds=86400) - 带宽扩展网络，提升音频质量.
-- [AudioSR](https://github.com/haoheliu/versatile_audio_super_resolution) ![stars](https://img.shields.io/github/stars/haoheliu/versatile_audio_super_resolution.svg?cacheSeconds=86400) - 基于扩散的音频超分辨率模型，可将任意输入采样率提升至 48 kHz，适用于语音、音乐与环境声；MIT 代码，并在 Hugging Face 提供基础版与语音版检查点。
-- [WeSep](https://github.com/wenet-e2e/wesep) ![stars](https://img.shields.io/github/stars/wenet-e2e/wesep.svg?cacheSeconds=86400) - 目标说话人提取工具箱，支持说话人、空间、视觉与文本线索；wesep_2024 分支提供预训练 BSRNN + ECAPA 提取器、LibriMix/VoxCeleb 配方以及目标说话人提取命令行工具。
-- [Falcon (Audio-Visual Target Speaker Extraction)](https://github.com/JusperLee/Falcon) ![stars](https://img.shields.io/github/stars/JusperLee/Falcon.svg?cacheSeconds=86400) - 面向流式场景的因果音视频目标说话人提取模型，发布 Falcon 与 Falcon-Big 检查点、在线演示与 Studio 应用（NeurIPS 2026）。
-- [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) ![stars](https://img.shields.io/github/stars/rajmic/declipping2020_codes.svg?cacheSeconds=86400) - 随 2021 年音频去削波综述（arXiv:2007.07663）发布的 MATLAB 工具箱，包含多种去削波算法实现与示例音频，并附带 crossfading 变体与分析型社会稀疏去削波器（GPL-3.0）。
+- [VoiceFixer](https://github.com/haoheliu/voicefixer) - 通用语音修复/增强，适合历史音频/老录音修复。
+- [Resemble Enhance](https://github.com/resemble-ai/resemble-enhance) - 面向语音降噪、失真修复与带宽扩展的 AI 语音增强工具。
+- [NovaSR](https://github.com/ysharma3501/NovaSR) - 音频超分模型（16kHz->48kHz，超轻量级）。
+- [AP-BWE](https://github.com/yxlu-0102/AP-BWE) - 幅度与相位感知带宽扩展（BWE）用于音频超分.
+- [BAE-Net](https://github.com/yuguochencuc/BAE-Net) - 带宽扩展网络，提升音频质量.
+- [AudioSR](https://github.com/haoheliu/versatile_audio_super_resolution) - 基于扩散的音频超分辨率模型，可将任意输入采样率提升至 48 kHz，适用于语音、音乐与环境声；MIT 代码，并在 Hugging Face 提供基础版与语音版检查点。
+- [WeSep](https://github.com/wenet-e2e/wesep) - 目标说话人提取工具箱，支持说话人、空间、视觉与文本线索；wesep_2024 分支提供预训练 BSRNN + ECAPA 提取器、LibriMix/VoxCeleb 配方以及目标说话人提取命令行工具。
+- [Falcon (Audio-Visual Target Speaker Extraction)](https://github.com/JusperLee/Falcon) - 面向流式场景的因果音视频目标说话人提取模型，发布 Falcon 与 Falcon-Big 检查点、在线演示与 Studio 应用（NeurIPS 2026）。
+- [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) - 随 2021 年音频去削波综述（arXiv:2007.07663）发布的 MATLAB 工具箱，包含多种去削波算法实现与示例音频，并附带 crossfading 变体与分析型社会稀疏去削波器（GPL-3.0）。
 
 ### 音频增强 > 评测指标与基准
 
-- [speechmetrics](https://github.com/aliutkus/speechmetrics) ![stars](https://img.shields.io/github/stars/aliutkus/speechmetrics.svg?cacheSeconds=86400) - 语音质量评测指标封装（PESQ/STOI/SI-SDR 等）。
-- [pystoi](https://github.com/mpariente/pystoi) ![stars](https://img.shields.io/github/stars/mpariente/pystoi.svg?cacheSeconds=86400) - STOI（Short-Time Objective Intelligibility）指标的 Python 实现.
-- [PESQ](https://github.com/ludlows/PESQ) ![stars](https://img.shields.io/github/stars/ludlows/PESQ.svg?cacheSeconds=86400) - PESQ（Perceptual Evaluation of Speech Quality）Python 封装.
-- [ViSQOL](https://github.com/google/visqol) ![stars](https://img.shields.io/github/stars/google/visqol.svg?cacheSeconds=86400) - Google 开源的全参考感知语音/音频质量指标，提供 MOS-LQO 评分、speech mode、CLI 与 C++/Python API。
-- [fast_bss_eval](https://github.com/fakufaku/fast_bss_eval) ![stars](https://img.shields.io/github/stars/fakufaku/fast_bss_eval.svg?cacheSeconds=86400) - 基于 NumPy 和 PyTorch 实现 BSS Eval 指标，用参考信号评估源分离结果。
-- [NISQA](https://github.com/gabrielmittag/NISQA) ![stars](https://img.shields.io/github/stars/gabrielmittag/NISQA.svg?cacheSeconds=86400) - 非侵入式语音质量评估框架，支持多维质量预测，并提供可复用的训练与微调流程。
-- [SHEET](https://github.com/unilight/sheet) ![stars](https://img.shields.io/github/stars/unilight/sheet.svg?cacheSeconds=86400) - 用于训练及评估语音 MOS 预测模型的工具箱，提供可复现训练配方和预训练模型。
+- [speechmetrics](https://github.com/aliutkus/speechmetrics) - 语音质量评测指标封装（PESQ/STOI/SI-SDR 等）。
+- [pystoi](https://github.com/mpariente/pystoi) - STOI（Short-Time Objective Intelligibility）指标的 Python 实现.
+- [PESQ](https://github.com/ludlows/PESQ) - PESQ（Perceptual Evaluation of Speech Quality）Python 封装.
+- [ViSQOL](https://github.com/google/visqol) - Google 开源的全参考感知语音/音频质量指标，提供 MOS-LQO 评分、speech mode、CLI 与 C++/Python API。
+- [fast_bss_eval](https://github.com/fakufaku/fast_bss_eval) - 基于 NumPy 和 PyTorch 实现 BSS Eval 指标，用参考信号评估源分离结果。
+- [NISQA](https://github.com/gabrielmittag/NISQA) - 非侵入式语音质量评估框架，支持多维质量预测，并提供可复用的训练与微调流程。
+- [SHEET](https://github.com/unilight/sheet) - 用于训练及评估语音 MOS 预测模型的工具箱，提供可复现训练配方和预训练模型。
 - [torchaudio SQUIM](https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.SQUIM_OBJECTIVE.html) - torchaudio 官方语音质量与可懂度估计工具，覆盖 objective / subjective 两类预测 bundle。
-- [SIG-Challenge](https://github.com/microsoft/SIG-Challenge) ![stars](https://img.shields.io/github/stars/microsoft/SIG-Challenge.svg?cacheSeconds=86400) - 官方实时语音信号改进 benchmark / challenge，提供测试资源与主观评测协议。
-- [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) ![stars](https://img.shields.io/github/stars/vvwangvv/URGENT-MOS.svg?cacheSeconds=86400) - VoiceMOS Challenge 的增强语音质量评估基线，可预测单段语音 MOS 及两段语音的比较评分 CMOS。
-- [P.808 Toolkit](https://github.com/microsoft/P.808) ![stars](https://img.shields.io/github/stars/microsoft/P.808.svg?cacheSeconds=86400) - 用于按 ITU-T P.808 开展众包语音质量听测的工具包，支持 ACR、DCR 和 CCR 流程。
-- [VERSA](https://github.com/wavlab-speech/versa) ![stars](https://img.shields.io/github/stars/wavlab-speech/versa.svg?cacheSeconds=86400) - 可配置的语音与音频评测工具，支持无参考、有参考及语料库级评测。
+- [SIG-Challenge](https://github.com/microsoft/SIG-Challenge) - 官方实时语音信号改进 benchmark / challenge，提供测试资源与主观评测协议。
+- [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) - VoiceMOS Challenge 的增强语音质量评估基线，可预测单段语音 MOS 及两段语音的比较评分 CMOS。
+- [P.808 Toolkit](https://github.com/microsoft/P.808) - 用于按 ITU-T P.808 开展众包语音质量听测的工具包，支持 ACR、DCR 和 CCR 流程。
+- [VERSA](https://github.com/wavlab-speech/versa) - 可配置的语音与音频评测工具，支持无参考、有参考及语料库级评测。
 
 ### 音频增强 > AEC 回声消除
 
-- [speexdsp](https://github.com/xiph/speexdsp) ![stars](https://img.shields.io/github/stars/xiph/speexdsp.svg?cacheSeconds=86400) - Speex DSP 库，包含 AEC/NS/AGC。
-- [aec-rs](https://github.com/thewh1teagle/aec) ![stars](https://img.shields.io/github/stars/thewh1teagle/aec.svg?cacheSeconds=86400) - 基于 speexdsp 的 Rust AEC 库。
-- [webrtcaec3.js](https://github.com/ennuicastr/webrtcaec3.js) ![stars](https://img.shields.io/github/stars/ennuicastr/webrtcaec3.js.svg?cacheSeconds=86400) - WebRTC AEC3 的 WebAssembly/JavaScript 移植。
-- [aec3-rs](https://github.com/RubyBit/aec3-rs) ![stars](https://img.shields.io/github/stars/RubyBit/aec3-rs.svg?cacheSeconds=86400) - WebRTC AEC3 的 Rust 移植。
-- [NKF-AEC](https://github.com/fjiang9/NKF-AEC) ![stars](https://img.shields.io/github/stars/fjiang9/NKF-AEC.svg?cacheSeconds=86400) - 官方低复杂度神经 Kalman filtering 声学回声消除实现，提供预训练推理代码。
-- [LocalVQE](https://github.com/localai-org/LocalVQE) ![stars](https://img.shields.io/github/stars/localai-org/LocalVQE.svg?cacheSeconds=86400) - 基于 DeepVQE 的 16 kHz 流式回声消除、降噪与去混响模型，提供 C++/GGML 运行时、PyTorch 参考实现，以及 Hugging Face 上的 Apache-2.0 权重。
+- [speexdsp](https://github.com/xiph/speexdsp) - Speex DSP 库，包含 AEC/NS/AGC。
+- [aec-rs](https://github.com/thewh1teagle/aec) - 基于 speexdsp 的 Rust AEC 库。
+- [webrtcaec3.js](https://github.com/ennuicastr/webrtcaec3.js) - WebRTC AEC3 的 WebAssembly/JavaScript 移植。
+- [aec3-rs](https://github.com/RubyBit/aec3-rs) - WebRTC AEC3 的 Rust 移植。
+- [NKF-AEC](https://github.com/fjiang9/NKF-AEC) - 官方低复杂度神经 Kalman filtering 声学回声消除实现，提供预训练推理代码。
+- [LocalVQE](https://github.com/localai-org/LocalVQE) - 基于 DeepVQE 的 16 kHz 流式回声消除、降噪与去混响模型，提供 C++/GGML 运行时、PyTorch 参考实现，以及 Hugging Face 上的 Apache-2.0 权重。
 
 ### 音频增强 > 去混响 (Dereverb)
 
-- [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) ![stars](https://img.shields.io/github/stars/modelscope/ClearerVoice-Studio.svg?cacheSeconds=86400) - 语音处理工具箱（增强/分离/超分）。
-- [StoRM](https://github.com/sp-uhh/storm) ![stars](https://img.shields.io/github/stars/sp-uhh/storm.svg?cacheSeconds=86400) - 基于扩散的语音增强与去混响。
-- [SGMSE](https://github.com/sp-uhh/sgmse) ![stars](https://img.shields.io/github/stars/sp-uhh/sgmse.svg?cacheSeconds=86400) - Score-based 生成式语音增强与去混响。
-- [Uformer](https://github.com/felixfuyihui/Uformer) ![stars](https://img.shields.io/github/stars/felixfuyihui/Uformer.svg?cacheSeconds=86400) - UNet + Conformer 用于语音增强与去混响。
-- [RVAE-EM](https://github.com/Audio-WestlakeU/RVAE-EM) ![stars](https://img.shields.io/github/stars/Audio-WestlakeU/RVAE-EM.svg?cacheSeconds=86400) - 基于 RVAE 语音先验与 CTF/EM 推断的生成式单通道语音去混响方法。
-- [Neural-Speech-Dereverberation](https://github.com/DiegoLeon96/Neural-Speech-Dereverberation) ![stars](https://img.shields.io/github/stars/DiegoLeon96/Neural-Speech-Dereverberation.svg?cacheSeconds=86400) - 语音去混响模型集合。
-- [NARA-WPE](https://github.com/fgnt/nara_wpe) ![stars](https://img.shields.io/github/stars/fgnt/nara_wpe.svg?cacheSeconds=86400) - 基于加权预测误差（WPE）的语音去混响工具，支持在线和离线处理。
-- [NBSS / SpatialNet](https://github.com/Audio-WestlakeU/NBSS) ![stars](https://img.shields.io/github/stars/Audio-WestlakeU/NBSS.svg?cacheSeconds=86400) - NBC/NBC2 与 SpatialNet 官方实现，用于多声道联合语音分离、降噪与去混响，包含 SMS-WSJ-Plus 房间冲激响应生成与训练脚本。
+- [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) - 语音处理工具箱（增强/分离/超分）。
+- [StoRM](https://github.com/sp-uhh/storm) - 基于扩散的语音增强与去混响。
+- [SGMSE](https://github.com/sp-uhh/sgmse) - Score-based 生成式语音增强与去混响。
+- [Uformer](https://github.com/felixfuyihui/Uformer) - UNet + Conformer 用于语音增强与去混响。
+- [RVAE-EM](https://github.com/Audio-WestlakeU/RVAE-EM) - 基于 RVAE 语音先验与 CTF/EM 推断的生成式单通道语音去混响方法。
+- [Neural-Speech-Dereverberation](https://github.com/DiegoLeon96/Neural-Speech-Dereverberation) - 语音去混响模型集合。
+- [NARA-WPE](https://github.com/fgnt/nara_wpe) - 基于加权预测误差（WPE）的语音去混响工具，支持在线和离线处理。
+- [NBSS / SpatialNet](https://github.com/Audio-WestlakeU/NBSS) - NBC/NBC2 与 SpatialNet 官方实现，用于多声道联合语音分离、降噪与去混响，包含 SMS-WSJ-Plus 房间冲激响应生成与训练脚本。
 
 ## 语音情感识别
 
-- [emotion2vec](https://github.com/ddlBoJack/emotion2vec) ![stars](https://img.shields.io/github/stars/ddlBoJack/emotion2vec.svg?cacheSeconds=86400) - 自监督预训练的通用语音情感表征模型（ACL 2024），支持跨数据集与多语言 SER 任务。
+- [emotion2vec](https://github.com/ddlBoJack/emotion2vec) - 自监督预训练的通用语音情感表征模型（ACL 2024），支持跨数据集与多语言 SER 任务。
 - [IEMOCAP](https://sail.usc.edu/iemocap/) - 南加州大学交互式情感双人动态捕捉数据库：12 小时多模态情感识别基准数据集。
 - [RAVDESS](https://zenodo.org/records/1188976) - 包含 24 位演员的情感语音和歌声音视频数据集，语音含中性在内共八类（CC BY-NC-SA 4.0）。
 - [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) - 众包情感多模态演员数据集：91 位演员的 7,442 条视频片段，覆盖 6 种情绪，标签经众包验证。
 - [MERaLiON-SER-v1](https://huggingface.co/MERaLiON/MERaLiON-SER-v1) - 309M 参数的多语种语音情感识别模型，输出七类离散情感以及效价、唤醒度和支配度。
-- [EmoBox](https://github.com/emo-box/EmoBox) ![stars](https://img.shields.io/github/stars/emo-box/EmoBox.svg?cacheSeconds=86400) - INTERSPEECH 2024 的多语种多语料语音情感识别工具箱与基准，提供 32 个情感语料（覆盖 14 种语言）的数据准备脚本、统一划分以及语料内/跨语料排行榜。
+- [EmoBox](https://github.com/emo-box/EmoBox) - INTERSPEECH 2024 的多语种多语料语音情感识别工具箱与基准，提供 32 个情感语料（覆盖 14 种语言）的数据准备脚本、统一划分以及语料内/跨语料排行榜。
 - [audEERING Dimensional Emotion Model (Wav2Vec2)](https://huggingface.co/audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim) - 在 MSP-Podcast v1.7 上微调的 Wav2Vec2-Large-Robust，输出 0–1 的唤醒度、支配度与效价并给出 Transformer 池化特征；模型卡注明仅限研究用途。
 - [SpeechBrain Emotion Diarization (WavLM Large)](https://huggingface.co/speechbrain/emotion-diarization-wavlm-large) - WavLM-Large 检查点，为每个说话人片段预测情感标签（情感日志化），以情感日志化错误率 EDER 评估，并在五个情感语音语料上训练。
-- [MELD](https://github.com/declare-lab/MELD) ![stars](https://img.shields.io/github/stars/declare-lab/MELD.svg?cacheSeconds=86400) - 随 ACL 2019 MELD 论文发布的多方对话情感识别语料；音频、转写与视觉特征在 Hugging Face 分发，仓库提供基线代码与排行榜。
-- [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) ![stars](https://img.shields.io/github/stars/HLTSingapore/Emotional-Speech-Data.svg?cacheSeconds=86400) - 情感语音数据集（ESD），包含 10 位中文与 10 位英文说话人的 350 条平行语句、五种情感，面向情感音色转换与 TTS；需签署研究许可后获取。
-- [nkululeko](https://github.com/felixbur/nkululeko) ![stars](https://img.shields.io/github/stars/felixbur/nkululeko.svg?cacheSeconds=86400) - 面向说话人属性（如情感识别）的实验框架，把特征提取、模型训练与报告生成（含 emoDB 等语料的混淆矩阵）封装在高层次接口后，配套 JOSS 论文与在线文档（MIT）。
+- [MELD](https://github.com/declare-lab/MELD) - 随 ACL 2019 MELD 论文发布的多方对话情感识别语料；音频、转写与视觉特征在 Hugging Face 分发，仓库提供基线代码与排行榜。
+- [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) - 情感语音数据集（ESD），包含 10 位中文与 10 位英文说话人的 350 条平行语句、五种情感，面向情感音色转换与 TTS；需签署研究许可后获取。
+- [nkululeko](https://github.com/felixbur/nkululeko) - 面向说话人属性（如情感识别）的实验框架，把特征提取、模型训练与报告生成（含 emoDB 等语料的混淆矩阵）封装在高层次接口后，配套 JOSS 论文与在线文档（MIT）。
 
 ## 音频工程与开发工具
 
 ### 音频工程 > 神经音频编解码器
 
-- [EnCodec](https://github.com/facebookresearch/encodec) ![stars](https://img.shields.io/github/stars/facebookresearch/encodec.svg?cacheSeconds=86400) - Meta 开源的高保真神经音频编解码器，支持 24 kHz 单声道与 48 kHz 立体声压缩（基于 RVQ）。
-- [Descript Audio Codec (DAC)](https://github.com/descriptinc/descript-audio-codec) ![stars](https://img.shields.io/github/stars/descriptinc/descript-audio-codec.svg?cacheSeconds=86400) - 高保真神经音频编解码器，支持 44.1/24/16 kHz 单声道与立体声，压缩倍率达 90 倍。
-- [SpeechTokenizer](https://github.com/ZhangXInFD/SpeechTokenizer) ![stars](https://img.shields.io/github/stars/ZhangXInFD/SpeechTokenizer.svg?cacheSeconds=86400) - 统一语音 tokenizer（ICLR 2024），通过残差向量量化桥接语义与声学表征。
-- [SAC](https://github.com/Soul-AILab/SAC) ![stars](https://img.shields.io/github/stars/Soul-AILab/SAC.svg?cacheSeconds=86400) - 语义-声学双流神经语音编解码器，公开训练与推理资源，用于不同码率下的离散语音表征。
+- [EnCodec](https://github.com/facebookresearch/encodec) - Meta 开源的高保真神经音频编解码器，支持 24 kHz 单声道与 48 kHz 立体声压缩（基于 RVQ）。
+- [Descript Audio Codec (DAC)](https://github.com/descriptinc/descript-audio-codec) - 高保真神经音频编解码器，支持 44.1/24/16 kHz 单声道与立体声，压缩倍率达 90 倍。
+- [SpeechTokenizer](https://github.com/ZhangXInFD/SpeechTokenizer) - 统一语音 tokenizer（ICLR 2024），通过残差向量量化桥接语义与声学表征。
+- [SAC](https://github.com/Soul-AILab/SAC) - 语义-声学双流神经语音编解码器，公开训练与推理资源，用于不同码率下的离散语音表征。
 - [SiTok](https://sitok-demo.github.io/) - 基于扩散自编码器的语音分词方法，作者提供论文和音频演示。
-- [SNAC](https://github.com/hubertsiuzdak/snac) ![stars](https://img.shields.io/github/stars/hubertsiuzdak/snac.svg?cacheSeconds=86400) - 多尺度神经音频编解码器，为语音与音乐生成分层低码率 token。
-- [WavTokenizer](https://github.com/jishengpeng/WavTokenizer) ![stars](https://img.shields.io/github/stars/jishengpeng/WavTokenizer.svg?cacheSeconds=86400) - 单码本声学编解码器，40/75 token/秒，面向音频语言建模（ICLR 2025）。
-- [X-Codec-2.0](https://github.com/zhenye234/X-Codec-2.0) ![stars](https://img.shields.io/github/stars/zhenye234/X-Codec-2.0.svg?cacheSeconds=86400) - 融合语义与声学的单码本语音编解码器，Llasa TTS 使用。
-- [Stable Codec](https://github.com/Stability-AI/stable-codec) ![stars](https://img.shields.io/github/stars/Stability-AI/stable-codec.svg?cacheSeconds=86400) - Stability AI 基于 Transformer 的低码率语音编解码器。
-- [AudioDec](https://github.com/facebookresearch/AudioDec) ![stars](https://img.shields.io/github/stars/facebookresearch/AudioDec.svg?cacheSeconds=86400) - 可流式处理的 48 kHz 神经语音编解码器，12.8 kbps、GPU/CPU 低延迟解码，附两阶段训练流程；以 CC BY-NC 4.0 发布并提供 v0.2 预训练模型。
-- [BigCodec](https://github.com/Aria-K-Alethia/BigCodec) ![stars](https://img.shields.io/github/stars/Aria-K-Alethia/BigCodec.svg?cacheSeconds=86400) - 低码率神经语音编解码器，每帧仅输出一个 token，训练与推理代码为 MIT，发布的检查点采用 CC BY-SA 4.0。
-- [FocalCodec](https://github.com/lucadellalib/focalcodec) ![stars](https://img.shields.io/github/stars/lucadellalib/focalcodec.svg?cacheSeconds=86400) - 基于 focal modulation 的单码本 16/24 kHz 语音编解码器，提供因果流式检查点、ONNX 导出与 SpeechBrain 训练配方（NeurIPS 2025）。
-- [MuCodec](https://github.com/tencent-ailab/MuCodec) ![stars](https://img.shields.io/github/stars/tencent-ailab/MuCodec.svg?cacheSeconds=86400) - 立体声 48 kHz 音乐编解码器，公开的 0.35 kbps 检查点在 Million Song Dataset 上训练；代码为 MIT，权重为 CC BY-NC 4.0。
+- [SNAC](https://github.com/hubertsiuzdak/snac) - 多尺度神经音频编解码器，为语音与音乐生成分层低码率 token。
+- [WavTokenizer](https://github.com/jishengpeng/WavTokenizer) - 单码本声学编解码器，40/75 token/秒，面向音频语言建模（ICLR 2025）。
+- [X-Codec-2.0](https://github.com/zhenye234/X-Codec-2.0) - 融合语义与声学的单码本语音编解码器，Llasa TTS 使用。
+- [Stable Codec](https://github.com/Stability-AI/stable-codec) - Stability AI 基于 Transformer 的低码率语音编解码器。
+- [AudioDec](https://github.com/facebookresearch/AudioDec) - 可流式处理的 48 kHz 神经语音编解码器，12.8 kbps、GPU/CPU 低延迟解码，附两阶段训练流程；以 CC BY-NC 4.0 发布并提供 v0.2 预训练模型。
+- [BigCodec](https://github.com/Aria-K-Alethia/BigCodec) - 低码率神经语音编解码器，每帧仅输出一个 token，训练与推理代码为 MIT，发布的检查点采用 CC BY-SA 4.0。
+- [FocalCodec](https://github.com/lucadellalib/focalcodec) - 基于 focal modulation 的单码本 16/24 kHz 语音编解码器，提供因果流式检查点、ONNX 导出与 SpeechBrain 训练配方（NeurIPS 2025）。
+- [MuCodec](https://github.com/tencent-ailab/MuCodec) - 立体声 48 kHz 音乐编解码器，公开的 0.35 kbps 检查点在 Million Song Dataset 上训练；代码为 MIT，权重为 CC BY-NC 4.0。
 - [SemantiCodec](https://huggingface.co/haoheliu/SemantiCodec) - 超低码率语义音频编解码器，MIT 许可的检查点提供 25/50/100 tokens/s 三档、覆盖 0.31-1.40 kbps；可通过 pip 安装的 SemantiCodec-inference 包在 CPU、CUDA 与 MPS 上自动下载权重。
-- [DualCodec](https://github.com/jiaqili3/DualCodec) ![stars](https://img.shields.io/github/stars/jiaqili3/DualCodec.svg?cacheSeconds=86400) - 低帧率神经语音编解码器（12.5 Hz 或 25 Hz），引入 SSL 特征增强语义，配套 Interspeech 2025 论文、PyPI 包与 Hugging Face 上的 12hz_v1/25hz_v1 检查点（代码 MIT）。
-- [HILCodec](https://github.com/aask1357/hilcodec) ![stars](https://img.shields.io/github/stars/aask1357/hilcodec.svg?cacheSeconds=86400) - arXiv:2405.04752 提出的轻量流式卷积神经音频编解码器，提供完整训练/推理代码与 ONNX 导出 notebook；检查点与训练日志通过 README 中的 Google Drive 链接发布（代码 MIT）。
-- [SoCodec](https://github.com/hhguo/SoCodec) ![stars](https://img.shields.io/github/stars/hhguo/SoCodec.svg?cacheSeconds=86400) - 语义有序多流语音编解码器，以 0.47 kbps、120 ms 帧移把音频压缩为离散码，可直接替代语音语言模型中的 EnCodec 类多流编解码器。
-- [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer) ![stars](https://img.shields.io/github/stars/xingchensong/S3Tokenizer.svg?cacheSeconds=86400) - CosyVoice 监督语义语音分词器（S3Tokenizer）的独立纯 PyTorch 重实现，提供由 CosyVoice-300M ONNX 权重转换的 25 Hz 与 50 Hz 两个版本，README 称相比原始离线提取脚本约有 790 倍推理加速（Apache-2.0）。
+- [DualCodec](https://github.com/jiaqili3/DualCodec) - 低帧率神经语音编解码器（12.5 Hz 或 25 Hz），引入 SSL 特征增强语义，配套 Interspeech 2025 论文、PyPI 包与 Hugging Face 上的 12hz_v1/25hz_v1 检查点（代码 MIT）。
+- [HILCodec](https://github.com/aask1357/hilcodec) - arXiv:2405.04752 提出的轻量流式卷积神经音频编解码器，提供完整训练/推理代码与 ONNX 导出 notebook；检查点与训练日志通过 README 中的 Google Drive 链接发布（代码 MIT）。
+- [SoCodec](https://github.com/hhguo/SoCodec) - 语义有序多流语音编解码器，以 0.47 kbps、120 ms 帧移把音频压缩为离散码，可直接替代语音语言模型中的 EnCodec 类多流编解码器。
+- [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer) - CosyVoice 监督语义语音分词器（S3Tokenizer）的独立纯 PyTorch 重实现，提供由 CosyVoice-300M ONNX 权重转换的 25 Hz 与 50 Hz 两个版本，README 称相比原始离线提取脚本约有 790 倍推理加速（Apache-2.0）。
 
 ### 音频工程 > I/O 与格式处理
 
-- [python-soundfile](https://github.com/bastibe/python-soundfile) ![stars](https://img.shields.io/github/stars/bastibe/python-soundfile.svg?cacheSeconds=86400) - 基于 libsndfile 的音频 I/O（WAV/FLAC/OGG 等）。
-- [torchaudio](https://github.com/pytorch/audio) ![stars](https://img.shields.io/github/stars/pytorch/audio.svg?cacheSeconds=86400) - PyTorch 官方音频库（I/O/特征/数据集/模型）。
+- [python-soundfile](https://github.com/bastibe/python-soundfile) - 基于 libsndfile 的音频 I/O（WAV/FLAC/OGG 等）。
+- [torchaudio](https://github.com/pytorch/audio) - PyTorch 官方音频库（I/O/特征/数据集/模型）。
 - [FFmpeg](https://ffmpeg.org/) - 经典跨平台媒体工具链，覆盖录制、转换、流式传输、mux/demux 与容器/格式层音视频 I/O 工作流。
-- [ffmpeg-python](https://github.com/kkroening/ffmpeg-python) ![stars](https://img.shields.io/github/stars/kkroening/ffmpeg-python.svg?cacheSeconds=86400) - FFmpeg Python 绑定，支持复杂滤镜图.
-- [libsndfile](https://github.com/libsndfile/libsndfile) ![stars](https://img.shields.io/github/stars/libsndfile/libsndfile.svg?cacheSeconds=86400) - 跨平台 C 音频 I/O 库（WAV/AIFF/FLAC/OGG 等）。
-- [Symphonia](https://github.com/pdeljanov/Symphonia) ![stars](https://img.shields.io/github/stars/pdeljanov/Symphonia.svg?cacheSeconds=86400) - 纯 Rust 音频解封装/解码库.
-- [TorchCodec](https://github.com/meta-pytorch/torchcodec) ![stars](https://img.shields.io/github/stars/meta-pytorch/torchcodec.svg?cacheSeconds=86400) - PyTorch 音视频读写库，支持将音频解码为张量，也可将音频张量编码成文件。
-- [praatIO](https://github.com/timmahrt/praatIO) ![stars](https://img.shields.io/github/stars/timmahrt/praatIO.svg?cacheSeconds=86400) - 用于读取和编辑 Praat TextGrid 标注及关联音频的 Python 工具包（代码为 MIT）。
-- [miniaudio](https://github.com/mackron/miniaudio) ![stars](https://img.shields.io/github/stars/mackron/miniaudio.svg?cacheSeconds=86400) - 可嵌入的跨平台 C 音频库，支持播放与采集，内置 WAV、FLAC 和 MP3 解码。
+- [ffmpeg-python](https://github.com/kkroening/ffmpeg-python) - FFmpeg Python 绑定，支持复杂滤镜图.
+- [libsndfile](https://github.com/libsndfile/libsndfile) - 跨平台 C 音频 I/O 库（WAV/AIFF/FLAC/OGG 等）。
+- [Symphonia](https://github.com/pdeljanov/Symphonia) - 纯 Rust 音频解封装/解码库.
+- [TorchCodec](https://github.com/meta-pytorch/torchcodec) - PyTorch 音视频读写库，支持将音频解码为张量，也可将音频张量编码成文件。
+- [praatIO](https://github.com/timmahrt/praatIO) - 用于读取和编辑 Praat TextGrid 标注及关联音频的 Python 工具包（代码为 MIT）。
+- [miniaudio](https://github.com/mackron/miniaudio) - 可嵌入的跨平台 C 音频库，支持播放与采集，内置 WAV、FLAC 和 MP3 解码。
 
 ### 音频工程 > 重采样与信号处理
 
-- [resampy](https://github.com/bmcfee/resampy) ![stars](https://img.shields.io/github/stars/bmcfee/resampy.svg?cacheSeconds=86400) - 高质量音频重采样（sinc 插值）。
-- [libsamplerate](https://github.com/libsndfile/libsamplerate) ![stars](https://img.shields.io/github/stars/libsndfile/libsamplerate.svg?cacheSeconds=86400) - 高质量采样率转换（SRC）。
+- [resampy](https://github.com/bmcfee/resampy) - 高质量音频重采样（sinc 插值）。
+- [libsamplerate](https://github.com/libsndfile/libsamplerate) - 高质量采样率转换（SRC）。
 - [zita-resampler](https://kokkinizita.linuxaudio.org/linuxaudio/zita-resampler/resampler.html) - 面向实时处理的高质量 C++ 音频重采样库，提供固定比率与可变比率 SRC API。
 - [libsoxr](https://sourceforge.net/projects/soxr/) - 高质量 SoX 重采样库，面向 PCM 音频提供可配置的固定比率与可变比率采样率转换。
-- [python-soxr](https://github.com/dofuuz/python-soxr) ![stars](https://img.shields.io/github/stars/dofuuz/python-soxr.svg?cacheSeconds=86400) - libsoxr Python 封装（高质量/流式重采样）。
-- [Pedalboard](https://github.com/spotify/pedalboard) ![stars](https://img.shields.io/github/stars/spotify/pedalboard.svg?cacheSeconds=86400) - Python 音频效果库，内置滤波、压缩和噪声门，并支持加载 VST3 与 Audio Unit 插件。
-- [pyroomacoustics](https://github.com/LCAV/pyroomacoustics) ![stars](https://img.shields.io/github/stars/LCAV/pyroomacoustics.svg?cacheSeconds=86400) - 用于房间声学仿真、麦克风阵列波束形成和声源定位的 Python 工具包。
-- [Rubato](https://github.com/HEnquist/rubato) ![stars](https://img.shields.io/github/stars/HEnquist/rubato.svg?cacheSeconds=86400) - 支持可调比例异步 sinc 重采样与同步 FFT 重采样的 Rust 音频库。
-- [Cathar](https://github.com/vbasky/cathar) ![stars](https://img.shields.io/github/stars/vbasky/cathar.svg?cacheSeconds=86400) - 用于音频修复的 Rust 命令行工具与库，支持降噪、消除电源嗡声和响度归一化。
-- [Rubber Band Library](https://github.com/breakfastquay/rubberband) ![stars](https://img.shields.io/github/stars/breakfastquay/rubberband.svg?cacheSeconds=86400) - 可独立调节音频速度与音高的 C++ 库和命令行工具。
+- [python-soxr](https://github.com/dofuuz/python-soxr) - libsoxr Python 封装（高质量/流式重采样）。
+- [Pedalboard](https://github.com/spotify/pedalboard) - Python 音频效果库，内置滤波、压缩和噪声门，并支持加载 VST3 与 Audio Unit 插件。
+- [pyroomacoustics](https://github.com/LCAV/pyroomacoustics) - 用于房间声学仿真、麦克风阵列波束形成和声源定位的 Python 工具包。
+- [Rubato](https://github.com/HEnquist/rubato) - 支持可调比例异步 sinc 重采样与同步 FFT 重采样的 Rust 音频库。
+- [Cathar](https://github.com/vbasky/cathar) - 用于音频修复的 Rust 命令行工具与库，支持降噪、消除电源嗡声和响度归一化。
+- [Rubber Band Library](https://github.com/breakfastquay/rubberband) - 可独立调节音频速度与音高的 C++ 库和命令行工具。
 
 ### 音频工程 > 歌声合成与制作（SVS/Vocal Synth）
 
-- [DiffSinger](https://github.com/openvpi/DiffSinger) ![stars](https://img.shields.io/github/stars/openvpi/DiffSinger.svg?cacheSeconds=86400) - 高保真可控 SVS 系统，浅层扩散机制。
-- [NNSVS](https://github.com/nnsvs/nnsvs) ![stars](https://img.shields.io/github/stars/nnsvs/nnsvs.svg?cacheSeconds=86400) - 研究向歌声合成工具箱，含完整 recipes，可自建 voicebank.
-- [OpenUtau](https://github.com/openutau/OpenUtau) ![stars](https://img.shields.io/github/stars/openutau/OpenUtau.svg?cacheSeconds=86400) - 开源 UTAU 编辑器/歌声合成平台（跨平台 GUI），支持 DiffSinger 集成.
-- [Sinsy](https://github.com/r9y9/sinsy) ![stars](https://img.shields.io/github/stars/r9y9/sinsy.svg?cacheSeconds=86400) - 经典 HMM/DNN 歌声合成系统（Sinsy 系）。
-- [TuneLab](https://github.com/LiuYunPlayer/TuneLab) ![stars](https://img.shields.io/github/stars/LiuYunPlayer/TuneLab.svg?cacheSeconds=86400) - 歌声合成/调音编辑器（工程软件工具）。
-- [utaformatix3](https://github.com/sdercolin/utaformatix3) ![stars](https://img.shields.io/github/stars/sdercolin/utaformatix3.svg?cacheSeconds=86400) - 多歌声合成软件工程文件格式互转。
-- [vLabeler](https://github.com/sdercolin/vlabeler) ![stars](https://img.shields.io/github/stars/sdercolin/vlabeler.svg?cacheSeconds=86400) - 用于标注歌唱录音及编辑 UTAU 音色库时序的图形工具，支持自定义标注器。
-- [Cantor](https://github.com/apothecary103/Cantor) ![stars](https://img.shields.io/github/stars/apothecary103/Cantor.svg?cacheSeconds=86400) - Rust 本地歌声合成工作站，提供浏览器钢琴卷帘编辑器和内置 UTAU 重采样器，支持导入 MIDI、USTX 和 MusicXML。
+- [DiffSinger](https://github.com/openvpi/DiffSinger) - 高保真可控 SVS 系统，浅层扩散机制。
+- [NNSVS](https://github.com/nnsvs/nnsvs) - 研究向歌声合成工具箱，含完整 recipes，可自建 voicebank.
+- [OpenUtau](https://github.com/openutau/OpenUtau) - 开源 UTAU 编辑器/歌声合成平台（跨平台 GUI），支持 DiffSinger 集成.
+- [Sinsy](https://github.com/r9y9/sinsy) - 经典 HMM/DNN 歌声合成系统（Sinsy 系）。
+- [TuneLab](https://github.com/LiuYunPlayer/TuneLab) - 歌声合成/调音编辑器（工程软件工具）。
+- [utaformatix3](https://github.com/sdercolin/utaformatix3) - 多歌声合成软件工程文件格式互转。
+- [vLabeler](https://github.com/sdercolin/vlabeler) - 用于标注歌唱录音及编辑 UTAU 音色库时序的图形工具，支持自定义标注器。
+- [Cantor](https://github.com/apothecary103/Cantor) - Rust 本地歌声合成工作站，提供浏览器钢琴卷帘编辑器和内置 UTAU 重采样器，支持导入 MIDI、USTX 和 MusicXML。
 
 ### 音频工程 > 可视化与数据分析
 
-- [librosa](https://github.com/librosa/librosa) ![stars](https://img.shields.io/github/stars/librosa/librosa.svg?cacheSeconds=86400) - 音频/音乐分析库（特征提取/可视化/工具集）。
-- [openSMILE](https://github.com/audeering/opensmile) ![stars](https://img.shields.io/github/stars/audeering/opensmile.svg?cacheSeconds=86400) - 从录音或实时音频提取声学特征。audEERING 研究许可对商业使用有限制。
-- [Praat](https://github.com/praat/praat.github.io) ![stars](https://img.shields.io/github/stars/praat/praat.github.io.svg?cacheSeconds=86400) - 语音学“做语音分析的工具箱”，支持语音分析/标注/可视化。
-- [Parselmouth](https://github.com/YannickJadoul/Parselmouth) ![stars](https://img.shields.io/github/stars/YannickJadoul/Parselmouth.svg?cacheSeconds=86400) - Praat 的 Python 接口：以 Pythonic 方式调用 Praat 语音分析算法。
-- [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) ![stars](https://img.shields.io/github/stars/sonic-visualiser/sonic-visualiser.svg?cacheSeconds=86400) - 音频（含语音）可视化/分析/标注桌面工具。
-- [AudioLens](https://github.com/SimZhou/vscode-audiolens) ![stars](https://img.shields.io/github/stars/SimZhou/vscode-audiolens.svg?cacheSeconds=86400) - VS Code 音频检查扩展，支持逐声道波形、频谱、原始 PCM 参数及 Remote SSH，适用于语音数据集排障。
-- [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) ![stars](https://img.shields.io/github/stars/csteinmetz1/pyloudnorm.svg?cacheSeconds=86400) - 实现 ITU-R BS.1770-4 综合响度测量和响度归一化的 Python 工具，可用于音频质检。
+- [librosa](https://github.com/librosa/librosa) - 音频/音乐分析库（特征提取/可视化/工具集）。
+- [openSMILE](https://github.com/audeering/opensmile) - 从录音或实时音频提取声学特征。audEERING 研究许可对商业使用有限制。
+- [Praat](https://github.com/praat/praat.github.io) - 语音学“做语音分析的工具箱”，支持语音分析/标注/可视化。
+- [Parselmouth](https://github.com/YannickJadoul/Parselmouth) - Praat 的 Python 接口：以 Pythonic 方式调用 Praat 语音分析算法。
+- [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) - 音频（含语音）可视化/分析/标注桌面工具。
+- [AudioLens](https://github.com/SimZhou/vscode-audiolens) - VS Code 音频检查扩展，支持逐声道波形、频谱、原始 PCM 参数及 Remote SSH，适用于语音数据集排障。
+- [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) - 实现 ITU-R BS.1770-4 综合响度测量和响度归一化的 Python 工具，可用于音频质检。
 - [ELAN](https://archive.mpi.nl/tla/elan) - 桌面音视频标注工具，支持多层时间对齐的转写和分析。
 
 ### 音频工程 > 数据增强
 
-- [audiomentations](https://github.com/iver56/audiomentations) ![stars](https://img.shields.io/github/stars/iver56/audiomentations.svg?cacheSeconds=86400) - Python 音频数据增强库。
-- [torch-audiomentations](https://github.com/iver56/torch-audiomentations) ![stars](https://img.shields.io/github/stars/iver56/torch-audiomentations.svg?cacheSeconds=86400) - PyTorch 音频数据增强库。
-- [AugLy](https://github.com/facebookresearch/AugLy) ![stars](https://img.shields.io/github/stars/facebookresearch/AugLy.svg?cacheSeconds=86400) - Meta 开源的多模态增强库，含专门的音频模块、可组合变换与变换元数据，适合鲁棒性训练与评测。
-- [TorchRIR](https://github.com/taishi-n/torchrir) ![stars](https://img.shields.io/github/stars/taishi-n/torchrir.svg?cacheSeconds=86400) - 基于 PyTorch 的房间脉冲响应仿真工具，支持静态场景、移动声源或移动麦克风（两者不同时移动）。
+- [audiomentations](https://github.com/iver56/audiomentations) - Python 音频数据增强库。
+- [torch-audiomentations](https://github.com/iver56/torch-audiomentations) - PyTorch 音频数据增强库。
+- [AugLy](https://github.com/facebookresearch/AugLy) - Meta 开源的多模态增强库，含专门的音频模块、可组合变换与变换元数据，适合鲁棒性训练与评测。
+- [TorchRIR](https://github.com/taishi-n/torchrir) - 基于 PyTorch 的房间脉冲响应仿真工具，支持静态场景、移动声源或移动麦克风（两者不同时移动）。
 
 ### 音频工程 > 降噪插件
 
-- [DeepFilterNet LADSPA Plugin](https://github.com/Rikorose/DeepFilterNet/tree/main/ladspa) ![stars](https://img.shields.io/github/stars/Rikorose/DeepFilterNet.svg?cacheSeconds=86400) - 支持 PipeWire 虚拟麦克风集成的实时 LADSPA 降噪插件。
-- [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) ![stars](https://img.shields.io/github/stars/werman/noise-suppression-for-voice.svg?cacheSeconds=86400) - 基于 RNNoise 的实时降噪插件（VST2/VST3/LV2/LADSPA/AU/AUv3）。
-- [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) ![stars](https://img.shields.io/github/stars/olilarkin/IPlugRNNoise.svg?cacheSeconds=86400) - iPlug2 框架 RNNoise 降噪插件.
-- [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) ![stars](https://img.shields.io/github/stars/mumble-voip/ReNameNoise.svg?cacheSeconds=86400) - RNNoise fork，符号不冲突，CMake 支持。
+- [DeepFilterNet LADSPA Plugin](https://github.com/Rikorose/DeepFilterNet/tree/main/ladspa) - 支持 PipeWire 虚拟麦克风集成的实时 LADSPA 降噪插件。
+- [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) - 基于 RNNoise 的实时降噪插件（VST2/VST3/LV2/LADSPA/AU/AUv3）。
+- [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) - iPlug2 框架 RNNoise 降噪插件.
+- [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) - RNNoise fork，符号不冲突，CMake 支持。
 
 ### 音频工程 > 实时音频处理
 
-- [RTNeural](https://github.com/jatinchowdhury18/RTNeural) ![stars](https://img.shields.io/github/stars/jatinchowdhury18/RTNeural.svg?cacheSeconds=86400) - 面向实时音频处理与插件场景的轻量 C++ 神经网络推理引擎。
-- [Neutone SDK](https://github.com/Neutone/neutone_sdk) ![stars](https://img.shields.io/github/stars/Neutone/neutone_sdk.svg?cacheSeconds=86400) - 将 PyTorch 神经音频模型部署到实时/离线 DAW 宿主插件的开源框架。
-- [webrtc-audio-processing](https://github.com/alfatraining/webrtc-audio-processing) ![stars](https://img.shields.io/github/stars/alfatraining/webrtc-audio-processing.svg?cacheSeconds=86400) - WebRTC 音频处理（AEC/NS/AGC 3A）独立库.
-- [Lyra](https://github.com/google/lyra) ![stars](https://img.shields.io/github/stars/google/lyra.svg?cacheSeconds=86400) - Google 开源的超低码率实时语音编解码器，适用于实时语音通信与端侧场景。
-- [Opus codec](https://github.com/xiph/opus) ![stars](https://img.shields.io/github/stars/xiph/opus.svg?cacheSeconds=86400) - 低延迟音频编解码器，用于 VoIP/WebRTC 实时传输.
-- [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) ![stars](https://img.shields.io/github/stars/tpt-solutions/tpt-dsp.svg?cacheSeconds=86400) - 用于实时音频处理图的 Rust DSP 库，支持音频效果、动态处理和 WebAssembly。
-- [Codec 2](https://github.com/drowe67/codec2) ![stars](https://img.shields.io/github/stars/drowe67/codec2.svg?cacheSeconds=86400) - LGPL-2.1 的开源语音编解码器，面向 700-3200 bit/s 的通信质量语音，仍在积极开发并用于 FreeDV 短波无线系统。
-- [CamillaDSP](https://github.com/HEnquist/camilladsp) ![stars](https://img.shields.io/github/stars/HEnquist/camilladsp.svg?cacheSeconds=86400) - Rust 实时 DSP 引擎，按固定块长处理音频，通过 YAML 配置的 IIR/FIR 滤波器流水线运行，可用于麦克风路径 EQ 与房间校正；GPL-3.0 / MPL-2.0 双许可。
+- [RTNeural](https://github.com/jatinchowdhury18/RTNeural) - 面向实时音频处理与插件场景的轻量 C++ 神经网络推理引擎。
+- [Neutone SDK](https://github.com/Neutone/neutone_sdk) - 将 PyTorch 神经音频模型部署到实时/离线 DAW 宿主插件的开源框架。
+- [webrtc-audio-processing](https://github.com/alfatraining/webrtc-audio-processing) - WebRTC 音频处理（AEC/NS/AGC 3A）独立库.
+- [Lyra](https://github.com/google/lyra) - Google 开源的超低码率实时语音编解码器，适用于实时语音通信与端侧场景。
+- [Opus codec](https://github.com/xiph/opus) - 低延迟音频编解码器，用于 VoIP/WebRTC 实时传输.
+- [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) - 用于实时音频处理图的 Rust DSP 库，支持音频效果、动态处理和 WebAssembly。
+- [Codec 2](https://github.com/drowe67/codec2) - LGPL-2.1 的开源语音编解码器，面向 700-3200 bit/s 的通信质量语音，仍在积极开发并用于 FreeDV 短波无线系统。
+- [CamillaDSP](https://github.com/HEnquist/camilladsp) - Rust 实时 DSP 引擎，按固定块长处理音频，通过 YAML 配置的 IIR/FIR 滤波器流水线运行，可用于麦克风路径 EQ 与房间校正；GPL-3.0 / MPL-2.0 双许可。
 
 ### 音频工程 > 水印与防伪检测
 
-- [AudioSeal](https://github.com/facebookresearch/audioseal) ![stars](https://img.shields.io/github/stars/facebookresearch/audioseal.svg?cacheSeconds=86400) - Meta 开源的 AI 生成语音局部水印方案，可在样本级定位带水印片段（MIT）。
-- [WavMark](https://github.com/wavmark/wavmark) ![stars](https://img.shields.io/github/stars/wavmark/wavmark.svg?cacheSeconds=86400) - 神经网络音频水印工具，可抵抗噪声、MP3 压缩、滤波和变速等攻击（MIT）。
-- [SilentCipher](https://github.com/sony/silentcipher) ![stars](https://img.shields.io/github/stars/sony/silentcipher.svg?cacheSeconds=86400) - Sony 开源的深度音频水印方法，支持 16 kHz 和 44.1 kHz 音频，可通过 PyPI 安装（MIT）。
-- [Perth](https://github.com/resemble-ai/Perth) ![stars](https://img.shields.io/github/stars/resemble-ai/Perth.svg?cacheSeconds=86400) - Resemble AI 开源的音频水印 Python 库与命令行工具，用于嵌入和检测不可感知的水印（MIT）。
-- [AASIST](https://github.com/clovaai/aasist) ![stars](https://img.shields.io/github/stars/clovaai/aasist.svg?cacheSeconds=86400) - 官方实现的频谱-时序图注意力防伪检测模型，常用作 ASVspoof 基线（MIT）。
-- [SSL_Anti-spoofing](https://github.com/TakHemlata/SSL_Anti-spoofing) ![stars](https://img.shields.io/github/stars/TakHemlata/SSL_Anti-spoofing.svg?cacheSeconds=86400) - 以 wav2vec 2.0 为前端、AASIST 为后端并结合数据增强的语音伪造与 deepfake 检测（MIT）。
-- [deepfake-whisper-features](https://github.com/piotrkawa/deepfake-whisper-features) ![stars](https://img.shields.io/github/stars/piotrkawa/deepfake-whisper-features.svg?cacheSeconds=86400) - 利用 Whisper 编码器特征进行音频 deepfake 检测，对应 Interspeech 2023 论文（MIT）。
-- [AntiDeepfake](https://github.com/nii-yamagishilab/AntiDeepfake) ![stars](https://img.shields.io/github/stars/nii-yamagishilab/AntiDeepfake.svg?cacheSeconds=86400) - Yamagishi 实验室基于自监督表征的语音深伪检测项目，提供 BSD-3-Clause 的训练/评估代码，以及在 Zenodo 归档的 CC BY-NC-SA 4.0 检查点。
-- [audiowmark](https://github.com/swesterfeld/audiowmark) ![stars](https://img.shields.io/github/stars/swesterfeld/audiowmark.svg?cacheSeconds=86400) - C++ 音频水印库与命令行工具，嵌入 128 位消息并可盲解，经 MP3/OGG 转码后通常仍可读取。
-- [AudioMarkBench](https://github.com/mileskuo42/AudioMarkBench) ![stars](https://img.shields.io/github/stars/mileskuo42/AudioMarkBench.svg?cacheSeconds=86400) - 音频水印鲁棒性基准，针对黑盒对抗攻击，包含攻击实现与评测所用的音频集合。
-- [SA-toolkit](https://github.com/deep-privacy/SA-toolkit) ![stars](https://img.shields.io/github/stars/deep-privacy/SA-toolkit.svg?cacheSeconds=86400) - 用于拼装说话人匿名化流水线的 PyTorch 工具箱（说话人嵌入、ASR、TTS 等模块），提供 anonymize 命令行、可 TorchScript 化的模型、Colab notebook 与 Gradio 演示（Apache-2.0）。
-- [Speaker Anonymization Pipeline (DigitalPhonetics)](https://github.com/DigitalPhonetics/speaker-anonymization) ![stars](https://img.shields.io/github/stars/DigitalPhonetics/speaker-anonymization.svg?cacheSeconds=86400) - GPL-3.0 的说话人匿名化流水线，将 Whisper-large-v3 识别与 IMS-Toucan 合成栈串联以隐藏说话人身份，预训练组件从 IMS-Toucan v2.5 发布资源下载，并提供多语种配置变体。
-- [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) ![stars](https://img.shields.io/github/stars/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026.svg?cacheSeconds=86400) - VoicePrivacy Challenge 2026 的 GPL-3.0 基线方案，提供各 Track 的匿名化系统、模型与试次数据下载脚本，以及 2026-09-01 更新的官方匿名化评测代码。
-- [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) ![stars](https://img.shields.io/github/stars/nii-yamagishilab/PartialSpoof.svg?cacheSeconds=86400) - 部分伪造语音数据库（Zenodo，CC BY 4.0）与 BSD-3-Clause 反欺骗基线配套，并加入 SegmentEER 与 RangeEER 用于片段级伪造定位。
+- [AudioSeal](https://github.com/facebookresearch/audioseal) - Meta 开源的 AI 生成语音局部水印方案，可在样本级定位带水印片段（MIT）。
+- [WavMark](https://github.com/wavmark/wavmark) - 神经网络音频水印工具，可抵抗噪声、MP3 压缩、滤波和变速等攻击（MIT）。
+- [SilentCipher](https://github.com/sony/silentcipher) - Sony 开源的深度音频水印方法，支持 16 kHz 和 44.1 kHz 音频，可通过 PyPI 安装（MIT）。
+- [Perth](https://github.com/resemble-ai/Perth) - Resemble AI 开源的音频水印 Python 库与命令行工具，用于嵌入和检测不可感知的水印（MIT）。
+- [AASIST](https://github.com/clovaai/aasist) - 官方实现的频谱-时序图注意力防伪检测模型，常用作 ASVspoof 基线（MIT）。
+- [SSL_Anti-spoofing](https://github.com/TakHemlata/SSL_Anti-spoofing) - 以 wav2vec 2.0 为前端、AASIST 为后端并结合数据增强的语音伪造与 deepfake 检测（MIT）。
+- [deepfake-whisper-features](https://github.com/piotrkawa/deepfake-whisper-features) - 利用 Whisper 编码器特征进行音频 deepfake 检测，对应 Interspeech 2023 论文（MIT）。
+- [AntiDeepfake](https://github.com/nii-yamagishilab/AntiDeepfake) - Yamagishi 实验室基于自监督表征的语音深伪检测项目，提供 BSD-3-Clause 的训练/评估代码，以及在 Zenodo 归档的 CC BY-NC-SA 4.0 检查点。
+- [audiowmark](https://github.com/swesterfeld/audiowmark) - C++ 音频水印库与命令行工具，嵌入 128 位消息并可盲解，经 MP3/OGG 转码后通常仍可读取。
+- [AudioMarkBench](https://github.com/mileskuo42/AudioMarkBench) - 音频水印鲁棒性基准，针对黑盒对抗攻击，包含攻击实现与评测所用的音频集合。
+- [SA-toolkit](https://github.com/deep-privacy/SA-toolkit) - 用于拼装说话人匿名化流水线的 PyTorch 工具箱（说话人嵌入、ASR、TTS 等模块），提供 anonymize 命令行、可 TorchScript 化的模型、Colab notebook 与 Gradio 演示（Apache-2.0）。
+- [Speaker Anonymization Pipeline (DigitalPhonetics)](https://github.com/DigitalPhonetics/speaker-anonymization) - GPL-3.0 的说话人匿名化流水线，将 Whisper-large-v3 识别与 IMS-Toucan 合成栈串联以隐藏说话人身份，预训练组件从 IMS-Toucan v2.5 发布资源下载，并提供多语种配置变体。
+- [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) - VoicePrivacy Challenge 2026 的 GPL-3.0 基线方案，提供各 Track 的匿名化系统、模型与试次数据下载脚本，以及 2026-09-01 更新的官方匿名化评测代码。
+- [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) - 部分伪造语音数据库（Zenodo，CC BY 4.0）与 BSD-3-Clause 反欺骗基线配套，并加入 SegmentEER 与 RangeEER 用于片段级伪造定位。
 
 ## 数据集与评测基准
 
@@ -616,7 +623,7 @@
 
 - [Emilia Dataset](https://huggingface.co/datasets/amphion/Emilia-Dataset) - 大规模多语种语音生成数据集（6 种语言，101k+ 小时），含 Emilia-Pipe 预处理；需申请访问，数据集卡标注 CC BY 4.0，但相关文档描述为 CC BY-NC 4.0。
 - [LibriSpeech](https://www.openslr.org/12) - 英语 ASR 数据集（语音-文本对齐），常用于训练与评测.
-- [Common Voice](https://github.com/common-voice/common-voice) ![stars](https://img.shields.io/github/stars/common-voice/common-voice.svg?cacheSeconds=86400) - 社区驱动的多语种语音数据集。
+- [Common Voice](https://github.com/common-voice/common-voice) - 社区驱动的多语种语音数据集。
 - [FLEURS](https://huggingface.co/datasets/google/fleurs) - 多语种语音数据集（覆盖多语言），常用于 ASR 评测.
 - [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) - 覆盖印度 22 种语言的朗读、即兴与对话语音语料（CC BY 4.0，需接受访问协议）。
 - [Multilingual LibriSpeech (MLS)](https://www.openslr.org/94) - 大规模多语种语音数据集（ASR）。
@@ -626,19 +633,19 @@
 - [ASCEND](https://huggingface.co/datasets/CAiRE/ASCEND) - 在香港采集的中英对话语料，总计 10.62 小时，包含中英混说（数据：CC BY-SA 4.0）。
 - [CS-Dialogue](https://huggingface.co/datasets/BAAI/CS-Dialogue) - 104 小时自发中英对话，提供整段音频和转写（数据：CC BY-NC-SA 4.0）。
 - [Kazakh Speech Corpus (KSC)](https://www.openslr.org/102) - 面向哈萨克语 ASR 的众包朗读语料，含约 332 小时已转写语音（CC BY 4.0）。
-- [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech.svg?cacheSeconds=86400) - 大规模英语语音语料，用于 ASR/SLU 研究.
+- [GigaSpeech](https://github.com/SpeechColab/GigaSpeech) - 大规模英语语音语料，用于 ASR/SLU 研究.
 - [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) - 100 小时多模态会议语料，包含近讲与远场音频以及丰富的会议标注。
 - [Switchboard-1 Release 2](https://catalog.ldc.upenn.edu/LDC97S62) - 经典英语电话会话语音语料，约 260 小时、2,400 通双声道通话，广泛用于 ASR 与说话人研究。
 - [VoxKnesset](https://huggingface.co/datasets/ivrit-ai/VoxKnesset) - 带年龄与人口统计元数据的希伯来语议会纵向语音数据集，适用于说话人与语音建模研究。
 - [Samrómur Milljón](https://huggingface.co/datasets/language-and-voice-lab/samromur_milljon) - 冰岛语朗读语料，含约 100 万条经自动核验的录音（CC BY 4.0）。
-- [GigaSpeech2](https://github.com/SpeechColab/GigaSpeech2) ![stars](https://img.shields.io/github/stars/SpeechColab/GigaSpeech2.svg?cacheSeconds=86400) - 面向低资源语言的官方大规模多领域 ASR 语料库，含自动爬取与转写修正流程。
+- [GigaSpeech2](https://github.com/SpeechColab/GigaSpeech2) - 面向低资源语言的官方大规模多领域 ASR 语料库，含自动爬取与转写修正流程。
 - [LEMAS](https://lemas-project.github.io/LEMAS-Project/) - 150K 小时多语种音频套件，带词级时间戳，适用于 TTS、语音编辑与生成式语音任务。
 - [Swivuriso](https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices) - 面向 7 种南非语言、目标规模 3,000 小时的大型多语种语音数据集，适合低资源 ASR 研究。
 - [WAXAL](https://huggingface.co/datasets/google/WaxalNLP) - 面向 27 种非洲语言的开放多语种语音语料，提供 ASR 与 TTS 子集，适合低资源语音研究。
-- [WenetSpeech-Chuan](https://github.com/ASLP-lab/WenetSpeech-Chuan) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Chuan.svg?cacheSeconds=86400) - 面向四川话的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 评测资源。
+- [WenetSpeech-Chuan](https://github.com/ASLP-lab/WenetSpeech-Chuan) - 面向四川话的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 评测资源。
 - [WenetSpeech-Formal](https://huggingface.co/datasets/TaurenMountain/WenetSpeech-Formal) - 含逐字转写和大语言模型辅助整理的书面语标注，用于中文口语转书面语（数据集为 CC BY 4.0）。
-- [WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Wu-Repo.svg?cacheSeconds=86400) - 面向吴语的多维标注大规模语音语料库，含转写、翻译、情感标签与说话人属性。
-- [WenetSpeech-Yue](https://github.com/ASLP-lab/WenetSpeech-Yue) ![stars](https://img.shields.io/github/stars/ASLP-lab/WenetSpeech-Yue.svg?cacheSeconds=86400) - 面向粤语的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 基准资源。
+- [WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo) - 面向吴语的多维标注大规模语音语料库，含转写、翻译、情感标签与说话人属性。
+- [WenetSpeech-Yue](https://github.com/ASLP-lab/WenetSpeech-Yue) - 面向粤语的大规模语音语料库，含丰富标注信息与公开 ASR/TTS 基准资源。
 - [SynParaSpeech](https://github.com/ShawnPi233/SynParaSpeech) - 面向语音生成与理解的副语言语音数据集与合成流程，提供带时间戳的非言语事件标注。
 - [NaijaS2ST](https://huggingface.co/datasets/McGill-NLP/NaijaS2ST) - 多口音平行语音翻译基准，将豪萨语、伊博语、约鲁巴语和尼日利亚皮钦语分别与英语配对。
 - [TamilEOT](https://huggingface.co/datasets/santhosh-005/tamil-eot) - 从泰米尔语电话对话中标注的回合边界，可用于训练语义回合结束检测器（CC BY 4.0）。
@@ -650,8 +657,8 @@
 - [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) - 覆盖八种阿拉伯语方言的带转写语料，提供方言和语码切换标注（CC BY-NC-ND 4.0）。
 - [GTSinger](https://huggingface.co/datasets/GTSinger/GTSinger) - 多语种歌声语料，含乐谱、配对朗读和六种演唱技巧的音素级标注（CC BY-NC-SA 4.0）。
 - [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) - 面向全双工语音模型的 5.58 万小时双声道对话语料，覆盖十种语言，需申请访问权限。
-- [DuplexChat](https://github.com/sarulab-speech/DuplexChat) ![stars](https://img.shields.io/github/stars/sarulab-speech/DuplexChat.svg?cacheSeconds=86400) - 日英双语双说话人全双工对话语料，仅以重建元数据发布，不重新分发源音频。
-- [VoxConverse](https://github.com/joonson/voxconverse) ![stars](https://img.shields.io/github/stars/joonson/voxconverse.svg?cacheSeconds=86400) - 基于 YouTube 多说话人片段的音视频说话人分离数据集，超过 50 小时并附带 RTTM 标注（CC BY 4.0）。
+- [DuplexChat](https://github.com/sarulab-speech/DuplexChat) - 日英双语双说话人全双工对话语料，仅以重建元数据发布，不重新分发源音频。
+- [VoxConverse](https://github.com/joonson/voxconverse) - 基于 YouTube 多说话人片段的音视频说话人分离数据集，超过 50 小时并附带 RTTM 标注（CC BY 4.0）。
 - [CN-Celeb](https://cnceleb.org/) - 多场景中文名人说话人识别语料：3,000 名说话人、60 万+ 条语音、1,200+ 小时，覆盖 11 类场景，分为互不重叠的 CN-Celeb1（997 人）与 CN-Celeb2（1,996 人）。对研究机构与个人免费，禁止商用，版权仍归原始媒体所有者。
 - [AliMeeting](https://www.openslr.org/119/) - 面向 ICASSP 2022 M2MeT 挑战赛的中文会议语料，共 118.75 小时：8 通道远场麦克风阵列加每位参会者耳麦，212 个训练、8 个验证、20 个测试会话，每段 15-30 分钟、2-4 人，附高质量转写（CC BY-SA 4.0）。
 - [CHiME-6](https://www.openslr.org/150/) - CHiME-6 挑战赛使用的英语多通道远场会议数据，由 CHiME-5 修正阵列同步问题而来；包含训练/开发/测试音频、JSON 转写与会话平面图（CC BY-SA 4.0）。
@@ -661,15 +668,15 @@
 - [LibriTTS](https://www.openslr.org/60/) - 由 LibriSpeech 有声书材料衍生的约 585 小时、24 kHz 英语多说话人朗读语料，按句切分并提供原始与规整文本，面向 TTS 研究（CC BY 4.0）。
 - [Hi-Fi Multi-Speaker English TTS Dataset (Hi-Fi TTS)](https://www.openslr.org/109/) - 基于 LibriVox 有声书与 Project Gutenberg 文本的英语多说话人 TTS 语料：10 名说话人、约 291.6 小时（每人至少 17 小时）、44.1 kHz 采样（CC BY 4.0）。
 - [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) - 基于 Common Voice 的大规模语音翻译语料，覆盖 21 种语言到英语、英语到 15 种语言，约 2,880 小时、7.8 万说话人。许可记录不一致：GitHub 仓库标注 CC0-1.0，而 Hugging Face 数据集卡片元数据为 CC BY-NC 4.0，商用前需确认。
-- [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) ![stars](https://img.shields.io/github/stars/wenet-e2e/WenetSpeech.svg?cacheSeconds=86400) - 多领域普通话语料，共 2.24 万小时，其中 1 万小时以上为标注语音，来自 YouTube 与播客，转写由 OCR/ASR 生成并带置信度标注；下载需申请密码（CC BY 4.0）。
+- [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) - 多领域普通话语料，共 2.24 万小时，其中 1 万小时以上为标注语音，来自 YouTube 与播客，转写由 OCR/ASR 生成并带置信度标注；下载需申请密码（CC BY 4.0）。
 - [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) - CHiME-8 NOTSOFAR-1 远场会议语料：315 场约 6 分钟的会议、覆盖 30 个会议室，按 CC BY 4.0 提供多通道与单通道开发集，并配套 MIT 基线系统。
 - [WenetSpeech4TTS](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS) - 由 WenetSpeech 重新切分、重新转写并按质量过滤得到的 12,800 小时普通话 TTS 语料，按质量分档发布，附 VALL-E 与 NaturalSpeech 2 基线；数据集卡的 CC BY 4.0 元数据与“仅限非商业研究”的使用条款并存。
 - [MAGICDATA Mandarin Chinese Read Speech Corpus](https://www.openslr.org/68/) - 1,080 位母语者录制的 755 小时普通话朗读语音，转写准确率高于 98%，含训练/开发/测试集与说话人元数据，许可为 CC BY-NC-ND 4.0。
-- [KeSpeech](https://github.com/KeSpeech/KeSpeech) ![stars](https://img.shields.io/github/stars/KeSpeech/KeSpeech.svg?cacheSeconds=86400) - 覆盖普通话及八种官话次方言，27,237 位说话人、约 1,542 小时；采用自定义许可，仅限非商业使用、禁止再分发且不允许演绎。
+- [KeSpeech](https://github.com/KeSpeech/KeSpeech) - 覆盖普通话及八种官话次方言，27,237 位说话人、约 1,542 小时；采用自定义许可，仅限非商业使用、禁止再分发且不允许演绎。
 - [Multilingual TEDx](https://www.openslr.org/100/) - 八种源语言的 TEDx 演讲，句子级对齐转写与目标语言译文，提供多向平行开发/测试集用于 ASR 与语音翻译（CC BY-NC-ND 4.0）。
 - [VoxLingua107](https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/) - 覆盖 107 种语言、共 6,628 小时的 YouTube 自动采集语音，用于语种识别，另含 33 种语言、1,609 条经志愿者核验的开发集。
 - [VoxBlink2](https://voxblink2.github.io/) - 约 1,000 万条标注语音、11 万余名真实场景说话人（项目页称约 1.6 万小时），并提供开集说话人识别基准；仅发布 YouTube 链接、时间戳与标签。
-- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) ![stars](https://img.shields.io/github/stars/google-research-datasets/cvss.svg?cacheSeconds=86400) - 基于 Common Voice 与 CoVoST 2 的 21 语种到英语语音翻译语料，提供统一音色（CVSS-C）与音色迁移（CVSS-T）两种目标语音，各约 1,900 小时，采用 CC BY 4.0 许可。
+- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) - 基于 Common Voice 与 CoVoST 2 的 21 语种到英语语音翻译语料，提供统一音色（CVSS-C）与音色迁移（CVSS-T）两种目标语音，各约 1,900 小时，采用 CC BY 4.0 许可。
 - [Europarl-ST](https://www.mllp.upv.es/europarl-st/) - 2008–2012 年欧洲议会辩论，覆盖九种语言、72 个语音翻译方向；v1.1 新增罗马尼亚语、波兰语、荷兰语以及 train-noisy 数据集。
 - [The People's Speech](https://huggingface.co/datasets/MLCommons/peoples_speech) - 三万小时英文对话语音语料，自带转写文本，以 CC BY-SA（含 CC BY 子集）许可允许学术与商业使用。
 - [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) - 5,000 小时专业转写的英文财报电话会议语音，转写为完整格式化文本（含大小写与标点），需接受 Kensho 条款、限非商业使用。
@@ -679,14 +686,14 @@
 ### 数据集与评测 > 分离/增强数据集
 
 - [DNS Challenge](https://github.com/microsoft/DNS-Challenge) - 深度噪声抑制挑战赛数据集，用于语音增强评测.
-- [AEC Challenge](https://github.com/microsoft/AEC-Challenge) ![stars](https://img.shields.io/github/stars/microsoft/AEC-Challenge.svg?cacheSeconds=86400) - 官方声学回声消除挑战数据集，包含来自海量设备、说话人与真实环境的真实与合成录音。
+- [AEC Challenge](https://github.com/microsoft/AEC-Challenge) - 官方声学回声消除挑战数据集，包含来自海量设备、说话人与真实环境的真实与合成录音。
 - [Clarity Enhancement Challenge (CEC)](https://claritychallenge.org/docs/cec3/cec3_intro) - 官方助听器语音增强挑战系列，提供可下载数据集、真实/模拟场景与面向可懂度/音质的评测赛道。
 - [WHAM! / WHAMR!](http://wham.whisper.ai/) - 经典带噪/带混响语音分离数据集，在 WSJ0-2mix 基础上引入真实环境噪声与房间混响。
 - [VoiceBank + DEMAND (VBD)](https://datashare.ed.ac.uk/handle/10283/2791) - 经典成对干净/带噪数据集，常用于语音增强.
-- [LibriCSS](https://github.com/chenzhuo1011/libri_css) ![stars](https://img.shields.io/github/stars/chenzhuo1011/libri_css.svg?cacheSeconds=86400) - 面向长时重叠远场 LibriSpeech 风格录音的连续语音分离 benchmark 与评测流水线。
+- [LibriCSS](https://github.com/chenzhuo1011/libri_css) - 面向长时重叠远场 LibriSpeech 风格录音的连续语音分离 benchmark 与评测流水线。
 - [RIR-Mega-Speech](https://huggingface.co/datasets/mandipgoswami/rir-mega-speech) - 带逐文件声学元数据的混响语音语料库，适合稳健 ASR 与去混响评测。
 - [URGENT 2026 Track 1](https://huggingface.co/datasets/lichenda/urgent26_track1_universal_se) - ICASSP 2026 URGENT 挑战 Track 1 的通用语音增强预模拟训练与验证集。
-- [LibriMix](https://github.com/JorisCos/LibriMix) ![stars](https://img.shields.io/github/stars/JorisCos/LibriMix.svg?cacheSeconds=86400) - 基于 LibriSpeech 与 WHAM 噪声构建的开源语音分离数据集，覆盖带噪双说话人与三说话人混合场景。
+- [LibriMix](https://github.com/JorisCos/LibriMix) - 基于 LibriSpeech 与 WHAM 噪声构建的开源语音分离数据集，覆盖带噪双说话人与三说话人混合场景。
 - [MUSDB18](https://sigsep.github.io/datasets/musdb.html) - 音乐源分离评测数据集（人声/伴奏等）。
 - [Treble10-Speech](https://huggingface.co/datasets/treble-technologies/Treble10-Speech) - 采用仿真房间声学生成的远场语音录音，提供单声道和六通道版本（音频为 CC BY 4.0）。
 
@@ -699,24 +706,24 @@
 - [SUPERB](https://superbbenchmark.github.io/) - 自监督语音表征评测基准套件，覆盖多任务.
 - [HEAR Benchmark](https://hearbenchmark.com/) - 音频表征评测基准套件，覆盖多种下游任务.
 - [SpeechEval](https://huggingface.co/datasets/Hui519/SpeechEval) - 大规模多语种可解释语音质量评测基准，覆盖质量评估、成对比较、改进建议与深伪检测。
-- [MCL-MLAAD](https://github.com/xuanxixi/Multilingual-Source-Tracing) ![stars](https://img.shields.io/github/stars/xuanxixi/Multilingual-Source-Tracing.svg?cacheSeconds=86400) - 面向语音深伪源追踪的多语种基准，覆盖 6 种语言下的单语与跨语种评测协议。
-- [IndicSynth](https://github.com/vdivyas/IndicSynth) ![stars](https://img.shields.io/github/stars/vdivyas/IndicSynth.svg?cacheSeconds=86400) - 面向多语种深伪检测与反伪造研究的大规模合成语音数据集，覆盖 12 种低资源印度语言。
-- [XMAD-Bench](https://github.com/ristea/xmad-bench) ![stars](https://img.shields.io/github/stars/ristea/xmad-bench.svg?cacheSeconds=86400) - 跨域多语种音频深伪基准，训练/测试划分在说话人、生成器和真实音源上显式隔离，用于检验真实场景鲁棒性。
+- [MCL-MLAAD](https://github.com/xuanxixi/Multilingual-Source-Tracing) - 面向语音深伪源追踪的多语种基准，覆盖 6 种语言下的单语与跨语种评测协议。
+- [IndicSynth](https://github.com/vdivyas/IndicSynth) - 面向多语种深伪检测与反伪造研究的大规模合成语音数据集，覆盖 12 种低资源印度语言。
+- [XMAD-Bench](https://github.com/ristea/xmad-bench) - 跨域多语种音频深伪基准，训练/测试划分在说话人、生成器和真实音源上显式隔离，用于检验真实场景鲁棒性。
 - [ASVspoof](https://www.asvspoof.org/) - 语音深伪检测与防伪说话人验证领域的经典 anti-spoofing 基准与评测协议，配套官方 baseline 与 scoring package。
 - [TidyVoice 2026 Challenge](https://tidyvoice2026.github.io/) - 基于多语言 TidyVoiceX 数据集的 Interspeech 2026 跨语言说话人验证基准，提供公开评测协议、baseline 与 leaderboard。
-- [UltraEval-Audio](https://github.com/OpenBMB/UltraEval-Audio) ![stars](https://img.shields.io/github/stars/OpenBMB/UltraEval-Audio.svg?cacheSeconds=86400) - 面向语音理解与语音生成模型的统一评测框架，覆盖 34+ 基准任务。
-- [CV3-Eval](https://github.com/QwenAudio/CV3-Eval) ![stars](https://img.shields.io/github/stars/QwenAudio/CV3-Eval.svg?cacheSeconds=86400) - 面向真实场景零样本语音合成的开源评测基准与工具包，覆盖多语言、跨语言与情感克隆设置。
-- [Open ASR Leaderboard](https://github.com/huggingface/open_asr_leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open_asr_leaderboard.svg?cacheSeconds=86400) - 可复现 ASR 基准与排行榜，覆盖英语短音频、长音频和多语种赛道，并统一 WER / RTFx 评测。
-- [Open TTS Leaderboard](https://github.com/huggingface/open-tts-leaderboard) ![stars](https://img.shields.io/github/stars/huggingface/open-tts-leaderboard.svg?cacheSeconds=86400) - 可复现的 TTS 评测脚本，支持在多个基准数据集上评估可懂度、生成速度和流式延迟。
-- [FA-Bench](https://github.com/olewave/fa-bench) ![stars](https://img.shields.io/github/stars/olewave/fa-bench.svg?cacheSeconds=86400) - 评测干净和含噪语音的词级及音素级时间戳准确度；需自行获取 TIMIT 和 Buckeye 语料。
-- [JiWER](https://github.com/jitsi/jiwer) ![stars](https://img.shields.io/github/stars/jitsi/jiwer.svg?cacheSeconds=86400) - 轻量级 Python ASR 误差评测工具，覆盖 WER、MER、WIL、WIP 与 CER，并基于快速最小编辑距离计算。
-- [MeetEval](https://github.com/fgnt/meeteval) ![stars](https://img.shields.io/github/stars/fgnt/meeteval.svg?cacheSeconds=86400) - 面向会议转写评测的工具箱，覆盖 cpWER、ORC WER、MIMO WER、时间约束变体与 DER 包装器。
-- [pyannote.metrics](https://github.com/pyannote/pyannote-metrics) ![stars](https://img.shields.io/github/stars/pyannote/pyannote-metrics.svg?cacheSeconds=86400) - 面向说话人分离系统的可复现评测、诊断与误差分析工具箱，覆盖检测、分段与 diarization 等任务。
+- [UltraEval-Audio](https://github.com/OpenBMB/UltraEval-Audio) - 面向语音理解与语音生成模型的统一评测框架，覆盖 34+ 基准任务。
+- [CV3-Eval](https://github.com/QwenAudio/CV3-Eval) - 面向真实场景零样本语音合成的开源评测基准与工具包，覆盖多语言、跨语言与情感克隆设置。
+- [Open ASR Leaderboard](https://github.com/huggingface/open_asr_leaderboard) - 可复现 ASR 基准与排行榜，覆盖英语短音频、长音频和多语种赛道，并统一 WER / RTFx 评测。
+- [Open TTS Leaderboard](https://github.com/huggingface/open-tts-leaderboard) - 可复现的 TTS 评测脚本，支持在多个基准数据集上评估可懂度、生成速度和流式延迟。
+- [FA-Bench](https://github.com/olewave/fa-bench) - 评测干净和含噪语音的词级及音素级时间戳准确度；需自行获取 TIMIT 和 Buckeye 语料。
+- [JiWER](https://github.com/jitsi/jiwer) - 轻量级 Python ASR 误差评测工具，覆盖 WER、MER、WIL、WIP 与 CER，并基于快速最小编辑距离计算。
+- [MeetEval](https://github.com/fgnt/meeteval) - 面向会议转写评测的工具箱，覆盖 cpWER、ORC WER、MIMO WER、时间约束变体与 DER 包装器。
+- [pyannote.metrics](https://github.com/pyannote/pyannote-metrics) - 面向说话人分离系统的可复现评测、诊断与误差分析工具箱，覆盖检测、分段与 diarization 等任务。
 - [DIHARD Challenge](https://dihardchallenge.github.io/dihard3/) - 说话人分离领域的经典 hard-domain benchmark/challenge 系列，覆盖多域音频、标准化评分协议与 shared-task 排行。
-- [VocalBench](https://github.com/SJTU-OmniAgent/VocalBench) ![stars](https://img.shields.io/github/stars/SJTU-OmniAgent/VocalBench.svg?cacheSeconds=86400) - 语音交互模型口语对话能力评测基准，覆盖语义、声学、聊天质量、鲁棒性与延迟。
+- [VocalBench](https://github.com/SJTU-OmniAgent/VocalBench) - 语音交互模型口语对话能力评测基准，覆盖语义、声学、聊天质量、鲁棒性与延迟。
 - [MMSU](https://huggingface.co/datasets/ddwang2000/MMSU) - 多任务口语理解与推理评测基准，覆盖 17 个语音数据集上的 47 项任务，包含指令跟随、知识理解、推理、安全与情感识别。
-- [VoiceBench](https://github.com/MatthewCYM/VoiceBench) ![stars](https://img.shields.io/github/stars/MatthewCYM/VoiceBench.svg?cacheSeconds=86400) - LLM语音助手综合评测基准.
-- [VoiceAssistant-Eval](https://github.com/mathllm/VoiceAssistant-Eval) ![stars](https://img.shields.io/github/stars/mathllm/VoiceAssistant-Eval.svg?cacheSeconds=86400) - 面向语音助手的评测基准与代码，覆盖听、说、看三类能力。
+- [VoiceBench](https://github.com/MatthewCYM/VoiceBench) - LLM语音助手综合评测基准.
+- [VoiceAssistant-Eval](https://github.com/mathllm/VoiceAssistant-Eval) - 面向语音助手的评测基准与代码，覆盖听、说、看三类能力。
 - [VoiceAgentBench](https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench) - 面向语音助手 agentic 任务的评测基准，覆盖多语种口语工具调用、多轮工作流与安全请求。
 - [VoxEval](https://huggingface.co/datasets/qqjz/VoxEval) - 面向端到端 spoken language model 的纯语音知识理解基准，覆盖口语问答、口语数学推理，并提供公开数据与已发布评测代码。
 - [WildSpeech-Bench](https://huggingface.co/datasets/tencent/WildSpeech-Bench) - 面向端到端 Speech LLM 的真实场景评测基准，覆盖真实对话音频、语音特有现象与 query-aware 评测。
@@ -727,10 +734,10 @@
 - [SpeechParaling-Bench](https://speechparaling-bench.github.io/) - 面向副语言感知语音生成的中英双语评测基准，覆盖 100+ 特征、动态控制与情境适配。
 - [HumDial Challenge](https://aslp-lab.github.io/HumDial-Challenge/) - 类人语音对话基准/挑战赛，覆盖情感智能与全双工交互两条主线。
 - [Full-Duplex-Bench-v3](https://daniellin94144.github.io/FDB-v3-demo/) - 面向全双工语音 Agent 的评测基准，覆盖真实口吃/自我修正、多步工具调用与延迟分析。
-- [WearVox](https://github.com/facebookresearch/WearVox) ![stars](https://img.shields.io/github/stars/facebookresearch/WearVox.svg?cacheSeconds=86400) - 面向 AI 眼镜等可穿戴场景的第一批多通道自我视角语音助手评测基准。
+- [WearVox](https://github.com/facebookresearch/WearVox) - 面向 AI 眼镜等可穿戴场景的第一批多通道自我视角语音助手评测基准。
 - [CS3-Bench](https://huggingface.co/datasets/VocalNet/CS3-Bench) - 面向中英混说 speech-to-speech 系统的评测基准，覆盖知识问答与开放式对话。
 - [ContextASR-Bench](https://huggingface.co/datasets/MrSupW/ContextASR-Bench) - 面向上下文感知语音识别的大规模基准，聚焦命名实体识别与领域相关转写能力。
-- [Voxlect](https://github.com/tiantiaf0627/voxlect) ![stars](https://img.shields.io/github/stars/tiantiaf0627/voxlect.svg?cacheSeconds=86400) - 面向全球方言与区域语言的语音基础模型评测基准，建立在 30 个公开语料之上。
+- [Voxlect](https://github.com/tiantiaf0627/voxlect) - 面向全球方言与区域语言的语音基础模型评测基准，建立在 30 个公开语料之上。
 - [SimbaBench](https://huggingface.co/datasets/UBC-NLP/SimbaBench_dataset) - 面向非洲语音技术的大规模评测基准，覆盖 61 种语言与 ASR、TTS、口语语种识别任务。
 - [NADI 2025](https://nadi.dlnlp.ai/2025/index.html) - ArabicNLP 2025 官方多方言阿拉伯语语音处理 shared task，覆盖方言识别、ASR 与口语加注恢复。
 - [Bambara ASR Benchmark](https://huggingface.co/datasets/MALIBA-AI/bambara-asr-benchmark) - 面向 Bambara 语的标准化 ASR 基准，配套公开排行榜，用于受控低资源识别评测。
@@ -738,142 +745,142 @@
 - [InstructTTSEval](https://huggingface.co/datasets/CaasiHUANG/InstructTTSEval) - 面向指令跟随 TTS 的评测基准，含 6k 条中英测试样本，覆盖声学参数、描述性风格与角色扮演提示。
 - [TTS General Benchmark](https://huggingface.co/datasets/sarvamai/tts-general-benchmark) - 覆盖 11 种印度语言的 TTS 多语种评测基准，含高质量与电话语音场景子集。
 - [TTS Robustness Benchmark](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark) - 面向多语种 TTS 鲁棒性的压力测试基准，覆盖数字、缩写、代码混合、命名实体、URL 等难例。
-- [TTSDS2](https://github.com/ttsds/ttsds) ![stars](https://img.shields.io/github/stars/ttsds/ttsds.svg?cacheSeconds=86400) - 持续更新的多语种 TTS 评测基准与工具链，结合主观评分、抗泄漏测试集与接近人类判断的综合评分。
+- [TTSDS2](https://github.com/ttsds/ttsds) - 持续更新的多语种 TTS 评测基准与工具链，结合主观评分、抗泄漏测试集与接近人类判断的综合评分。
 - [VoiceMOS Challenge](https://sites.google.com/view/voicemos-challenge/) - 面向合成语音自动 MOS 预测的官方评测基准系列，提供 shared task 赛道与语音质量评测协议。
 - [WenetSpeech-Wu-Bench](https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu-Bench) - 吴语语音处理综合基准，覆盖 ASR、AST、说话人属性、情感识别、TTS 与指令 TTS。
 - [GigaSpeechBench](https://huggingface.co/datasets/speechcolab/GigaSpeechBench) - 人工标注的多语种语音识别与语音翻译基准，共 54 个测试子集，覆盖方言、口音、垂直领域及老年人与儿童语音（数据集为 CC BY 4.0）。
-- [Puno Quechua ASR benchmark](https://github.com/QuechuaBase/asr-puno-quechua) ![stars](https://img.shields.io/github/stars/QuechuaBase/asr-puno-quechua.svg?cacheSeconds=86400) - 提供普诺克丘亚语朗读和自发语音的可复现 ASR 数据划分与评测，Common Voice 音频需单独获取。
+- [Puno Quechua ASR benchmark](https://github.com/QuechuaBase/asr-puno-quechua) - 提供普诺克丘亚语朗读和自发语音的可复现 ASR 数据划分与评测，Common Voice 音频需单独获取。
 - [Whisper-RIR-Mega](https://huggingface.co/datasets/mandipgoswami/whisper-rirmega-bench) - 成对干净/混响语音基准，用于评测 Whisper 类 ASR 在房间声学条件下的鲁棒性。
-- [UTMOS22](https://github.com/sarulab-speech/UTMOS22) ![stars](https://img.shields.io/github/stars/sarulab-speech/UTMOS22.svg?cacheSeconds=86400) - 基于自监督模型的 MOS 预测系统，常用作 TTS 自然度自动指标。
-- [SpeechMOS](https://github.com/tarepan/SpeechMOS) ![stars](https://img.shields.io/github/stars/tarepan/SpeechMOS.svg?cacheSeconds=86400) - 易用的语音 MOS 预测器封装（torch.hub），包括 UTMOS 等。
-- [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) ![stars](https://img.shields.io/github/stars/sjtuayj/OpenSTBench.svg?cacheSeconds=86400) - 面向离线和流式语音翻译的评测工具，覆盖翻译质量、语音质量和延迟。
-- [OmniSTEval](https://github.com/pe-trik/OmniSTEval) ![stars](https://img.shields.io/github/stars/pe-trik/OmniSTEval.svg?cacheSeconds=86400) - 评测短音频和长音频的同声语音翻译，重新切分长段输出后衡量翻译质量与延迟。
-- [voicetest](https://github.com/voicetestdev/voicetest) ![stars](https://img.shields.io/github/stars/voicetestdev/voicetest.svg?cacheSeconds=86400) - 通过命令行运行基于场景的语音智能体回归测试，支持导入配置、模拟对话与可选的音频检查。
+- [UTMOS22](https://github.com/sarulab-speech/UTMOS22) - 基于自监督模型的 MOS 预测系统，常用作 TTS 自然度自动指标。
+- [SpeechMOS](https://github.com/tarepan/SpeechMOS) - 易用的语音 MOS 预测器封装（torch.hub），包括 UTMOS 等。
+- [OpenSTBench](https://github.com/sjtuayj/OpenSTBench) - 面向离线和流式语音翻译的评测工具，覆盖翻译质量、语音质量和延迟。
+- [OmniSTEval](https://github.com/pe-trik/OmniSTEval) - 评测短音频和长音频的同声语音翻译，重新切分长段输出后衡量翻译质量与延迟。
+- [voicetest](https://github.com/voicetestdev/voicetest) - 通过命令行运行基于场景的语音智能体回归测试，支持导入配置、模拟对话与可选的音频检查。
 - [Duplex-MPE](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - 通过配对的合成英语多人对话，评测全双工语音助手何时回答、保持沉默或停止说话。
-- [BenchmarkSTT](https://github.com/ebu/benchmarkstt) ![stars](https://img.shields.io/github/stars/ebu/benchmarkstt.svg?cacheSeconds=86400) - 欧洲广播联盟的转写评测命令行工具，支持可配置的文本归一化、词错误率计算和差异可视化。
-- [VoxMem](https://github.com/swagshaw/voxmem) ![stars](https://img.shields.io/github/stars/swagshaw/voxmem.svg?cacheSeconds=86400) - 跨会话语音对话记忆基准，考查对话内容、说话人、声音线索和环境音的记忆。
-- [LiveKit eot-bench](https://github.com/livekit/eot-bench) ![stars](https://img.shields.io/github/stars/livekit/eot-bench.svg?cacheSeconds=86400) - 使用 14 种语言的人机对话真实停顿，比较回合结束检测的延迟和误判截断情况。
+- [BenchmarkSTT](https://github.com/ebu/benchmarkstt) - 欧洲广播联盟的转写评测命令行工具，支持可配置的文本归一化、词错误率计算和差异可视化。
+- [VoxMem](https://github.com/swagshaw/voxmem) - 跨会话语音对话记忆基准，考查对话内容、说话人、声音线索和环境音的记忆。
+- [LiveKit eot-bench](https://github.com/livekit/eot-bench) - 使用 14 种语言的人机对话真实停顿，比较回合结束检测的延迟和误判截断情况。
 - [PASQA](https://huggingface.co/ly-corporation/PASQA) - 面向日语合成语音的质量预测模型，重点评估音高重音是否正确。
 - [EdAcc](https://groups.inf.ed.ac.uk/edacc/) - 包含多种国际口音的双人英语对话语料，并提供自动语音识别评测脚本。
-- [dscore](https://github.com/nryant/dscore) ![stars](https://img.shields.io/github/stars/nryant/dscore.svg?cacheSeconds=86400) - 说话人日志评分参考工具，可从 RTTM 参考与系统输出计算 DER 与 JER，并做最优说话人映射（BSD-2-Clause）。
-- [sacreBLEU](https://github.com/mjpost/sacrebleu) ![stars](https://img.shields.io/github/stars/mjpost/sacrebleu.svg?cacheSeconds=86400) - 可复现的 BLEU 实现，内置标准分词器与测试集管理，常用于语音翻译、描述生成等文本生成任务的评测打分（Apache-2.0）。
-- [MIVAS Bench](https://github.com/bluejay-ai-dev/mivas-bench) ![stars](https://img.shields.io/github/stars/bluejay-ai-dev/mivas-bench.svg?cacheSeconds=86400) - MIT 许可的基准，将语音到语音模型放入医疗、法律和客服等多智能体行业工作流，用确定性验证器评分工具使用、转接路径和最终数据库状态。
-- [AudioBench](https://github.com/AudioLLMs/AudioBench) ![stars](https://img.shields.io/github/stars/AudioLLMs/AudioBench.svg?cacheSeconds=86400) - 面向音频大模型的评测框架与基准，覆盖语音、音频场景与声音理解，聚合 50+ 数据集并提供公开榜单；源码为 CC BY-NC（非商业），各数据集沿用各自条款。
-- [NVIDIA NeMo Voice Agent](https://github.com/NVIDIA-NeMo/labs-Voice-Agent) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/labs-Voice-Agent.svg?cacheSeconds=86400) - Apache-2.0 的 NVIDIA NeMo 框架：用 Nemotron 等开放模型跑 WebSocket 语音 Agent（流式 ASR、话轮结束检测、TTS、说话人分离），并附带语音 Agent 评测工具，含 4 个基准套件（eva_airline、tau2_airline、tau2_retail、tau2_telecom）共 328 个场景。
-- [AIR-Bench](https://github.com/OFA-Sys/AIR-Bench) ![stars](https://img.shields.io/github/stars/OFA-Sys/AIR-Bench.svg?cacheSeconds=86400) - 面向大型音频语言模型的音频指令基准：19 项基础任务（约 1.9 万道单选）与 2,000 条开放式对话实例，由 GPT-4 类裁判打分；代码采用 Apache-2.0。
-- [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) ![stars](https://img.shields.io/github/stars/dynamic-superb/dynamic-superb.svg?cacheSeconds=86400) - 面向通用语音语言模型的协作式指令基准，按阶段扩展（Phase-2 含 180 项任务），并开放社区贡献新任务。
+- [dscore](https://github.com/nryant/dscore) - 说话人日志评分参考工具，可从 RTTM 参考与系统输出计算 DER 与 JER，并做最优说话人映射（BSD-2-Clause）。
+- [sacreBLEU](https://github.com/mjpost/sacrebleu) - 可复现的 BLEU 实现，内置标准分词器与测试集管理，常用于语音翻译、描述生成等文本生成任务的评测打分（Apache-2.0）。
+- [MIVAS Bench](https://github.com/bluejay-ai-dev/mivas-bench) - MIT 许可的基准，将语音到语音模型放入医疗、法律和客服等多智能体行业工作流，用确定性验证器评分工具使用、转接路径和最终数据库状态。
+- [AudioBench](https://github.com/AudioLLMs/AudioBench) - 面向音频大模型的评测框架与基准，覆盖语音、音频场景与声音理解，聚合 50+ 数据集并提供公开榜单；源码为 CC BY-NC（非商业），各数据集沿用各自条款。
+- [NVIDIA NeMo Voice Agent](https://github.com/NVIDIA-NeMo/labs-Voice-Agent) - Apache-2.0 的 NVIDIA NeMo 框架：用 Nemotron 等开放模型跑 WebSocket 语音 Agent（流式 ASR、话轮结束检测、TTS、说话人分离），并附带语音 Agent 评测工具，含 4 个基准套件（eva_airline、tau2_airline、tau2_retail、tau2_telecom）共 328 个场景。
+- [AIR-Bench](https://github.com/OFA-Sys/AIR-Bench) - 面向大型音频语言模型的音频指令基准：19 项基础任务（约 1.9 万道单选）与 2,000 条开放式对话实例，由 GPT-4 类裁判打分；代码采用 Apache-2.0。
+- [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) - 面向通用语音语言模型的协作式指令基准，按阶段扩展（Phase-2 含 180 项任务），并开放社区贡献新任务。
 
 ## 语音大模型与实时系统
 
 ### 语音大模型 > 端到端语音模型
 
-- [Mini-Omni2](https://github.com/gpt-omni/mini-omni2) ![stars](https://img.shields.io/github/stars/gpt-omni/mini-omni2.svg?cacheSeconds=86400) - 全模态交互模型，支持端到端语音对话、实时语音输出，以及可打断的 duplex 语音交互。
-- [Fun-Audio-Chat](https://github.com/QwenAudio/Fun-Audio-Chat) ![stars](https://img.shields.io/github/stars/QwenAudio/Fun-Audio-Chat.svg?cacheSeconds=86400) - 面向自然低延迟语音交互的大型音频语言模型，支持语音 function calling、音频理解与口语问答。
-- [Qwen2.5-Omni](https://github.com/QwenLM/Qwen2.5-Omni) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen2.5-Omni.svg?cacheSeconds=86400) - 端到端多模态模型，支持实时流式语音生成.
-- [Baichuan-Audio](https://github.com/baichuan-inc/Baichuan-Audio) ![stars](https://img.shields.io/github/stars/baichuan-inc/Baichuan-Audio.svg?cacheSeconds=86400) - 端到端语音交互框架（理解+生成一体）。
-- [LLaMA-Omni](https://github.com/ictnlp/LLaMA-Omni) ![stars](https://img.shields.io/github/stars/ictnlp/LLaMA-Omni.svg?cacheSeconds=86400) - 基于 Llama-3.1 的低延迟端到端语音交互模型。
-- [Ming-UniAudio](https://github.com/inclusionAI/Ming-UniAudio) ![stars](https://img.shields.io/github/stars/inclusionAI/Ming-UniAudio.svg?cacheSeconds=86400) - 统一语音理解、生成与自由编辑的 Speech LLM，采用连续语音 tokenizer。
-- [Step-Audio-R1](https://github.com/stepfun-ai/Step-Audio-R1) ![stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio-R1.svg?cacheSeconds=86400) - 实时语音交互模型（开源推理代码与权重）。
-- [Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) ![stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio2.svg?cacheSeconds=86400) - 面向语音对话、音频理解、情感推理与工具调用的端到端多模态音频模型。
-- [VocalNet](https://github.com/SJTU-OmniAgent/VocalNet) ![stars](https://img.shields.io/github/stars/SJTU-OmniAgent/VocalNet.svg?cacheSeconds=86400) - 语音大模型：多 token 预测提升实时生成速度与质量.
-- [LLaSO](https://github.com/EIT-NLP/LLaSO) ![stars](https://img.shields.io/github/stars/EIT-NLP/LLaSO.svg?cacheSeconds=86400) - 可复现实验栈：开放数据+基准+参考模型。
-- [Freeze-Omni](https://github.com/VITA-MLLM/Freeze-Omni) ![stars](https://img.shields.io/github/stars/VITA-MLLM/Freeze-Omni.svg?cacheSeconds=86400) - 冻结 LLM 的低延迟语音对话。
-- [MooER](https://github.com/MooreThreads/MooER) ![stars](https://img.shields.io/github/stars/MooreThreads/MooER.svg?cacheSeconds=86400) - 基于 LLM 的 ASR/AST，小数据伪标签训练.
+- [Mini-Omni2](https://github.com/gpt-omni/mini-omni2) - 全模态交互模型，支持端到端语音对话、实时语音输出，以及可打断的 duplex 语音交互。
+- [Fun-Audio-Chat](https://github.com/QwenAudio/Fun-Audio-Chat) - 面向自然低延迟语音交互的大型音频语言模型，支持语音 function calling、音频理解与口语问答。
+- [Qwen2.5-Omni](https://github.com/QwenLM/Qwen2.5-Omni) - 端到端多模态模型，支持实时流式语音生成.
+- [Baichuan-Audio](https://github.com/baichuan-inc/Baichuan-Audio) - 端到端语音交互框架（理解+生成一体）。
+- [LLaMA-Omni](https://github.com/ictnlp/LLaMA-Omni) - 基于 Llama-3.1 的低延迟端到端语音交互模型。
+- [Ming-UniAudio](https://github.com/inclusionAI/Ming-UniAudio) - 统一语音理解、生成与自由编辑的 Speech LLM，采用连续语音 tokenizer。
+- [Step-Audio-R1](https://github.com/stepfun-ai/Step-Audio-R1) - 实时语音交互模型（开源推理代码与权重）。
+- [Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) - 面向语音对话、音频理解、情感推理与工具调用的端到端多模态音频模型。
+- [VocalNet](https://github.com/SJTU-OmniAgent/VocalNet) - 语音大模型：多 token 预测提升实时生成速度与质量.
+- [LLaSO](https://github.com/EIT-NLP/LLaSO) - 可复现实验栈：开放数据+基准+参考模型。
+- [Freeze-Omni](https://github.com/VITA-MLLM/Freeze-Omni) - 冻结 LLM 的低延迟语音对话。
+- [MooER](https://github.com/MooreThreads/MooER) - 基于 LLM 的 ASR/AST，小数据伪标签训练.
 - [ESPnet-SpeechLM](https://github.com/espnet/espnet/tree/master/egs2/TEMPLATE/speechlm1) - ESPnet 官方 SpeechLM 工具包。
-- [TADA](https://github.com/humeai/tada) ![stars](https://img.shields.io/github/stars/humeai/tada.svg?cacheSeconds=86400) - Hume AI TTS，Text-Acoustic Dual Alignment（实时系数 0.09）。
-- [speech-to-speech](https://github.com/huggingface/speech-to-speech) ![stars](https://img.shields.io/github/stars/huggingface/speech-to-speech.svg?cacheSeconds=86400) - Hugging Face 端到端语音对话管线（STT+LLM+TTS）。
+- [TADA](https://github.com/humeai/tada) - Hume AI TTS，Text-Acoustic Dual Alignment（实时系数 0.09）。
+- [speech-to-speech](https://github.com/huggingface/speech-to-speech) - Hugging Face 端到端语音对话管线（STT+LLM+TTS）。
 - [Voice Agent With NVIDIA Open Models](https://github.com/pipecat-ai/nemotron-january-2026) - 使用 Nemotron Speech ASR + Nemotron 3 Nano LLM + Magpie TTS 的语音 Agent 样例工程（参考实现）。
-- [Ultravox](https://github.com/fixie-ai/ultravox) ![stars](https://img.shields.io/github/stars/fixie-ai/ultravox.svg?cacheSeconds=86400) - 面向实时语音的开源多模态 LLM，将语音直接映射到 LLM 表示空间，无需独立 ASR 阶段。
-- [GLM-4-Voice](https://github.com/zai-org/GLM-4-Voice) ![stars](https://img.shields.io/github/stars/zai-org/GLM-4-Voice.svg?cacheSeconds=86400) - 智谱 AI 端到端中英语音模型，支持实时对话以及情感、语调、语速和方言控制。
-- [Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen3-Omni.svg?cacheSeconds=86400) - Qwen 端到端多语言全模态模型，支持文本、音频、图像和视频输入，以及实时文本与语音输出。
+- [Ultravox](https://github.com/fixie-ai/ultravox) - 面向实时语音的开源多模态 LLM，将语音直接映射到 LLM 表示空间，无需独立 ASR 阶段。
+- [GLM-4-Voice](https://github.com/zai-org/GLM-4-Voice) - 智谱 AI 端到端中英语音模型，支持实时对话以及情感、语调、语速和方言控制。
+- [Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) - Qwen 端到端多语言全模态模型，支持文本、音频、图像和视频输入，以及实时文本与语音输出。
 - [MiniCPM-o 4.5](https://huggingface.co/openbmb/MiniCPM-o-4_5) - OpenBMB 高效全模态模型，支持实时流式音视频交互以及文本和语音输出。
-- [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio) ![stars](https://img.shields.io/github/stars/MoonshotAI/Kimi-Audio.svg?cacheSeconds=86400) - 开源音频基础模型，覆盖音频理解、生成与语音对话。
-- [Qwen2-Audio](https://github.com/QwenLM/Qwen2-Audio) ![stars](https://img.shields.io/github/stars/QwenLM/Qwen2-Audio.svg?cacheSeconds=86400) - 可分析音频、接收语音指令，以文字作答。7B 和 7B-Instruct 权重采用 Apache-2.0。
-- [Audio Flamingo](https://github.com/NVIDIA/audio-flamingo) ![stars](https://img.shields.io/github/stars/NVIDIA/audio-flamingo.svg?cacheSeconds=86400) - NVIDIA 音频理解大模型系列，覆盖语音、声音与音乐；权重仅限非商业用途。
-- [Mini-Omni](https://github.com/gpt-omni/mini-omni) ![stars](https://img.shields.io/github/stars/gpt-omni/mini-omni.svg?cacheSeconds=86400) - 实时端到端语音大模型，可边思考边说话并流式输出音频。
-- [LLaMA-Omni2](https://github.com/ictnlp/LLaMA-Omni2) ![stars](https://img.shields.io/github/stars/ictnlp/LLaMA-Omni2.svg?cacheSeconds=86400) - 基于大模型的模块化实时语音对话系统，采用自回归流式语音合成；模型仅限学术研究。
-- [VITA-Audio](https://github.com/VITA-MLLM/VITA-Audio) ![stars](https://img.shields.io/github/stars/VITA-MLLM/VITA-Audio.svg?cacheSeconds=86400) - 快速交错跨模态 token 生成，实现低首包延迟的语音大模型（NeurIPS 2025）。
+- [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio) - 开源音频基础模型，覆盖音频理解、生成与语音对话。
+- [Qwen2-Audio](https://github.com/QwenLM/Qwen2-Audio) - 可分析音频、接收语音指令，以文字作答。7B 和 7B-Instruct 权重采用 Apache-2.0。
+- [Audio Flamingo](https://github.com/NVIDIA/audio-flamingo) - NVIDIA 音频理解大模型系列，覆盖语音、声音与音乐；权重仅限非商业用途。
+- [Mini-Omni](https://github.com/gpt-omni/mini-omni) - 实时端到端语音大模型，可边思考边说话并流式输出音频。
+- [LLaMA-Omni2](https://github.com/ictnlp/LLaMA-Omni2) - 基于大模型的模块化实时语音对话系统，采用自回归流式语音合成；模型仅限学术研究。
+- [VITA-Audio](https://github.com/VITA-MLLM/VITA-Audio) - 快速交错跨模态 token 生成，实现低首包延迟的语音大模型（NeurIPS 2025）。
 - [LFM3-Audio-2B](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - 支持多语言转写、合成和翻译的音频语言模型；流式识别和语音对话仅支持英语（LFM Open License v1.0）。
-- [Westlake-Omni](https://github.com/xinchen-ai/Westlake-Omni) ![stars](https://img.shields.io/github/stars/xinchen-ai/Westlake-Omni.svg?cacheSeconds=86400) - 中文情感语音交互模型，使用统一的离散语音与文本 token，并同时输出文本和语音。
+- [Westlake-Omni](https://github.com/xinchen-ai/Westlake-Omni) - 中文情感语音交互模型，使用统一的离散语音与文本 token，并同时输出文本和语音。
 - [Phi-4-multimodal-instruct](https://huggingface.co/microsoft/Phi-4-multimodal-instruct) - 微软多模态模型，接受语音与图像输入并输出文本，覆盖多语种 ASR、语音翻译与语音摘要。
 - [MERaLiON-3-10B](https://huggingface.co/MERaLiON/MERaLiON-3-10B) - A*STAR 的语音文本大模型，面向英语、中文及五种东南亚语言的 ASR、语音翻译与副语言问答，采用公开的点击确认许可。
-- [Covo-Audio-Chat](https://github.com/Tencent/Covo-Audio) ![stars](https://img.shields.io/github/stars/Tencent/Covo-Audio.svg?cacheSeconds=86400) - 腾讯的 7B 端到端音频语言模型，直接接收连续音频并在统一架构内生成语音；模型卡另述全双工 Chat-FD 变体，但本次只发布 Chat 检查点。代码和权重仅限学术用途。
-- [MiMo-Audio](https://github.com/XiaomiMiMo/MiMo-Audio) ![stars](https://img.shields.io/github/stars/XiaomiMiMo/MiMo-Audio.svg?cacheSeconds=86400) - 小米的音频语言模型系列，配备自研 RVQ tokenizer；Base 与 Instruct 检查点覆盖音频理解与语音生成，支持零样本音色转换和语音续写。音频输入，文本与语音输出。
-- [MOSS-Audio](https://github.com/OpenMOSS/MOSS-Audio) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Audio.svg?cacheSeconds=86400) - OpenMOSS 的音频理解大模型，提供 4B/8B 的 Instruct 与 Thinking 版本；音频输入、文本输出，面向语音、环境声和音乐理解、音频描述、带时间戳 ASR 与时间感知问答，不合成语音。
+- [Covo-Audio-Chat](https://github.com/Tencent/Covo-Audio) - 腾讯的 7B 端到端音频语言模型，直接接收连续音频并在统一架构内生成语音；模型卡另述全双工 Chat-FD 变体，但本次只发布 Chat 检查点。代码和权重仅限学术用途。
+- [MiMo-Audio](https://github.com/XiaomiMiMo/MiMo-Audio) - 小米的音频语言模型系列，配备自研 RVQ tokenizer；Base 与 Instruct 检查点覆盖音频理解与语音生成，支持零样本音色转换和语音续写。音频输入，文本与语音输出。
+- [MOSS-Audio](https://github.com/OpenMOSS/MOSS-Audio) - OpenMOSS 的音频理解大模型，提供 4B/8B 的 Instruct 与 Thinking 版本；音频输入、文本输出，面向语音、环境声和音乐理解、音频描述、带时间戳 ASR 与时间感知问答，不合成语音。
 - [Apriel Voice 27B Preview](https://huggingface.co/ServiceNow-AI/Apriel-Voice-27B-preview) - ServiceNow 基于 Gemma 4 主干的 27B 语音接口模型：音频输入，输出文本与工具调用，支持多语种 ASR、语音翻译和语音函数调用；它不是原生全双工语音生成模型，需要外接 TTS。
 - [LFM3-Omni-2B](https://huggingface.co/LiquidAI/LFM3-Omni-2B) - Liquid AI 的 2B 端侧全模态模型，接收文本、图像、视频和音频，以文本或 24 kHz 语音作答，用单模型替代独立的 ASR、VLM、LLM 与 TTS；权重采用 LFM Open License v1.0。
-- [Baichuan-Omni-1.5](https://github.com/baichuan-inc/Baichuan-Omni-1.5) ![stars](https://img.shields.io/github/stars/baichuan-inc/Baichuan-Omni-1.5.svg?cacheSeconds=86400) - 百川 7B 全模态模型，基于 Qwen2.5-7B 主干，音频侧使用 12.5 Hz、8 层 RVQ tokenizer：输入文本、图像、视频与音频，输出文本与语音；代码与权重均为 Apache-2.0。
-- [VITA-1.5](https://github.com/VITA-MLLM/VITA) ![stars](https://img.shields.io/github/stars/VITA-MLLM/VITA.svg?cacheSeconds=86400) - 腾讯 VITA-1.5 面向实时视觉与语音交互的全模态模型：音频与图像/视频输入，输出文本与语音，语音由接收 LLM embedding 的端到端 TTS 模块生成。代码与权重采用 VITA1.5 自定义条款，仅限学术、科研与教育用途。
+- [Baichuan-Omni-1.5](https://github.com/baichuan-inc/Baichuan-Omni-1.5) - 百川 7B 全模态模型，基于 Qwen2.5-7B 主干，音频侧使用 12.5 Hz、8 层 RVQ tokenizer：输入文本、图像、视频与音频，输出文本与语音；代码与权重均为 Apache-2.0。
+- [VITA-1.5](https://github.com/VITA-MLLM/VITA) - 腾讯 VITA-1.5 面向实时视觉与语音交互的全模态模型：音频与图像/视频输入，输出文本与语音，语音由接收 LLM embedding 的端到端 TTS 模块生成。代码与权重采用 VITA1.5 自定义条款，仅限学术、科研与教育用途。
 - [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) - Mistral 基于 Mistral Small 3 的 24B 音频-文本模型：32k 上下文可处理最长 30 分钟音频，支持多语种转写/翻译、音频问答与语音触发 function calling；仅音频输入、文本输出，权重为 Apache-2.0。
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google Gemma 3n E4B 全模态模型，接受音频、图像、视频与文本输入，仅输出文本，覆盖多语种 ASR 与语音翻译；权重需申请访问，采用 Gemma Terms of Use。
 
 ### 语音大模型 > 全双工对话系统
 
-- [Moshi](https://github.com/kyutai-labs/moshi) ![stars](https://img.shields.io/github/stars/kyutai-labs/moshi.svg?cacheSeconds=86400) - 语音-文本基础模型与全双工口语对话框架，面向实时语音对话，基于 Mimi 流式神经音频编解码器。
-- [ELLSA](https://github.com/bytedance/SALMONN/tree/ELLSA) ![stars](https://img.shields.io/github/stars/bytedance/SALMONN.svg?cacheSeconds=86400) - 流式全双工多模态交互模型，在端到端框架中统一语音、文本、视觉与动作。
-- [PersonaPlex](https://github.com/NVIDIA/personaplex) ![stars](https://img.shields.io/github/stars/NVIDIA/personaplex.svg?cacheSeconds=86400) - 全双工 speech-to-speech 对话模型（可控 voice + role）。
-- [J-Moshi](https://github.com/nu-dialogue/j-moshi) ![stars](https://img.shields.io/github/stars/nu-dialogue/j-moshi.svg?cacheSeconds=86400) - 日语全双工语音对话系统。
-- [FLM-Audio](https://github.com/cofe-ai/flm-audio) ![stars](https://img.shields.io/github/stars/cofe-ai/flm-audio.svg?cacheSeconds=86400) - 原生全双工音频-语言模型（同时听/说/内心独白）。
-- [FireRedChat](https://github.com/FireRedTeam/FireRedChat) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedChat.svg?cacheSeconds=86400) - 全双工语音交互自托管方案（含 ASR/TTS/回合管理）。
-- [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) ![stars](https://img.shields.io/github/stars/adventists-ai/sophon-realtime.svg?cacheSeconds=86400) - 可自托管的全双工语音到语音模型系列，支持实时打断，共用 32B 主模型（代码和已发布的系列权重为 Apache-2.0）。
-- [Haru-122B-A10B-Preview / Haru-4B](https://github.com/higurashi-ai/Haru) ![stars](https://img.shields.io/github/stars/higurashi-ai/Haru.svg?cacheSeconds=86400) - 支持多语言全双工语音对话，提供 PyTorch、MLX、vLLM-Omni 与 llama.cpp 实现，原生 7.5 Hz 音频/文本全双工；仓库与列出的发布物采用 Apache-2.0，转换版本和依赖仍须分别核对。
+- [Moshi](https://github.com/kyutai-labs/moshi) - 语音-文本基础模型与全双工口语对话框架，面向实时语音对话，基于 Mimi 流式神经音频编解码器。
+- [ELLSA](https://github.com/bytedance/SALMONN/tree/ELLSA) - 流式全双工多模态交互模型，在端到端框架中统一语音、文本、视觉与动作。
+- [PersonaPlex](https://github.com/NVIDIA/personaplex) - 全双工 speech-to-speech 对话模型（可控 voice + role）。
+- [J-Moshi](https://github.com/nu-dialogue/j-moshi) - 日语全双工语音对话系统。
+- [FLM-Audio](https://github.com/cofe-ai/flm-audio) - 原生全双工音频-语言模型（同时听/说/内心独白）。
+- [FireRedChat](https://github.com/FireRedTeam/FireRedChat) - 全双工语音交互自托管方案（含 ASR/TTS/回合管理）。
+- [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) - 可自托管的全双工语音到语音模型系列，支持实时打断，共用 32B 主模型（代码和已发布的系列权重为 Apache-2.0）。
+- [Haru-122B-A10B-Preview / Haru-4B](https://github.com/higurashi-ai/Haru) - 支持多语言全双工语音对话，提供 PyTorch、MLX、vLLM-Omni 与 llama.cpp 实现，原生 7.5 Hz 音频/文本全双工；仓库与列出的发布物采用 Apache-2.0，转换版本和依赖仍须分别核对。
 - [RightNow Duplex v0](https://huggingface.co/RightNowAI/duplex-v0) - 采用 Apache-2.0 的全双工语音推理与回合控制层，运行时原样依赖 Step-Audio R1.1；该依赖不包含在本项目中，许可需单独核对。
-- [AmphionLive](https://github.com/AmphionTeam/AmphionLive) ![stars](https://img.shields.io/github/stars/AmphionTeam/AmphionLive.svg?cacheSeconds=86400) - 开源全双工语音助手栈，包含 0.6B 至 9B 语音模型、EmiliaDuplex 数据集，以及面向本地编码代理的运行框架。
-- [hertz-dev](https://github.com/Standard-Intelligence/hertz-dev) ![stars](https://img.shields.io/github/stars/Standard-Intelligence/hertz-dev.svg?cacheSeconds=86400) - 面向全双工对话音频的开源基础模型，提供流式麦克风与 WebRTC 推理客户端。
-- [Gander (Omni-Interaction-Agent)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) ![stars](https://img.shields.io/github/stars/Omni-Interaction-Gander/Omni-Interaction-Agent.svg?cacheSeconds=86400) - 开源的原生双工音视频交互智能体，基于 MiniCPM-o 4.5 主干：流式 Talker 输出语音，Thinker 异步运行智能体循环，具备学习式轮次切换、打断、附和与函数调用能力。
-- [X-Talk](https://github.com/xcc-zach/xtalk) ![stars](https://img.shields.io/github/stars/xcc-zach/xtalk.svg?cacheSeconds=86400) - 纯 Python 的全双工级联对话框架，支持可打断流式交互、并行副语言信息编码、WebSocket 传输和单脚本替换模型；它是 ASR+LLM+TTS 级联系统，不是端到端语音模型。
-- [Raon-Speech / Raon-SpeechChat](https://github.com/krafton-ai/Raon-Speech) ![stars](https://img.shields.io/github/stars/krafton-ai/Raon-Speech.svg?cacheSeconds=86400) - KRAFTON 的 9B 英/韩语音语言模型：Raon-Speech 覆盖 STT、TTS、语音对话与文本问答，Raon-SpeechChat 检查点提供全双工对话，处理停顿、附和与打断。仓库代码为 Apache-2.0，9B 权重为 CC BY-NC 4.0。
+- [AmphionLive](https://github.com/AmphionTeam/AmphionLive) - 开源全双工语音助手栈，包含 0.6B 至 9B 语音模型、EmiliaDuplex 数据集，以及面向本地编码代理的运行框架。
+- [hertz-dev](https://github.com/Standard-Intelligence/hertz-dev) - 面向全双工对话音频的开源基础模型，提供流式麦克风与 WebRTC 推理客户端。
+- [Gander (Omni-Interaction-Agent)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) - 开源的原生双工音视频交互智能体，基于 MiniCPM-o 4.5 主干：流式 Talker 输出语音，Thinker 异步运行智能体循环，具备学习式轮次切换、打断、附和与函数调用能力。
+- [X-Talk](https://github.com/xcc-zach/xtalk) - 纯 Python 的全双工级联对话框架，支持可打断流式交互、并行副语言信息编码、WebSocket 传输和单脚本替换模型；它是 ASR+LLM+TTS 级联系统，不是端到端语音模型。
+- [Raon-Speech / Raon-SpeechChat](https://github.com/krafton-ai/Raon-Speech) - KRAFTON 的 9B 英/韩语音语言模型：Raon-Speech 覆盖 STT、TTS、语音对话与文本问答，Raon-SpeechChat 检查点提供全双工对话，处理停顿、附和与打断。仓库代码为 Apache-2.0，9B 权重为 CC BY-NC 4.0。
 
 ### 语音大模型 > 实时处理框架
 
-- [Agent Voice Response (AVR)](https://github.com/agentvoiceresponse/avr-infra) ![stars](https://img.shields.io/github/stars/agentvoiceresponse/avr-infra.svg?cacheSeconds=86400) - 面向 Asterisk AudioSocket 的电话系统优先实时语音 Agent 平台，支持可插拔 ASR、LLM、TTS 与 speech-to-speech 后端。
-- [FastRTC](https://github.com/gradio-app/fastrtc) ![stars](https://img.shields.io/github/stars/gradio-app/fastrtc.svg?cacheSeconds=86400) - 基于 WebRTC/WebSockets 的 Python 实时语音/视频应用框架，内建 turn taking。
-- [Pipecat](https://github.com/pipecat-ai/pipecat) ![stars](https://img.shields.io/github/stars/pipecat-ai/pipecat.svg?cacheSeconds=86400) - 实时语音/多模态 Agent 框架（编排 STT/LLM/TTS）。
-- [StreamCore AI](https://github.com/streamcoreai/streamcore-server) ![stars](https://img.shields.io/github/stars/streamcoreai/streamcore-server.svg?cacheSeconds=86400) - 可自托管的 Go 语音智能体服务，支持 WebRTC、WHIP、SIP 电话桥接及可替换的 STT、LLM 和 TTS 后端。
-- [LiveKit Agents](https://github.com/livekit/agents) ![stars](https://img.shields.io/github/stars/livekit/agents.svg?cacheSeconds=86400) - 实时语音 AI Agent 框架（WebRTC + 多供应商集成）。
-- [Soniqo Speech Core](https://github.com/soniqo/speech-core) ![stars](https://img.shields.io/github/stars/soniqo/speech-core.svg?cacheSeconds=86400) - 端侧 C++ 语音运行时，支持语音活动检测、流式转写、说话人分段和语音合成。
-- [TEN Framework](https://github.com/TEN-framework/ten-framework) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-framework.svg?cacheSeconds=86400) - 面向实时会话式语音 Agent 的框架，支持 RTC/WebSocket 传输、回合检测与语音处理流水线。
-- [Vocode Core](https://github.com/vocodedev/vocode-core) ![stars](https://img.shields.io/github/stars/vocodedev/vocode-core.svg?cacheSeconds=86400) - 语音 Agent 编排库（电话/会议等实时语音应用）。
-- [VoxServe](https://github.com/vox-serve/vox-serve) ![stars](https://img.shields.io/github/stars/vox-serve/vox-serve.svg?cacheSeconds=86400) - 面向 TTS 与 speech-to-speech 模型低延迟、高吞吐推理的流式原生服务引擎。
-- [vLLM-Omni](https://github.com/vllm-project/vllm-omni) ![stars](https://img.shields.io/github/stars/vllm-project/vllm-omni.svg?cacheSeconds=86400) - 基于 vLLM 的全模态模型高效推理与服务框架，支持语音模型。
-- [SGLang-Omni](https://github.com/sgl-project/sglang-omni) ![stars](https://img.shields.io/github/stars/sgl-project/sglang-omni.svg?cacheSeconds=86400) - 基于 SGLang 的高性能 TTS、ASR 与统一多模态模型服务框架。
-- [Qwen Audio Agent](https://github.com/QwenAudio/qwen-audio-agent) ![stars](https://img.shields.io/github/stars/QwenAudio/qwen-audio-agent.svg?cacheSeconds=86400) - 语音智能体运行时，在后台调用工具或执行委派任务时保持实时双工对话。
-- [vox](https://github.com/mrtozner/vox) ![stars](https://img.shields.io/github/stars/mrtozner/vox.svg?cacheSeconds=86400) - 提供命令行和库接口的离线 Rust 语音运行时，支持本地语言模型对话、说话人识别和打断处理。
-- [OpenLive](https://github.com/katipally/openlive) ![stars](https://img.shields.io/github/stars/katipally/openlive.svg?cacheSeconds=86400) - 为现有 AI 智能体提供桌面语音和视觉交互，支持端侧语音处理以及 Agent Client Protocol 接入。
-- [jambonz](https://github.com/jambonz/jambonz-feature-server) ![stars](https://img.shields.io/github/stars/jambonz/jambonz-feature-server.svg?cacheSeconds=86400) - 可自托管的 SIP 电话平台，其核心服务可将通话接入流式语音和语音 AI 服务。
-- [Dograh](https://github.com/dograh-hq/dograh) ![stars](https://img.shields.io/github/stars/dograh-hq/dograh.svg?cacheSeconds=86400) - 自托管语音智能体平台，定位为 Vapi/Retell 的开源替代：可视化工作流、语音到语音或 STT+LLM+TTS 管线、自带模型密钥、MCP 工具和电话接入，采用 BSD-2-Clause。
-- [Bolna](https://github.com/bolna-ai/bolna) ![stars](https://img.shields.io/github/stars/bolna-ai/bolna.svg?cacheSeconds=86400) - MIT 许可的自托管语音 Agent 平台（v0.11.86）：用 JSON 定义 Agent，通过 WebSocket 编排 ASR + LLM + TTS，并支持 Twilio/Plivo 电话接入；托管 API 与无代码控制台为独立的闭源产品。它属于级联编排，不是语音到语音模型。
-- [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) ![stars](https://img.shields.io/github/stars/xinnan-tech/xiaozhi-esp32-server.svg?cacheSeconds=86400) - MIT 许可的 xiaozhi-esp32 设备后端（v0.9.8）：支持 MQTT+UDP 与 WebSocket 传输、流式 ASR、流式 TTS、VAD 与声纹识别，FunASR 可本地运行。属于级联服务端，不是端到端语音模型。
-- [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) ![stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter.svg?cacheSeconds=86400) - Apache-2.0 自托管呼叫中心（v0.9.8）：单个 Go 二进制配合 FreeSWITCH 与 PostgreSQL，接听 SIP 来电并转给云端口语模型（OpenAI、Gemini Live、Grok、Qwen、Doubao）或 ASR+LLM+TTS 网关；语音模型本身在外部。
+- [Agent Voice Response (AVR)](https://github.com/agentvoiceresponse/avr-infra) - 面向 Asterisk AudioSocket 的电话系统优先实时语音 Agent 平台，支持可插拔 ASR、LLM、TTS 与 speech-to-speech 后端。
+- [FastRTC](https://github.com/gradio-app/fastrtc) - 基于 WebRTC/WebSockets 的 Python 实时语音/视频应用框架，内建 turn taking。
+- [Pipecat](https://github.com/pipecat-ai/pipecat) - 实时语音/多模态 Agent 框架（编排 STT/LLM/TTS）。
+- [StreamCore AI](https://github.com/streamcoreai/streamcore-server) - 可自托管的 Go 语音智能体服务，支持 WebRTC、WHIP、SIP 电话桥接及可替换的 STT、LLM 和 TTS 后端。
+- [LiveKit Agents](https://github.com/livekit/agents) - 实时语音 AI Agent 框架（WebRTC + 多供应商集成）。
+- [Soniqo Speech Core](https://github.com/soniqo/speech-core) - 端侧 C++ 语音运行时，支持语音活动检测、流式转写、说话人分段和语音合成。
+- [TEN Framework](https://github.com/TEN-framework/ten-framework) - 面向实时会话式语音 Agent 的框架，支持 RTC/WebSocket 传输、回合检测与语音处理流水线。
+- [Vocode Core](https://github.com/vocodedev/vocode-core) - 语音 Agent 编排库（电话/会议等实时语音应用）。
+- [VoxServe](https://github.com/vox-serve/vox-serve) - 面向 TTS 与 speech-to-speech 模型低延迟、高吞吐推理的流式原生服务引擎。
+- [vLLM-Omni](https://github.com/vllm-project/vllm-omni) - 基于 vLLM 的全模态模型高效推理与服务框架，支持语音模型。
+- [SGLang-Omni](https://github.com/sgl-project/sglang-omni) - 基于 SGLang 的高性能 TTS、ASR 与统一多模态模型服务框架。
+- [Qwen Audio Agent](https://github.com/QwenAudio/qwen-audio-agent) - 语音智能体运行时，在后台调用工具或执行委派任务时保持实时双工对话。
+- [vox](https://github.com/mrtozner/vox) - 提供命令行和库接口的离线 Rust 语音运行时，支持本地语言模型对话、说话人识别和打断处理。
+- [OpenLive](https://github.com/katipally/openlive) - 为现有 AI 智能体提供桌面语音和视觉交互，支持端侧语音处理以及 Agent Client Protocol 接入。
+- [jambonz](https://github.com/jambonz/jambonz-feature-server) - 可自托管的 SIP 电话平台，其核心服务可将通话接入流式语音和语音 AI 服务。
+- [Dograh](https://github.com/dograh-hq/dograh) - 自托管语音智能体平台，定位为 Vapi/Retell 的开源替代：可视化工作流、语音到语音或 STT+LLM+TTS 管线、自带模型密钥、MCP 工具和电话接入，采用 BSD-2-Clause。
+- [Bolna](https://github.com/bolna-ai/bolna) - MIT 许可的自托管语音 Agent 平台（v0.11.86）：用 JSON 定义 Agent，通过 WebSocket 编排 ASR + LLM + TTS，并支持 Twilio/Plivo 电话接入；托管 API 与无代码控制台为独立的闭源产品。它属于级联编排，不是语音到语音模型。
+- [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) - MIT 许可的 xiaozhi-esp32 设备后端（v0.9.8）：支持 MQTT+UDP 与 WebSocket 传输、流式 ASR、流式 TTS、VAD 与声纹识别，FunASR 可本地运行。属于级联服务端，不是端到端语音模型。
+- [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) - Apache-2.0 自托管呼叫中心（v0.9.8）：单个 Go 二进制配合 FreeSWITCH 与 PostgreSQL，接听 SIP 来电并转给云端口语模型（OpenAI、Gemini Live、Grok、Qwen、Doubao）或 ASR+LLM+TTS 网关；语音模型本身在外部。
 
 ### 语音大模型 > 回合管理与生态组件
 
-- [SAVA](https://github.com/inworld-ai/sava) ![stars](https://img.shields.io/github/stars/inworld-ai/sava.svg?cacheSeconds=86400) - 从同一路流式音频检测语音活动和回合结束，支持本地 CPU 推理（推理代码和权重均为 Apache-2.0）。
+- [SAVA](https://github.com/inworld-ai/sava) - 从同一路流式音频检测语音活动和回合结束，支持本地 CPU 推理（推理代码和权重均为 Apache-2.0）。
 - [LiveKit Adaptive Interruption Handling](https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling) - 用于区分真实打断与 backchannel 的自适应 interruption handling 组件。
-- [Smart Turn (Pipecat)](https://github.com/pipecat-ai/smart-turn) ![stars](https://img.shields.io/github/stars/pipecat-ai/smart-turn.svg?cacheSeconds=86400) - 端到端语义 VAD，用于回合结束检测（低误打断）。
-- [TEN VAD](https://github.com/TEN-framework/ten-vad) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-vad.svg?cacheSeconds=86400) - 面向会话式语音 AI 的低延迟流式语音活动检测器（许可证基于 Apache-2.0，并对与 Agora 竞争等用途作出额外限制）。
-- [TEN Turn Detection](https://github.com/TEN-framework/ten-turn-detection) ![stars](https://img.shields.io/github/stars/TEN-framework/ten-turn-detection.svg?cacheSeconds=86400) - 官方双语语义回合检测组件，面向全双工语音对话中的 finished / unfinished / wait 三类状态。
+- [Smart Turn (Pipecat)](https://github.com/pipecat-ai/smart-turn) - 端到端语义 VAD，用于回合结束检测（低误打断）。
+- [TEN VAD](https://github.com/TEN-framework/ten-vad) - 面向会话式语音 AI 的低延迟流式语音活动检测器（许可证基于 Apache-2.0，并对与 Agora 竞争等用途作出额外限制）。
+- [TEN Turn Detection](https://github.com/TEN-framework/ten-turn-detection) - 官方双语语义回合检测组件，面向全双工语音对话中的 finished / unfinished / wait 三类状态。
 - [Mimi (Kyutai codec)](https://huggingface.co/kyutai/mimi) - 流式神经音频编解码器，Moshi/PersonaPlex 使用（语音分词器）。
-- [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) ![stars](https://img.shields.io/github/stars/DanielLin94144/Full-Duplex-Bench.svg?cacheSeconds=86400) - 全双工对话回合管理/打断/重叠评测基准.
-- [wavekat-turn](https://github.com/wavekat/wavekat-turn) ![stars](https://img.shields.io/github/stars/wavekat/wavekat-turn.svg?cacheSeconds=86400) - 面向语音交互的 Rust 回合结束检测库，通过统一接口接入音频和转写文本后端。
-- [Easy Turn](https://github.com/ASLP-lab/Easy-Turn) ![stars](https://img.shields.io/github/stars/ASLP-lab/Easy-Turn.svg?cacheSeconds=86400) - 结合声学与语言信息的回合检测器，区分回合完成、尚未说完、简短反馈和等待请求。
-- [DuplexGen](https://github.com/duplexgen/duplexgen-code) ![stars](https://img.shields.io/github/stars/duplexgen/duplexgen-code.svg?cacheSeconds=86400) - EMNLP 2026 的人机回合转换对话合成流水线，涵盖口语化改写、打断槽位预测与双声道 TTS 渲染。
-- [Vogent Turn](https://github.com/vogent/vogent-turn) ![stars](https://img.shields.io/github/stars/vogent/vogent-turn.svg?cacheSeconds=86400) - 80M 多模态轮次检测器，结合 Whisper-Tiny 音频编码器与 SmolLM 文本模型判断用户是否说完；权重需申请，采用修改版 Apache-2.0，含针对通用语音智能体平台的附加条款。
-- [ServiceNow EVA](https://github.com/ServiceNow/eva) ![stars](https://img.shields.io/github/stars/ServiceNow/eva.svg?cacheSeconds=86400) - 面向完整语音对话的机器人对机器人评测框架，在 213 个企业场景中评分任务准确性（EVA-A）与对话体验（EVA-X），提供评审代码、扰动套件和公开数据集。
-- [DuplexJev](https://github.com/adventists-ai/duplexjev) ![stars](https://img.shields.io/github/stars/adventists-ai/duplexjev.svg?cacheSeconds=86400) - 语音决策模型系列（4B/27B/32B），其中 27B 检查点为 Apache-2.0，4B 与 32B-Vision 为 CC BY-NC 4.0；单次前向读取原始音频并输出类型化的轮次切换、打断和副语言决策；它是全双工智能体的决策层，不生成语音。
-- [Cue v1](https://github.com/PYPE-AI-MAIN/cue-v1) ![stars](https://img.shields.io/github/stars/PYPE-AI-MAIN/cue-v1.svg?cacheSeconds=86400) - 轮次决策模型，将 Gemma 4 E4B 文本上下文分类器与 Smart Turn v3.2 音频 logits 结合，判断回复、等待或保持，并区分真实打断与附和，提供 LiveKit 集成。
+- [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) - 全双工对话回合管理/打断/重叠评测基准.
+- [wavekat-turn](https://github.com/wavekat/wavekat-turn) - 面向语音交互的 Rust 回合结束检测库，通过统一接口接入音频和转写文本后端。
+- [Easy Turn](https://github.com/ASLP-lab/Easy-Turn) - 结合声学与语言信息的回合检测器，区分回合完成、尚未说完、简短反馈和等待请求。
+- [DuplexGen](https://github.com/duplexgen/duplexgen-code) - EMNLP 2026 的人机回合转换对话合成流水线，涵盖口语化改写、打断槽位预测与双声道 TTS 渲染。
+- [Vogent Turn](https://github.com/vogent/vogent-turn) - 80M 多模态轮次检测器，结合 Whisper-Tiny 音频编码器与 SmolLM 文本模型判断用户是否说完；权重需申请，采用修改版 Apache-2.0，含针对通用语音智能体平台的附加条款。
+- [ServiceNow EVA](https://github.com/ServiceNow/eva) - 面向完整语音对话的机器人对机器人评测框架，在 213 个企业场景中评分任务准确性（EVA-A）与对话体验（EVA-X），提供评审代码、扰动套件和公开数据集。
+- [DuplexJev](https://github.com/adventists-ai/duplexjev) - 语音决策模型系列（4B/27B/32B），其中 27B 检查点为 Apache-2.0，4B 与 32B-Vision 为 CC BY-NC 4.0；单次前向读取原始音频并输出类型化的轮次切换、打断和副语言决策；它是全双工智能体的决策层，不生成语音。
+- [Cue v1](https://github.com/PYPE-AI-MAIN/cue-v1) - 轮次决策模型，将 Gemma 4 E4B 文本上下文分类器与 Smart Turn v3.2 音频 logits 结合，判断回复、等待或保持，并区分真实打断与附和，提供 LiveKit 集成。
 - [LiveKit Turn Detector](https://huggingface.co/livekit/turn-detector) - LiveKit 的开权重话轮结束（EOU）模型，根据转写文本判断用户是否说完：Qwen2.5-0.5B 主干、14 种语言、提供 ONNX 导出。LiveKit Model License 限定只能与 LiveKit Agents 框架一起使用，不能单独部署。
-- [MaAI](https://github.com/maai-kyoto/maai) ![stars](https://img.shields.io/github/stars/maai-kyoto/maai.svg?cacheSeconds=86400) - 京都大学 MaAI：用 Voice Activity Projection 从双通道或单通道音频实时预测轮次交接、附和与点头，支持英/中/日，可在 CPU 上运行；PyPI 包名为 maai。
-- [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ![stars](https://img.shields.io/github/stars/78/xiaozhi-esp32.svg?cacheSeconds=86400) - MIT 许可的 ESP-IDF 固件（v2.6.0），把 ESP32、ESP32-S3、C3、C5、C6、P4 开发板变成语音助手：ESP-SR 离线唤醒、WebSocket 或 MQTT+UDP 传输 Opus 音频、设备端 MCP 控制，共 171 个板级发布变体。
-- [Willow](https://github.com/HeyWillow/willow) ![stars](https://img.shields.io/github/stars/HeyWillow/willow.svg?cacheSeconds=86400) - Apache-2.0 的 ESP-IDF 固件，面向 ESP32-S3 语音助手（默认板型 S3-BOX-3），把音频流式送到自托管推理服务器完成 STT、LLM 与 TTS；项目定位为本地版 Echo/Google Home 替代。
-- [Wyoming Protocol](https://github.com/OHF-Voice/wyoming) ![stars](https://img.shields.io/github/stars/OHF-Voice/wyoming.svg?cacheSeconds=86400) - Open Home Foundation 的 Wyoming 协议：在点对点 TCP 连接上用 JSONL 加 PCM 音频通信，Home Assistant 用它连接 STT、TTS 与唤醒词服务；按设计不提供认证与加密，只适用于可信网络。
-- [VoiceMode](https://github.com/mbailey/voicemode) ![stars](https://img.shields.io/github/stars/mbailey/voicemode.svg?cacheSeconds=86400) - MIT 许可的 MCP 语音层，为 Claude Code 等 MCP 客户端提供语音对话，可选 Whisper.cpp 本地 STT 与 Kokoro 本地 TTS，因而可完全离线运行；PyPI 包名为 voice-mode。
+- [MaAI](https://github.com/maai-kyoto/maai) - 京都大学 MaAI：用 Voice Activity Projection 从双通道或单通道音频实时预测轮次交接、附和与点头，支持英/中/日，可在 CPU 上运行；PyPI 包名为 maai。
+- [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) - MIT 许可的 ESP-IDF 固件（v2.6.0），把 ESP32、ESP32-S3、C3、C5、C6、P4 开发板变成语音助手：ESP-SR 离线唤醒、WebSocket 或 MQTT+UDP 传输 Opus 音频、设备端 MCP 控制，共 171 个板级发布变体。
+- [Willow](https://github.com/HeyWillow/willow) - Apache-2.0 的 ESP-IDF 固件，面向 ESP32-S3 语音助手（默认板型 S3-BOX-3），把音频流式送到自托管推理服务器完成 STT、LLM 与 TTS；项目定位为本地版 Echo/Google Home 替代。
+- [Wyoming Protocol](https://github.com/OHF-Voice/wyoming) - Open Home Foundation 的 Wyoming 协议：在点对点 TCP 连接上用 JSONL 加 PCM 音频通信，Home Assistant 用它连接 STT、TTS 与唤醒词服务；按设计不提供认证与加密，只适用于可信网络。
+- [VoiceMode](https://github.com/mbailey/voicemode) - MIT 许可的 MCP 语音层，为 Claude Code 等 MCP 客户端提供语音对话，可选 Whisper.cpp 本地 STT 与 Kokoro 本地 TTS，因而可完全离线运行；PyPI 包名为 voice-mode。
 
 ### 语音大模型 > 资源聚合
 
-- [Awesome-SpeechLM](https://github.com/ddlBoJack/Awesome-Speech-Language-Model) ![stars](https://img.shields.io/github/stars/ddlBoJack/Awesome-Speech-Language-Model.svg?cacheSeconds=86400) - SpeechLM 与端到端语音对话系统资源聚合.
-- [awesome-llm-speech-to-speech](https://github.com/tleyden/awesome-llm-speech-to-speech) ![stars](https://img.shields.io/github/stars/tleyden/awesome-llm-speech-to-speech.svg?cacheSeconds=86400) - LLM 语音到语音模型与框架聚合.
-- [Awesome-FullDuplexSDM](https://github.com/Ruiqi-Yan/Awesome-Full-Duplex-SDM) ![stars](https://img.shields.io/github/stars/Ruiqi-Yan/Awesome-Full-Duplex-SDM.svg?cacheSeconds=86400) - 全双工语音对话模型聚合。
+- [Awesome-SpeechLM](https://github.com/ddlBoJack/Awesome-Speech-Language-Model) - SpeechLM 与端到端语音对话系统资源聚合.
+- [awesome-llm-speech-to-speech](https://github.com/tleyden/awesome-llm-speech-to-speech) - LLM 语音到语音模型与框架聚合.
+- [Awesome-FullDuplexSDM](https://github.com/Ruiqi-Yan/Awesome-Full-Duplex-SDM) - 全双工语音对话模型聚合。
 
 ## 论文 Papers
 

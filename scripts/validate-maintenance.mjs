@@ -32,6 +32,16 @@ const checks = [
     args: ['scripts/sync-offline-chinese-speech.mjs', '--check'],
   },
   {
+    label: 'license summary',
+    command: process.execPath,
+    args: ['scripts/render-license-summary.mjs', '--check'],
+  },
+  {
+    label: 'license summary regression tests',
+    command: process.execPath,
+    args: ['--test', 'scripts/test-license-summary.mjs'],
+  },
+  {
     label: 'license audit ledger',
     command: process.execPath,
     args: ['scripts/check-license-audit.mjs'],
