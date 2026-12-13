@@ -51,6 +51,8 @@
 - [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) - 300M 跨语言 wav2vec 2.0 编码器，在多语种音频上预训练，可用于低资源 ASR、翻译与说话人任务微调。
 - [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) - 基于 Conformer 的多语种语音编码器，结合对比学习与掩码预测预训练，可用作特征提取器或微调底座。
 - [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - 在 LibriSpeech 960 小时上微调为英语 ASR 的 data2vec 音频模型，自监督目标为掩码隐层表征。
+- [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - 在 Hugging Face 发布的日语 HuBERT base 语音表征模型，权重为 Apache-2.0，需要接受访问条件。
+- [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - 微软在 Hugging Face 发布的 SpeechT5 TTS、ASR 与声音转换检查点（MIT）；原训练代码仓库已归档。
 
 ## 文本转语音 TTS
 
@@ -313,6 +315,7 @@
 - [ESP-SR](https://github.com/espressif/esp-sr) - 乐鑫端侧语音框架，包含 WakeNet 唤醒词、MultiNet 命令词识别与 VADNet；ESP-SR 2.6.2 于 2026-11-11 发布到 ESP 组件仓库（ESPRESSIF MIT 许可，授权范围限定于乐鑫产品）。
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet 的端到端关键词唤醒工具包，面向 IoT 设备流式唤醒词检测，提供单唤醒词、多唤醒词、可定制与个性化配方（Apache-2.0）。
 - [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 框架，可从 Raspberry Pi Zero 级设备到服务器训练并部署自定义唤醒词模型，提供可选 DNN/CNN 结构与训练 Colab（v3.0.1，2026-08-28）。
+- [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) - ARM 官方的 Keyword Transformer 实现，提供 KWT 模型与关键词检测训练、评测代码（代码 Apache-2.0；预训练权重另行判断）。
 
 ### ASR > 说话人分离与 Diarization
 
@@ -402,6 +405,7 @@
 - [X-VC](https://github.com/Jerrister/X-VC) - 在编解码器空间执行的零样本流式声音转换，公开训练代码、检查点与在线实时演示。
 - [MeanVC2](https://github.com/ASLP-lab/MeanVC2) - 基于条件流匹配的流式零样本声音转换，报告 40 ms 分块下 110 ms 端到端延迟，参数量 18M。
 - [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) - 面向说话人匿名化的实时流式声音转换，以参考语音为条件，公开训练代码与检查点。
+- [kNN-VC](https://github.com/bshall/knn-vc) - 无需训练的任意到任意声音转换：将 WavLM 特征匹配到目标说话人帧，再用 HiFi-GAN 重合成；GitHub Releases 提供三个检查点（代码 MIT）。
 
 ### Voice Cloning > 少样本微调
 
@@ -518,6 +522,7 @@
 - [MELD](https://github.com/declare-lab/MELD) - 随 ACL 2019 MELD 论文发布的多方对话情感识别语料；音频、转写与视觉特征在 Hugging Face 分发，仓库提供基线代码与排行榜。
 - [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) - 情感语音数据集（ESD），包含 10 位中文与 10 位英文说话人的 350 条平行语句、五种情感，面向情感音色转换与 TTS；需签署研究许可后获取。
 - [nkululeko](https://github.com/felixbur/nkululeko) - 面向说话人属性（如情感识别）的实验框架，把特征提取、模型训练与报告生成（含 emoDB 等语料的混淆矩阵）封装在高层次接口后，配套 JOSS 论文与在线文档（MIT）。
+- [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) - audEERING 打包的柏林情感语音数据库 v2.0.0：10 名演员、七类情感的德语情感语音，元数据以 CC0-1.0 发布（与原始数据库发布物不同）。
 
 ## 音频工程与开发工具
 
@@ -698,6 +703,11 @@
 - [ICSI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/icsi/) - 约 70 小时多通道近讲会议录音，附逐字转写、对话行为与语音质量标注，以 CC BY 4.0 公开发布。
 - [AISHELL-2](https://www.aishelltech.com/aishell_2) - 1,000 小时 iOS 录制的清晰普通话朗读语音，另含 Android 与麦克风通道的开发/测试集，学术免费并提供工业级 ASR 配方。
 - [EasyCall](https://huggingface.co/datasets/changelinglab/easycall-dysarthria) - 意大利语命令语音料，含 21 名健康说话人与 26 名构音障碍患者的 16,683 条录音，并附神经科医生的严重度评估，以 CC BY-NC 2.0 发布（2026-01-26）。
+- [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) - 美国公有领域的英语单说话人 TTS 语料，含 13,100 条朗读音频、约 24 小时及转写文本。
+- [THCHS-30](https://www.openslr.org/18) - 清华大学 CSLT 发布的普通话朗读语料，约 30 小时音频及转写；OpenSLR 标注 Apache-2.0，发布说明面向研究用途。
+- [ST-CMDS](https://www.openslr.org/38) - 含 855 名说话人、102,600 条普通话语音的语料，以 CC BY-NC-ND 4.0 发布，仅限非商业使用。
+- [JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - 约 10 小时的日语单说话人 TTS 语料；音频限研究与个人使用，商业使用需另行联系，文本组件另有条款。
+- [JVS Corpus](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 约 30 小时的日语多说话人语料，含 100 名专业说话人的普通、耳语与假声语音；音频与文本条款分开。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -982,6 +992,8 @@
 - **BigVGAN: A Universal Neural Vocoder with Large-Scale Training** (2022), Lee et al. [pdf](https://arxiv.org/abs/2206.04658) [code](https://github.com/NVIDIA/BigVGAN) - 采用周期激活与抗混叠表示的大规模训练 GAN 声码器，可零样本泛化。
 - **Neural Source-Filter Waveform Models for Statistical Parametric Speech Synthesis** (2019), Wang et al. [pdf](https://arxiv.org/abs/1904.12088) [code](https://github.com/nii-yamagishilab/project-NN-Pytorch-scripts) - 把正弦激励源与滤波网络分离的源-滤波神经声码器，可对基频与谱包络做可解释的控制。
 - **AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing** (2026), Ma et al. [pdf](https://arxiv.org/abs/2609.08936) [code](https://github.com/Tencent-Hunyuan/AuK) - 以自然语言指令统一零样本语音生成与内容、副语言、声学编辑，在多模态大模型条件下训练整流流模型，使用约 195 万小时监督数据。
+- **JSUT Corpus: Free Large-Scale Japanese Speech Corpus for End-to-End Speech Synthesis** (2017), Sonobe et al. [pdf](https://arxiv.org/abs/1711.00354) [code](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - 提出 JSUT：约 10 小时的日语单说话人语料，面向端到端语音合成。
+- **JVS Corpus: Free Japanese Multi-Speaker Voice Corpus** (2019), Takamichi et al. [pdf](https://arxiv.org/abs/1908.06248) [code](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 提出 JVS：含 100 名说话人的日语语料，提供普通、耳语与假声的平行风格，面向多说话人语音合成。
 
 </details>
 
@@ -1058,6 +1070,8 @@
 - **Bayesian HMM clustering of x-vector sequences (VBx) in speaker diarization: theory, implementation and analysis on standard tasks** (2022), Landini et al. [pdf](https://arxiv.org/abs/2012.14952) [code](https://github.com/BUTSpeechFIT/VBx) - 完整给出 VBx 的推导、实现与基准分析：对 x-vector 序列做贝叶斯 HMM 聚类，至今仍是 diarization 的常用后端。
 - **3D-Speaker-Toolkit: An Open-Source Toolkit for Multimodal Speaker Verification and Diarization** (2025), Chen et al. [pdf](https://arxiv.org/abs/2403.19971) [code](https://github.com/modelscope/3D-Speaker) - 介绍 3D-Speaker 多模态说话人确认与 diarization 工具包，包括训练配方、CAM++ 与 ERes2Net 预训练模型以及可复现的评测设置。
 - **PixIT: Joint Training of Speaker Diarization and Speech Separation from Real-world Multi-speaker Recordings** (2024), Kalda et al. [pdf](https://arxiv.org/abs/2403.02288) [code](https://github.com/joonaskalda/PixIT) - 把 diarization 的排列不变训练与 MixIT 分离联合起来，用真实会议录音替代合成混合数据，无需微调即可改善带说话人归属的 ASR。
+- **THCHS-30: A Free Chinese Speech Corpus** (2015), Wang et al. [pdf](https://arxiv.org/abs/1512.01882) [code](https://www.openslr.org/18) - 发布 THCHS-30：清华大学 CSLT 的约 30 小时普通话朗读语料，含转写与识别基线。
+- **Keyword Transformer: A Self-Attention Model for Keyword Spotting** (2021), Berg et al. [pdf](https://arxiv.org/abs/2104.00769) [code](https://github.com/ARM-software/keyword-transformer) - 将自注意力 Transformer 编码器用于关键词检测，并在 Speech Commands 基准上与卷积模型比较。
 
 </details>
 

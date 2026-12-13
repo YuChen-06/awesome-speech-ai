@@ -253,21 +253,30 @@
           "sourceBlob": "43704e18c4d631d1d5ae3909cec591e85639888e"
         },
         {
-          "kind": "weights",
-          "status": "unclear",
-          "scope": "Model or voice weights",
-          "terms": null,
-          "sources": [
-            "https://huggingface.co/s3prl"
-          ],
-          "note": "HF org is mixed: untagged, CC BY-NC 4.0 and Apache-2.0 checkpoints."
-        },
-        {
           "kind": "data",
           "status": "not-reviewed",
           "scope": "Datasets and training data",
           "terms": null,
           "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "s3prl/mr_hubert publisher checkpoint deposit",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/s3prl/mr_hubert/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Other s3prl Hugging Face checkpoints",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/s3prl"
+          ],
+          "note": "The organization mixes untagged, CC BY-NC 4.0 and Apache-2.0 cards; only mr_hubert was confirmed."
         }
       ]
     },
@@ -1129,21 +1138,49 @@
           "note": "Runtime license does not cover the project's catalog of models."
         },
         {
-          "kind": "weights",
-          "status": "unclear",
-          "scope": "Exact supported model artifacts not reviewed in this batch",
-          "terms": null,
-          "sources": [
-            "https://huggingface.co/k2-fsa"
-          ],
-          "note": "k2-fsa model cards are mixed Apache-2.0 and untagged; csukuangfj/* often untagged."
-        },
-        {
           "kind": "data",
           "status": "not-reviewed",
           "scope": "Training datasets not reviewed in this batch",
           "terms": null,
           "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "sherpa-onnx Zipformer English GigaSpeech 2023-12-12 checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/k2-fsa/sherpa-onnx-zipformer-gigaspeech-2023-12-12/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "sherpa-onnx Zipformer Korean 2024-06-24 checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/k2-fsa/sherpa-onnx-zipformer-korean-2024-06-24/blob/main/README.md",
+            "https://huggingface.co/johnBamma/icefall-asr-ksponspeech-zipformer-2024-06-24"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "sherpa-onnx streaming Zipformer multilingual zh-Hans 2023-12-12 checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/k2-fsa/sherpa-onnx-streaming-zipformer-multi-zh-hans-2023-12-12/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Other sherpa-onnx and converted model artifacts",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/k2-fsa"
+          ],
+          "note": "Only the three named checkpoints were confirmed; do not generalise to the full model zoo."
         }
       ]
     },
@@ -6487,6 +6524,24 @@
           "note": "Agreement defines a limited grant, with scale thresholds, downstream terms and model improvement restrictions; this scope does not cover independently licensed upstream components."
         },
         {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Separate training corpora and datasets not audited in this record",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "IndexTTS-2 official Hugging Face deposit",
+          "terms": "bilibili Model Use License Agreement",
+          "sources": [
+            "https://huggingface.co/IndexTeam/IndexTTS-2/blob/main/LICENSE.txt",
+            "https://huggingface.co/IndexTeam/IndexTTS-2/tree/main"
+          ],
+          "note": "Agreement covers indextts2 model parameters; scope is limited to the official deposit and does not extend to third-party components."
+        },
+        {
           "kind": "weights",
           "status": "restricted",
           "scope": "IndexTTS-2.5 Hugging Face publisher deposit",
@@ -6494,26 +6549,18 @@
           "sources": [
             "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md",
             "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/LICENSE"
-          ],
-          "note": "The 2.5 card points to the shipped agreement (which calls its subject indextts2). See the version-specific deposit terms, not an unrestricted grant to the family."
+          ]
         },
         {
           "kind": "weights",
           "status": "unclear",
-          "scope": "IndexTTS-2 and earlier checkpoint deposits, separate asset scope",
+          "scope": "Earlier IndexTTS checkpoint deposits",
           "terms": null,
           "sources": [
             "https://huggingface.co/IndexTeam/IndexTTS-2/raw/main/README.md",
             "https://github.com/index-tts/index-tts/blob/main/LICENSE"
           ],
-          "note": "The GitHub agreement names IndexTTS-2 and covers weights and final code published at the stated GitHub location; the linked 2.0 model card inspected here did not separately specify terms for its Hugging Face files. Older versions not cleared."
-        },
-        {
-          "kind": "data",
-          "status": "not-reviewed",
-          "scope": "Separate training corpora and datasets not audited in this record",
-          "terms": null,
-          "sources": []
+          "note": "The agreement and card do not clearly cover every earlier version."
         }
       ]
     },
@@ -17225,29 +17272,6 @@
           "sourceBlob": "ec8f5895574bc1e0c78b3ca95cefeeb484f10106"
         },
         {
-          "kind": "weights",
-          "status": "restricted",
-          "scope": "Zhipu GLM-4-Voice-9B chat-model parameters",
-          "terms": "GLM-4-Voice License; commercial use requires registration",
-          "sources": [
-            "https://huggingface.co/zai-org/glm-4-voice-9b/raw/main/LICENSE",
-            "https://github.com/zai-org/GLM-4-Voice/blob/main/README.md"
-          ],
-          "note": "The parameter grant and its conditions are not the repository Apache terms; no registration or other acceptance performed."
-        },
-        {
-          "kind": "weights",
-          "status": "unclear",
-          "scope": "GLM-4-Voice tokenizer and decoder deposits",
-          "terms": null,
-          "sources": [
-            "https://huggingface.co/zai-org/glm-4-voice-tokenizer",
-            "https://huggingface.co/zai-org/glm-4-voice-decoder",
-            "https://github.com/zai-org/GLM-4-Voice/blob/main/README.md"
-          ],
-          "note": "These distinct deposits were not verified to declare their own reuse terms; the chat checkpoint license is not automatically copied to them."
-        },
-        {
           "kind": "data",
           "status": "unclear",
           "scope": "GLM-4-Voice full training data",
@@ -17256,6 +17280,36 @@
             "https://arxiv.org/abs/2412.02612"
           ],
           "note": "No complete independently downloadable corpus and scoped reuse grant established."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Zhipu GLM-4-Voice-9B chat-model parameters",
+          "terms": "GLM-4-Voice License; commercial use requires registration",
+          "sources": [
+            "https://huggingface.co/zai-org/glm-4-voice-9b/raw/main/LICENSE",
+            "https://github.com/zai-org/GLM-4-Voice/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "GLM-4-Voice speech tokenizer parameters",
+          "terms": "GLM-4-Voice License; commercial use requires registration",
+          "sources": [
+            "https://huggingface.co/zai-org/glm-4-voice-tokenizer/blob/main/LICENSE",
+            "https://huggingface.co/zai-org/glm-4-voice-tokenizer"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "GLM-4-Voice speech decoder parameters",
+          "terms": "GLM-4-Voice License; commercial use requires registration",
+          "sources": [
+            "https://huggingface.co/zai-org/glm-4-voice-decoder/blob/main/LICENSE",
+            "https://huggingface.co/zai-org/glm-4-voice-decoder"
+          ]
         }
       ]
     },
@@ -20969,14 +21023,22 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
-          "scope": "CoVoST 2 speech-translation corpus",
-          "terms": null,
+          "status": "restricted",
+          "scope": "CoVoST 2 Hugging Face dataset deposit",
+          "terms": "CC-BY-NC-4.0",
           "sources": [
-            "https://huggingface.co/datasets/facebook/covost2",
-            "https://github.com/facebookresearch/covost"
+            "https://huggingface.co/datasets/facebook/covost2"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Components described in the official GitHub README",
+          "terms": "CoVoST data CC0; Tatoeba sentences CC-BY-2.0-FR; Tatoeba speech per-audio terms; other material CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/facebookresearch/covost/blob/main/README.md"
           ],
-          "note": "The Hugging Face card lists CC BY-NC 4.0 while the GitHub repository does not carry a standard licence; confirm before commercial use."
+          "note": "Component table, not a blanket corpus licence; it conflicts with the HF deposit tag for the packaged release."
         }
       ]
     },
@@ -21874,19 +21936,9 @@
           "scope": "PocketSphinx C library, CLI and Python bindings",
           "terms": "BSD-2-Clause",
           "sources": [
-            "https://github.com/cmusphinx/pocketsphinx/blob/master/LICENSE"
+            "https://github.com/cmusphinx/pocketsphinx/blob/main/LICENSE"
           ],
           "note": "README documents live, single and align commands."
-        },
-        {
-          "kind": "weights",
-          "status": "unclear",
-          "scope": "Bundled default en-us acoustic and language model",
-          "sources": [
-            "https://github.com/cmusphinx/pocketsphinx/tree/master/model/en-us"
-          ],
-          "note": "The default model ships with the repo and has no separate model license.",
-          "terms": null
         },
         {
           "kind": "data",
@@ -21894,6 +21946,26 @@
           "scope": "Not reviewed in this round",
           "terms": null,
           "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Bundled US English acoustic model in model/en-us/en-us",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/cmusphinx/pocketsphinx/blob/main/model/en-us/en-us/README"
+          ],
+          "note": "Alpha Cephei Inc. 2015 two-clause BSD grant for this acoustic model."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Bundled language model and dictionary data",
+          "terms": null,
+          "sources": [
+            "https://github.com/cmusphinx/pocketsphinx/tree/main/model/en-us"
+          ],
+          "note": "The acoustic-model README does not establish terms for the language model or dictionaries."
         }
       ]
     },
@@ -22843,8 +22915,19 @@
         },
         {
           "kind": "data",
+          "status": "declared",
+          "scope": "LJSpeech component of the Parallel WaveGAN recipes",
+          "terms": "Public domain in the United States, as declared by the dataset publisher",
+          "sources": [
+            "https://keithito.com/LJ-Speech-Dataset/",
+            "https://github.com/kan-bayashi/ParallelWaveGAN#readme"
+          ],
+          "note": "Other recipe corpora keep their own terms; the publisher declares LJSpeech 1.1 public domain in the United States."
+        },
+        {
+          "kind": "data",
           "status": "unclear",
-          "scope": "Training corpora (LJSpeech, LibriTTS, VCTK, JSUT, CSMSC, JSSS, KSS, singing datasets) are not redistributed; recipes download them from upstream",
+          "scope": "Non-LJSpeech recipe corpora (LibriTTS, VCTK, JSUT, CSMSC, JSSS, KSS, singing data)",
           "terms": null,
           "sources": [
             "https://github.com/kan-bayashi/ParallelWaveGAN/tree/master/egs"
@@ -22909,12 +22992,14 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
-          "scope": "Training recipe uses LJSpeech, downloaded from the upstream dataset site rather than redistributed",
-          "terms": null,
+          "status": "declared",
+          "scope": "LJSpeech training input used by the WaveGlow recipe",
+          "terms": "Public domain in the United States, as declared by the dataset publisher",
           "sources": [
-            "https://github.com/NVIDIA/waveglow#train-your-own-model"
-          ]
+            "https://keithito.com/LJ-Speech-Dataset/",
+            "https://github.com/NVIDIA/waveglow#readme"
+          ],
+          "note": "The dataset publisher declares the LJSpeech 1.1 audio, text and annotations public domain in the United States."
         }
       ]
     },
@@ -22943,12 +23028,14 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
-          "scope": "LJSpeech is downloaded by the user for preprocessing; not redistributed",
-          "terms": null,
+          "status": "declared",
+          "scope": "LJSpeech training input for the released WaveRNN and Tacotron models",
+          "terms": "Public domain in the United States, as declared by the dataset publisher",
           "sources": [
-            "https://github.com/fatchord/WaveRNN#training-your-own-models"
-          ]
+            "https://keithito.com/LJ-Speech-Dataset/",
+            "https://github.com/fatchord/WaveRNN#readme"
+          ],
+          "note": "The dataset publisher declares the LJSpeech 1.1 audio, text and annotations public domain in the United States."
         }
       ]
     },
@@ -22977,12 +23064,14 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
-          "scope": "Trained on LJSpeech excluding LJ001* and LJ002*; audio is not redistributed",
-          "terms": null,
+          "status": "declared",
+          "scope": "LJSpeech input for the released 22.05 kHz DiffWave checkpoint",
+          "terms": "Public domain in the United States, as declared by the dataset publisher",
           "sources": [
-            "https://github.com/lmnt-com/diffwave#pre-trained-model-details"
-          ]
+            "https://keithito.com/LJ-Speech-Dataset/",
+            "https://github.com/lmnt-com/diffwave#readme"
+          ],
+          "note": "The checkpoint excludes LJ001* and LJ002*; the publisher declares LJSpeech 1.1 public domain in the United States."
         }
       ]
     },
@@ -23135,12 +23224,33 @@
         },
         {
           "kind": "data",
+          "status": "declared",
+          "scope": "pinyin-data single-character dictionary",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mozillazg/pinyin-data/blob/master/LICENSE"
+          ],
+          "note": "Root dictionary repository licence; underlying source references still need separate review."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "phrase-pinyin-data multi-character dictionary",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mozillazg/phrase-pinyin-data/blob/master/LICENSE"
+          ],
+          "note": "Root dictionary repository licence; underlying source references still need separate review."
+        },
+        {
+          "kind": "data",
           "status": "unclear",
-          "scope": "Bundled pinyin/phrase dictionaries; the README does not state their upstream provenance",
+          "scope": "Original character-source references (Unihan, dictionaries, CC-CEDICT)",
           "terms": null,
           "sources": [
-            "https://pypinyin.readthedocs.io/"
-          ]
+            "https://github.com/mozillazg/python-pinyin/blob/master/README.rst"
+          ],
+          "note": "The two MIT dictionaries do not settle rights in every upstream source they cite."
         }
       ]
     },
@@ -25523,6 +25633,339 @@
           "kind": "data",
           "status": "not-reviewed",
           "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://keithito.com/LJ-Speech-Dataset/",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific code released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "LJSpeech 1.1 audio, text, and annotations",
+          "terms": "Public domain in the United States, as declared by the dataset publisher",
+          "sources": [
+            "https://keithito.com/LJ-Speech-Dataset/"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/18",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific code released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "THCHS-30 audio and transcripts",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://www.openslr.org/18"
+          ],
+          "note": "OpenSLR licence field; the publisher's research-use context is recorded separately."
+        }
+      ]
+    },
+    {
+      "url": "https://www.openslr.org/38",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific code released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "ST-CMDS audio and transcripts",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://www.openslr.org/38"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://sites.google.com/site/shinnosuketakamichi/publication/jsut",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific code released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "JSUT audio",
+          "terms": "Research and personal use; commercial use by publisher contact; redistribution limited",
+          "sources": [
+            "https://sites.google.com/site/shinnosuketakamichi/publication/jsut"
+          ],
+          "note": "Text components include CC BY-SA 4.0 and other source terms; the audio grant is separate."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "JSUT text components",
+          "terms": null,
+          "sources": [
+            "https://sites.google.com/site/shinnosuketakamichi/publication/jsut",
+            "https://arxiv.org/abs/1711.00354"
+          ],
+          "note": "The corpus mixes text sources with different terms."
+        }
+      ]
+    },
+    {
+      "url": "https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific code released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "JVS audio",
+          "terms": "Publisher-specific research and personal-use terms; commercial use by contact",
+          "sources": [
+            "https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus"
+          ],
+          "note": "Tags include CC BY-SA 4.0 but the audio grant is separate."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "JVS text and parallel transcript sources",
+          "terms": null,
+          "sources": [
+            "https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus",
+            "https://arxiv.org/abs/1908.06248"
+          ],
+          "note": "Text references JSUT and other sources with their own terms."
+        }
+      ]
+    },
+    {
+      "url": "https://audeering.github.io/datasets/datasets/emodb.html",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific code released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "audEERING EmoDB v2.0.0 package",
+          "terms": "CC0-1.0",
+          "sources": [
+            "https://audeering.github.io/datasets/datasets/emodb.html"
+          ],
+          "note": "This records the audEERING package, not the original database distribution or its separate terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ARM-software/keyword-transformer",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Keyword Transformer training and evaluation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ARM-software/keyword-transformer/blob/master/LICENSE.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Pretrained KWT checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/ARM-software/keyword-transformer#readme"
+          ],
+          "note": "The README licenses source code; checkpoint terms are not stated separately."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation audio",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/imprt/kushinada-hubert-base",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No separate code release reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "imprt/kushinada-hubert-base weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/imprt/kushinada-hubert-base"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training audio",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face gated access",
+          "terms": "Accept model conditions and share contact information",
+          "sources": [
+            "https://huggingface.co/imprt/kushinada-hubert-base"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/microsoft/speecht5_tts",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Training code is archived upstream",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "microsoft/speecht5_tts, speecht5_asr, and speecht5_vc checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/microsoft/speecht5_tts",
+            "https://huggingface.co/microsoft/speecht5_asr",
+            "https://huggingface.co/microsoft/speecht5_vc"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/bshall/knn-vc",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "kNN-VC training and inference code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/bshall/knn-vc/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "HiFi-GAN checkpoints in GitHub releases",
+          "terms": null,
+          "sources": [
+            "https://github.com/bshall/knn-vc#checkpoints"
+          ],
+          "note": "The repository licence covers code; release assets carry no separate checkpoint statement."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation speech",
           "terms": null,
           "sources": []
         }

@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **705 entries**, with **1441** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **715 entries**, with **1467** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -17,13 +17,15 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [audio.cpp](https://github.com/0xShug0/audio.cpp) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [SLAM-LLM](https://github.com/X-LANCE/SLAM-LLM) | MIT | Not reviewed | Not reviewed | — |
 | [SlamKit](https://github.com/slp-rl/slamkit) | MIT | Not reviewed | Not reviewed | — |
-| [S3PRL](https://github.com/s3prl/s3prl) | Apache-2.0 | Unclear | Not reviewed | — |
+| [S3PRL](https://github.com/s3prl/s3prl) | Apache-2.0 | s3prl/mr_hubert publisher checkpoint deposit: CC-BY-NC-4.0 †; Other s3prl Hugging Face checkpoints: Unclear | Not reviewed | — |
 | [WavLM (in UniLM)](https://github.com/microsoft/unilm/tree/master/wavlm) | MIT | CC-BY-SA-3.0 | Not reviewed | — |
 | [HuBERT (HF checkpoints)](https://huggingface.co/facebook/hubert-large-ls960-ft) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [wav2vec 2.0 (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) | Not reviewed | MIT | Not reviewed | — |
 | [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) | Not reviewed | Apache-2.0 | Not reviewed | — |
+| [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) | Not reviewed | Apache-2.0 | Not reviewed | Accept model conditions and share contact information † |
+| [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) | Not reviewed | MIT | Not reviewed | — |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | MIT | MIT | Not reviewed | — |
 | [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) | MPL-2.0 | Coqui Public Model License † | Not reviewed | — |
 | [Bark](https://github.com/suno-ai/bark) | MIT | MIT | Not reviewed | — |
@@ -63,7 +65,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Zonos](https://github.com/Zyphra/Zonos) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [Index-TTS](https://github.com/index-tts/index-tts) | bilibili Model Use License Agreement † | IndexTTS-2.5 Hugging Face publisher deposit: bilibili Model Use License Agreement †; IndexTTS-2 and earlier checkpoint deposits, separate asset scope: Unclear | Not reviewed | — |
+| [Index-TTS](https://github.com/index-tts/index-tts) | bilibili Model Use License Agreement † | IndexTTS-2 official Hugging Face deposit: bilibili Model Use License Agreement †; IndexTTS-2.5 Hugging Face publisher deposit: bilibili Model Use License Agreement †; Earlier IndexTTS checkpoint deposits: Unclear | Not reviewed | — |
 | [VoxCPM](https://github.com/OpenBMB/VoxCPM) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [GLM-TTS](https://github.com/zai-org/GLM-TTS) | Apache-2.0 | MIT | CC-BY-NC-4.0 † | — |
 | [Sopro](https://github.com/samuel-vitorino/sopro) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -79,11 +81,11 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [HiFi-GAN](https://github.com/jik876/hifi-gan) | MIT | Unclear | Not reviewed | — |
 | [BigVGAN](https://github.com/NVIDIA/BigVGAN) | MIT | MIT | Not reviewed | — |
 | [Vocos](https://github.com/gemelo-ai/vocos) | MIT | MIT | Not reviewed | — |
-| [Parallel WaveGAN](https://github.com/kan-bayashi/ParallelWaveGAN) | MIT | Unclear | Unclear | — |
+| [Parallel WaveGAN](https://github.com/kan-bayashi/ParallelWaveGAN) | MIT | Unclear | LJSpeech component of the Parallel WaveGAN recipes: Public domain in the United States, as declared by the dataset publisher; Non-LJSpeech recipe corpora (LibriTTS, VCTK, JSUT, CSMSC, JSSS, KSS, singing data): Unclear | — |
 | [MelGAN](https://github.com/descriptinc/melgan-neurips) | MIT | Unclear | Not reviewed | — |
-| [WaveGlow](https://github.com/NVIDIA/waveglow) | BSD-3-Clause | Unclear | Unclear | — |
-| [WaveRNN](https://github.com/fatchord/WaveRNN) | MIT | Unclear | Unclear | — |
-| [DiffWave](https://github.com/lmnt-com/diffwave) | Apache-2.0 | Unclear | Unclear | — |
+| [WaveGlow](https://github.com/NVIDIA/waveglow) | BSD-3-Clause | Unclear | Public domain in the United States, as declared by the dataset publisher | — |
+| [WaveRNN](https://github.com/fatchord/WaveRNN) | MIT | Unclear | Public domain in the United States, as declared by the dataset publisher | — |
+| [DiffWave](https://github.com/lmnt-com/diffwave) | Apache-2.0 | Unclear | Public domain in the United States, as declared by the dataset publisher | — |
 | [WaveGrad](https://github.com/lmnt-com/wavegrad) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Kyutai pocket-tts](https://github.com/kyutai-labs/pocket-tts) | MIT | CC-BY-4.0 | VCTK-derived files specifically identified in Kyutai tts-voices: CC-BY-4.0; Expresso- and EARS-derived files specifically identified in Kyutai tts-voices: CC-BY-NC-4.0 † | Hugging Face gated access and publisher conditions † |
 | [Kyutai delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) | Delayed Streams Modeling Python and web client source: MIT; Delayed Streams Modeling Rust backend source: Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
@@ -143,7 +145,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [CharsiuG2P](https://github.com/lingjzhu/CharsiuG2P) | MIT | Unclear | Unclear | — |
 | [Epitran](https://github.com/dmort27/epitran) | MIT | Not reviewed | CC-CEDICT/CC-Canto terms; users must obtain the dictionaries separately † | — |
 | [num2words](https://github.com/savoirfairelinux/num2words) | LGPL-2.1 | Not reviewed | Unclear | — |
-| [pypinyin](https://github.com/mozillazg/python-pinyin) | MIT | Not reviewed | Unclear | — |
+| [pypinyin](https://github.com/mozillazg/python-pinyin) | MIT | Not reviewed | pinyin-data single-character dictionary: MIT; phrase-pinyin-data multi-character dictionary: MIT; Original character-source references (Unihan, dictionaries, CC-CEDICT): Unclear | — |
 | [Whisper](https://github.com/openai/whisper) | MIT | MIT | Not reviewed | — |
 | [Canary-1B-v2](https://huggingface.co/nvidia/canary-1b-v2) | Not reviewed | CC-BY-4.0 | Not reviewed | — |
 | [SenseVoice](https://github.com/QwenAudio/SenseVoice) | MIT | FunASR Model Open Source License Agreement v1.1 † | Not reviewed | — |
@@ -177,7 +179,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Vexa](https://github.com/Vexa-ai/vexa) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | MIT | MIT | Not reviewed | — |
 | [Argmax Open-Source SDK (WhisperKit)](https://github.com/argmaxinc/argmax-oss-swift) | MIT | MIT | Not reviewed | — |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Apache-2.0 | Unclear | Not reviewed | — |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Apache-2.0 | sherpa-onnx Zipformer English GigaSpeech 2023-12-12 checkpoint: Apache-2.0; sherpa-onnx Zipformer Korean 2024-06-24 checkpoint: Apache-2.0; sherpa-onnx streaming Zipformer multilingual zh-Hans 2023-12-12 checkpoint: Apache-2.0; Other sherpa-onnx and converted model artifacts: Unclear | Not reviewed | — |
 | [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Moonshine](https://github.com/moonshine-ai/moonshine) | MIT | Streaming speech-to-text and English speech-to-text; other STT weights except the listed legacy releases: MIT; Enumerated legacy non-streaming non-English checkpoints, including legacy Mandarin Tiny/Base: Moonshine Community License † | Not reviewed | — |
 | [speech.cpp](https://github.com/nyosegawa/speech.cpp) | MIT | Unclear | Not reviewed | — |
@@ -191,7 +193,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [OSTT](https://github.com/kristoferlund/ostt) | MIT | CC-BY-4.0 | Not reviewed | — |
 | [CrispASR](https://github.com/CrispStrobe/CrispASR) | MIT | Unclear | Not reviewed | — |
 | [Transformers.js](https://github.com/huggingface/transformers.js) | Apache-2.0 | Unclear | Not reviewed | — |
-| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | BSD-2-Clause | Unclear | Not reviewed | — |
+| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | BSD-2-Clause | Bundled US English acoustic model in model/en-us/en-us: BSD-2-Clause; Bundled language model and dictionary data: Unclear | Not reviewed | — |
 | [text-processing-rs](https://github.com/FluidInference/text-processing-rs) | Apache-2.0 | Not reviewed | Apache-2.0 | — |
 | [Buzz](https://github.com/chidiwilliams/buzz) | MIT | MIT | Not reviewed | — |
 | [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | MIT | Not reviewed | Not reviewed | — |
@@ -241,6 +243,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [ESP-SR](https://github.com/espressif/esp-sr) | ESPRESSIF MIT License (custom MIT variant; grant scoped to use on Espressif products) † | ESPRESSIF MIT License (repository license; no separate model license found) † | Not reviewed | — |
 | [WeKws](https://github.com/wenet-e2e/wekws) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [nanowakeword](https://github.com/arcosoph/nanowakeword) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) | Apache-2.0 | Unclear | Not reviewed | — |
 | [pyannote-audio](https://github.com/pyannote/pyannote-audio) | MIT | Not reviewed | Not reviewed | — |
 | [diart](https://github.com/juanmc2005/diart) | MIT | MIT | Not reviewed | Hugging Face gated access; accept each model's terms † |
 | [simple_diarizer](https://github.com/cvqluu/simple_diarizer) | GNU GPL v3 † | Silero VAD MIT; SpeechBrain Apache-2.0; ESPnet CC-BY-4.0 | Not reviewed | — |
@@ -307,6 +310,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [X-VC](https://github.com/Jerrister/X-VC) | MIT | MIT | Not reviewed | — |
 | [MeanVC2](https://github.com/ASLP-lab/MeanVC2) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) | MIT (inference), Apache-2.0 (training) † | MIT | Not reviewed | — |
+| [kNN-VC](https://github.com/bshall/knn-vc) | MIT | Unclear | Not reviewed | — |
 | [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | MIT | MIT | Not reviewed | — |
 | [MetaVoice-1B](https://github.com/metavoiceio/metavoice-src) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) | Apache-2.0 | Unclear | Not reviewed | — |
@@ -389,6 +393,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [MELD](https://github.com/declare-lab/MELD) | GPL-3.0 | Not reviewed | GPL-3.0 (dataset-card declaration) | — |
 | [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) | MIT | Not reviewed | Signed licence form; research use only (requests to zhoukun@u.nus.edu) † | — |
 | [nkululeko](https://github.com/felixbur/nkululeko) | MIT | Not reviewed | Not reviewed | — |
+| [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) | Not reviewed | Not reviewed | CC0-1.0 | — |
 | [EnCodec](https://github.com/facebookresearch/encodec) | MIT | MIT | Not reviewed | — |
 | [Descript Audio Codec (DAC)](https://github.com/descriptinc/descript-audio-codec) | MIT | MIT | Not reviewed | — |
 | [SpeechTokenizer](https://github.com/ZhangXInFD/SpeechTokenizer) | Apache-2.0 | Unclear | Not reviewed | — |
@@ -519,7 +524,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [MUSAN](https://www.openslr.org/17/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [LibriTTS](https://www.openslr.org/60/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [Hi-Fi Multi-Speaker English TTS Dataset (Hi-Fi TTS)](https://www.openslr.org/109/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
-| [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) | Not reviewed | Not reviewed | Unclear | — |
+| [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) | Not reviewed | Not reviewed | CoVoST 2 Hugging Face dataset deposit: CC-BY-NC-4.0 †; Components described in the official GitHub README: CoVoST data CC0; Tatoeba sentences CC-BY-2.0-FR; Tatoeba speech per-audio terms; other material CC-BY-NC-4.0 | — |
 | [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) | Apache-2.0 | Not reviewed | CC-BY-4.0 | — |
 | [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) | MIT | Not reviewed | CC BY 4.0 | — |
 | [WenetSpeech4TTS](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS) | Not reviewed | Not reviewed | CC-BY-4.0 | Non-commercial research and educational use only, subject to the HF Terms of Access † |
@@ -535,6 +540,11 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [ICSI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/icsi/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [AISHELL-2](https://www.aishelltech.com/aishell_2) | Not reviewed | Not reviewed | Free for academic use; application required † | — |
 | [EasyCall](https://huggingface.co/datasets/changelinglab/easycall-dysarthria) | Not reviewed | Not reviewed | CC BY-NC 2.0 † | — |
+| [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) | Not reviewed | Not reviewed | Public domain in the United States, as declared by the dataset publisher | — |
+| [THCHS-30](https://www.openslr.org/18) | Not reviewed | Not reviewed | Apache-2.0 | — |
+| [ST-CMDS](https://www.openslr.org/38) | Not reviewed | Not reviewed | CC-BY-NC-ND-4.0 † | — |
+| [JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) | Not reviewed | Not reviewed | JSUT audio: Research and personal use; commercial use by publisher contact; redistribution limited †; JSUT text components: Unclear | — |
+| [JVS Corpus](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) | Not reviewed | Not reviewed | JVS audio: Publisher-specific research and personal-use terms; commercial use by contact †; JVS text and parallel transcript sources: Unclear | — |
 | [DNS Challenge](https://github.com/microsoft/DNS-Challenge) | MIT | Not reviewed | Original source-specific terms † | — |
 | [AEC Challenge](https://github.com/microsoft/AEC-Challenge) | MIT | Not reviewed | Named clean-speech and noise inputs covered by AEC's component notice: Original source-specific terms †; Independently downloaded AEC challenge archives beyond the listed inputs: Unclear | — |
 | [Clarity Enhancement Challenge (CEC)](https://claritychallenge.org/docs/cec3/cec3_intro) | MIT | Not reviewed | Official CEC3 Zenodo Task 1, Task 2 and Task 3 deposits: CC-BY-4.0; Other CEC3 archive versions and evaluation materials: Unclear | — |
@@ -633,7 +643,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
 | [Voice Agent With NVIDIA Open Models](https://github.com/pipecat-ai/nemotron-january-2026) | MIT | NVIDIA January 2026 Nemotron Speech ASR checkpoint: NVIDIA Open Model License; NVIDIA Nemotron-3-Nano-30B-A3B BF16 backend: NVIDIA Nemotron Open Model License; NVIDIA Magpie TTS multilingual 357M current publisher deposit: NVIDIA Open Model License | Not reviewed | — |
 | [Ultravox](https://github.com/fixie-ai/ultravox) | MIT | MIT | Unclear | — |
-| [GLM-4-Voice](https://github.com/zai-org/GLM-4-Voice) | Apache-2.0 | Zhipu GLM-4-Voice-9B chat-model parameters: GLM-4-Voice License; commercial use requires registration †; GLM-4-Voice tokenizer and decoder deposits: Unclear | Unclear | — |
+| [GLM-4-Voice](https://github.com/zai-org/GLM-4-Voice) | Apache-2.0 | Zhipu GLM-4-Voice-9B chat-model parameters: GLM-4-Voice License; commercial use requires registration †; GLM-4-Voice speech tokenizer parameters: GLM-4-Voice License; commercial use requires registration †; GLM-4-Voice speech decoder parameters: GLM-4-Voice License; commercial use requires registration † | Unclear | — |
 | [Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) | Apache-2.0 | Apache-2.0 | Unclear | — |
 | [MiniCPM-o 4.5](https://huggingface.co/openbmb/MiniCPM-o-4_5) | Apache-2.0 | Apache-2.0 | Unclear | — |
 | [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio) | Kimi-Audio first-party inference source: MIT; Kimi-Audio Qwen2.5-derived code: Apache-2.0 | MIT | MIT | — |
