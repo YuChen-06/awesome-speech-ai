@@ -906,6 +906,8 @@
 - **ECAPA-TDNN: Emphasized Channel Attention, Propagation and Aggregation in TDNN Based Speaker Verification** (2020), Desplanques et al. [pdf](https://arxiv.org/abs/2005.07143) [code](https://github.com/speechbrain/speechbrain) - 说话人确认嵌入架构：在 x-vector TDNN 基础上引入 Res2Net 模块、挤压激励、多层特征聚合与注意力统计池化。
 - **Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition** (2026), Wooding et al. [pdf](https://arxiv.org/abs/2612.10157) [code](https://doi.org/10.5281/zenodo.24513539) - 为每条空管通话给出无分布假设的解码鲁棒性证书，界定 VHF 信道噪声改变语音识别转写结果的概率上界。
 - **What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic** (2026), Hamed [pdf](https://arxiv.org/abs/2611.35185) [code](https://github.com/Saifuddin2Ahmed/sudanese-asr-eval) - 以完全可复现的协议重新评测 Whisper 在苏丹阿拉伯语上的表现，并量化阿拉伯语正字法归一化与解码设置对跨语料 WER 的影响。
+- **VoxCeleb: A Large-Scale Speaker Identification Dataset** (2017), Nagrani et al. [pdf](https://arxiv.org/abs/1706.08612) - 提出 VoxCeleb 说话人识别数据集：从访谈视频采集，包含 1,251 名说话人，并提供 40 人验证协议。
+- **VoxCeleb2: Deep Speaker Recognition** (2018), Chung et al. [pdf](https://arxiv.org/abs/1806.05622) - 将 VoxCeleb 扩展到 6,112 名说话人和超过一百万条语音，并在该更大语料上评测深度说话人识别流程。
 
 </details>
 
@@ -944,6 +946,9 @@
 - **RT-VC: Real-Time Zero-Shot Voice Conversion with Speech Articulatory Coding** (2025), ACL Demo, [pdf](https://aclanthology.org/2025.acl-demo.37.pdf) [code](https://github.com/Berkeley-Speech-Group/RT-VC) - 基于发音器官编码的实时零样本语音转换，强调低延迟合成。
 - **ClonEval** (2025), Cai et al. [pdf](https://arxiv.org/abs/2504.20581) [code](https://github.com/amu-cai/cloneval) - voice cloning 系统评测基准.
 - **OpenVoice** (2023), MyShell AI [pdf](https://arxiv.org/abs/2312.01479) [code](https://github.com/myshell-ai/OpenVoice) - 灵活风格控制的即时语音克隆.
+- **AUTOVC: Zero-Shot Voice Style Transfer with Only Autoencoder Loss** (2019), Qian et al. [pdf](https://arxiv.org/abs/1905.05879) [code](https://github.com/auspicious3000/autovc) - 基于自编码器的任意到任意声音转换：通过瓶颈层与预训练说话人编码器分离内容与音色，无需平行数据。
+- **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - 基于 StarGAN 的多对多声音转换：多个说话人对共享一个生成器，并以目标说话人属性为条件。
+- **Voice Conversion With Just Nearest Neighbors** (2023), Baas et al. [pdf](https://arxiv.org/abs/2305.18975) [code](https://github.com/bshall/knn-vc) - 无需训练的声音转换：用目标说话人的最近邻帧替换源语音的 WavLM 特征，再用 HiFi-GAN 声码器重合成。
 
 </details>
 

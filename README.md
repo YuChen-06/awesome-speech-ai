@@ -905,6 +905,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **ECAPA-TDNN: Emphasized Channel Attention, Propagation and Aggregation in TDNN Based Speaker Verification** (2020), Desplanques et al. [pdf](https://arxiv.org/abs/2005.07143) [code](https://github.com/speechbrain/speechbrain) - Speaker-verification embedding architecture that upgrades the x-vector TDNN with Res2Net blocks, squeeze-excitation, multi-layer feature aggregation and attentive statistics pooling.
 - **Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition** (2026), Wooding et al. [pdf](https://arxiv.org/abs/2612.10157) [code](https://doi.org/10.5281/zenodo.24513539) - Gives each air-traffic-control transmission a distribution-free certificate of decode robustness, bounding the probability that VHF channel noise changes the transcript of a speech-to-text model.
 - **What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic** (2026), Hamed [pdf](https://arxiv.org/abs/2611.35185) [code](https://github.com/Saifuddin2Ahmed/sudanese-asr-eval) - Re-evaluates Whisper on Sudanese Arabic with a fully specified protocol and quantifies how Arabic orthographic normalization and decoding settings move reported WER across corpora.
+- **VoxCeleb: A Large-Scale Speaker Identification Dataset** (2017), Nagrani et al. [pdf](https://arxiv.org/abs/1706.08612) - Introduces VoxCeleb, a speaker-identification dataset collected from interview videos, with 1,251 speakers and a 40-speaker verification protocol.
+- **VoxCeleb2: Deep Speaker Recognition** (2018), Chung et al. [pdf](https://arxiv.org/abs/1806.05622) - Extends VoxCeleb to 6,112 speakers and over one million utterances, and evaluates a deep speaker-recognition pipeline trained on the larger corpus.
 
 </details>
 
@@ -943,6 +945,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **RT-VC: Real-Time Zero-Shot Voice Conversion with Speech Articulatory Coding** (2025), ACL Demo, [pdf](https://aclanthology.org/2025.acl-demo.37.pdf) [code](https://github.com/Berkeley-Speech-Group/RT-VC) - Real-time zero-shot voice conversion with articulatory coding and low-latency synthesis.
 - **ClonEval** (2025), Cai et al. [pdf](https://arxiv.org/abs/2504.20581) [code](https://github.com/amu-cai/cloneval) - Benchmark for evaluating voice cloning systems.
 - **OpenVoice** (2023), MyShell AI [pdf](https://arxiv.org/abs/2312.01479) [code](https://github.com/myshell-ai/OpenVoice) - Flexible instant voice cloning with style control.
+- **AUTOVC: Zero-Shot Voice Style Transfer with Only Autoencoder Loss** (2019), Qian et al. [pdf](https://arxiv.org/abs/1905.05879) [code](https://github.com/auspicious3000/autovc) - Autoencoder-based any-to-any voice conversion that separates content from speaker style through a bottleneck and a pretrained speaker encoder, without parallel data.
+- **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - StarGAN-based many-to-many voice conversion that shares one generator across speaker pairs and conditions it on target speaker attributes.
+- **Voice Conversion With Just Nearest Neighbors** (2023), Baas et al. [pdf](https://arxiv.org/abs/2305.18975) [code](https://github.com/bshall/knn-vc) - Training-free voice conversion that replaces WavLM features of the source with nearest-neighbour frames from the target speaker and resynthesizes with a HiFi-GAN vocoder.
 
 </details>
 
