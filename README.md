@@ -40,6 +40,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Izwi](https://github.com/izwi-ai/izwi) - Local speech toolkit for transcription, speaker diarization, and synthesis, with a self-hosted OpenAI-compatible API.
 - [audio.cpp](https://github.com/0xShug0/audio.cpp) - C++ and ggml runtime for local speech recognition, synthesis, and voice activity detection (Apache-2.0 code; model terms vary).
 - [SLAM-LLM](https://github.com/X-LANCE/SLAM-LLM) - Training and inference framework for speech, audio, and music LLMs with recipes for ASR, speech translation, and speech-to-speech models.
+- [SlamKit](https://github.com/slp-rl/slamkit) - MIT toolkit for training speech language models that covers speech-only pretraining, preference alignment and speech-text interleaving, and includes the one-GPU-in-a-day Slamming recipe (last commit 2026-03-14).
 
 ### Self-supervised Pretraining
 
@@ -91,6 +92,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Silero Models](https://github.com/snakers4/silero-models) - CPU-oriented multilingual TTS with PyTorch Hub and pip use, including Russian stress handling and CIS and Indic voice sets.
 - [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) - Japanese flow-matching TTS (rectified-flow DiT over DACVAE latents) whose v5-Small release supports text-described voice design, reference-audio cloning and up to 60 seconds per generation.
 - [Maya-1](https://huggingface.co/maya-research/maya1) - 3.30B-parameter Llama-style TTS model that predicts SNAC 24 kHz audio codes from text plus a natural-language voice description, with reference inference code in the model repository.
+- [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) - 8B multilingual long-form TTS with voice cloning across 31 languages; the 4B Local Transformer variant targets lower-memory deployment (Apache-2.0 code and weights).
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -230,6 +232,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [sys2txt](https://github.com/Joe-Heffer/sys2txt) - Linux CLI for local Whisper transcription of system audio through PulseAudio or PipeWire, in one shot or in chunks.
 - [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - Cache-aware RNN-T streaming recognition for 32 language locales out of the box and eight more with fine-tuning (OpenMDW-1.1 weights).
 - [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - Streaming speech-to-text family with a 1B English-French model at 0.5 s delay and a 2.6B English model, built on Mimi audio tokens and semantic VAD.
+- [Vexa](https://github.com/Vexa-ai/vexa) - Apache-2.0 meeting transcription API whose bots join Google Meet, Microsoft Teams and Zoom and stream transcripts over WebSocket, while ASR and LLM models are supplied by the operator (v0.12.28, 2026-10-09).
 
 ### ASR > On-Device / Edge
 
@@ -254,6 +257,9 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Buzz](https://github.com/chidiwilliams/buzz) - Offline desktop Whisper transcription app that exports SRT and VTT subtitles and supports live microphone input (v1.4.5, MIT).
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Cross-platform voice-to-text app with local Parakeet or Whisper models, optional bring-your-own-key cloud models, and meeting transcription (MIT code).
 - [FluidVoice](https://github.com/altic-dev/FluidVoice) - Native macOS dictation app with on-device Fluid Speech Pro/Mini models, local transcript cleanup, and a searchable meeting record (GPL-3.0 code; Pro weights CC-BY-4.0).
+- [voxtype](https://github.com/peteonrails/voxtype) - MIT push-to-talk dictation for Wayland compositors that switches among nine local engines, including Cohere Transcribe, Parakeet, Whisper and Moonshine (v1.3.2, 2026-11-28).
+- [Meetily](https://github.com/Zackriya-Solutions/meetily) - MIT local-first meeting assistant for Windows and macOS that transcribes recordings in real time and summarizes them with a local Ollama model; speaker identification is a paid PRO feature (v0.5.0, 2026-11-14).
+- [whisper.rn](https://github.com/mybigday/whisper.rn) - MIT React Native binding for whisper.cpp with a RealtimeTranscriber, iOS Core ML and Android Hexagon NPU paths, and Silero or FireRedVAD voice activity detection (v0.7.4, 2026-08-27).
 
 ### ASR > Multilingual
 
@@ -283,6 +289,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026) - Cohere Labs' Apache-2.0 Arabic/English ASR checkpoint fine-tuned from cohere-transcribe-03-2026, carrying an `arabic-dialect` metadata tag; download is gated.
 - [Thonburian Whisper](https://github.com/biodatlab/thonburian-whisper) - Thai Whisper fine-tunes trained on Common Voice 13, Gowajee, Thai Elderly Speech and Thai Dialect corpora, released with MIT code and Apache-2.0 weights.
 - [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) - Sunbird's Apache-2.0 ASR checkpoint covering 51 African languages, distributed as safetensors with gated access.
+- [gipformer](https://github.com/ggroup-ai-lab/gipformer) - 68M-parameter Zipformer-RNNT Vietnamese ASR family (gipformer and gipformer1.5) aimed at telephony and on-device use, with MIT weights on Hugging Face (2026-09-17).
+- [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Japanese FastConformer-TDT recognizer whose authors report 6.12% weighted strict CER across five Japanese test sets at RTFx 3,236, with Apache-2.0 inference code and weights (2026-10-30).
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -303,6 +311,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Rustpotter](https://github.com/GiviMAD/rustpotter) - Rust wake-word detector that supports matching recorded reference examples or training a custom neural classifier (Apache-2.0 code).
 - [ESP-SR](https://github.com/espressif/esp-sr) - Espressif's on-device speech framework bundling WakeNet wake-word models, MultiNet command recognition and VADNet; ESP-SR 2.6.2 was published to the ESP component registry on 2026-11-11 (ESPRESSIF MIT license, grant scoped to Espressif products).
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet's end-to-end keyword-spotting toolkit for streaming wake-word detection on IoT devices, with recipes for single, multiple, customizable and personalized wake words (Apache-2.0).
+- [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 framework that trains and deploys custom wake-word models from Raspberry Pi Zero-class devices to servers, with selectable DNN/CNN architectures and a training Colab (v3.0.1, 2026-08-28).
 
 ### ASR > Speaker Diarization
 
@@ -368,6 +377,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) - Chinese–English simultaneous speech translation; the BF16 SGLang-Omni path outputs translated text and needs separate TTS for audio (released inference code and weights: Apache-2.0).
 - [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) - NVIDIA NeMo FastConformer ASR and speech-translation model for English, German, Spanish and French, with FLEURS En-De translation results on its model card (CC BY 4.0 weights).
 - [whisper_streaming](https://github.com/ufal/whisper_streaming) - Real-time Whisper pipeline using LocalAgreement policy for streaming transcription and speech translation from microphone or files, with a demo server and CLI.
+- [Sokuji](https://github.com/kizuna-ai-lab/sokuji) - AGPL-3.0 two-way speech translation app for desktop and Chrome/Edge that can run ASR, translation and TTS fully on-device through WebAssembly and WebGPU (v0.56.0, 2026-12-12).
 
 ### ASR > Training / Recipes
 
@@ -457,6 +467,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [WeSep](https://github.com/wenet-e2e/wesep) - Target speaker extraction toolkit covering speaker, spatial, visual and textual cues; the wesep_2024 branch ships a pretrained BSRNN + ECAPA extractor with LibriMix and VoxCeleb recipes and a TSE command-line tool.
 - [Falcon (Audio-Visual Target Speaker Extraction)](https://github.com/JusperLee/Falcon) - Causal, streaming audio-visual target speaker extraction model released with Falcon and Falcon-Big checkpoints, a live demo and a studio application (NeurIPS 2026).
 - [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) - MATLAB toolbox published with the 2021 audio-declipping survey (arXiv:2007.07663) that bundles implementations and example audio for many declipping algorithms, plus a crossfading variant and the analysis social-sparsity declipper (GPL-3.0).
+- [TIGER](https://github.com/JusperLee/TIGER) - Time-frequency interleaved speech separation network with sub-1M-parameter variants, released with MIT code, Apache-2.0 checkpoints, and the Apache-2.0 EchoSet reverberant two-speaker corpus (2026-04-20).
 
 ### Audio Enhancement > Metrics & Benchmarks
 
@@ -576,6 +587,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [AudioLens](https://github.com/SimZhou/vscode-audiolens) - VS Code audio inspection extension with per-channel waveforms, spectrograms, raw PCM parameters, and Remote SSH support for speech dataset debugging.
 - [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) - Python implementation of ITU-R BS.1770-4 integrated loudness measurement and loudness normalization for audio quality control.
 - [ELAN](https://archive.mpi.nl/tla/elan) - Desktop annotation tool with multiple time-aligned tiers for transcribing and analyzing audio or video recordings.
+- [Audino](https://github.com/midas-research/audino) - Browser-based audio annotation tool whose v2.0 rewrite adds transcription and label projects for VAD, diarization, speaker identification and emotion tasks (LICENSE: CC BY-NC 4.0; README badge says MIT).
 
 ### Audio Engineering > Data Augmentation
 
@@ -684,6 +696,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) - 5,000 hours of professionally transcribed English earnings calls with fully formatted (cased and punctuated) transcripts, gated behind Kensho terms and free for non-commercial use.
 - [ICSI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/icsi/) - About 70 hours of multi-channel close-talking meeting recordings with orthographic transcripts plus dialog-act and speech-quality annotations, publicly released under CC BY 4.0.
 - [AISHELL-2](https://www.aishelltech.com/aishell_2) - 1,000 hours of clean Mandarin read speech recorded on iOS, plus Android and microphone dev/test channels, released free for academic use with an industrial ASR recipe.
+- [EasyCall](https://huggingface.co/datasets/changelinglab/easycall-dysarthria) - Italian command-speech corpus of 16,683 recordings from 21 healthy and 26 dysarthric speakers, with severity labels from a neurologist assessment, distributed under CC BY-NC 2.0 (2026-01-26).
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -816,6 +829,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) - Mistral's 24B audio-text model built on Mistral Small 3: 32k context for audio up to 30 minutes, multilingual transcription/translation, audio QA and voice-triggered function calling. Audio in, text out only; weights are Apache-2.0.
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google's Gemma 3n E4B omni model accepts audio, image, video and text and returns text only, covering multilingual ASR and speech translation. Weights are gated and released under the Gemma Terms of Use.
 - [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - Omni-modal model with 560B parameters and 27B active, streaming speech generation, and low-latency audio-visual interaction (MIT code and weights).
+- [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) - FlashLabs' 4B English spoken-dialogue model built from a Qwen2.5-Omni-3B reasoner, a Llama3-style backbone and a 24 kHz Mimi codec, emitting text and reference-cloned speech (Apache-2.0 code and weights).
 
 ### Speech LLM > Full-Duplex Dialogue Systems
 
@@ -1038,6 +1052,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Target-Speaker Voice Activity Detection: A Novel Approach for Multi-Speaker Diarization in a Dinner Party Scenario** (2020), Medennikov et al. [pdf](https://arxiv.org/abs/2005.07272) - TS-VAD estimates each enrolled speaker's activity with a target-speaker model, handling heavy overlap that clustering pipelines miss.
 - **Mega-ASR: Towards In-the-wild^2 Speech Recognition via Scaling up Real-world Acoustic Simulation** (2026), Xie et al. [pdf](https://arxiv.org/abs/2605.19833) [code](https://github.com/xzf-thu/Mega-ASR) - Builds Voices-in-the-Wild-2M, a 54-scenario compound acoustic simulation corpus, and trains an ASR model with progressive acoustic-to-semantic fine-tuning plus WER-gated policy optimisation for distorted real-world audio.
 - **X-Vectors: Robust DNN Embeddings for Speaker Recognition** (2018), Snyder et al. [pdf](https://doi.org/10.1109/ICASSP.2018.8461375) - Introduces x-vector speaker embeddings trained with a TDNN and statistics pooling, with data augmentation for robust verification.
+- **pyannote.audio: neural building blocks for speaker diarization** (2020), Bredin et al. [pdf](https://arxiv.org/abs/1911.01255) [code](https://github.com/pyannote/pyannote-audio) - Introduces the pyannote.audio stack of pretrained speaker-change detection, overlapped-speech detection and speaker-embedding blocks that made neural diarization pipelines composable and reproducible.
+- **Bayesian HMM clustering of x-vector sequences (VBx) in speaker diarization: theory, implementation and analysis on standard tasks** (2022), Landini et al. [pdf](https://arxiv.org/abs/2012.14952) [code](https://github.com/BUTSpeechFIT/VBx) - Gives the full derivation, implementation and benchmark analysis of VBx, the Bayesian HMM clustering of x-vector sequences that remains a standard diarization back end.
+- **3D-Speaker-Toolkit: An Open-Source Toolkit for Multimodal Speaker Verification and Diarization** (2025), Chen et al. [pdf](https://arxiv.org/abs/2403.19971) [code](https://github.com/modelscope/3D-Speaker) - Describes the 3D-Speaker toolkit for multimodal speaker verification and diarization, covering its recipes, pretrained CAM++ and ERes2Net models, and reproducible evaluation setup.
+- **PixIT: Joint Training of Speaker Diarization and Speech Separation from Real-world Multi-speaker Recordings** (2024), Kalda et al. [pdf](https://arxiv.org/abs/2403.02288) [code](https://github.com/joonaskalda/PixIT) - Combines permutation-invariant training for diarization with MixIT separation, so real meeting recordings replace synthetic mixtures and speaker-attributed ASR improves without fine-tuning.
 
 </details>
 
@@ -1061,6 +1079,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - Releases the CVSS speech-to-speech translation corpus with canonical and voice-transferred target speech, and reports multilingual direct and cascade S2ST baselines for 21 languages into English.
 - **Europarl-ST: A Multilingual Corpus for Speech Translation of Parliamentary Debates** (2020), Iranzo-Sánchez et al. [pdf](https://arxiv.org/abs/1911.03167) - Derives a nine-language, 72-direction speech translation corpus from European Parliament debates and reports cascade and end-to-end baselines.
 - **MuST-C: A Multilingual Speech Translation Corpus** (2019), Di Gangi et al. [pdf](https://aclanthology.org/N19-1202/) - Multilingual English-to-eight-language speech translation corpus built from TED talks with sentence-aligned audio and transcripts.
+- **StreamAtt: Direct Streaming Speech-to-Text Translation with Attention-based Audio History Selection** (2024), Papi et al. [pdf](https://arxiv.org/abs/2406.06097) - Defines the streaming speech translation task over unbounded audio, contributes the StreamAtt policy that selects which audio history to keep, and proposes StreamLAAL, a latency metric aligned with simultaneous-ST metrics.
+- **Translatotron 2: High-quality direct speech-to-speech translation with voice preservation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2107.08661) - Direct speech-to-speech translation model that couples a speech encoder with a linguistic decoder and acoustic synthesizer, and preserves each source speaker's voice across speaker turns without segmentation.
+- **SimulEval: An Evaluation Toolkit for Simultaneous Translation** (2020), Ma et al. [pdf](https://arxiv.org/abs/2007.16193) [code](https://github.com/facebookresearch/SimulEval) - Evaluation toolkit that standardizes simultaneous text and speech translation scoring with latency metrics such as average lagging, consecutive average lagging, and average proportion, using simulated streaming agents.
+- **Simulstream: Open-Source Toolkit for Evaluation and Demonstration of Streaming Speech-to-Text Translation Systems** (2026), Gaido et al. [pdf](https://arxiv.org/abs/2512.17648) [code](https://github.com/hlt-mt/simulstream) - Open-source framework for streaming speech translation that scores long-form audio with incremental or re-translation decoding, logs quality and latency, and ships a live browser demo.
 
 </details>
 
@@ -1108,6 +1130,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Music Source Separation in the Waveform Domain** (2019), Défossez et al. [pdf](https://arxiv.org/abs/1911.13254) [code](https://github.com/facebookresearch/demucs) - Demucs, a waveform-domain encoder-decoder with biLSTM for music source separation, evaluated against spectrogram baselines.
 - **PASE: Leveraging the Phonological Prior of WavLM for Low-Hallucination Generative Speech Enhancement** (2025), Rong et al. [pdf](https://arxiv.org/abs/2511.13300) [code](https://github.com/cisco-open/pase) - Distils WavLM into a denoising expert and drives a dual-stream vocoder from its phonological prior, cutting the linguistic and acoustic hallucinations of generative enhancement.
 - **StuPASE: Towards Low-Hallucination Studio-Quality Generative Speech Enhancement** (2026), Rong et al. [pdf](https://arxiv.org/abs/2603.09234) [code](https://github.com/cisco-open/pase) - Replaces PASE's GAN module with flow matching and fine-tunes on dry targets, raising perceptual quality to studio level while keeping hallucination low.
+- **Dual-path RNN: efficient long sequence modeling for time-domain single-channel speech separation** (2020), Luo et al. [pdf](https://arxiv.org/abs/1910.06379) [code](https://github.com/yluo42/TAC) - Splits a long waveform into chunks and intra-chunk frames so recurrent layers can model very long sequences, the dual-path design behind most later time-domain separation systems.
+- **DeepFilterNet: A Low Complexity Speech Enhancement Framework for Full-Band Audio based on Deep Filtering** (2022), Schröter et al. [pdf](https://arxiv.org/abs/2110.05588) [code](https://github.com/Rikorose/DeepFilterNet) - Full-band 48 kHz enhancement framework that predicts deep filters in the ERB feature domain with a compact recurrent network, targeting real-time noise suppression at low compute cost.
+- **MetricGAN+: An Improved Version of MetricGAN for Speech Enhancement** (2021), Fu et al. [pdf](https://arxiv.org/abs/2104.03538) [code](https://github.com/JasonSWFu/MetricGAN) - Trains the enhancement generator against a differentiable PESQ estimator and adds mask-based refinement plus training stabilization, making metric-driven enhancement practical for real recordings.
+- **TF-GridNet: Integrating Full- and Sub-Band Modeling for Speech Separation** (2023), Wang et al. [pdf](https://arxiv.org/abs/2211.12433) [code](https://github.com/espnet/espnet) - Alternates full-band and sub-band processing inside a time-frequency grid of self-attention and cross-frame layers, handling noisy and reverberant mixtures for separation and target extraction.
 
 </details>
 
@@ -1179,6 +1205,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **ESDCodec: Ultra-Low Bitrate Speech Codec with Enhanced Semantic Disentanglement and Subband Decoding** (2026), Xu et al. [pdf](https://arxiv.org/abs/2611.14043) [code](https://github.com/vspeech/ESDCodec) - Pairs a frozen random codebook with a subband-conditioned decoder to reach 0.85 kbps speech coding that also improves LLM-based generation.
 - **ZipCodec: Ultra-Low-Frame-Rate Streaming Speech Coding** (2026), Della Libera et al. [pdf](https://arxiv.org/abs/2609.11642) [code](https://github.com/lucadellalib/zipcodec) - Streaming codec at 6.25 Hz and 0.80 kbps (160 ms theoretical latency) built from WavLM distillation, a transformer encoder and a scalar spherical quantizer, with CPU real-time inference.
 - **AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent** (2026), Li et al. [pdf](https://arxiv.org/abs/2612.13684) [code](https://github.com/AmphionTeam/AmphionLive) - Technical report for an open full-duplex agent that couples an always-on spoken frontend to an asynchronous LLM backend, deciding turn-taking and barge-in every 80 ms and releasing the EmiliaDuplex corpus.
+- **SpeechTokenizer: Unified Speech Tokenizer for Speech Large Language Models** (2024), Zhang et al. [pdf](https://arxiv.org/abs/2308.16692) [code](https://github.com/ZhangXInFD/SpeechTokenizer) - Unified speech tokenizer whose residual vector quantizer layers are trained to split semantic content from acoustic detail, producing discrete tokens that speech language models can consume directly.
+- **HiFi-Codec: Group-residual Vector quantization for High Fidelity Audio Codec** (2023), Yang et al. [pdf](https://arxiv.org/abs/2305.02765) [code](https://github.com/yangdongchao/AcademiCodec) - Replaces per-layer residual quantization with group-residual vector quantization, reaching high-fidelity reconstruction with fewer codebooks so language models can generate audio with shorter token sequences.
+- **Step-Audio 2 Technical Report** (2025), Wu et al. [pdf](https://arxiv.org/abs/2507.16632) [code](https://github.com/stepfun-ai/Step-Audio2) - End-to-end audio LLM that generates discrete audio tokens for speech conversation, adds reasoning-oriented RL and paralinguistic modeling, and calls retrieval or web tools to reduce hallucination.
+- **Voxtral** (2025), Liu et al. [pdf](https://arxiv.org/abs/2507.13264) [code](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - Open audio-chat models that pair a Whisper-style audio encoder with Mistral text decoders for multilingual transcription, speech translation and long-form audio understanding under a 32K context.
 
 </details>
 

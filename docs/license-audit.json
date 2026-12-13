@@ -25091,6 +25091,439 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MOSS-TTS family training and inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenMOSS/MOSS-TTS/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "MOSS-TTS-v1.5 and Local Transformer v1.5 checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5"
+          ],
+          "note": "Publisher model card licence tag for the named checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/peteonrails/voxtype",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "voxtype daemon and CLI source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/peteonrails/voxtype/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Optional Whisper, Parakeet, Moonshine, SenseVoice, Paraformer, Dolphin, Omnilingual, Cohere and OpenVINO Whisper models",
+          "terms": null,
+          "sources": [],
+          "note": "Models are downloaded on first use and keep their upstream terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Meetily Community Edition source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Zackriya-Solutions/meetily/blob/main/LICENSE.md"
+          ],
+          "note": "README states the community edition stays MIT; speaker identification, MCP, CLI and advanced exports are sold separately as PRO."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Local transcription and summarization models selected by the user",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Vexa-ai/vexa",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Vexa API, bot and transcription service source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Vexa-ai/vexa/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "ASR and LLM models configured by the deployment",
+          "terms": null,
+          "sources": [],
+          "note": "README states Vexa runs no model of its own during a meeting; a bundled faster-whisper deployment exists under deploy/transcription."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kizuna-ai-lab/sokuji",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Sokuji desktop app and browser extension source",
+          "terms": "AGPL-3.0",
+          "sources": [
+            "https://github.com/kizuna-ai-lab/sokuji/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "On-device ASR, translation and TTS models used by local inference, plus optional cloud providers",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mybigday/whisper.rn",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "whisper.rn React Native module and native wrappers",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mybigday/whisper.rn/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Whisper GGML/GGUF models and Silero or FireRedVAD files loaded at runtime",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Chroma inference and training code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Chroma-4B checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/FlashLabs/Chroma-4B"
+          ],
+          "note": "Hugging Face reports gated access set to automatic approval, so it still requires accepting the repository conditions."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/slp-rl/slamkit",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SlamKit training and evaluation toolkit",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/slp-rl/slamkit/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Speech tokenisers and base language models referenced by the recipes",
+          "terms": null,
+          "sources": [],
+          "note": "SlamKit trains models rather than shipping a single released checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/JusperLee/TIGER",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "TIGER training and inference code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/JusperLee/TIGER/blob/main/LICENSE"
+          ],
+          "note": "README badge says Apache-2.0, but the LICENSE file and GitHub licence metadata are MIT."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "TIGER, TIGER-small and TIGER-tiny checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/JusperLee/TIGER-speech"
+          ],
+          "note": "Small and tiny variants are published as separate Hugging Face repositories."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "EchoSet reverberant two-speaker separation corpus",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/JusperLee/EchoSet"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/midas-research/audino",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Audino v2.0 annotation application",
+          "terms": "CC BY-NC 4.0",
+          "sources": [
+            "https://github.com/midas-research/audino/blob/main/LICENSE"
+          ],
+          "note": "The README badge says MIT and GitHub reports NOASSERTION, but the LICENSE file text is CC BY-NC 4.0, which forbids commercial use."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Audio and annotations uploaded by users",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ggroup-ai-lab/gipformer",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "gipformer inference scripts",
+          "terms": null,
+          "sources": [
+            "https://github.com/ggroup-ai-lab/gipformer/blob/main/README.md"
+          ],
+          "note": "README badge states MIT, but the repository has no LICENSE file; GitHub licence metadata is empty."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "gipformer-68M-rnnt and gipformer1.5-68M-rnnt checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/g-group-ai-lab/gipformer1.5-68M-rnnt"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/third-intelligence/Haas-ASR",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Haas inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/third-intelligence/Haas-ASR/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Haas-ja-v1.0 Japanese checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/third-intelligence/Haas-ja-v1.0"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "asr-ja-bench evaluation benchmark",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/third-intelligence/asr-ja-bench"
+          ],
+          "note": "The linked benchmark card was not reviewed for its own terms."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/changelinglab/easycall-dysarthria",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "EasyCall audio, transcripts, speaker IDs and dysarthria severity labels",
+          "terms": "CC BY-NC 2.0",
+          "sources": [
+            "https://huggingface.co/datasets/changelinglab/easycall-dysarthria"
+          ],
+          "note": "Non-commercial licence; the upstream corpus page is hosted by the University of Ferrara neuro lab."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/arcosoph/nanowakeword",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "nanowakeword training and inference framework",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/arcosoph/nanowakeword/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Custom wake-word models produced by user training runs",
+          "terms": null,
+          "sources": [],
+          "note": "The project trains models locally instead of distributing pretrained checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Not reviewed in this round",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }

@@ -40,6 +40,7 @@
 - [Izwi](https://github.com/izwi-ai/izwi) - 本地语音工具箱，支持转写、说话人分段和语音合成，并提供可自托管的 OpenAI 兼容 API。
 - [audio.cpp](https://github.com/0xShug0/audio.cpp) - 基于 C++ 和 ggml 的本地语音推理框架，支持语音识别、合成和活动检测（代码为 Apache-2.0，模型许可各异）。
 - [SLAM-LLM](https://github.com/X-LANCE/SLAM-LLM) - 面向语音、音频与音乐大模型的训练推理框架，提供 ASR、语音翻译与语音到语音模型配方。
+- [SlamKit](https://github.com/slp-rl/slamkit) - MIT 的语音语言模型训练工具包，覆盖纯语音预训练、偏好对齐与语音-文本交错训练，并包含单卡一天训练 SpeechLM 的 Slamming 配方（最后提交 2026-03-14）。
 
 ### 自监督预训练
 
@@ -91,6 +92,7 @@
 - [Silero Models](https://github.com/snakers4/silero-models) - 面向 CPU 的多语言 TTS，支持 PyTorch Hub 与 pip 调用，含俄语重音处理和 CIS/印度语种音色。
 - [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) - 日语流匹配 TTS（在 DACVAE 隐变量上使用整流流 DiT），v5-Small 支持文本描述音色设计、参考音频克隆，单次最长生成 60 秒。
 - [Maya-1](https://huggingface.co/maya-research/maya1) - 33 亿参数的 Llama 式 TTS 模型，根据文本与自然语言音色描述预测 SNAC 24 kHz 音频码，模型仓库内含参考推理代码。
+- [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) - 8B 多语言长文本 TTS，支持 31 种语言的语音克隆；4B Local Transformer 变体面向更低显存部署（代码与权重 Apache-2.0）。
 
 ### TTS > 零样本/少样本
 
@@ -230,6 +232,7 @@
 - [sys2txt](https://github.com/Joe-Heffer/sys2txt) - 通过 PulseAudio 或 PipeWire 捕获 Linux 系统音频并用本地 Whisper 转写的命令行工具，支持一次性或分段转写。
 - [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - 带缓存的 RNN-T 流式语音识别模型，32 个语言区域可直接转写，另有 8 个需微调（权重为 OpenMDW-1.1）。
 - [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - 流式语音转写模型系列：1B 英法双语模型延迟 0.5 秒，另有 2.6B 英语模型，基于 Mimi 音频 token 与语义 VAD。
+- [Vexa](https://github.com/Vexa-ai/vexa) - Apache-2.0 的会议转写 API，机器人可加入 Google Meet、Microsoft Teams 与 Zoom，并通过 WebSocket 推送转写；ASR 与 LLM 模型均由部署方自备（v0.12.28，2026-10-09）。
 
 ### ASR > 端侧优化
 
@@ -254,6 +257,9 @@
 - [Buzz](https://github.com/chidiwilliams/buzz) - 离线桌面 Whisper 转写应用，可导出 SRT 与 VTT 字幕，并支持麦克风实时输入（v1.4.5，MIT）。
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - 跨平台语音转文字应用，支持本地 Parakeet 或 Whisper 模型、自带密钥的云端模型与会议转写（代码 MIT）。
 - [FluidVoice](https://github.com/altic-dev/FluidVoice) - macOS 听写应用，提供端侧 Fluid Speech Pro/Mini 模型、本地文本清理与可检索的会议记录（代码 GPL-3.0；Pro 权重 CC-BY-4.0）。
+- [voxtype](https://github.com/peteonrails/voxtype) - 面向 Wayland 合成器的 MIT 按键说话听写工具，可在九个本地引擎间切换，包括 Cohere Transcribe、Parakeet、Whisper 和 Moonshine（v1.3.2，2026-11-28）。
+- [Meetily](https://github.com/Zackriya-Solutions/meetily) - MIT 的本地优先会议助手，支持 Windows 与 macOS，实时转写并用本地 Ollama 模型生成纪要；说话人识别属于付费 PRO 功能（v0.5.0，2026-11-14）。
+- [whisper.rn](https://github.com/mybigday/whisper.rn) - whisper.cpp 的 MIT React Native 绑定，提供 RealtimeTranscriber、iOS Core ML 与 Android Hexagon NPU 路径，并集成 Silero 或 FireRedVAD 语音活动检测（v0.7.4，2026-08-27）。
 
 ### ASR > 多语言
 
@@ -284,6 +290,8 @@
 - [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026) - Cohere Labs 的 Apache-2.0 阿拉伯语/英语 ASR 检查点，由 cohere-transcribe-03-2026 微调，带有 `arabic-dialect` 元数据标签；下载需申请访问。
 - [Thonburian Whisper](https://github.com/biodatlab/thonburian-whisper) - 泰语 Whisper 微调模型，训练数据包括 Common Voice 13、Gowajee、Thai Elderly Speech 与 Thai Dialect 语料，代码 MIT、权重 Apache-2.0。
 - [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) - Sunbird 的 Apache-2.0 ASR 检查点，覆盖 51 种非洲语言，以 safetensors 格式发布并需申请访问。
+- [gipformer](https://github.com/ggroup-ai-lab/gipformer) - 68M 参数的 Zipformer-RNNT 越南语 ASR 系列（gipformer 与 gipformer1.5），面向电话场景与端侧使用，权重以 MIT 发布在 Hugging Face（2026-09-17）。
+- [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - 日语 FastConformer-TDT 识别器，作者报告在五个日语测试集上加权严格 CER 为 6.12%、RTFx 为 3,236，推理代码与权重均为 Apache-2.0（2026-10-30）。
 
 ### ASR > VAD 与语音活动检测
 
@@ -304,6 +312,7 @@
 - [Rustpotter](https://github.com/GiviMAD/rustpotter) - Rust 唤醒词检测库，支持与参考录音匹配，也可训练自定义神经网络分类器（代码为 Apache-2.0）。
 - [ESP-SR](https://github.com/espressif/esp-sr) - 乐鑫端侧语音框架，包含 WakeNet 唤醒词、MultiNet 命令词识别与 VADNet；ESP-SR 2.6.2 于 2026-11-11 发布到 ESP 组件仓库（ESPRESSIF MIT 许可，授权范围限定于乐鑫产品）。
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet 的端到端关键词唤醒工具包，面向 IoT 设备流式唤醒词检测，提供单唤醒词、多唤醒词、可定制与个性化配方（Apache-2.0）。
+- [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 框架，可从 Raspberry Pi Zero 级设备到服务器训练并部署自定义唤醒词模型，提供可选 DNN/CNN 结构与训练 Colab（v3.0.1，2026-08-28）。
 
 ### ASR > 说话人分离与 Diarization
 
@@ -369,6 +378,7 @@
 - [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) - 中英同声语音翻译；SGLang-Omni 的 BF16 路径输出译文，语音需另接 TTS（公开推理代码及权重：Apache-2.0）。
 - [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) - NVIDIA NeMo FastConformer 语音识别与语音翻译模型，支持英语、德语、西班牙语和法语，模型卡给出 FLEURS 英→德翻译结果（权重 CC BY 4.0）。
 - [whisper_streaming](https://github.com/ufal/whisper_streaming) - 基于 LocalAgreement 策略的实时 Whisper 流水线，可从麦克风或文件进行流式转写与语音翻译，附演示服务与命令行工具。
+- [Sokuji](https://github.com/kizuna-ai-lab/sokuji) - AGPL-3.0 的双向实时语音翻译应用，提供桌面端与 Chrome/Edge 扩展，可通过 WebAssembly 与 WebGPU 在本机完成 ASR、翻译和 TTS（v0.56.0，2026-12-12）。
 
 ### ASR > 训练与配方
 
@@ -458,6 +468,7 @@
 - [WeSep](https://github.com/wenet-e2e/wesep) - 目标说话人提取工具箱，支持说话人、空间、视觉与文本线索；wesep_2024 分支提供预训练 BSRNN + ECAPA 提取器、LibriMix/VoxCeleb 配方以及目标说话人提取命令行工具。
 - [Falcon (Audio-Visual Target Speaker Extraction)](https://github.com/JusperLee/Falcon) - 面向流式场景的因果音视频目标说话人提取模型，发布 Falcon 与 Falcon-Big 检查点、在线演示与 Studio 应用（NeurIPS 2026）。
 - [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) - 随 2021 年音频去削波综述（arXiv:2007.07663）发布的 MATLAB 工具箱，包含多种去削波算法实现与示例音频，并附带 crossfading 变体与分析型社会稀疏去削波器（GPL-3.0）。
+- [TIGER](https://github.com/JusperLee/TIGER) - 时频交错语音分离网络，提供少于 100 万参数的变体，附 MIT 代码、Apache-2.0 检查点与 Apache-2.0 的 EchoSet 混响双说话人语料（2026-04-20）。
 
 ### 音频增强 > 评测指标与基准
 
@@ -577,6 +588,7 @@
 - [AudioLens](https://github.com/SimZhou/vscode-audiolens) - VS Code 音频检查扩展，支持逐声道波形、频谱、原始 PCM 参数及 Remote SSH，适用于语音数据集排障。
 - [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) - 实现 ITU-R BS.1770-4 综合响度测量和响度归一化的 Python 工具，可用于音频质检。
 - [ELAN](https://archive.mpi.nl/tla/elan) - 桌面音视频标注工具，支持多层时间对齐的转写和分析。
+- [Audino](https://github.com/midas-research/audino) - 浏览器端音频标注工具，v2.0 重写版加入转写与标签项目，覆盖 VAD、说话人分离、说话人识别和情感等任务（LICENSE 为 CC BY-NC 4.0，README 徽章写作 MIT）。
 
 ### 音频工程 > 数据增强
 
@@ -685,6 +697,7 @@
 - [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) - 5,000 小时专业转写的英文财报电话会议语音，转写为完整格式化文本（含大小写与标点），需接受 Kensho 条款、限非商业使用。
 - [ICSI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/icsi/) - 约 70 小时多通道近讲会议录音，附逐字转写、对话行为与语音质量标注，以 CC BY 4.0 公开发布。
 - [AISHELL-2](https://www.aishelltech.com/aishell_2) - 1,000 小时 iOS 录制的清晰普通话朗读语音，另含 Android 与麦克风通道的开发/测试集，学术免费并提供工业级 ASR 配方。
+- [EasyCall](https://huggingface.co/datasets/changelinglab/easycall-dysarthria) - 意大利语命令语音料，含 21 名健康说话人与 26 名构音障碍患者的 16,683 条录音，并附神经科医生的严重度评估，以 CC BY-NC 2.0 发布（2026-01-26）。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -817,6 +830,7 @@
 - [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) - Mistral 基于 Mistral Small 3 的 24B 音频-文本模型：32k 上下文可处理最长 30 分钟音频，支持多语种转写/翻译、音频问答与语音触发 function calling；仅音频输入、文本输出，权重为 Apache-2.0。
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google Gemma 3n E4B 全模态模型，接受音频、图像、视频与文本输入，仅输出文本，覆盖多语种 ASR 与语音翻译；权重需申请访问，采用 Gemma Terms of Use。
 - [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - 全模态模型，560B 参数（27B 激活），支持流式语音生成与低延迟音视频交互（代码与权重均为 MIT）。
+- [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) - FlashLabs 的 4B 英文口语对话模型，由 Qwen2.5-Omni-3B 推理器、Llama3 风格骨干与 24 kHz Mimi 编解码器组成，可输出文本与参考音频克隆语音（代码与权重 Apache-2.0）。
 
 ### 语音大模型 > 全双工对话系统
 
@@ -1040,6 +1054,10 @@
 - **Target-Speaker Voice Activity Detection: A Novel Approach for Multi-Speaker Diarization in a Dinner Party Scenario** (2020), Medennikov et al. [pdf](https://arxiv.org/abs/2005.07272) - TS-VAD 用目标说话人模型估计每位注册说话人的活动区间，可处理聚类流程难以应对的严重重叠语音。
 - **Mega-ASR: Towards In-the-wild^2 Speech Recognition via Scaling up Real-world Acoustic Simulation** (2026), Xie et al. [pdf](https://arxiv.org/abs/2605.19833) [code](https://github.com/xzf-thu/Mega-ASR) - 构建覆盖 54 种复合声学场景的 Voices-in-the-Wild-2M 模拟语料，并以渐进式声学到语义微调与 WER 门控策略优化训练 ASR，应对真实失真语音。
 - **X-Vectors: Robust DNN Embeddings for Speaker Recognition** (2018), Snyder et al. [pdf](https://doi.org/10.1109/ICASSP.2018.8461375) - 提出使用 TDNN 与统计池化训练的 x-vector 说话人嵌入，并结合数据增强提升验证鲁棒性。
+- **pyannote.audio: neural building blocks for speaker diarization** (2020), Bredin et al. [pdf](https://arxiv.org/abs/1911.01255) [code](https://github.com/pyannote/pyannote-audio) - 提出 pyannote.audio 的预训练模块组合：说话人变化检测、重叠语音检测和说话人嵌入，使神经 diarization 流水线可复用、可复现。
+- **Bayesian HMM clustering of x-vector sequences (VBx) in speaker diarization: theory, implementation and analysis on standard tasks** (2022), Landini et al. [pdf](https://arxiv.org/abs/2012.14952) [code](https://github.com/BUTSpeechFIT/VBx) - 完整给出 VBx 的推导、实现与基准分析：对 x-vector 序列做贝叶斯 HMM 聚类，至今仍是 diarization 的常用后端。
+- **3D-Speaker-Toolkit: An Open-Source Toolkit for Multimodal Speaker Verification and Diarization** (2025), Chen et al. [pdf](https://arxiv.org/abs/2403.19971) [code](https://github.com/modelscope/3D-Speaker) - 介绍 3D-Speaker 多模态说话人确认与 diarization 工具包，包括训练配方、CAM++ 与 ERes2Net 预训练模型以及可复现的评测设置。
+- **PixIT: Joint Training of Speaker Diarization and Speech Separation from Real-world Multi-speaker Recordings** (2024), Kalda et al. [pdf](https://arxiv.org/abs/2403.02288) [code](https://github.com/joonaskalda/PixIT) - 把 diarization 的排列不变训练与 MixIT 分离联合起来，用真实会议录音替代合成混合数据，无需微调即可改善带说话人归属的 ASR。
 
 </details>
 
@@ -1063,6 +1081,10 @@
 - **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - 发布 CVSS 语音到语音翻译语料，提供统一音色与音色迁移两种目标语音，并给出 21 种语言到英语的多语种直接式与级联式 S2ST 基线。
 - **Europarl-ST: A Multilingual Corpus for Speech Translation of Parliamentary Debates** (2020), Iranzo-Sánchez et al. [pdf](https://arxiv.org/abs/1911.03167) - 从欧洲议会辩论构建覆盖九种语言、72 个方向的语音翻译语料，并给出级联与端到端基线。
 - **MuST-C: A Multilingual Speech Translation Corpus** (2019), Di Gangi et al. [pdf](https://aclanthology.org/N19-1202/) - 基于 TED 演讲构建的英语到八种语言语音翻译语料，提供句级对齐音频与转写。
+- **StreamAtt: Direct Streaming Speech-to-Text Translation with Attention-based Audio History Selection** (2024), Papi et al. [pdf](https://arxiv.org/abs/2406.06097) - 把流式语音翻译定义为对无界音频的持续翻译，提出用注意力挑选保留音频历史的 StreamAtt 策略，并给出与同传指标可比的 StreamLAAL 时延指标。
+- **Translatotron 2: High-quality direct speech-to-speech translation with voice preservation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2107.08661) - 把语音编码器、语言解码器和声学合成器连成一体，直接完成语音到语音翻译，并能在不切分说话人的情况下保留每个源说话人的音色。
+- **SimulEval: An Evaluation Toolkit for Simultaneous Translation** (2020), Ma et al. [pdf](https://arxiv.org/abs/2007.16193) [code](https://github.com/facebookresearch/SimulEval) - 用平均时延（AL）、连续平均时延（CA）和平均比例（AP）等指标统一同传评测，通过模拟流式 agent 同时覆盖文本与语音同传。
+- **Simulstream: Open-Source Toolkit for Evaluation and Demonstration of Streaming Speech-to-Text Translation Systems** (2026), Gaido et al. [pdf](https://arxiv.org/abs/2512.17648) [code](https://github.com/hlt-mt/simulstream) - 面向流式语音翻译的开源框架，可在长音频上评测增量解码与重译解码，记录质量与时延，并提供可实时对比的网页演示。
 
 </details>
 
@@ -1110,6 +1132,10 @@
 - **Music Source Separation in the Waveform Domain** (2019), Défossez et al. [pdf](https://arxiv.org/abs/1911.13254) [code](https://github.com/facebookresearch/demucs) - Demucs：波形域编码器-解码器结合 biLSTM 的音乐源分离模型，并与频谱基线比较。
 - **PASE: Leveraging the Phonological Prior of WavLM for Low-Hallucination Generative Speech Enhancement** (2025), Rong et al. [pdf](https://arxiv.org/abs/2511.13300) [code](https://github.com/cisco-open/pase) - 将 WavLM 蒸馏为去噪专家，并用其音系先验驱动双流声码器，显著降低生成式增强中的语言与音色幻觉。
 - **StuPASE: Towards Low-Hallucination Studio-Quality Generative Speech Enhancement** (2026), Rong et al. [pdf](https://arxiv.org/abs/2603.09234) [code](https://github.com/cisco-open/pase) - 把 PASE 的 GAN 模块换成流匹配并以干声目标微调，在保持低幻觉的同时把感知质量提升到录音棚级。
+- **Dual-path RNN: efficient long sequence modeling for time-domain single-channel speech separation** (2020), Luo et al. [pdf](https://arxiv.org/abs/1910.06379) [code](https://github.com/yluo42/TAC) - 把长波形切成块并在块内按帧排列，使循环网络能建模超长序列；这一双路径设计成为后来多数时域分离系统的基础。
+- **DeepFilterNet: A Low Complexity Speech Enhancement Framework for Full-Band Audio based on Deep Filtering** (2022), Schröter et al. [pdf](https://arxiv.org/abs/2110.05588) [code](https://github.com/Rikorose/DeepFilterNet) - 面向 48 kHz 全频带语音增强，在 ERB 特征域预测深度滤波器，并用紧凑循环网络在低算力下实时抑制噪声。
+- **MetricGAN+: An Improved Version of MetricGAN for Speech Enhancement** (2021), Fu et al. [pdf](https://arxiv.org/abs/2104.03538) [code](https://github.com/JasonSWFu/MetricGAN) - 用可微的 PESQ 估计器训练增强生成器，并加入基于掩码的修正和训练稳定化，使指标驱动的语音增强能用于真实录音。
+- **TF-GridNet: Integrating Full- and Sub-Band Modeling for Speech Separation** (2023), Wang et al. [pdf](https://arxiv.org/abs/2211.12433) [code](https://github.com/espnet/espnet) - 在时间-频率网格上交替进行全带与子带处理，结合自注意力与跨帧层，用于含噪、带混响混合语音的分离与目标说话人提取。
 
 </details>
 
@@ -1181,6 +1207,10 @@
 - **ESDCodec: Ultra-Low Bitrate Speech Codec with Enhanced Semantic Disentanglement and Subband Decoding** (2026), Xu et al. [pdf](https://arxiv.org/abs/2611.14043) [code](https://github.com/vspeech/ESDCodec) - 以冻结随机码本配合子带条件解码器，实现 0.85 kbps 的语音编码，并同时提升基于语言模型的语音生成。
 - **ZipCodec: Ultra-Low-Frame-Rate Streaming Speech Coding** (2026), Della Libera et al. [pdf](https://arxiv.org/abs/2609.11642) [code](https://github.com/lucadellalib/zipcodec) - 以 WavLM 蒸馏、Transformer 编码器与标量球面量化器实现 6.25 Hz、0.80 kbps 的流式编码（理论延迟 160 ms），并可在消费级 CPU 上实时推理。
 - **AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent** (2026), Li et al. [pdf](https://arxiv.org/abs/2612.13684) [code](https://github.com/AmphionTeam/AmphionLive) - 开源全双工语音智能体的技术报告：常开语音前端对接异步 LLM 后端，每 80 ms 决策轮次与打断，并发布 EmiliaDuplex 语料。
+- **SpeechTokenizer: Unified Speech Tokenizer for Speech Large Language Models** (2024), Zhang et al. [pdf](https://arxiv.org/abs/2308.16692) [code](https://github.com/ZhangXInFD/SpeechTokenizer) - 统一语音分词器，用分层残差向量量化把语义内容与声学细节分开，输出可被语音语言模型直接使用的离散 token。
+- **HiFi-Codec: Group-residual Vector quantization for High Fidelity Audio Codec** (2023), Yang et al. [pdf](https://arxiv.org/abs/2305.02765) [code](https://github.com/yangdongchao/AcademiCodec) - 用分组残差向量量化替代逐层残差量化，以更少码本实现高保真重建，使语言模型能用更短的 token 序列生成音频。
+- **Step-Audio 2 Technical Report** (2025), Wu et al. [pdf](https://arxiv.org/abs/2507.16632) [code](https://github.com/stepfun-ai/Step-Audio2) - 端到端音频大模型，直接生成离散音频 token 进行语音对话，加入面向推理的强化学习与副语言建模，并可调用检索或网络工具减少幻觉。
+- **Voxtral** (2025), Liu et al. [pdf](https://arxiv.org/abs/2507.13264) [code](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - 开源的音频对话模型，把 Whisper 式音频编码器接到 Mistral 文本解码器上，在 32K 上下文内做多语种转写、语音翻译和长音频理解。
 
 </details>
 
