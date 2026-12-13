@@ -2752,7 +2752,7 @@
       ]
     },
     {
-      "url": "https://github.com/kahrendt/microWakeWord",
+      "url": "https://github.com/OHF-Voice/micro-wake-word",
       "checkedOn": "2026-12-04",
       "artifacts": [
         {
@@ -2761,8 +2761,9 @@
           "scope": "Upstream repository source",
           "terms": "Apache-2.0",
           "sources": [
-            "https://github.com/kahrendt/microWakeWord/blob/main/LICENSE"
-          ]
+            "https://github.com/OHF-Voice/micro-wake-word/blob/main/LICENSE"
+          ],
+          "note": "Canonical Open Home Foundation repository; the previously linked repository was a fork."
         },
         {
           "kind": "weights",

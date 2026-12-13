@@ -307,7 +307,7 @@ The list includes public code, released weights, and research artifacts. Some en
 ### ASR > Wake Word / Keyword Spotting
 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) - Wake-word and phrase detection framework with pretrained and custom-trainable models (code: Apache-2.0; included weights: CC BY-NC-SA 4.0).
-- [microWakeWord](https://github.com/kahrendt/microWakeWord) - Wake-word training toolkit for on-device detection on resource-constrained microcontrollers, with ESPHome integration.
+- [microWakeWord](https://github.com/OHF-Voice/micro-wake-word) - Wake-word training toolkit for on-device detection on resource-constrained microcontrollers, with ESPHome integration.
 - [Rustpotter](https://github.com/GiviMAD/rustpotter) - Rust wake-word detector that supports matching recorded reference examples or training a custom neural classifier (Apache-2.0 code).
 - [ESP-SR](https://github.com/espressif/esp-sr) - Espressif's on-device speech framework bundling WakeNet wake-word models, MultiNet command recognition and VADNet; ESP-SR 2.6.2 was published to the ESP component registry on 2026-11-11 (ESPRESSIF MIT license, grant scoped to Espressif products).
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet's end-to-end keyword-spotting toolkit for streaming wake-word detection on IoT devices, with recipes for single, multiple, customizable and personalized wake words (Apache-2.0).

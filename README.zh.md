@@ -308,7 +308,7 @@
 ### ASR > 唤醒词/关键词检测
 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) - 唤醒词与短语检测框架，提供预训练模型并支持自定义训练（代码：Apache-2.0；随附权重：CC BY-NC-SA 4.0）。
-- [microWakeWord](https://github.com/kahrendt/microWakeWord) - 面向资源受限微控制器的端侧唤醒词训练工具，支持与 ESPHome 集成。
+- [microWakeWord](https://github.com/OHF-Voice/micro-wake-word) - 面向资源受限微控制器的端侧唤醒词训练工具，支持与 ESPHome 集成。
 - [Rustpotter](https://github.com/GiviMAD/rustpotter) - Rust 唤醒词检测库，支持与参考录音匹配，也可训练自定义神经网络分类器（代码为 Apache-2.0）。
 - [ESP-SR](https://github.com/espressif/esp-sr) - 乐鑫端侧语音框架，包含 WakeNet 唤醒词、MultiNet 命令词识别与 VADNet；ESP-SR 2.6.2 于 2026-11-11 发布到 ESP 组件仓库（ESPRESSIF MIT 许可，授权范围限定于乐鑫产品）。
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet 的端到端关键词唤醒工具包，面向 IoT 设备流式唤醒词检测，提供单唤醒词、多唤醒词、可定制与个性化配方（Apache-2.0）。
