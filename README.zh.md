@@ -936,6 +936,7 @@
 - **data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language** (2022), Baevski et al. [pdf](https://arxiv.org/abs/2202.03555) - 自监督框架，在语音、视觉与文本上用同一目标预测被掩码输入的隐层表征。
 - **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - 将对比学习与掩码语言建模结合，预训练用于 ASR 的语音表征。
 - **wav2vec: Unsupervised Pre-training for Speech Recognition** (2019), Schneider et al. [pdf](https://arxiv.org/abs/1904.05862) - 最早的 wav2vec 论文，通过对比预测未来音频采样学习语音表示并微调用于 ASR，奠定了后续 wav2vec 2.0 的自监督路线。
+- **MS-HuBERT: Mitigating Pre-training and Inference Mismatch in Masked Language Modelling methods for learning Speech Representations** (2024), Yadav et al. [pdf](https://arxiv.org/abs/2406.05661) [code](https://huggingface.co/s3prl/MS-HuBERT) - 针对 HuBERT 类语音模型预训练与推理目标不一致的问题，并通过 S3PRL 发布检查点。
 
 </details>
 
