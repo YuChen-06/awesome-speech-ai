@@ -277,6 +277,16 @@
             "https://huggingface.co/s3prl"
           ],
           "note": "The organization mixes untagged, CC BY-NC 4.0 and Apache-2.0 cards; only mr_hubert was confirmed."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "s3prl/MS-HuBERT publisher checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/s3prl/MS-HuBERT"
+          ],
+          "note": "Named checkpoint only; other s3prl model cards are untagged or differently licensed."
         }
       ]
     },
@@ -513,13 +523,13 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
+          "status": "explicit-unknown",
           "scope": "Huayan medium training data",
           "terms": null,
           "sources": [
             "https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD"
           ],
-          "note": "Voice cards vary: some name CC BY 4.0 training data, others state unknown."
+          "note": "The huayan/medium voice card explicitly states Dataset License: Unknown (main and v1.0.0); this does not settle other Piper voices."
         },
         {
           "kind": "weights",
@@ -8759,7 +8769,7 @@
             "https://huggingface.co/neuphonic/neutts-2e",
             "https://huggingface.co/neuphonic/neutts-2e/blob/main/README.md"
           ],
-          "note": "The project comparison identifies the NeuTTS agreement, while publisher-hosted card views differ. No unambiguous license grant assigned here."
+          "note": "Official README labels 2E under the NeuTTS Open License 1.0, while the HF 2E cards show Apache-2.0 and gated access; the conflict is preserved."
         },
         {
           "kind": "data",
@@ -8767,6 +8777,16 @@
           "scope": "Reference voices and training data not reviewed",
           "terms": null,
           "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "neuphonic/neutts-2e and 2e GGUF deposits",
+          "terms": "Hugging Face gated access (auto-approval)",
+          "sources": [
+            "https://huggingface.co/neuphonic/neutts-2e",
+            "https://huggingface.co/neuphonic/neutts-2e-q4-gguf"
+          ]
         }
       ]
     },
@@ -15864,6 +15884,17 @@
             "https://sites.google.com/view/voicemos-challenge/resources"
           ],
           "note": "The organizer describes a license-form route ending September 30, 2026, with public release in progress; current access was not verified."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VoiceMOS Challenge 2026 Track 1 dev and test sets",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/urgent-challenge/vmc2026-track1-dev",
+            "https://huggingface.co/datasets/urgent-challenge/vmc2026-track1-test"
+          ],
+          "note": "Only the 2026 Track 1 deposits; other years, tracks, and source corpora keep separate terms."
         }
       ]
     },
@@ -20445,13 +20476,11 @@
         },
         {
           "kind": "weights",
-          "status": "unclear",
-          "scope": "Pretrained checkpoints",
+          "status": "not-reviewed",
+          "scope": "No independent pretrained checkpoint released",
           "terms": null,
-          "sources": [
-            "https://github.com/Audio-WestlakeU/NBSS"
-          ],
-          "note": "No pretrained checkpoint is shipped; the README documents training and testing from scratch."
+          "sources": [],
+          "note": "The README documents training and testing from scratch; there is no separately published checkpoint to license."
         },
         {
           "kind": "data",
@@ -22926,12 +22955,33 @@
         },
         {
           "kind": "data",
+          "status": "declared",
+          "scope": "LibriTTS recipe input",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://www.openslr.org/60/",
+            "https://github.com/kan-bayashi/ParallelWaveGAN#readme"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VCTK recipe input",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://datashare.ed.ac.uk/handle/10283/3443",
+            "https://github.com/kan-bayashi/ParallelWaveGAN#readme"
+          ]
+        },
+        {
+          "kind": "data",
           "status": "unclear",
-          "scope": "Non-LJSpeech recipe corpora (LibriTTS, VCTK, JSUT, CSMSC, JSSS, KSS, singing data)",
+          "scope": "JSUT, CSMSC, JSSS, KSS, and singing recipe corpora",
           "terms": null,
           "sources": [
             "https://github.com/kan-bayashi/ParallelWaveGAN/tree/master/egs"
-          ]
+          ],
+          "note": "These recipe datasets are not covered by the LJSpeech, LibriTTS, or VCTK grants."
         }
       ]
     },
@@ -23193,12 +23243,11 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
-          "scope": "Language-specific number-word rules are code modules inside the package, not a separately licensed data release",
+          "status": "not-reviewed",
+          "scope": "Language-specific number-word rules are package code",
           "terms": null,
-          "sources": [
-            "https://github.com/savoirfairelinux/num2words/tree/master/num2words"
-          ]
+          "sources": [],
+          "note": "No separately licensed dataset release; rules ship as LGPL-2.1 code modules."
         }
       ]
     },
@@ -25964,10 +26013,14 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
-          "scope": "Training and evaluation speech",
-          "terms": null,
-          "sources": []
+          "status": "declared",
+          "scope": "LibriSpeech train-clean-100 and dev-clean used by kNN-VC",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://www.openslr.org/12/",
+            "https://github.com/bshall/knn-vc/blob/master/README.md"
+          ],
+          "note": "Training/evaluation corpus input only; HiFi-GAN checkpoints remain unclear."
         }
       ]
     },
@@ -26025,10 +26078,14 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
-          "scope": "VCTK and other training/evaluation speech",
-          "terms": null,
-          "sources": []
+          "status": "declared",
+          "scope": "VCTK Corpus 0.92 training input",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://datashare.ed.ac.uk/handle/10283/3443",
+            "https://github.com/OlaWod/FreeVC/blob/main/README.md"
+          ],
+          "note": "Original VCTK release terms; FreeVC checkpoints and other training sources are separate."
         }
       ]
     }

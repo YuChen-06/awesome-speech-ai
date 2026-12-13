@@ -935,6 +935,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language** (2022), Baevski et al. [pdf](https://arxiv.org/abs/2202.03555) - Self-supervised framework that predicts latent representations of masked inputs with the same objective across speech, vision, and text.
 - **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - Combines contrastive learning with masked language modeling to pre-train speech representations for ASR.
 - **wav2vec: Unsupervised Pre-training for Speech Recognition** (2019), Schneider et al. [pdf](https://arxiv.org/abs/1904.05862) - First wav2vec paper, which learns speech representations by contrastive prediction of future audio samples and then fine-tunes them for ASR, establishing the self-supervised line that later became wav2vec 2.0.
+- **MS-HuBERT: Mitigating Pre-training and Inference Mismatch in Masked Language Modelling methods for learning Speech Representations** (2024), Yadav et al. [pdf](https://arxiv.org/abs/2406.05661) [code](https://huggingface.co/s3prl/MS-HuBERT) - Addresses the mismatch between masked pre-training and inference in HuBERT-style speech models and releases a checkpoint through S3PRL.
 
 </details>
 
