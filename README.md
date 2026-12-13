@@ -51,6 +51,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) - 300M cross-lingual wav2vec 2.0 encoder pre-trained on multilingual audio for fine-tuning on low-resource ASR, translation, and speaker tasks.
 - [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) - Conformer-based multilingual speech encoder that combines contrastive and masked-prediction pre-training and serves as a feature extractor or fine-tuning base.
 - [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - data2vec audio model fine-tuned on LibriSpeech 960 h for English ASR, using self-supervised representations of masked latent targets.
+- [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - Japanese HuBERT base speech-representation model distributed on Hugging Face with Apache-2.0 weights and gated access.
+- [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - Official SpeechT5 TTS, ASR, and voice-conversion checkpoints on Hugging Face (MIT); the original training code repository is archived.
 
 ## Text-to-Speech (TTS)
 
@@ -312,6 +314,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [ESP-SR](https://github.com/espressif/esp-sr) - Espressif's on-device speech framework bundling WakeNet wake-word models, MultiNet command recognition and VADNet; ESP-SR 2.6.2 was published to the ESP component registry on 2026-11-11 (ESPRESSIF MIT license, grant scoped to Espressif products).
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet's end-to-end keyword-spotting toolkit for streaming wake-word detection on IoT devices, with recipes for single, multiple, customizable and personalized wake words (Apache-2.0).
 - [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 framework that trains and deploys custom wake-word models from Raspberry Pi Zero-class devices to servers, with selectable DNN/CNN architectures and a training Colab (v3.0.1, 2026-08-28).
+- [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) - ARM's official Keyword Transformer implementation with KWT models, training and evaluation code for keyword spotting (Apache-2.0 code; pretrained weights are separate).
 
 ### ASR > Speaker Diarization
 
@@ -401,6 +404,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [X-VC](https://github.com/Jerrister/X-VC) - Zero-shot streaming voice conversion in codec space, released with training code, checkpoints and an online real-time demo.
 - [MeanVC2](https://github.com/ASLP-lab/MeanVC2) - Streaming zero-shot voice converter using conditional flow matching, reporting 110 ms end-to-end latency at 40 ms chunks with an 18M-parameter model.
 - [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) - Real-time streaming voice conversion for speaker anonymization, conditioned on a reference utterance, with released training code and checkpoints.
+- [kNN-VC](https://github.com/bshall/knn-vc) - Training-free any-to-any voice conversion that matches WavLM features to target-speaker frames and resynthesizes with HiFi-GAN; three checkpoints are published in GitHub releases (MIT code).
 
 ### Voice Cloning > Few-Shot Fine-tuning
 
@@ -517,6 +521,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [MELD](https://github.com/declare-lab/MELD) - Multi-party conversational emotion-recognition corpus released with the ACL 2019 MELD paper; audio, transcripts and visual features are distributed on Hugging Face while the repo hosts baselines and the leaderboard.
 - [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) - Emotional Speech Dataset with 350 parallel utterances from 10 Mandarin and 10 English speakers across five emotions, released for emotional voice conversion and TTS; access requires a signed research licence.
 - [nkululeko](https://github.com/felixbur/nkululeko) - Experiment framework for speaker-characteristics tasks such as emotion recognition, wrapping feature extraction, model training and report generation (including confusion matrices for corpora like emoDB) behind a high-level interface, with a JOSS paper and hosted docs (MIT).
+- [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) - audEERING's packaged Berlin Emotional Speech Database v2.0.0: German emotional speech from 10 actors across seven emotions, released with CC0-1.0 metadata (the original database release is distinct).
 
 ## Audio Engineering Tools
 
@@ -697,6 +702,11 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [ICSI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/icsi/) - About 70 hours of multi-channel close-talking meeting recordings with orthographic transcripts plus dialog-act and speech-quality annotations, publicly released under CC BY 4.0.
 - [AISHELL-2](https://www.aishelltech.com/aishell_2) - 1,000 hours of clean Mandarin read speech recorded on iOS, plus Android and microphone dev/test channels, released free for academic use with an industrial ASR recipe.
 - [EasyCall](https://huggingface.co/datasets/changelinglab/easycall-dysarthria) - Italian command-speech corpus of 16,683 recordings from 21 healthy and 26 dysarthric speakers, with severity labels from a neurologist assessment, distributed under CC BY-NC 2.0 (2026-01-26).
+- [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) - Public-domain English single-speaker TTS corpus with 13,100 clips and about 24 hours of read speech plus transcripts (public domain in the United States).
+- [THCHS-30](https://www.openslr.org/18) - Mandarin read-speech corpus from Tsinghua CSLT with about 30 hours of audio and transcripts; OpenSLR lists Apache-2.0 and the release is framed for research.
+- [ST-CMDS](https://www.openslr.org/38) - Mandarin corpus with 855 speakers and 102,600 utterances released for non-commercial use under CC BY-NC-ND 4.0.
+- [JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - Single-speaker Japanese TTS corpus of about 10 hours; audio is limited to research and personal use with separate commercial contact, while text components carry their own terms.
+- [JVS Corpus](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - Japanese multi-speaker corpus of about 30 hours from 100 professional speakers, covering normal, whisper, and falsetto styles; audio and text have separate terms.
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -981,6 +991,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **BigVGAN: A Universal Neural Vocoder with Large-Scale Training** (2022), Lee et al. [pdf](https://arxiv.org/abs/2206.04658) [code](https://github.com/NVIDIA/BigVGAN) - Large-scale-trained GAN vocoder with periodic activation and anti-aliased representations for zero-shot generalization.
 - **Neural Source-Filter Waveform Models for Statistical Parametric Speech Synthesis** (2019), Wang et al. [pdf](https://arxiv.org/abs/1904.12088) [code](https://github.com/nii-yamagishilab/project-NN-Pytorch-scripts) - Source-filter neural vocoder that separates a sine-excitation source from a filter network, giving interpretable control over pitch and spectral envelope.
 - **AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing** (2026), Ma et al. [pdf](https://arxiv.org/abs/2609.08936) [code](https://github.com/Tencent-Hunyuan/AuK) - Unifies zero-shot speech generation with content, paralinguistic and acoustic editing under natural-language instructions, training an MLLM-conditioned rectified-flow model on ~1.95M hours of supervision.
+- **JSUT Corpus: Free Large-Scale Japanese Speech Corpus for End-to-End Speech Synthesis** (2017), Sonobe et al. [pdf](https://arxiv.org/abs/1711.00354) [code](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - Introduces JSUT, a roughly 10-hour single-speaker Japanese corpus for end-to-end speech synthesis.
+- **JVS Corpus: Free Japanese Multi-Speaker Voice Corpus** (2019), Takamichi et al. [pdf](https://arxiv.org/abs/1908.06248) [code](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - Introduces JVS, a 100-speaker Japanese corpus with parallel normal, whisper, and falsetto styles for multi-speaker speech synthesis.
 
 </details>
 
@@ -1056,6 +1068,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Bayesian HMM clustering of x-vector sequences (VBx) in speaker diarization: theory, implementation and analysis on standard tasks** (2022), Landini et al. [pdf](https://arxiv.org/abs/2012.14952) [code](https://github.com/BUTSpeechFIT/VBx) - Gives the full derivation, implementation and benchmark analysis of VBx, the Bayesian HMM clustering of x-vector sequences that remains a standard diarization back end.
 - **3D-Speaker-Toolkit: An Open-Source Toolkit for Multimodal Speaker Verification and Diarization** (2025), Chen et al. [pdf](https://arxiv.org/abs/2403.19971) [code](https://github.com/modelscope/3D-Speaker) - Describes the 3D-Speaker toolkit for multimodal speaker verification and diarization, covering its recipes, pretrained CAM++ and ERes2Net models, and reproducible evaluation setup.
 - **PixIT: Joint Training of Speaker Diarization and Speech Separation from Real-world Multi-speaker Recordings** (2024), Kalda et al. [pdf](https://arxiv.org/abs/2403.02288) [code](https://github.com/joonaskalda/PixIT) - Combines permutation-invariant training for diarization with MixIT separation, so real meeting recordings replace synthetic mixtures and speaker-attributed ASR improves without fine-tuning.
+- **THCHS-30: A Free Chinese Speech Corpus** (2015), Wang et al. [pdf](https://arxiv.org/abs/1512.01882) [code](https://www.openslr.org/18) - Releases THCHS-30, a roughly 30-hour Mandarin read-speech corpus from Tsinghua CSLT with transcripts and recognition baselines.
+- **Keyword Transformer: A Self-Attention Model for Keyword Spotting** (2021), Berg et al. [pdf](https://arxiv.org/abs/2104.00769) [code](https://github.com/ARM-software/keyword-transformer) - Applies a self-attention Transformer encoder to keyword spotting and compares it with convolutional models on the Speech Commands benchmark.
 
 </details>
 
