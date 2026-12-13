@@ -38,6 +38,11 @@
 
 - [S3PRL](https://github.com/s3prl/s3prl) ![stars](https://img.shields.io/github/stars/s3prl/s3prl.svg?cacheSeconds=86400) - 自监督语音预训练与表征学习工具链。
 - [WavLM（UniLM 仓库内）](https://github.com/microsoft/unilm/tree/master/wavlm) ![stars](https://img.shields.io/github/stars/microsoft/unilm.svg?cacheSeconds=86400) - WavLM 相关代码与资源（位于 UniLM 仓库）。
+- [HuBERT (HF checkpoints)](https://huggingface.co/facebook/hubert-large-ls960-ft) - 在 LibriSpeech 960 小时上微调的 HuBERT-Large 语音识别检查点，通过 Transformers 分发；基础模型为掩码预测语音编码器。
+- [wav2vec 2.0 (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self) - 在 LibriSpeech 960 小时上自训练并微调为英语 ASR 的 wav2vec2-large 检查点，可用于 Transformers 流水线。
+- [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) - 300M 跨语言 wav2vec 2.0 编码器，在多语种音频上预训练，可用于低资源 ASR、翻译与说话人任务微调。
+- [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) - 基于 Conformer 的多语种语音编码器，结合对比学习与掩码预测预训练，可用作特征提取器或微调底座。
+- [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - 在 LibriSpeech 960 小时上微调为英语 ASR 的 data2vec 音频模型，自监督目标为掩码隐层表征。
 
 ## 文本转语音 TTS
 
@@ -316,6 +321,7 @@
 - [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) ![stars](https://img.shields.io/github/stars/timekettle/Babelfish-SimulST.svg?cacheSeconds=86400) - 中英双向同声语音翻译，输出只追加的译文；支持 vLLM 与打补丁的 llama.cpp（代码及权重：Apache-2.0）。
 - [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) ![stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-SimulMT.svg?cacheSeconds=86400) - 中英同声语音翻译；SGLang-Omni 的 BF16 路径输出译文，语音需另接 TTS（公开推理代码及权重：Apache-2.0）。
 - [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) - NVIDIA NeMo FastConformer 语音识别与语音翻译模型，支持英语、德语、西班牙语和法语，模型卡给出 FLEURS 英→德翻译结果（权重 CC BY 4.0）。
+- [whisper_streaming](https://github.com/ufal/whisper_streaming) ![stars](https://img.shields.io/github/stars/ufal/whisper_streaming.svg?cacheSeconds=86400) - 基于 LocalAgreement 策略的实时 Whisper 流水线，可从麦克风或文件进行流式转写与语音翻译，附演示服务与命令行工具。
 
 ### ASR > 训练与配方
 
@@ -602,6 +608,7 @@
 - [LibriTTS](https://www.openslr.org/60/) - 由 LibriSpeech 有声书材料衍生的约 585 小时、24 kHz 英语多说话人朗读语料，按句切分并提供原始与规整文本，面向 TTS 研究（CC BY 4.0）。
 - [Hi-Fi Multi-Speaker English TTS Dataset (Hi-Fi TTS)](https://www.openslr.org/109/) - 基于 LibriVox 有声书与 Project Gutenberg 文本的英语多说话人 TTS 语料：10 名说话人、约 291.6 小时（每人至少 17 小时）、44.1 kHz 采样（CC BY 4.0）。
 - [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) - 基于 Common Voice 的大规模语音翻译语料，覆盖 21 种语言到英语、英语到 15 种语言，约 2,880 小时、7.8 万说话人。许可记录不一致：GitHub 仓库标注 CC0-1.0，而 Hugging Face 数据集卡片元数据为 CC BY-NC 4.0，商用前需确认。
+- [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) ![stars](https://img.shields.io/github/stars/wenet-e2e/WenetSpeech.svg?cacheSeconds=86400) - 多领域普通话语料，1 万小时以上，来自 YouTube 与播客，转写由 OCR/ASR 生成并带置信度标注；下载需申请密码（CC BY 4.0）。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -821,6 +828,8 @@
 - **WavLM** (2021), Chen et al. [pdf](https://arxiv.org/abs/2110.13900) [code](https://github.com/microsoft/unispeech) - 鲁棒语音预训练，强调噪声/说话人鲁棒性.
 - **HuBERT** (2021), Hsu et al. [pdf](https://arxiv.org/abs/2106.07447) [code](https://github.com/facebookresearch/fairseq) - 自监督语音预训练（离散伪标签）经典方法.
 - **wav2vec 2.0** (2020), Baevski et al. [pdf](https://arxiv.org/abs/2006.11477) [code](https://github.com/facebookresearch/fairseq) - 自监督语音预训练基线，用于表征学习.
+- **data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language** (2022), Baevski et al. [pdf](https://arxiv.org/abs/2202.03555) - 自监督框架，在语音、视觉与文本上用同一目标预测被掩码输入的隐层表征。
+- **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - 将对比学习与掩码语言建模结合，预训练用于 ASR 的语音表征。
 
 </details>
 
@@ -865,6 +874,13 @@
 - **FastSpeech 2** (2020), Ren et al. [pdf](https://arxiv.org/abs/2006.04558) - 非自回归TTS（速度快，可控因素更多）。
 - **Tacotron 2** (2017), Shen et al. [pdf](https://arxiv.org/abs/1712.05884) - 经典神经TTS（文本到梅尔+神经声码器）。
 - **LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS** (2026), Xin et al. [pdf](https://arxiv.org/abs/2612.16022) [code](https://github.com/meituan-longcat/LongCat-AudioDiT2) - 面向扩散 TTS 的无监督后训练框架：将非自回归模型扩展为分块流匹配的自回归变体，再结合面向扩散的强化学习与分布匹配蒸馏。
+- **WaveNet: A Generative Model for Raw Audio** (2016), van den Oord et al. [pdf](https://arxiv.org/abs/1609.03499) - 基于膨胀因果卷积的自回归原始波形生成模型，最初用于文本转语音。
+- **Tacotron: Towards End-to-End Speech Synthesis** (2017), Wang et al. [pdf](https://arxiv.org/abs/1703.10135) - 从字符预测梅尔频谱并用 Griffin-Lim 重建音频的序列到序列 TTS。
+- **FastSpeech: Fast, Robust and Controllable Text to Speech** (2019), Ren et al. [pdf](https://arxiv.org/abs/1905.09263) - 采用时长预测与长度调节的非自回归 Transformer TTS，合成更快且更可控。
+- **MelGAN: Generative Adversarial Networks for Conditional Waveform Synthesis** (2019), Kumar et al. [pdf](https://arxiv.org/abs/1910.06711) [code](https://github.com/descriptinc/melgan-neurips) - 非自回归 GAN 声码器，使用多尺度判别器从梅尔频谱生成原始音频。
+- **Parallel WaveGAN: A Fast Waveform Generation Model Based on Generative Adversarial Networks with Multi-Resolution Spectrogram Losses** (2019), Yamamoto et al. [pdf](https://arxiv.org/abs/1910.11480) [code](https://github.com/kan-bayashi/ParallelWaveGAN) - 结合多分辨率 STFT 损失的 GAN 并行波形生成方法，去除自回归采样。
+- **HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis** (2020), Kong et al. [pdf](https://arxiv.org/abs/2010.05646) [code](https://github.com/jik876/hifi-gan) - 使用多周期与多尺度判别器的 GAN 声码器，实现高效高保真语音合成。
+- **WaveGlow: A Flow-based Generative Network for Speech Synthesis** (2018), Prenger et al. [pdf](https://arxiv.org/abs/1811.00002) [code](https://github.com/NVIDIA/waveglow) - 基于流的生成式声码器，用单一网络将梅尔频谱映射为原始音频。
 
 </details>
 
@@ -924,6 +940,12 @@
 - **What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic** (2026), Hamed [pdf](https://arxiv.org/abs/2611.35185) [code](https://github.com/Saifuddin2Ahmed/sudanese-asr-eval) - 以完全可复现的协议重新评测 Whisper 在苏丹阿拉伯语上的表现，并量化阿拉伯语正字法归一化与解码设置对跨语料 WER 的影响。
 - **VoxCeleb: A Large-Scale Speaker Identification Dataset** (2017), Nagrani et al. [pdf](https://arxiv.org/abs/1706.08612) - 提出 VoxCeleb 说话人识别数据集：从访谈视频采集，包含 1,251 名说话人，并提供 40 人验证协议。
 - **VoxCeleb2: Deep Speaker Recognition** (2018), Chung et al. [pdf](https://arxiv.org/abs/1806.05622) - 将 VoxCeleb 扩展到 6,112 名说话人和超过一百万条语音，并在该更大语料上评测深度说话人识别流程。
+- **Listen, Attend and Spell** (2015), Chan et al. [pdf](https://arxiv.org/abs/1508.01211) - 基于注意力的编码器-解码器，将语音直接映射为字符，无需 CTC 或外部语言模型。
+- **Sequence Transduction with Recurrent Neural Networks** (2012), Graves [pdf](https://arxiv.org/abs/1211.3711) - 提出循环神经网络 transducer，联合学习声学、预测与联合网络，用于流式序列转换。
+- **SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition** (2019), Park et al. [pdf](https://arxiv.org/abs/1904.08779) - 对对数梅尔频谱施加时间/频率掩蔽与时间扭曲，作为 ASR 数据增强。
+- **End-to-End Neural Speaker Diarization with Self-attention** (2019), Fujita et al. [pdf](https://arxiv.org/abs/1909.06247) [code](https://github.com/hitachi-speech/EEND) - 使用自注意力的端到端神经说话人分离，直接预测说话人活动，替代聚类流水线。
+- **Speaker Recognition from Raw Waveform with SincNet** (2018), Ravanelli et al. [pdf](https://arxiv.org/abs/1808.00158) [code](https://github.com/mravanelli/SincNet) - 在首层使用参数化 sinc 带通滤波器，直接从原始波形进行说话人识别。
+- **WenetSpeech: A 10000+ Hours Multi-Domain Mandarin Corpus for Speech Recognition** (2021), Zhang et al. [pdf](https://arxiv.org/abs/2110.03370) [code](https://github.com/wenet-e2e/WenetSpeech) - 发布 1 万小时以上多领域普通话语料，含 OCR/ASR 辅助标注、置信度过滤与识别基线。
 
 </details>
 

@@ -38,6 +38,11 @@
 
 - [S3PRL](https://github.com/s3prl/s3prl) ![stars](https://img.shields.io/github/stars/s3prl/s3prl.svg?cacheSeconds=86400) - Self-supervised speech pretraining & representation learning toolkit.
 - [WavLM (in UniLM)](https://github.com/microsoft/unilm/tree/master/wavlm) ![stars](https://img.shields.io/github/stars/microsoft/unilm.svg?cacheSeconds=86400) - WavLM code and resources (part of the UniLM repository).
+- [HuBERT (HF checkpoints)](https://huggingface.co/facebook/hubert-large-ls960-ft) - HuBERT-Large ASR checkpoint fine-tuned on LibriSpeech 960 h and distributed through Transformers; the base model is a masked-prediction speech encoder.
+- [wav2vec 2.0 (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self) - wav2vec2-large checkpoint self-trained on LibriSpeech 960 h and fine-tuned for English ASR, released for Transformers pipelines.
+- [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) - 300M cross-lingual wav2vec 2.0 encoder pre-trained on multilingual audio for fine-tuning on low-resource ASR, translation, and speaker tasks.
+- [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) - Conformer-based multilingual speech encoder that combines contrastive and masked-prediction pre-training and serves as a feature extractor or fine-tuning base.
+- [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - data2vec audio model fine-tuned on LibriSpeech 960 h for English ASR, using self-supervised representations of masked latent targets.
 
 ## Text-to-Speech (TTS)
 
@@ -316,6 +321,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) ![stars](https://img.shields.io/github/stars/timekettle/Babelfish-SimulST.svg?cacheSeconds=86400) - Bidirectional Chinese–English simultaneous speech translation with append-only text, using vLLM or patched llama.cpp (code and weights: Apache-2.0).
 - [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) ![stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-SimulMT.svg?cacheSeconds=86400) - Chinese–English simultaneous speech translation; the BF16 SGLang-Omni path outputs translated text and needs separate TTS for audio (released inference code and weights: Apache-2.0).
 - [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) - NVIDIA NeMo FastConformer ASR and speech-translation model for English, German, Spanish and French, with FLEURS En-De translation results on its model card (CC BY 4.0 weights).
+- [whisper_streaming](https://github.com/ufal/whisper_streaming) ![stars](https://img.shields.io/github/stars/ufal/whisper_streaming.svg?cacheSeconds=86400) - Real-time Whisper pipeline using LocalAgreement policy for streaming transcription and speech translation from microphone or files, with a demo server and CLI.
 
 ### ASR > Training / Recipes
 
@@ -602,6 +608,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [LibriTTS](https://www.openslr.org/60/) - About 585 hours of 24 kHz English multi-speaker read speech derived from LibriSpeech audiobook material, split at sentence breaks with both original and normalized text for TTS research (CC BY 4.0).
 - [Hi-Fi Multi-Speaker English TTS Dataset (Hi-Fi TTS)](https://www.openslr.org/109/) - Multi-speaker English TTS corpus built from LibriVox audiobooks and Project Gutenberg texts: about 291.6 hours from 10 speakers (at least 17 hours each) sampled at 44.1 kHz (CC BY 4.0).
 - [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) - Large-scale speech-to-text translation corpus built on Common Voice, covering 21 languages into English and English into 15 languages, about 2,880 hours from 78k speakers. License records disagree: the GitHub repository states CC0-1.0 while the Hugging Face dataset card metadata lists CC BY-NC 4.0, so confirm before commercial use.
+- [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) ![stars](https://img.shields.io/github/stars/wenet-e2e/WenetSpeech.svg?cacheSeconds=86400) - Multi-domain Mandarin corpus of 10,000+ hours from YouTube and podcasts with OCR/ASR-generated transcripts and confidence labels; download requires a password request (CC BY 4.0).
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -821,6 +828,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **WavLM** (2021), Chen et al. [pdf](https://arxiv.org/abs/2110.13900) [code](https://github.com/microsoft/unispeech) - Robust speech pretraining with noise/speaker robustness.
 - **HuBERT** (2021), Hsu et al. [pdf](https://arxiv.org/abs/2106.07447) [code](https://github.com/facebookresearch/fairseq) - Self-supervised speech pretraining with discrete pseudo-labels.
 - **wav2vec 2.0** (2020), Baevski et al. [pdf](https://arxiv.org/abs/2006.11477) [code](https://github.com/facebookresearch/fairseq) - Self-supervised speech pretraining baseline for representation learning.
+- **data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language** (2022), Baevski et al. [pdf](https://arxiv.org/abs/2202.03555) - Self-supervised framework that predicts latent representations of masked inputs with the same objective across speech, vision, and text.
+- **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - Combines contrastive learning with masked language modeling to pre-train speech representations for ASR.
 
 </details>
 
@@ -865,6 +874,13 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **FastSpeech 2** (2020), Ren et al. [pdf](https://arxiv.org/abs/2006.04558) - Non-autoregressive TTS with faster inference and more controllable factors.
 - **Tacotron 2** (2017), Shen et al. [pdf](https://arxiv.org/abs/1712.05884) - Classic neural TTS (text-to-mel + neural vocoder).
 - **LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS** (2026), Xin et al. [pdf](https://arxiv.org/abs/2612.16022) [code](https://github.com/meituan-longcat/LongCat-AudioDiT2) - Unsupervised post-training framework for diffusion TTS that extends a non-autoregressive model to an autoregressive block-wise flow-matching variant, then applies diffusion-tailored RL and distribution-matching distillation.
+- **WaveNet: A Generative Model for Raw Audio** (2016), van den Oord et al. [pdf](https://arxiv.org/abs/1609.03499) - Autoregressive raw-waveform generative model built from dilated causal convolutions, originally applied to text-to-speech.
+- **Tacotron: Towards End-to-End Speech Synthesis** (2017), Wang et al. [pdf](https://arxiv.org/abs/1703.10135) - Sequence-to-sequence TTS that predicts mel spectrograms from characters and reconstructs audio with Griffin-Lim.
+- **FastSpeech: Fast, Robust and Controllable Text to Speech** (2019), Ren et al. [pdf](https://arxiv.org/abs/1905.09263) - Non-autoregressive Transformer TTS with duration prediction and length regulation for faster, more controllable synthesis.
+- **MelGAN: Generative Adversarial Networks for Conditional Waveform Synthesis** (2019), Kumar et al. [pdf](https://arxiv.org/abs/1910.06711) [code](https://github.com/descriptinc/melgan-neurips) - Non-autoregressive GAN vocoder that generates raw audio from mel spectrograms with a multi-scale discriminator.
+- **Parallel WaveGAN: A Fast Waveform Generation Model Based on Generative Adversarial Networks with Multi-Resolution Spectrogram Losses** (2019), Yamamoto et al. [pdf](https://arxiv.org/abs/1910.11480) [code](https://github.com/kan-bayashi/ParallelWaveGAN) - GAN-based parallel waveform generation with multi-resolution STFT losses that removes autoregressive sampling.
+- **HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis** (2020), Kong et al. [pdf](https://arxiv.org/abs/2010.05646) [code](https://github.com/jik876/hifi-gan) - GAN vocoder with multi-period and multi-scale discriminators for efficient high-fidelity speech synthesis.
+- **WaveGlow: A Flow-based Generative Network for Speech Synthesis** (2018), Prenger et al. [pdf](https://arxiv.org/abs/1811.00002) [code](https://github.com/NVIDIA/waveglow) - Flow-based generative vocoder that maps mel spectrograms to raw audio with a single network.
 
 </details>
 
@@ -923,6 +939,12 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic** (2026), Hamed [pdf](https://arxiv.org/abs/2611.35185) [code](https://github.com/Saifuddin2Ahmed/sudanese-asr-eval) - Re-evaluates Whisper on Sudanese Arabic with a fully specified protocol and quantifies how Arabic orthographic normalization and decoding settings move reported WER across corpora.
 - **VoxCeleb: A Large-Scale Speaker Identification Dataset** (2017), Nagrani et al. [pdf](https://arxiv.org/abs/1706.08612) - Introduces VoxCeleb, a speaker-identification dataset collected from interview videos, with 1,251 speakers and a 40-speaker verification protocol.
 - **VoxCeleb2: Deep Speaker Recognition** (2018), Chung et al. [pdf](https://arxiv.org/abs/1806.05622) - Extends VoxCeleb to 6,112 speakers and over one million utterances, and evaluates a deep speaker-recognition pipeline trained on the larger corpus.
+- **Listen, Attend and Spell** (2015), Chan et al. [pdf](https://arxiv.org/abs/1508.01211) - Attention-based encoder-decoder that maps speech directly to characters without CTC or an external language model.
+- **Sequence Transduction with Recurrent Neural Networks** (2012), Graves [pdf](https://arxiv.org/abs/1211.3711) - Introduces the recurrent neural network transducer, jointly learning acoustic, prediction, and joint networks for streaming sequence transduction.
+- **SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition** (2019), Park et al. [pdf](https://arxiv.org/abs/1904.08779) - Applies time/frequency masking and time warping to log-mel spectrograms as data augmentation for ASR.
+- **End-to-End Neural Speaker Diarization with Self-attention** (2019), Fujita et al. [pdf](https://arxiv.org/abs/1909.06247) [code](https://github.com/hitachi-speech/EEND) - End-to-end neural diarization with self-attention that directly predicts speaker activities, replacing clustering pipelines.
+- **Speaker Recognition from Raw Waveform with SincNet** (2018), Ravanelli et al. [pdf](https://arxiv.org/abs/1808.00158) [code](https://github.com/mravanelli/SincNet) - Speaker recognition directly from raw waveforms using parameterized sinc band-pass filters in the first layer.
+- **WenetSpeech: A 10000+ Hours Multi-Domain Mandarin Corpus for Speech Recognition** (2021), Zhang et al. [pdf](https://arxiv.org/abs/2110.03370) [code](https://github.com/wenet-e2e/WenetSpeech) - Releases a 10,000+ hour multi-domain Mandarin corpus with OCR/ASR-assisted labels, confidence filtering, and recognition baselines.
 
 </details>
 

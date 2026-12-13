@@ -22436,6 +22436,217 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/facebook/hubert-large-ls960-ft",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Loading and inference code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "HuBERT (HF checkpoints) checkpoint deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/facebook/hubert-large-ls960-ft"
+          ],
+          "note": "Publisher model card licence for the named checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Loading and inference code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "wav2vec 2.0 (HF checkpoints) checkpoint deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self"
+          ],
+          "note": "Publisher model card licence for the named checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/facebook/wav2vec2-xls-r-300m",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Loading and inference code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "XLS-R (HF checkpoints) checkpoint deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/facebook/wav2vec2-xls-r-300m"
+          ],
+          "note": "Publisher model card licence for the named checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/facebook/w2v-bert-2.0",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Loading and inference code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "W2v-BERT 2.0 checkpoint deposit",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/facebook/w2v-bert-2.0"
+          ],
+          "note": "Publisher model card licence for the named checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/facebook/data2vec-audio-large-960h",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Loading and inference code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "data2vec-audio checkpoint deposit",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/facebook/data2vec-audio-large-960h"
+          ],
+          "note": "Publisher model card licence for the named checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/wenet-e2e/WenetSpeech",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Corpus preparation and baseline recipes",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/wenet-e2e/WenetSpeech/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No corpus-specific model weights reviewed",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "WenetSpeech audio and transcripts",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://wenet-e2e.github.io/WenetSpeech/"
+          ],
+          "note": "Data is gated behind a password request; the official site links the CC BY 4.0 licence."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ufal/whisper_streaming",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Streaming ASR and translation pipeline",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ufal/whisper_streaming/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Whisper checkpoints loaded at runtime",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No dataset released",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
