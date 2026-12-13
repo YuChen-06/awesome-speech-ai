@@ -135,7 +135,6 @@
 - [canto-tts](https://github.com/typangaa/canto-tts) ![stars](https://img.shields.io/github/stars/typangaa/canto-tts.svg?cacheSeconds=86400) - Cantonese (Hong Kong) TTS SDK running on ONNX Runtime on CPU, using Jyutping phoneme input and a 0.1B MOSS-TTS-Nano backbone.
 - [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) ![stars](https://img.shields.io/github/stars/HoppouAI/Breeze-TTS-2.cpp.svg?cacheSeconds=86400) - C++/ggml runtime for Breeze TTS 2 GGUF weights, with Vulkan or CPU inference, voice design/cloning and a streaming HTTP/WebSocket server.
 - [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) ![stars](https://img.shields.io/github/stars/thewh1teagle/kokoro-onnx.svg?cacheSeconds=86400) - ONNX Runtime port of Kokoro-82M with ~300 MB fp32 and ~80 MB quantized models published as GitHub release assets, plus a pip package and near-real-time CPU synthesis.
-- [TTS.cpp](https://github.com/mmwillet/TTS.cpp) ![stars](https://img.shields.io/github/stars/mmwillet/TTS.cpp.svg?cacheSeconds=86400) - GGUF/ggml inference project for Kokoro, Parler-TTS, Dia and Orpheus with quantized GGUF conversions on Hugging Face; the README describes it as macOS-first and still a proof of concept.
 
 ### TTS > Server / Deployment
 

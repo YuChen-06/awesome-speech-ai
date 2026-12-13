@@ -135,7 +135,6 @@
 - [canto-tts](https://github.com/typangaa/canto-tts) ![stars](https://img.shields.io/github/stars/typangaa/canto-tts.svg?cacheSeconds=86400) - 粤语（香港）TTS SDK，基于 ONNX Runtime 在 CPU 运行，使用粤拼音素输入和 0.1B MOSS-TTS-Nano 主干。
 - [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) ![stars](https://img.shields.io/github/stars/HoppouAI/Breeze-TTS-2.cpp.svg?cacheSeconds=86400) - Breeze TTS 2 的 C++/ggml 运行时，支持 GGUF 权重、Vulkan 或 CPU 推理、音色设计与克隆及流式 HTTP/WebSocket 服务。
 - [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) ![stars](https://img.shields.io/github/stars/thewh1teagle/kokoro-onnx.svg?cacheSeconds=86400) - Kokoro-82M 的 ONNX Runtime 实现，在 GitHub Release 发布约 300 MB 的 fp32 模型与约 80 MB 的量化模型，提供 pip 包，CPU 上接近实时。
-- [TTS.cpp](https://github.com/mmwillet/TTS.cpp) ![stars](https://img.shields.io/github/stars/mmwillet/TTS.cpp.svg?cacheSeconds=86400) - 面向 Kokoro、Parler-TTS、Dia 与 Orpheus 的 ggml/GGUF 推理项目，量化 GGUF 转换发布于 Hugging Face；README 说明其以 macOS 为主且仍处概念验证阶段。
 
 ### TTS > 服务端与部署
 

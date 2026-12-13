@@ -23284,38 +23284,6 @@
       ]
     },
     {
-      "url": "https://github.com/mmwillet/TTS.cpp",
-      "checkedOn": "2026-12-13",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "declared",
-          "scope": "C++ inference library and server built on a TTS-patched GGML fork",
-          "terms": "MIT",
-          "sources": [
-            "https://github.com/mmwillet/TTS.cpp/blob/main/LICENSE"
-          ]
-        },
-        {
-          "kind": "weights",
-          "status": "unclear",
-          "scope": "Quantized GGUF conversions for Kokoro, Parler-TTS mini/large, Dia and Orpheus",
-          "terms": null,
-          "sources": [
-            "https://huggingface.co/mmwillet2/Kokoro_GGUF"
-          ],
-          "note": "Conversions follow their upstream model terms; only the Kokoro conversion repository is MIT."
-        },
-        {
-          "kind": "data",
-          "status": "not-reviewed",
-          "scope": "No training data is released; the models are converted from upstream checkpoints",
-          "terms": null,
-          "sources": []
-        }
-      ]
-    },
-    {
       "url": "https://huggingface.co/facebook/mms-1b-all",
       "checkedOn": "2026-12-13",
       "artifacts": [
