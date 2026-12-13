@@ -18,10 +18,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Model or voice weights",
-          "terms": null,
-          "sources": []
+          "terms": "CC-BY-4.0 for the ESPnet model zoo",
+          "sources": [
+            "https://huggingface.co/espnet"
+          ],
+          "note": "Model-zoo level statement; individual cards may differ."
         },
         {
           "kind": "data",
@@ -49,10 +52,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Model or voice weights",
-          "terms": null,
-          "sources": []
+          "terms": "Apache-2.0 for most funasr/* checkpoints; paraformer-en differs",
+          "sources": [
+            "https://huggingface.co/funasr/paraformer-zh"
+          ],
+          "note": "Named checkpoint release only; check each model card."
         },
         {
           "kind": "data",
@@ -80,10 +86,14 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Model or voice weights",
-          "terms": null,
-          "sources": []
+          "terms": "CC-BY-4.0 for Canary/Parakeet cards; Nemotron releases use other NVIDIA terms",
+          "sources": [
+            "https://huggingface.co/nvidia/canary-1b-flash",
+            "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+          ],
+          "note": "Per-family terms; newer Nemotron cards differ."
         },
         {
           "kind": "data",
@@ -111,10 +121,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Model or voice weights",
-          "terms": null,
-          "sources": []
+          "terms": "Apache-2.0 for SpeechBrain checkpoints",
+          "sources": [
+            "https://huggingface.co/speechbrain"
+          ],
+          "note": "Org-level statement; individual cards may differ."
         },
         {
           "kind": "data",
@@ -142,10 +155,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Model or voice weights",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/PaddlePaddle/PaddleSpeech"
+          ],
+          "note": "Released models are listed without a separate weight licence."
         },
         {
           "kind": "data",
@@ -173,10 +189,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "restricted",
           "scope": "Model or voice weights",
-          "terms": null,
-          "sources": []
+          "terms": "Mixed per-model terms: Voxtral CC-BY-NC-4.0, Fish research/community terms, LFM Open License 1.0",
+          "sources": [
+            "https://github.com/izwi-ai/izwi"
+          ],
+          "note": "The README enumerates per-model terms; no blanket licence for downloaded models."
         },
         {
           "kind": "data",
@@ -235,10 +254,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Model or voice weights",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/s3prl"
+          ],
+          "note": "HF org is mixed: untagged, CC BY-NC 4.0 and Apache-2.0 checkpoints."
         },
         {
           "kind": "data",
@@ -482,20 +504,23 @@
         },
         {
           "kind": "data",
-          "status": "explicit-unknown",
+          "status": "unclear",
           "scope": "Huayan medium training data",
           "terms": null,
           "sources": [
             "https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD"
           ],
-          "note": "The voice card explicitly labels the dataset license unknown."
+          "note": "Voice cards vary: some name CC BY 4.0 training data, others state unknown."
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Model or voice weights",
-          "terms": null,
-          "sources": []
+          "terms": "MIT for the piper-voices collection; per-voice cards vary",
+          "sources": [
+            "https://huggingface.co/rhasspy/piper-voices"
+          ],
+          "note": "Collection-level tag; individual voice cards can name other terms or unknown training data."
         }
       ]
     },
@@ -762,10 +787,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Optional weights not reviewed in this batch",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/k2-fsa/sherpa"
+          ],
+          "note": "Release model assets carry no licence text."
         },
         {
           "kind": "data",
@@ -855,10 +883,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Optional weights not reviewed in this batch",
-          "terms": null,
-          "sources": []
+          "terms": "faster-whisper MIT; Silero VAD MIT",
+          "sources": [
+            "https://github.com/KoljaB/RealtimeSTT"
+          ],
+          "note": "Runtime downloads third-party models."
         },
         {
           "kind": "data",
@@ -1099,10 +1130,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Exact supported model artifacts not reviewed in this batch",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/k2-fsa"
+          ],
+          "note": "k2-fsa model cards are mixed Apache-2.0 and untagged; csukuangfj/* often untagged."
         },
         {
           "kind": "data",
@@ -1130,10 +1164,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Exact supported model artifacts not reviewed in this batch",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/k2-fsa/sherpa-ncnn"
+          ],
+          "note": "Release model archives carry no licence text."
         },
         {
           "kind": "data",
@@ -1551,10 +1588,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Optional model artifacts not reviewed in this batch",
-          "terms": null,
-          "sources": []
+          "terms": "OpenAI Whisper MIT",
+          "sources": [
+            "https://github.com/linto-ai/whisper-timestamped#license"
+          ],
+          "note": "Weights are OpenAI Whisper; the project code licence is recorded separately."
         },
         {
           "kind": "data",
@@ -1614,10 +1654,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Optional model artifacts not reviewed in this batch",
-          "terms": null,
-          "sources": []
+          "terms": "faster-whisper MIT; Piper MIT; Kokoro Apache-2.0",
+          "sources": [
+            "https://github.com/speaches-ai/speaches"
+          ],
+          "note": "Server downloads upstream models; each model keeps its own terms."
         },
         {
           "kind": "data",
@@ -2288,10 +2331,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "No complete model inventory audited",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/kaldi-asr/kaldi"
+          ],
+          "note": "Recipe models have no release-level licence; LDC data is separate."
         },
         {
           "kind": "data",
@@ -2317,10 +2363,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "No complete model inventory audited",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/wenet-e2e"
+          ],
+          "note": "Most Wenet/icefall checkpoints are untagged."
         },
         {
           "kind": "data",
@@ -2483,10 +2532,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Separate model artifacts not reviewed",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/ina-foss/inaSpeechSegmenter"
+          ],
+          "note": "Bundled final.onnx / raw_81.pth have no separate licence statement."
         },
         {
           "kind": "data",
@@ -5069,10 +5121,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Linked SpeechBrain and other dependency checkpoints not audited",
-          "terms": null,
-          "sources": []
+          "terms": "Silero VAD MIT; SpeechBrain Apache-2.0; ESPnet CC-BY-4.0",
+          "sources": [
+            "https://github.com/cvqluu/simple_diarizer"
+          ],
+          "note": "Runtime downloads third-party checkpoints; the pipeline ships no own weights."
         },
         {
           "kind": "data",
@@ -5100,10 +5155,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Silero and WeSpeaker dependency checkpoint files and package-specific terms not independently audited",
-          "terms": null,
-          "sources": []
+          "terms": "Silero VAD MIT; WeSpeaker ResNet34-LM Apache-2.0",
+          "sources": [
+            "https://github.com/notch-up/diarize"
+          ],
+          "note": "Bundled ONNX embeddings and VAD come from the named upstream projects."
         },
         {
           "kind": "data",
@@ -6905,7 +6963,7 @@
           "terms": "MIT",
           "sources": [
             "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/README.md#license",
-            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE-MIT"
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-MIT"
           ],
           "note": "Publisher README explicitly separates Python and web code from the Rust backend.",
           "sourceBlob": "31aa79387f27e730e33d871925e152e35e428031"
@@ -6917,7 +6975,7 @@
           "terms": "Apache-2.0",
           "sources": [
             "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/README.md#license",
-            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE-APACHE"
+            "https://github.com/kyutai-labs/delayed-streams-modeling/blob/main/LICENSE-APACHE"
           ],
           "note": "README identifies the Apache grant for this component only.",
           "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
@@ -7084,10 +7142,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Separate engine weights and voice latents not reviewed",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/KoljaB/RealtimeTTS"
+          ],
+          "note": "Wraps Coqui/XTTS, Piper and cloud engines; engine terms dominate."
         },
         {
           "kind": "data",
@@ -8185,10 +8246,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Third-party voice files and backends not reviewed",
-          "terms": null,
-          "sources": []
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/espeak-ng/espeak-ng/blob/master/COPYING"
+          ],
+          "note": "Voice and language data ship in the repository under the same GPL."
         },
         {
           "kind": "data",
@@ -11569,10 +11633,13 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Separate model, voicebank or weights terms not reviewed",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/openutau/OpenUtau"
+          ],
+          "note": "Bundled Crepe ONNX and external voicebanks keep separate terms."
         },
         {
           "kind": "data",
@@ -19513,7 +19580,7 @@
             "https://huggingface.co/MERaLiON/MERaLiON-3-10B/raw/main/README.md",
             "https://huggingface.co/datasets/MERaLiON/MERaLiON_Public_Licence/blob/main/MERaLiON-3-Public-Licence.pdf"
           ],
-          "note": "Download requires accepting the gated licence; commercial and redistribution terms are set by that document."
+          "note": "The licence is a public click-through PDF; the model repository itself is not access-gated."
         },
         {
           "kind": "data",
@@ -21235,13 +21302,15 @@
         },
         {
           "kind": "weights",
-          "status": "declared",
+          "status": "unclear",
           "scope": "DuplexJev-4B, DuplexJev-27B and DuplexJev-32B checkpoints",
-          "terms": "Apache-2.0",
+          "terms": null,
           "sources": [
-            "https://huggingface.co/adventists-ai/DuplexJev-27B"
+            "https://huggingface.co/adventists-ai/DuplexJev-27B",
+            "https://huggingface.co/adventists-ai/DuplexJev-4B",
+            "https://huggingface.co/adventists-ai/DuplexJev-32B-Vision"
           ],
-          "note": "27B checkpoint card declares Apache-2.0; the 27B model is a fine-tune of Qwen3.8-27B."
+          "note": "27B is Apache-2.0; 4B and 32B-Vision are CC BY-NC 4.0. The repository banner does not state a uniform licence."
         },
         {
           "kind": "data",

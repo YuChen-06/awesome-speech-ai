@@ -405,7 +405,7 @@
 - [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) ![stars](https://img.shields.io/github/stars/yxlllc/DDSP-SVC.svg?cacheSeconds=86400) - 基于 DDSP 的端到端实时歌声转换系统，强调较低硬件成本。
 - [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) ![stars](https://img.shields.io/github/stars/thuhcsi/NeuCoSVC.svg?cacheSeconds=86400) - 官方 any-to-any 歌声转换系统，结合 neural concatenative 建模与基于 WavLM 的特征匹配。
 - [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) ![stars](https://img.shields.io/github/stars/Soul-AILab/SoulX-Singer.svg?cacheSeconds=86400) - 零样本歌声转换模型，支持多语言音色/风格迁移与免转录 audio-to-audio 推理。
-- [HQ-SVC](https://github.com/ShawnPi233/HQ-SVC) ![stars](https://img.shields.io/github/stars/ShawnPi233/HQ-SVC.svg?cacheSeconds=86400) - 零样本歌声转换，面向单张消费级 GPU、少于 80 小时数据的低资源训练，提供推理代码与权重。
+- [HQ-SVC](https://github.com/ShawnPi233/HQ-SVC) ![stars](https://img.shields.io/github/stars/ShawnPi233/HQ-SVC.svg?cacheSeconds=86400) - 零样本歌声转换，面向单张消费级 GPU、少于 80 小时数据的低资源训练（AAAI 2026），提供推理代码与权重。
 
 ## 音频增强
 
@@ -796,7 +796,7 @@
 - [LFM3-Audio-2B](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - 支持多语言转写、合成和翻译的音频语言模型；流式识别和语音对话仅支持英语（LFM Open License v1.0）。
 - [Westlake-Omni](https://github.com/xinchen-ai/Westlake-Omni) ![stars](https://img.shields.io/github/stars/xinchen-ai/Westlake-Omni.svg?cacheSeconds=86400) - 中文情感语音交互模型，使用统一的离散语音与文本 token，并同时输出文本和语音。
 - [Phi-4-multimodal-instruct](https://huggingface.co/microsoft/Phi-4-multimodal-instruct) - 微软多模态模型，接受语音与图像输入并输出文本，覆盖多语种 ASR、语音翻译与语音摘要。
-- [MERaLiON-3-10B](https://huggingface.co/MERaLiON/MERaLiON-3-10B) - A*STAR 的语音文本大模型，面向英语、中文及五种东南亚语言的 ASR、语音翻译与副语言问答，采用需申请的公共许可。
+- [MERaLiON-3-10B](https://huggingface.co/MERaLiON/MERaLiON-3-10B) - A*STAR 的语音文本大模型，面向英语、中文及五种东南亚语言的 ASR、语音翻译与副语言问答，采用公开的点击确认许可。
 - [Covo-Audio-Chat](https://github.com/Tencent/Covo-Audio) ![stars](https://img.shields.io/github/stars/Tencent/Covo-Audio.svg?cacheSeconds=86400) - 腾讯的 7B 端到端音频语言模型，直接接收连续音频并在统一架构内生成语音；模型卡另述全双工 Chat-FD 变体，但本次只发布 Chat 检查点。代码和权重仅限学术用途。
 - [MiMo-Audio](https://github.com/XiaomiMiMo/MiMo-Audio) ![stars](https://img.shields.io/github/stars/XiaomiMiMo/MiMo-Audio.svg?cacheSeconds=86400) - 小米的音频语言模型系列，配备自研 RVQ tokenizer；Base 与 Instruct 检查点覆盖音频理解与语音生成，支持零样本音色转换和语音续写。音频输入，文本与语音输出。
 - [MOSS-Audio](https://github.com/OpenMOSS/MOSS-Audio) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Audio.svg?cacheSeconds=86400) - OpenMOSS 的音频理解大模型，提供 4B/8B 的 Instruct 与 Thinking 版本；音频输入、文本输出，面向语音、环境声和音乐理解、音频描述、带时间戳 ASR 与时间感知问答，不合成语音。
@@ -820,7 +820,7 @@
 - [RightNow Duplex v0](https://huggingface.co/RightNowAI/duplex-v0) - 采用 Apache-2.0 的全双工语音推理与回合控制层，运行时原样依赖 Step-Audio R1.1；该依赖不包含在本项目中，许可需单独核对。
 - [AmphionLive](https://github.com/AmphionTeam/AmphionLive) ![stars](https://img.shields.io/github/stars/AmphionTeam/AmphionLive.svg?cacheSeconds=86400) - 开源全双工语音助手栈，包含 0.6B 至 9B 语音模型、EmiliaDuplex 数据集，以及面向本地编码代理的运行框架。
 - [hertz-dev](https://github.com/Standard-Intelligence/hertz-dev) ![stars](https://img.shields.io/github/stars/Standard-Intelligence/hertz-dev.svg?cacheSeconds=86400) - 面向全双工对话音频的开源基础模型，提供流式麦克风与 WebRTC 推理客户端。
-- [Gander (Omni-Interaction-Agent)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) ![stars](https://img.shields.io/github/stars/Omni-Interaction-Gander/Omni-Interaction-Agent.svg?cacheSeconds=86400) - 开源的原生双工音视频交互智能体，基于 MiniCPM-o 4.5 主干：流式 Talker 输出 24 kHz 语音，Thinker 异步运行智能体循环，具备学习式轮次切换、打断、附和与函数调用能力。
+- [Gander (Omni-Interaction-Agent)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) ![stars](https://img.shields.io/github/stars/Omni-Interaction-Gander/Omni-Interaction-Agent.svg?cacheSeconds=86400) - 开源的原生双工音视频交互智能体，基于 MiniCPM-o 4.5 主干：流式 Talker 输出语音，Thinker 异步运行智能体循环，具备学习式轮次切换、打断、附和与函数调用能力。
 - [X-Talk](https://github.com/xcc-zach/xtalk) ![stars](https://img.shields.io/github/stars/xcc-zach/xtalk.svg?cacheSeconds=86400) - 纯 Python 的全双工级联对话框架，支持可打断流式交互、并行副语言信息编码、WebSocket 传输和单脚本替换模型；它是 ASR+LLM+TTS 级联系统，不是端到端语音模型。
 - [Raon-Speech / Raon-SpeechChat](https://github.com/krafton-ai/Raon-Speech) ![stars](https://img.shields.io/github/stars/krafton-ai/Raon-Speech.svg?cacheSeconds=86400) - KRAFTON 的 9B 英/韩语音语言模型：Raon-Speech 覆盖 STT、TTS、语音对话与文本问答，Raon-SpeechChat 检查点提供全双工对话，处理停顿、附和与打断。仓库代码为 Apache-2.0，9B 权重为 CC BY-NC 4.0。
 
@@ -860,7 +860,7 @@
 - [DuplexGen](https://github.com/duplexgen/duplexgen-code) ![stars](https://img.shields.io/github/stars/duplexgen/duplexgen-code.svg?cacheSeconds=86400) - EMNLP 2026 的人机回合转换对话合成流水线，涵盖口语化改写、打断槽位预测与双声道 TTS 渲染。
 - [Vogent Turn](https://github.com/vogent/vogent-turn) ![stars](https://img.shields.io/github/stars/vogent/vogent-turn.svg?cacheSeconds=86400) - 80M 多模态轮次检测器，结合 Whisper-Tiny 音频编码器与 SmolLM 文本模型判断用户是否说完；权重需申请，采用修改版 Apache-2.0，含针对通用语音智能体平台的附加条款。
 - [ServiceNow EVA](https://github.com/ServiceNow/eva) ![stars](https://img.shields.io/github/stars/ServiceNow/eva.svg?cacheSeconds=86400) - 面向完整语音对话的机器人对机器人评测框架，在 213 个企业场景中评分任务准确性（EVA-A）与对话体验（EVA-X），提供评审代码、扰动套件和公开数据集。
-- [DuplexJev](https://github.com/adventists-ai/duplexjev) ![stars](https://img.shields.io/github/stars/adventists-ai/duplexjev.svg?cacheSeconds=86400) - Apache-2.0 语音决策模型系列（4B/27B/32B），单次前向读取原始音频并输出类型化的轮次切换、打断和副语言决策；它是全双工智能体的决策层，不生成语音。
+- [DuplexJev](https://github.com/adventists-ai/duplexjev) ![stars](https://img.shields.io/github/stars/adventists-ai/duplexjev.svg?cacheSeconds=86400) - 语音决策模型系列（4B/27B/32B），其中 27B 检查点为 Apache-2.0，4B 与 32B-Vision 为 CC BY-NC 4.0；单次前向读取原始音频并输出类型化的轮次切换、打断和副语言决策；它是全双工智能体的决策层，不生成语音。
 - [Cue v1](https://github.com/PYPE-AI-MAIN/cue-v1) ![stars](https://img.shields.io/github/stars/PYPE-AI-MAIN/cue-v1.svg?cacheSeconds=86400) - 轮次决策模型，将 Gemma 4 E4B 文本上下文分类器与 Smart Turn v3.2 音频 logits 结合，判断回复、等待或保持，并区分真实打断与附和，提供 LiveKit 集成。
 - [LiveKit Turn Detector](https://huggingface.co/livekit/turn-detector) - LiveKit 的开权重话轮结束（EOU）模型，根据转写文本判断用户是否说完：Qwen2.5-0.5B 主干、14 种语言、提供 ONNX 导出。LiveKit Model License 限定只能与 LiveKit Agents 框架一起使用，不能单独部署。
 - [MaAI](https://github.com/maai-kyoto/maai) ![stars](https://img.shields.io/github/stars/maai-kyoto/maai.svg?cacheSeconds=86400) - 京都大学 MaAI：用 Voice Activity Projection 从双通道或单通道音频实时预测轮次交接、附和与点头，支持英/中/日，可在 CPU 上运行；PyPI 包名为 maai。
