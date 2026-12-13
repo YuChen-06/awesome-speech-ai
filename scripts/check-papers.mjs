@@ -126,6 +126,6 @@ async function main() {
   console.log(`Paper index OK: ${parsePapers(enText).length} papers aligned, unique, and hosted on recognized publishers.`);
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   await main();
 }

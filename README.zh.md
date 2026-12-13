@@ -1211,7 +1211,6 @@
 
 - **A Survey of Full-Duplex Spoken Dialogue Systems: Architectural Hierarchy, Interaction Ontology, and Decision State Machine** (2026), Lu et al. [pdf](https://arxiv.org/abs/2606.19453) - 从架构层级、交互现象与决策状态机视角梳理全双工语音对话系统。
 
-
 - **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), [pdf](https://arxiv.org/abs/2510.12827) - 现代 ASR 的综述，覆盖架构、训练流程、评测实践与开放挑战。
 - **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), [pdf](https://arxiv.org/abs/2511.01299) - 大规模多模态听觉模型综述，覆盖 machine listening、speaking 与音视频理解。
 - **Voice Cloning: Comprehensive Survey** (2025), [pdf](https://arxiv.org/abs/2505.00579) - 语音克隆综述，覆盖术语体系、speaker adaptation、few-shot/zero-shot/multilingual 设定、评测指标与数据集。

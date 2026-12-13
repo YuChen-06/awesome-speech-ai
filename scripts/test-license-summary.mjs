@@ -35,7 +35,7 @@ test('escapes table separators', () => {
 
 test('formats each artifact status', () => {
   assert.equal(formatArtifact({ status: 'declared', terms: 'MIT' }), 'MIT');
-  assert.equal(formatArtifact({ status: 'restricted', terms: 'CC-BY-NC-4.0' }), 'CC-BY-NC-4.0');
+  assert.equal(formatArtifact({ status: 'restricted', terms: 'CC-BY-NC-4.0' }), 'CC-BY-NC-4.0 †');
   assert.equal(formatArtifact({ status: 'unclear' }), 'Unclear');
   assert.equal(formatArtifact({ status: 'explicit-unknown' }), 'Unknown upstream');
   assert.equal(formatArtifact({ status: 'not-reviewed' }), 'Not reviewed');
@@ -45,8 +45,8 @@ test('builds one row per catalog entry in order', () => {
   const { rows, evidenced } = summarize(entries, ledger);
   assert.equal(rows.length, 2);
   assert.equal(rows[0].code, 'MIT');
-  assert.equal(rows[0].weights, 'CC-BY-NC-4.0');
-  assert.equal(rows[0].access, 'Gated access');
+  assert.equal(rows[0].weights, 'CC-BY-NC-4.0 †');
+  assert.equal(rows[0].access, 'Gated access †');
   assert.equal(rows[1].data, 'CC-BY-4.0 \\| CC-BY-SA-4.0');
   assert.equal(evidenced, 6);
 });
@@ -59,6 +59,6 @@ test('renders a deterministic table with escaped titles', () => {
   const output = renderSummary(entries, ledger);
   assert.match(output, /^\| Entry \| Code \| Weights \| Data \| Access \|$/mu);
   assert.match(output, /Tool \\\| One/u);
-  assert.match(output, /687|2 entries/u);
+  assert.match(output, /The catalog has \*\*2 entries\*\*/u);
   assert.equal(output, renderSummary(entries, ledger));
 });
