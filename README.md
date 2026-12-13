@@ -34,7 +34,7 @@ The list includes public code, released weights, and research artifacts. Some en
 
 - [ESPnet](https://github.com/espnet/espnet) - End-to-end speech processing toolkit (ASR/TTS/translation/enhancement).
 - [FunASR](https://github.com/modelscope/FunASR) - End-to-end speech toolkit covering ASR, VAD, punctuation, diarization, and deployment workflows.
-- [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA speech AI framework (training + deployment for ASR/TTS/speaker).
+- [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA speech framework for training and deploying ASR, TTS, speaker, and speech-LLM models.
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) - PyTorch-based speech toolkit (ASR/speaker/enhancement/separation and more).
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) - Speech toolkit covering ASR/TTS/speaker/KWS with recipes and deployment tools.
 - [Izwi](https://github.com/izwi-ai/izwi) - Local speech toolkit for transcription, speaker diarization, and synthesis, with a self-hosted OpenAI-compatible API.
@@ -61,7 +61,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [StyleTTS 2](https://github.com/yl4579/StyleTTS2) - TTS implementation based on style diffusion + adversarial training.
 - [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) - Multi-speaker TTS reference implementation (slower inference).
 - [Amphion](https://github.com/open-mmlab/Amphion) - Audio/Music/Speech Generation toolkit with multiple TTS recipes and models.
-- [CosyVoice](https://github.com/QwenAudio/CosyVoice) - LLM-based multilingual/streaming TTS full-stack with training/inference/deployment.
+- [CosyVoice](https://github.com/QwenAudio/CosyVoice) - LLM-based TTS full-stack; Fun-CosyVoice 3.0 covers 9 languages and 18+ Chinese dialects with 150 ms bi-streaming plus training and deployment code.
 - [Parler-TTS](https://github.com/huggingface/parler-tts) - High-quality TTS with natural language prompting.
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) - Multilingual TTS library.
 - [Fish Speech](https://github.com/fishaudio/fish-speech) - Multilingual expressive TTS; current code and Drama 3 license files use custom community terms, while S2-Pro weights use a separate research license.
@@ -94,10 +94,10 @@ The list includes public code, released weights, and research artifacts. Some en
 
 ### TTS > Zero-Shot / Few-Shot
 
-- [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - Open-source TTS model with voice cloning and streaming/inference tooling.
+- [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - Open 0.6B/1.7B TTS series for 10 languages with voice cloning, natural-language voice design, and streaming inference.
 - [Zonos](https://github.com/Zyphra/Zonos) - Open multilingual TTS model with strong expressiveness.
 - [Index-TTS](https://github.com/index-tts/index-tts) - Controllable zero-shot TTS.
-- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - Tokenizer-free TTS with continuous space modeling, 5-second voice cloning.
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - Tokenizer-free TTS family; VoxCPM2 (2B) generates 48 kHz speech in 30 languages with voice design and controllable cloning from short references.
 - [GLM-TTS](https://github.com/zai-org/GLM-TTS) - Controllable/emotional zero-shot TTS with multi-reward RL, supports streaming.
 - [Sopro](https://github.com/samuel-vitorino/sopro) - Lightweight real-time TTS with zero-shot voice cloning.
 - [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - Zero-shot TTS model with 0.6B parameters and 23 languages (Apache-2.0 weights for this variant).
@@ -123,6 +123,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [WaveGlow](https://github.com/NVIDIA/waveglow) - NVIDIA's flow-based mel-spectrogram vocoder that generates audio in a single non-autoregressive network, with a 256-channel LJSpeech checkpoint (`waveglow_256channels.pt`) published from the README.
 - [WaveRNN](https://github.com/fatchord/WaveRNN) - PyTorch WaveRNN implementation from the DeepMind paper with a Tacotron front end; two LJSpeech pretrained models (WaveRNN with mixture-of-logistics output at 800k steps and Tacotron at 180k) ship in the repository's `pretrained/` folder.
 - [DiffWave](https://github.com/lmnt-com/diffwave) - LMNT's diffusion vocoder with a pip-installable package and a 31 MB 22.05 kHz LJSpeech checkpoint; the README reports a real-time factor of 0.87 for the released model.
+- [WaveGrad](https://github.com/lmnt-com/wavegrad) - Official WaveGrad diffusion vocoder with a 24 kHz pretrained checkpoint, CLI, and pip package (Apache-2.0 code; checkpoint terms are not separately stated).
 
 ### TTS > Low-Latency / Real-time
 
@@ -130,7 +131,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Kyutai delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) - Delayed Stream Modeling (DSM): unified framework for streaming STT/TTS.
 - [Kyutai unmute](https://github.com/kyutai-labs/unmute) - Voice interface layer adding listen/speak capabilities to text LLMs.
 - [LLMVoX](https://github.com/mbzuai-oryx/LLMVoX) - Autoregressive streaming TTS for LLM outputs with multi-queue generation and end-to-end latency as low as 300ms.
-- [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#moss-tts-realtime) - Multi-turn context-aware real-time streaming TTS for low-latency voice agents with incremental synthesis and 180 ms TTFB.
+- [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#mosstts-realtime) - Multi-turn context-aware real-time streaming TTS for low-latency voice agents with incremental synthesis and 180 ms TTFB.
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) - Low-latency streaming TTS library wrapping multiple local and cloud engines.
 - [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - Single-voice English streaming TTS with local CPU, GPU, and browser inference.
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - Single-voice Turkish TTS model with 7.6 million parameters and local CPU or browser inference.
@@ -233,7 +234,7 @@ The list includes public code, released weights, and research artifacts. Some en
 ### ASR > On-Device / Edge
 
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - C/C++ on-device Whisper inference with CPU/Metal support and real-time microphone examples.
-- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) - On-device speech AI toolkit for Apple Silicon with WhisperKit transcription, local streaming, and CoreML-based deployment.
+- [Argmax Open-Source SDK (WhisperKit)](https://github.com/argmaxinc/argmax-oss-swift) - On-device Apple Silicon SDK with WhisperKit transcription and streaming, SpeakerKit diarization, and TTSKit synthesis via CoreML.
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - On-device/offline/streaming ASR+TTS+VAD+enhancement all-in-one (ONNX runtime, no cloud needed).
 - [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) - On-device real-time ASR + VAD + TTS (ncnn-based, mobile-friendly, no cloud needed).
 - [Moonshine](https://github.com/moonshine-ai/moonshine) - Edge ASR models and tooling (MIT by default for ASR code and weights, with exceptions for certain legacy non-English non-streaming weights).
@@ -251,6 +252,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) - Compact C speech recognizer with recognition, live and align modes for constrained devices; v5.1.1 released 2026-06-06 (BSD-2-Clause).
 - [text-processing-rs](https://github.com/FluidInference/text-processing-rs) - Rust port of NVIDIA NeMo Text Processing for inverse text normalization and text normalization, with optional NeMo WFST grammars that reproduce NeMo output in en, de, es, fr, hi, ja and zh; v0.3.5 released 2026-12-12 (Apache-2.0).
 - [Buzz](https://github.com/chidiwilliams/buzz) - Offline desktop Whisper transcription app that exports SRT and VTT subtitles and supports live microphone input (v1.4.5, MIT).
+- [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Cross-platform voice-to-text app with local Parakeet or Whisper models, optional bring-your-own-key cloud models, and meeting transcription (MIT code).
+- [FluidVoice](https://github.com/altic-dev/FluidVoice) - Native macOS dictation app with on-device Fluid Speech Pro/Mini models, local transcript cleanup, and a searchable meeting record (GPL-3.0 code; Pro weights CC-BY-4.0).
 
 ### ASR > Multilingual
 
@@ -812,6 +815,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [VITA-1.5](https://github.com/VITA-MLLM/VITA) - Tencent's VITA-1.5 omni model for real-time vision and speech interaction: audio and image/video in, text and speech out, with speech produced by an end-to-end TTS module that takes LLM embeddings. Code and weights use custom VITA1.5 terms limited to academic, research and education use.
 - [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) - Mistral's 24B audio-text model built on Mistral Small 3: 32k context for audio up to 30 minutes, multilingual transcription/translation, audio QA and voice-triggered function calling. Audio in, text out only; weights are Apache-2.0.
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google's Gemma 3n E4B omni model accepts audio, image, video and text and returns text only, covering multilingual ASR and speech translation. Weights are gated and released under the Gemma Terms of Use.
+- [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - Omni-modal model with 560B parameters and 27B active, streaming speech generation, and low-latency audio-visual interaction (MIT code and weights).
 
 ### Speech LLM > Full-Duplex Dialogue Systems
 
@@ -821,7 +825,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [J-Moshi](https://github.com/nu-dialogue/j-moshi) - Japanese full-duplex spoken dialogue system.
 - [FLM-Audio](https://github.com/cofe-ai/flm-audio) - Native full-duplex audio-language model (listen/speak/internal monologue).
 - [FireRedChat](https://github.com/FireRedTeam/FireRedChat) - Fully self-hosted full-duplex voice interaction stack (ASR/TTS/turn-taking).
-- [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) - Self-hostable full-duplex speech-to-speech model family with real-time interruption and a shared 32B backbone (Apache-2.0 code and released family weights).
+- [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) - Self-hostable full-duplex speech-to-speech family; v2 is a 29B model that speaks while a parallel thinking stream reasons, with 4-bit, MLX, and GGUF builds (Apache-2.0 code and weights).
 - [Haru-122B-A10B-Preview / Haru-4B](https://github.com/higurashi-ai/Haru) - Multilingual full-duplex spoken-dialogue models with PyTorch, MLX, vLLM-Omni, and llama.cpp implementations; native 7.5 Hz full-duplex audio/text. The repository and listed releases use Apache-2.0; conversions and dependencies retain separate terms.
 - [RightNow Duplex v0](https://huggingface.co/RightNowAI/duplex-v0) - Apache-2.0 duplex layer for interruption-aware speech reasoning and turn-taking; it runs on Step-Audio R1.1 unchanged, which is a separate dependency.
 - [AmphionLive](https://github.com/AmphionTeam/AmphionLive) - Open full-duplex voice-agent stack with 0.6B to 9B speech models, the EmiliaDuplex dataset, and local harnesses for coding agents.

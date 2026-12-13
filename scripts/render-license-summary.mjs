@@ -23,15 +23,16 @@ export function summarize(entries, ledger) {
   for (const { title, url } of entries) {
     const record = byUrl.get(url);
     assert(record, `Missing ledger record for ${url}`);
-    const cells = ['code', 'weights', 'data'].map((kind) => {
-      const artifacts = record.artifacts.filter((artifact) => artifact.kind === kind);
-      assert(artifacts.length > 0, `Missing ${kind} record for ${url}`);
-      return artifacts.map(formatArtifact).join('; ');
-    });
-    const access = record.artifacts
-      .filter((artifact) => artifact.kind === 'access')
-      .map(formatArtifact)
-      .join('; ');
+    const renderKind = (artifacts) => {
+      assert(artifacts.length > 0, `Missing artifact record for ${url}`);
+      if (artifacts.length === 1) return formatArtifact(artifacts[0]);
+      return artifacts.map((artifact) => `${escapeCell(artifact.scope)}: ${formatArtifact(artifact)}`).join('; ');
+    };
+    const cells = ['code', 'weights', 'data'].map((kind) =>
+      renderKind(record.artifacts.filter((artifact) => artifact.kind === kind)),
+    );
+    const accessArtifacts = record.artifacts.filter((artifact) => artifact.kind === 'access');
+    const access = accessArtifacts.length > 0 ? renderKind(accessArtifacts) : '—';
     for (const artifact of record.artifacts) {
       if (artifact.status !== 'not-reviewed') evidenced++;
     }
@@ -41,7 +42,7 @@ export function summarize(entries, ledger) {
       code: cells[0],
       weights: cells[1],
       data: cells[2],
-      access: access || '—',
+      access,
     });
   }
 

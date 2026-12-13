@@ -37,6 +37,8 @@ release-pinned URL or record the Git blob ID alongside the checked file.
 | `unclear` | Sources conflict or do not establish final terms. See the note and evidence. |
 | `not-reviewed` | This audit did not check that artifact. No terms are inferred. |
 
+Tools that ship no weights of their own keep `weights: not-reviewed` with a scope such as “No model weights are released”. The schema does not use a separate `not-applicable` state, because absence is a scoped judgement rather than a license conclusion.
+
 Avoid assigning the repo license to converted weights, training datasets,
 voice packs, or hosted APIs. A download gate is an access condition, not an
 extra license conclusion. These are source checks, not local model tests or
