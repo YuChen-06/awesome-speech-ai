@@ -21459,7 +21459,7 @@
           "sources": [
             "https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM"
           ],
-          "note": "Hugging Face gated access (auto); accepting the model conditions is required."
+          "note": "Checkpoint card declares CC BY 4.0; no separate access gate was recorded at review time."
         },
         {
           "kind": "data",

@@ -255,7 +255,7 @@
 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) ![stars](https://img.shields.io/github/stars/dscripka/openWakeWord.svg?cacheSeconds=86400) - 唤醒词与短语检测框架，提供预训练模型并支持自定义训练（代码：Apache-2.0；随附权重：CC BY-NC-SA 4.0）。
 - [microWakeWord](https://github.com/kahrendt/microWakeWord) ![stars](https://img.shields.io/github/stars/kahrendt/microWakeWord.svg?cacheSeconds=86400) - 面向资源受限微控制器的端侧唤醒词训练工具，支持与 ESPHome 集成。
-- [Rustpotter](https://github.com/GiviMAD/rustpotter) ![stars](https://img.shields.io/github/stars/GiviMAD/rustpotter.svg?cacheSeconds=86400) - Rust 唤醒词检测库，支持与参考录音匹配，也可训练自定义神经网络分类器（上游 README 声明 Apache-2.0，仓库无独立许可证文件）。
+- [Rustpotter](https://github.com/GiviMAD/rustpotter) ![stars](https://img.shields.io/github/stars/GiviMAD/rustpotter.svg?cacheSeconds=86400) - Rust 唤醒词检测库，支持与参考录音匹配，也可训练自定义神经网络分类器（代码为 Apache-2.0）。
 - [ESP-SR](https://github.com/espressif/esp-sr) ![stars](https://img.shields.io/github/stars/espressif/esp-sr.svg?cacheSeconds=86400) - 乐鑫端侧语音框架，包含 WakeNet 唤醒词、MultiNet 命令词识别与 VADNet；ESP-SR 2.6.2 于 2026-11-11 发布到 ESP 组件仓库（ESPRESSIF MIT 许可，授权范围限定于乐鑫产品）。
 - [WeKws](https://github.com/wenet-e2e/wekws) ![stars](https://img.shields.io/github/stars/wenet-e2e/wekws.svg?cacheSeconds=86400) - WeNet 的端到端关键词唤醒工具包，面向 IoT 设备流式唤醒词检测，提供单唤醒词、多唤醒词、可定制与个性化配方（Apache-2.0）。
 
@@ -283,7 +283,7 @@
 - [WeSpeaker](https://github.com/wenet-e2e/wespeaker) ![stars](https://img.shields.io/github/stars/wenet-e2e/wespeaker.svg?cacheSeconds=86400) - 面向研究与生产的说话人验证、识别与分段工具箱。
 - [Resemblyzer](https://github.com/resemble-ai/Resemblyzer) ![stars](https://img.shields.io/github/stars/resemble-ai/Resemblyzer.svg?cacheSeconds=86400) - 提取说话人嵌入以比较与分析声音的 Python 库（上游自 2023 年起无新提交）。
 - [TitaNet-Large (NeMo)](https://huggingface.co/nvidia/speakerverification_en_titanet_large) - NVIDIA NeMo 的 TitaNet-Large 英文说话人嵌入检查点，用于说话人确认与说话人分段；模型卡列出 VoxCeleb、Fisher、Switchboard、LibriSpeech 与 SRE 训练数据（权重 CC BY 4.0）。
-- [WeSpeaker ResNet34 (pyannote)](https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM) - pyannote.audio 对 WeSpeaker wespeaker-voxceleb-resnet34-LM 说话人嵌入模型的封装，需 pyannote.audio 3.1+，可用于余弦距离说话人比对（权重 CC BY 4.0，HF 需接受访问条件）。
+- [WeSpeaker ResNet34 (pyannote)](https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM) - pyannote.audio 对 WeSpeaker wespeaker-voxceleb-resnet34-LM 说话人嵌入模型的封装，需 pyannote.audio 3.1+，可用于余弦距离说话人比对（权重 CC BY 4.0）。
 - [ReDimNet2](https://github.com/PalabraAI/redimnet2) ![stars](https://img.shields.io/github/stars/PalabraAI/redimnet2.svg?cacheSeconds=86400) - ReDimNet2 说话人确认官方实现，v1.0.0 GitHub Release 提供 B0–B6 预训练检查点；在 ReDimNet 基础上加入时间池化维度重塑（代码 MIT）。
 
 ### ASR > 服务端/部署工具
@@ -1020,7 +1020,7 @@
 - **SpeechR** (2025), Yang et al. [pdf](https://arxiv.org/abs/2508.02018) - 面向大音频语言模型的语音推理基准，覆盖事实检索、程序推理与规范判断。
 - **WildSpeech-Bench** (2025), Zhang et al. [pdf](https://arxiv.org/abs/2506.21875) - 面向端到端 Speech LLM 的真实场景评测基准，以 query-aware 方法覆盖多类语音特有现象与真实聊天任务。
 - **VoxEval** (2025), Huang et al. [pdf](https://arxiv.org/abs/2501.04962) [code](https://github.com/dreamtheater123/VoxEval) - Spoken LM 评测基准（SpeechQA）。
-- **SLAM-LLM** (2025), Chen et al. [pdf](https://arxiv.org/abs/2601.09385) [code](https://github.com/X-LANCE/SLAM-LLM) - 语音/语言/音频/音乐多模态 LLM 训练框架。
+- **SLAM-LLM** (2026), Chen et al. [pdf](https://arxiv.org/abs/2601.09385) [code](https://github.com/X-LANCE/SLAM-LLM) - 语音/语言/音频/音乐多模态 LLM 训练框架。
 - **SALMONN-omni** (2025), Bytedance [pdf](https://arxiv.org/html/2505.17060v1) - 单模型全双工 Speech LLM（无需 codec 注入）。
 - **SpiRit-LM** (2025), TACL, Hassid et al. [pdf](https://arxiv.org/abs/2402.05755) [code](https://github.com/facebookresearch/spiritlm) - 语音与文本 token 交错训练的 SpeechLM。
 - **VoiceBench** (2024), Wang et al. [pdf](https://arxiv.org/abs/2410.17196) [code](https://github.com/MatthewCYM/VoiceBench) - LLM 语音助手评测基准。
