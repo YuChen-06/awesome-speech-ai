@@ -9,6 +9,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 ### Foundation Models & Frameworks
 
 - [fairseq](https://github.com/facebookresearch/fairseq) - Sequence modeling toolkit that includes common speech SSL implementations (e.g., wav2vec 2.0 / HuBERT).
+- [UniSpeech](https://github.com/microsoft/UniSpeech) - Microsoft speech SSL research codebase (UniSpeech / UniSpeech-SAT); archived upstream in 2024.
 
 ### Text-to-Speech (TTS)
 
@@ -24,14 +25,20 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [DTLN-aec](https://github.com/shiguredo/dtln-aec) - Deep-learning-based AEC for browser usage.
 
+### Automatic Speech Recognition (ASR)
+
+- [stable-ts](https://github.com/jianfch/stable-ts) - Whisper alignment and timestamp toolkit; archived upstream in 2026.
+
 ### Audio Engineering Tools
 
 - [WavAugment](https://github.com/facebookresearch/WavAugment) - Meta time-domain audio and speech data augmentation library built on PyTorch and libsox.
+- [REAPER](https://github.com/google/REAPER) - Speech analysis tool for glottal closure instants, voicing state, and fundamental frequency; archived upstream.
 
 ### Datasets & Benchmarks
 
 - [Libri-Light](https://github.com/facebookresearch/libri-light) - Large-scale unlabeled English speech dataset for self-supervised learning.
 - [VoxPopuli](https://github.com/facebookresearch/voxpopuli) - Multilingual speech corpus from European Parliament recordings for ASR/ST research.
+- [SCTK](https://github.com/usnistgov/SCTK) - NIST scoring toolkit (`sclite`, `asclite`, `rover`) for ASR hypothesis scoring; archived upstream.
 
 ## 简体中文
 
@@ -40,6 +47,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 ### 语音基础模型与框架
 
 - [fairseq](https://github.com/facebookresearch/fairseq) - 序列建模工具箱，包含常用语音 SSL 实现（如 wav2vec 2.0 / HuBERT）。
+- [UniSpeech](https://github.com/microsoft/UniSpeech) - 微软语音自监督研究代码库（UniSpeech / UniSpeech-SAT）；上游已于 2024 年归档。
 
 ### 文本转语音 TTS
 
@@ -55,11 +63,17 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [DTLN-aec](https://github.com/shiguredo/dtln-aec) - 基于深度学习的 AEC（浏览器端用例）。
 
+### 自动语音识别 ASR
+
+- [stable-ts](https://github.com/jianfch/stable-ts) - Whisper 对齐与时间戳工具；上游已于 2026 年归档。
+
 ### 音频工程与开发工具
 
 - [WavAugment](https://github.com/facebookresearch/WavAugment) - Meta 时域音频/语音数据增强库，基于 PyTorch 与 libsox。
+- [REAPER](https://github.com/google/REAPER) - 用于估计声门闭合时刻、清浊音状态和基频的语音分析工具；上游已归档。
 
 ### 数据集与评测基准
 
 - [Libri-Light](https://github.com/facebookresearch/libri-light) - 大规模未标注英语语音数据集，常用于自监督预训练。
 - [VoxPopuli](https://github.com/facebookresearch/voxpopuli) - 多语种语音语料（欧盟议会录音），常用于 ASR/语音翻译研究。
+- [SCTK](https://github.com/usnistgov/SCTK) - NIST 评分工具集（`sclite`、`asclite`、`rover`），用于 ASR 假设转写评分；上游已归档。

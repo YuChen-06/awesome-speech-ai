@@ -19,6 +19,8 @@ Use badges only for GitHub repositories, not papers, websites, or model and data
 
 Make additions, removals, and moves in both READMEs together. Keep their section order and primary URLs aligned. Discuss a new section in an issue first; then update both headings, the Contents lists for level-two sections, and `zhToCanonical` in [the structure check](scripts/check-readme-structure.mjs).
 
+Paper entries keep the English title, year, authors, and `pdf`/`code` links in both files; only the description is translated. Run `npm run check:papers` after editing a paper list.
+
 ## Check the PR
 
 ```sh
