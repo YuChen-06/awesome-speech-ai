@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **715 entries**, with **1467** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **717 entries**, with **1470** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -311,6 +311,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [MeanVC2](https://github.com/ASLP-lab/MeanVC2) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) | MIT (inference), Apache-2.0 (training) † | MIT | Not reviewed | — |
 | [kNN-VC](https://github.com/bshall/knn-vc) | MIT | Unclear | Not reviewed | — |
+| [FreeVC](https://github.com/OlaWod/FreeVC) | MIT | Unclear | Not reviewed | — |
 | [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | MIT | MIT | Not reviewed | — |
 | [MetaVoice-1B](https://github.com/metavoiceio/metavoice-src) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) | Apache-2.0 | Unclear | Not reviewed | — |
@@ -545,6 +546,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [ST-CMDS](https://www.openslr.org/38) | Not reviewed | Not reviewed | CC-BY-NC-ND-4.0 † | — |
 | [JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) | Not reviewed | Not reviewed | JSUT audio: Research and personal use; commercial use by publisher contact; redistribution limited †; JSUT text components: Unclear | — |
 | [JVS Corpus](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) | Not reviewed | Not reviewed | JVS audio: Publisher-specific research and personal-use terms; commercial use by contact †; JVS text and parallel transcript sources: Unclear | — |
+| [Primewords Chinese Corpus Set 1](https://www.openslr.org/47) | Not reviewed | Not reviewed | CC-BY-NC-ND-4.0 † | — |
 | [DNS Challenge](https://github.com/microsoft/DNS-Challenge) | MIT | Not reviewed | Original source-specific terms † | — |
 | [AEC Challenge](https://github.com/microsoft/AEC-Challenge) | MIT | Not reviewed | Named clean-speech and noise inputs covered by AEC's component notice: Original source-specific terms †; Independently downloaded AEC challenge archives beyond the listed inputs: Unclear | — |
 | [Clarity Enhancement Challenge (CEC)](https://claritychallenge.org/docs/cec3/cec3_intro) | MIT | Not reviewed | Official CEC3 Zenodo Task 1, Task 2 and Task 3 deposits: CC-BY-4.0; Other CEC3 archive versions and evaluation materials: Unclear | — |

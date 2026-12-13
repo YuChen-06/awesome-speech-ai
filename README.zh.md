@@ -406,6 +406,7 @@
 - [MeanVC2](https://github.com/ASLP-lab/MeanVC2) - 基于条件流匹配的流式零样本声音转换，报告 40 ms 分块下 110 ms 端到端延迟，参数量 18M。
 - [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) - 面向说话人匿名化的实时流式声音转换，以参考语音为条件，公开训练代码与检查点。
 - [kNN-VC](https://github.com/bshall/knn-vc) - 无需训练的任意到任意声音转换：将 WavLM 特征匹配到目标说话人帧，再用 HiFi-GAN 重合成；GitHub Releases 提供三个检查点（代码 MIT）。
+- [FreeVC](https://github.com/OlaWod/FreeVC) - 无需文本的单样本声音转换：使用 WavLM 内容特征与 VITS 风格解码器，提供训练代码与单独托管的预训练检查点（代码 MIT）。
 
 ### Voice Cloning > 少样本微调
 
@@ -708,6 +709,7 @@
 - [ST-CMDS](https://www.openslr.org/38) - 含 855 名说话人、102,600 条普通话语音的语料，以 CC BY-NC-ND 4.0 发布，仅限非商业使用。
 - [JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - 约 10 小时的日语单说话人 TTS 语料；音频限研究与个人使用，商业使用需另行联系，文本组件另有条款。
 - [JVS Corpus](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 约 30 小时的日语多说话人语料，含 100 名专业说话人的普通、耳语与假声语音；音频与文本条款分开。
+- [Primewords Chinese Corpus Set 1](https://www.openslr.org/47) - 上海 Primewords 发布的 100 小时普通话朗读语音及转写，采用 CC BY-NC-ND 4.0 许可。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -1120,6 +1122,7 @@
 - **AUTOVC: Zero-Shot Voice Style Transfer with Only Autoencoder Loss** (2019), Qian et al. [pdf](https://arxiv.org/abs/1905.05879) [code](https://github.com/auspicious3000/autovc) - 基于自编码器的任意到任意声音转换：通过瓶颈层与预训练说话人编码器分离内容与音色，无需平行数据。
 - **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - 基于 StarGAN 的多对多声音转换：多个说话人对共享一个生成器，并以目标说话人属性为条件。
 - **Voice Conversion With Just Nearest Neighbors** (2023), Baas et al. [pdf](https://arxiv.org/abs/2305.18975) [code](https://github.com/bshall/knn-vc) - 无需训练的声音转换：用目标说话人的最近邻帧替换源语音的 WavLM 特征，再用 HiFi-GAN 声码器重合成。
+- **FreeVC: Towards High-Quality Text-Free One-Shot Voice Conversion** (2023), Li et al. [pdf](https://arxiv.org/abs/2210.15418) [code](https://github.com/OlaWod/FreeVC) - 无需文本标注的单样本声音转换，结合 WavLM 内容特征、VITS 解码器与数据增强策略。
 
 </details>
 
