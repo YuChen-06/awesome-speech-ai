@@ -691,7 +691,7 @@
 - [Multilingual TEDx](https://www.openslr.org/100/) - 八种源语言的 TEDx 演讲，句子级对齐转写与目标语言译文，提供多向平行开发/测试集用于 ASR 与语音翻译（CC BY-NC-ND 4.0）。
 - [VoxLingua107](https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/) - 覆盖 107 种语言、共 6,628 小时的 YouTube 自动采集语音，用于语种识别，另含 33 种语言、1,609 条经志愿者核验的开发集。
 - [VoxBlink2](https://voxblink2.github.io/) - 约 1,000 万条标注语音、11 万余名真实场景说话人（项目页称约 1.6 万小时），并提供开集说话人识别基准；仅发布 YouTube 链接、时间戳与标签。
-- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) - 基于 Common Voice 与 CoVoST 2 的 21 语种到英语语音翻译语料，提供统一音色（CVSS-C）与音色迁移（CVSS-T）两种目标语音，各约 1,900 小时，采用 CC BY 4.0 许可。
+- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) - 基于 Common Voice 与 CoVoST 2 的 21 语种到英语语音翻译语料（仓库已归档，语料仍可用），提供统一音色（CVSS-C）与音色迁移（CVSS-T）两种目标语音，各约 1,900 小时，采用 CC BY 4.0 许可。
 - [Europarl-ST](https://www.mllp.upv.es/europarl-st/) - 2008–2012 年欧洲议会辩论，覆盖九种语言、72 个语音翻译方向；v1.1 新增罗马尼亚语、波兰语、荷兰语以及 train-noisy 数据集。
 - [The People's Speech](https://huggingface.co/datasets/MLCommons/peoples_speech) - 三万小时英文对话语音语料，自带转写文本，以 CC BY-SA（含 CC BY 子集）许可允许学术与商业使用。
 - [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) - 5,000 小时专业转写的英文财报电话会议语音，转写为完整格式化文本（含大小写与标点），需接受 Kensho 条款、限非商业使用。
