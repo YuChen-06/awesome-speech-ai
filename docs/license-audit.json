@@ -2752,7 +2752,7 @@
       ]
     },
     {
-      "url": "https://github.com/kahrendt/microWakeWord",
+      "url": "https://github.com/OHF-Voice/micro-wake-word",
       "checkedOn": "2026-12-04",
       "artifacts": [
         {
@@ -2761,8 +2761,9 @@
           "scope": "Upstream repository source",
           "terms": "Apache-2.0",
           "sources": [
-            "https://github.com/kahrendt/microWakeWord/blob/main/LICENSE"
-          ]
+            "https://github.com/OHF-Voice/micro-wake-word/blob/main/LICENSE"
+          ],
+          "note": "Canonical Open Home Foundation repository; the previously linked repository was a fork."
         },
         {
           "kind": "weights",
@@ -24720,14 +24721,15 @@
           "sources": [
             "https://github.com/google-research-datasets/cvss"
           ],
-          "note": "Repository licence recorded for the preparation code and manifests."
+          "note": "Repository licence recorded for the preparation code and manifests. Upstream repository is archived; the published corpus and manifests remain available."
         },
         {
           "kind": "weights",
           "status": "not-reviewed",
           "scope": "No corpus-specific model weights",
           "terms": null,
-          "sources": []
+          "sources": [],
+          "note": "Upstream repository is archived; the published corpus and manifests remain available."
         },
         {
           "kind": "data",
@@ -24737,7 +24739,8 @@
           "sources": [
             "https://github.com/google-research-datasets/cvss",
             "https://arxiv.org/abs/2201.03713"
-          ]
+          ],
+          "note": "Upstream repository is archived; the published corpus and manifests remain available."
         }
       ]
     },

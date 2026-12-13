@@ -236,7 +236,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [@ricky0123/vad](https://github.com/ricky0123/vad) | ISC | MIT | Not reviewed | — |
 | [auditok](https://github.com/amsehili/auditok) | MIT | Not reviewed | Not reviewed | — |
 | [openWakeWord](https://github.com/dscripka/openWakeWord) | Apache-2.0 | CC-BY-NC-SA-4.0 † | Not reviewed | — |
-| [microWakeWord](https://github.com/kahrendt/microWakeWord) | Apache-2.0 | Not reviewed | CC-BY-NC-4.0 † | — |
+| [microWakeWord](https://github.com/OHF-Voice/micro-wake-word) | Apache-2.0 | Not reviewed | CC-BY-NC-4.0 † | — |
 | [Rustpotter](https://github.com/GiviMAD/rustpotter) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [ESP-SR](https://github.com/espressif/esp-sr) | ESPRESSIF MIT License (custom MIT variant; grant scoped to use on Espressif products) † | ESPRESSIF MIT License (repository license; no separate model license found) † | Not reviewed | — |
 | [WeKws](https://github.com/wenet-e2e/wekws) | Apache-2.0 | Not reviewed | Not reviewed | — |
