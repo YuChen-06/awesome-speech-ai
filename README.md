@@ -32,6 +32,7 @@
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) ![stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleSpeech.svg?cacheSeconds=86400) - Speech toolkit covering ASR/TTS/speaker/KWS with recipes and deployment tools.
 - [Izwi](https://github.com/izwi-ai/izwi) ![stars](https://img.shields.io/github/stars/izwi-ai/izwi.svg?cacheSeconds=86400) - Local speech toolkit for transcription, speaker diarization, and synthesis, with a self-hosted OpenAI-compatible API.
 - [audio.cpp](https://github.com/0xShug0/audio.cpp) ![stars](https://img.shields.io/github/stars/0xShug0/audio.cpp.svg?cacheSeconds=86400) - C++ and ggml runtime for local speech recognition, synthesis, and voice activity detection (Apache-2.0 code; model terms vary).
+- [SLAM-LLM](https://github.com/X-LANCE/SLAM-LLM) ![stars](https://img.shields.io/github/stars/X-LANCE/SLAM-LLM.svg?cacheSeconds=86400) - Training and inference framework for speech, audio, and music LLMs with recipes for ASR, speech translation, and speech-to-speech models.
 
 ### Self-supervised Pretraining
 
@@ -72,6 +73,7 @@
 - [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) ![stars](https://img.shields.io/github/stars/lowkeytea/scyllasband.svg?cacheSeconds=86400) - Controllable local speech synthesis model with 14 preset voices, multilingual speech, and score-driven English singing.
 - [tiny-voca](https://github.com/n4ze3m/tiny-voca) ![stars](https://img.shields.io/github/stars/n4ze3m/tiny-voca.svg?cacheSeconds=86400) - Compact 4.5M-parameter American English TTS with two synthetic voices, CPU/browser inference, and a published training recipe.
 - [MagpieTTS Multilingual 357M](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) - NVIDIA speech synthesis model with 12 languages, five preset voices, and long-form generation (NVIDIA Open Model License weights).
+- [FireRedTTS3](https://github.com/FireRedTeam/FireRedTTS3) ![stars](https://img.shields.io/github/stars/FireRedTeam/FireRedTTS3.svg?cacheSeconds=86400) - Unified speech generation and editing model with zero-shot cloning across 24 languages and 21 Chinese dialects plus instruction-guided voice design.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -83,6 +85,7 @@
 - [Sopro](https://github.com/samuel-vitorino/sopro) ![stars](https://img.shields.io/github/stars/samuel-vitorino/sopro.svg?cacheSeconds=86400) - Lightweight real-time TTS with zero-shot voice cloning.
 - [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - Zero-shot TTS model with 0.6B parameters and 23 languages (Apache-2.0 weights for this variant).
 - [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) ![stars](https://img.shields.io/github/stars/zeroweight-ai/ZeroTTS.svg?cacheSeconds=86400) - Vietnamese zero-shot TTS with streaming ONNX inference on CPU.
+- [VoiceCraft](https://github.com/jasonppy/VoiceCraft) ![stars](https://img.shields.io/github/stars/jasonppy/VoiceCraft.svg?cacheSeconds=86400) - Token-infilling codec language model for zero-shot speech editing and TTS; code is CC BY-NC-SA 4.0 and released weights use the non-commercial Coqui Public Model License.
 
 ### TTS > Diffusion / Flow Matching Methods
 
@@ -255,6 +258,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Transcribe-Diarize.svg?cacheSeconds=86400) - Joint long-form multilingual transcription and speaker diarization with timestamps (Apache-2.0 code and weights).
 - [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/Pandemonium.svg?cacheSeconds=86400) - Takes an English meeting recording and supplied speaker intervals; returns timestamped text per speaker (CC BY 4.0 weights).
 - [VBx](https://github.com/BUTSpeechFIT/VBx) ![stars](https://img.shields.io/github/stars/BUTSpeechFIT/VBx.svg?cacheSeconds=86400) - Reference speaker diarization implementation that clusters speaker x-vectors with a variational Bayesian hidden Markov model (Apache-2.0 code).
+- [Sommelier](https://github.com/naver-ai/sommelier) ![stars](https://img.shields.io/github/stars/naver-ai/sommelier.svg?cacheSeconds=86400) - Podcast and meeting pipeline combining Sortformer diarization, Whisper-family ASR with ROVER voting, and Demucs-based background music removal.
 
 ### ASR > Speaker Verification / Recognition
 
@@ -295,6 +299,7 @@ For multilingual ASR foundation models, see Whisper and Vosk above.
 - [lhotse](https://github.com/lhotse-speech/lhotse) ![stars](https://img.shields.io/github/stars/lhotse-speech/lhotse.svg?cacheSeconds=86400) - Speech data preparation toolkit with manifests, CutSet abstractions, dataset recipes, and sampling utilities for ASR training.
 - [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Curator.svg?cacheSeconds=86400) - Scalable speech data curation pipelines for transcription, filtering, and preparing training manifests.
 - [pyctcdecode](https://github.com/kensho-technologies/pyctcdecode) ![stars](https://img.shields.io/github/stars/kensho-technologies/pyctcdecode.svg?cacheSeconds=86400) - Python CTC beam-search decoder with KenLM integration and hotword boosting.
+- [kaldifst](https://github.com/k2-fsa/kaldifst) ![stars](https://img.shields.io/github/stars/k2-fsa/kaldifst.svg?cacheSeconds=86400) - Python bindings for OpenFST and Kaldi FST extensions, used to build decoding graphs and read Kaldi ark/scp files.
 
 ## Voice Cloning
 
@@ -403,6 +408,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [IEMOCAP](https://sail.usc.edu/iemocap/) - Interactive Emotional Dyadic Motion Capture database (USC SAIL): 12-hour multimodal benchmark for categorical emotion recognition.
 - [RAVDESS](https://zenodo.org/records/1188976) - Audiovisual dataset of emotional speech and song from 24 actors, with eight categories for speech including neutral (CC BY-NC-SA 4.0).
 - [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) - Crowd-sourced Emotional Multimodal Actors Dataset: 7,442 clips from 91 actors with 6 emotions and crowd-validated labels.
+- [MERaLiON-SER-v1](https://huggingface.co/MERaLiON/MERaLiON-SER-v1) - 309M-parameter multilingual SER model that predicts seven categorical emotions plus valence, arousal, and dominance.
 
 ## Audio Engineering Tools
 
@@ -538,6 +544,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [LibriTTS-R](https://www.openslr.org/141) - Restored 24 kHz audio for the 585-hour multi-speaker English LibriTTS corpus, preserving its original utterances and texts (CC BY 4.0).
 - [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) - Transcribed ASR corpus spanning eight Arabic dialects with dialect and code-switching annotations (CC BY-NC-ND 4.0).
 - [GTSinger](https://huggingface.co/datasets/GTSinger/GTSinger) - Multilingual singing corpus with music scores, paired speech, and phoneme-level labels for six singing techniques (CC BY-NC-SA 4.0).
+- [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) - 55.8k-hour two-channel dialogue corpus for full-duplex speech models across ten languages, with gated access.
+- [DuplexChat](https://github.com/sarulab-speech/DuplexChat) ![stars](https://img.shields.io/github/stars/sarulab-speech/DuplexChat.svg?cacheSeconds=86400) - Bilingual Japanese-English two-speaker full-duplex dialogue corpus distributed as reconstruction metadata; source audio is not redistributed.
+- [VoxConverse](https://github.com/joonson/voxconverse) ![stars](https://img.shields.io/github/stars/joonson/voxconverse.svg?cacheSeconds=86400) - Audio-visual speaker-diarization dataset of over 50 hours of YouTube multispeaker clips with RTTM annotations (CC BY 4.0).
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -653,6 +662,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [LLaMA-Omni2](https://github.com/ictnlp/LLaMA-Omni2) ![stars](https://img.shields.io/github/stars/ictnlp/LLaMA-Omni2.svg?cacheSeconds=86400) - Modular LLM-based real-time spoken chatbot with autoregressive streaming speech synthesis; models are research-only.
 - [VITA-Audio](https://github.com/VITA-MLLM/VITA-Audio) ![stars](https://img.shields.io/github/stars/VITA-MLLM/VITA-Audio.svg?cacheSeconds=86400) - Fast interleaved cross-modal token generation for low-latency speech LLMs (NeurIPS 2025).
 - [LFM3-Audio-2B](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - Audio-language model for multilingual transcription, synthesis, and translation; live ASR and conversational voice are English-only (LFM Open License v1.0).
+- [Westlake-Omni](https://github.com/xinchen-ai/Westlake-Omni) ![stars](https://img.shields.io/github/stars/xinchen-ai/Westlake-Omni.svg?cacheSeconds=86400) - Chinese emotional speech-interaction model with unified discrete speech and text tokens that emits text and speech together.
+- [Phi-4-multimodal-instruct](https://huggingface.co/microsoft/Phi-4-multimodal-instruct) - Microsoft multimodal model that accepts speech and images and returns text, covering multilingual ASR, speech translation, and speech summarization.
+- [MERaLiON-3-10B](https://huggingface.co/MERaLiON/MERaLiON-3-10B) - A*STAR speech-text LLM for ASR, speech translation, and paralinguistic question answering in English, Chinese, and five Southeast Asian languages, under a gated public licence.
 
 ### Speech LLM > Full-Duplex Dialogue Systems
 
@@ -665,6 +677,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) ![stars](https://img.shields.io/github/stars/adventists-ai/sophon-realtime.svg?cacheSeconds=86400) - Self-hostable full-duplex speech-to-speech model family with real-time interruption and a shared 32B backbone (Apache-2.0 code and released family weights).
 - [Haru-122B-A10B-Preview / Haru-4B](https://github.com/higurashi-ai/Haru) ![stars](https://img.shields.io/github/stars/higurashi-ai/Haru.svg?cacheSeconds=86400) - Multilingual full-duplex spoken-dialogue models with PyTorch, MLX, vLLM-Omni, and llama.cpp implementations; native 7.5 Hz full-duplex audio/text. The repository and listed releases use Apache-2.0; conversions and dependencies retain separate terms.
 - [RightNow Duplex v0](https://huggingface.co/RightNowAI/duplex-v0) - Apache-2.0 duplex layer for interruption-aware speech reasoning and turn-taking; it runs on Step-Audio R1.1 unchanged, which is a separate dependency.
+- [AmphionLive](https://github.com/AmphionTeam/AmphionLive) ![stars](https://img.shields.io/github/stars/AmphionTeam/AmphionLive.svg?cacheSeconds=86400) - Open full-duplex voice-agent stack with 0.6B to 9B speech models, the EmiliaDuplex dataset, and local harnesses for coding agents.
+- [hertz-dev](https://github.com/Standard-Intelligence/hertz-dev) ![stars](https://img.shields.io/github/stars/Standard-Intelligence/hertz-dev.svg?cacheSeconds=86400) - Open base model for full-duplex conversational audio with streaming microphone and WebRTC inference clients.
 
 ### Speech LLM > Real-time Processing Frameworks
 
@@ -695,6 +709,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) ![stars](https://img.shields.io/github/stars/DanielLin94144/Full-Duplex-Bench.svg?cacheSeconds=86400) - Turn-taking/interruption/overlap evaluation benchmark for full-duplex dialogue.
 - [wavekat-turn](https://github.com/wavekat/wavekat-turn) ![stars](https://img.shields.io/github/stars/wavekat/wavekat-turn.svg?cacheSeconds=86400) - Rust end-of-turn detection library with a unified interface for audio and transcript backends.
 - [Easy Turn](https://github.com/ASLP-lab/Easy-Turn) ![stars](https://img.shields.io/github/stars/ASLP-lab/Easy-Turn.svg?cacheSeconds=86400) - Acoustic and linguistic turn detector that distinguishes completed and unfinished turns, backchannels, and requests to wait.
+- [DuplexGen](https://github.com/duplexgen/duplexgen-code) ![stars](https://img.shields.io/github/stars/duplexgen/duplexgen-code.svg?cacheSeconds=86400) - EMNLP 2026 pipeline that synthesizes human-AI turn-taking dialogues, from spoken-style rewriting to interruption-slot prediction and two-channel TTS.
 
 ### Speech LLM > Resource Aggregations
 
