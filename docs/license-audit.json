@@ -25458,13 +25458,13 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "asr-ja-bench evaluation benchmark",
-          "terms": null,
+          "terms": "Per-subset terms (dataset card licence: other)",
           "sources": [
             "https://huggingface.co/datasets/third-intelligence/asr-ja-bench"
           ],
-          "note": "The linked benchmark card was not reviewed for its own terms."
+          "note": "The benchmark card declares per-subset terms rather than one corpus-wide licence."
         }
       ]
     },
