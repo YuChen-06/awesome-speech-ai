@@ -5,7 +5,7 @@ const entryPattern = /^- \[([^\]]+)\]\((https?:\/\/[^)]+)\)/;
 
 const archived = await readFile('docs/archived.md', 'utf8');
 const archivedUrls = new Set(
-  archived.split(/\r?\n/).map((line) => line.match(entryPattern)?.[2]?.trim().toLowerCase()).filter(Boolean),
+  archived.split(/\r?\n/).map((line) => line.match(entryPattern)?.[2]?.trim().toLowerCase().replace(/#.*$/u, '').replace(/\/+$/u, '')).filter(Boolean),
 );
 
 for (const file of files) {

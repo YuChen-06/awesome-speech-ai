@@ -11,7 +11,8 @@ export function formatArtifact(artifact) {
   if (artifact.status === 'not-reviewed') return 'Not reviewed';
   if (artifact.status === 'unclear') return 'Unclear';
   if (artifact.status === 'explicit-unknown') return 'Unknown upstream';
-  return artifact.terms ? escapeCell(artifact.terms) : 'Unclear';
+  const terms = artifact.terms ? escapeCell(artifact.terms) : 'Unclear';
+  return artifact.status === 'restricted' ? `${terms} †` : terms;
 }
 
 export function summarize(entries, ledger) {
@@ -56,7 +57,7 @@ export function renderSummary(entries, ledger) {
     '',
     `The catalog has **${rows.length} entries**, with **${evidenced}** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.`,
     '',
-    '`Declared` and `restricted` cells show the recorded terms. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.',
+    'Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.',
     '',
     '| Entry | Code | Weights | Data | Access |',
     '| --- | --- | --- | --- | --- |',
@@ -96,6 +97,6 @@ async function main() {
   console.log(`Wrote ${outputPath}: ${parseCatalog(readme).length} entries.`);
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   await main();
 }
