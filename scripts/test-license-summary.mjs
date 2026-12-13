@@ -17,7 +17,8 @@ const ledger = {
       url: 'https://example.com/tool-two',
       artifacts: [
         { kind: 'code', status: 'unclear', terms: null },
-        { kind: 'weights', status: 'explicit-unknown', terms: null },
+        { kind: 'weights', status: 'explicit-unknown', terms: null, scope: 'base' },
+        { kind: 'weights', status: 'restricted', terms: 'CC-BY-NC-4.0', scope: 'large' },
         { kind: 'data', status: 'declared', terms: 'CC-BY-4.0 | CC-BY-SA-4.0' },
       ],
     },
@@ -47,8 +48,9 @@ test('builds one row per catalog entry in order', () => {
   assert.equal(rows[0].code, 'MIT');
   assert.equal(rows[0].weights, 'CC-BY-NC-4.0 †');
   assert.equal(rows[0].access, 'Gated access †');
+  assert.equal(rows[1].weights, 'base: Unknown upstream; large: CC-BY-NC-4.0 †');
   assert.equal(rows[1].data, 'CC-BY-4.0 \\| CC-BY-SA-4.0');
-  assert.equal(evidenced, 6);
+  assert.equal(evidenced, 7);
 });
 
 test('fails when a catalog entry has no ledger record', () => {

@@ -34,7 +34,7 @@
 
 - [ESPnet](https://github.com/espnet/espnet) - 端到端语音处理工具箱（ASR/TTS/翻译/增强）。
 - [FunASR](https://github.com/modelscope/FunASR) - 端到端语音工具箱，覆盖 ASR、VAD、标点恢复、说话人分段与部署流程。
-- [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA Speech AI 框架（训练+部署：ASR/TTS/说话人等）。
+- [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA 语音框架，覆盖 ASR、TTS、说话人与语音大模型的训练和部署。
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) - 基于 PyTorch 的语音工具箱（ASR/说话人/增强/分离等）。
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) - 语音工具箱，覆盖 ASR/TTS/说话人/KWS，提供 recipes 与部署工具。
 - [Izwi](https://github.com/izwi-ai/izwi) - 本地语音工具箱，支持转写、说话人分段和语音合成，并提供可自托管的 OpenAI 兼容 API。
@@ -61,7 +61,7 @@
 - [StyleTTS 2](https://github.com/yl4579/StyleTTS2) - 基于 style diffusion + adversarial training 的 TTS 实现。
 - [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) - 多说话人 TTS 参考实现（推理速度相对较慢）。
 - [Amphion](https://github.com/open-mmlab/Amphion) - 音频/音乐/语音生成工具箱，含多种 TTS 配方和模型。
-- [CosyVoice](https://github.com/QwenAudio/CosyVoice) - 基于 LLM 的多语言/流式 TTS 全栈（训练/推理/部署）。
+- [CosyVoice](https://github.com/QwenAudio/CosyVoice) - 基于 LLM 的 TTS 全栈；Fun-CosyVoice 3.0 覆盖 9 种语言和 18 种以上中文方言，支持 150 ms 双向流式，并提供训练与部署代码。
 - [Parler-TTS](https://github.com/huggingface/parler-tts) - 自然语言提示控制的 TTS 实现。
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) - 多语言 TTS 库。
 - [Fish Speech](https://github.com/fishaudio/fish-speech) - 多语言表现力语音合成工具；当前代码和 Drama 3 权重的许可文件是自定义社区协议，S2-Pro 权重另用研究协议。
@@ -94,10 +94,10 @@
 
 ### TTS > 零样本/少样本
 
-- [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - 开源 TTS 模型，支持语音克隆与流式/推理工具链.
+- [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - 开源 0.6B/1.7B TTS 系列，覆盖 10 种语言，支持语音克隆、自然语言音色设计与流式推理。
 - [Zonos](https://github.com/Zyphra/Zonos) - 开源多语言 TTS，表现力强。
 - [Index-TTS](https://github.com/index-tts/index-tts) - 工业级可控零样本 TTS。
-- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - 无 tokenizer TTS：连续空间建模，5 秒语音克隆.
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - 无 tokenizer 的 TTS 系列；VoxCPM2（2B）支持 30 种语言、48 kHz 输出、音色设计与短参考可控克隆。
 - [GLM-TTS](https://github.com/zai-org/GLM-TTS) - 可控/情感表达零样本 TTS（多奖励 RL），支持流式推理.
 - [Sopro](https://github.com/samuel-vitorino/sopro) - 轻量级实时 TTS + 零样本语音克隆。
 - [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - 支持 23 种语言的 0.6B 零样本 TTS 模型（此版本权重为 Apache-2.0）。
@@ -123,6 +123,7 @@
 - [WaveGlow](https://github.com/NVIDIA/waveglow) - NVIDIA 的基于流的梅尔频谱声码器，用单个非自回归网络生成波形；README 发布了基于 LJSpeech 的 256 通道检查点 `waveglow_256channels.pt`。
 - [WaveRNN](https://github.com/fatchord/WaveRNN) - DeepMind WaveRNN 的 PyTorch 实现并附带 Tacotron 前端；仓库 `pretrained/` 目录内置两个 LJSpeech 预训练模型（80 万步的 MoL 输出 WaveRNN 与 18 万步的 Tacotron）。
 - [DiffWave](https://github.com/lmnt-com/diffwave) - LMNT 的扩散声码器，提供可 pip 安装的包和 31 MB 的 22.05 kHz LJSpeech 检查点；README 称发布模型的实时因子为 0.87。
+- [WaveGrad](https://github.com/lmnt-com/wavegrad) - 官方 WaveGrad 扩散声码器，提供 24 kHz 预训练检查点、命令行工具与 pip 包（代码 Apache-2.0；检查点未单独声明条款）。
 
 ### TTS > 低延迟/实时
 
@@ -130,7 +131,7 @@
 - [Kyutai delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) - 延迟流建模（DSM）：统一流式 STT/TTS 框架.
 - [Kyutai unmute](https://github.com/kyutai-labs/unmute) - 语音接口层，为文本 LLM 添加听/说能力.
 - [LLMVoX](https://github.com/mbzuai-oryx/LLMVoX) - 面向 LLM 输出的自回归流式 TTS，支持 multi-queue 连续生成，端到端延迟低至 300ms。
-- [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#moss-tts-realtime) - 面向低延迟语音 Agent 的多轮上下文感知实时流式 TTS，采用增量合成，TTFB 约 180ms。
+- [MOSS-TTS-Realtime](https://github.com/OpenMOSS/MOSS-TTS#mosstts-realtime) - 面向低延迟语音 Agent 的多轮上下文感知实时流式 TTS，采用增量合成，TTFB 约 180ms。
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) - 低延迟流式 TTS 库，封装多种本地与云端引擎。
 - [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - 单音色英语流式语音合成模型，支持本地 CPU、GPU 和浏览器推理。
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - 约 760 万参数的单音色土耳其语合成模型，支持本地 CPU 或浏览器推理。
@@ -233,7 +234,7 @@
 ### ASR > 端侧优化
 
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - C/C++ 端侧 Whisper 推理，CPU/Metal 支持，含实时麦克风示例.
-- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) - 面向 Apple Silicon 的端侧语音 AI 工具栈，提供 WhisperKit 转写、本地流式推理与基于 CoreML 的部署能力。
+- [Argmax Open-Source SDK (WhisperKit)](https://github.com/argmaxinc/argmax-oss-swift) - 面向 Apple Silicon 的端侧 SDK，提供 WhisperKit 转写与流式推理、SpeakerKit 说话人分离与 TTSKit 语音合成（CoreML）。
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - 端侧/离线/流式 ASR+TTS+VAD+增强一体化（ONNX，无需联网）。
 - [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) - 端侧实时 ASR + VAD + TTS（ncnn，移动端友好，无需联网）。
 - [Moonshine](https://github.com/moonshine-ai/moonshine) - 面向端侧设备优化的语音识别模型与工具（识别代码与权重默认 MIT；部分旧版非英语非流式权重另有限制）。
@@ -251,6 +252,8 @@
 - [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) - 紧凑的 C 语音识别器，提供识别、实时与对齐模式，适合资源受限设备；v5.1.1 于 2026-06-06 发布（BSD-2-Clause）。
 - [text-processing-rs](https://github.com/FluidInference/text-processing-rs) - NVIDIA NeMo Text Processing 的 Rust 移植，用于逆文本归一化与文本归一化；可选 NeMo WFST 语法在 en、de、es、fr、hi、ja、zh 上与 NeMo 输出一致；v0.3.5 于 2026-12-12 发布（Apache-2.0）。
 - [Buzz](https://github.com/chidiwilliams/buzz) - 离线桌面 Whisper 转写应用，可导出 SRT 与 VTT 字幕，并支持麦克风实时输入（v1.4.5，MIT）。
+- [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - 跨平台语音转文字应用，支持本地 Parakeet 或 Whisper 模型、自带密钥的云端模型与会议转写（代码 MIT）。
+- [FluidVoice](https://github.com/altic-dev/FluidVoice) - macOS 听写应用，提供端侧 Fluid Speech Pro/Mini 模型、本地文本清理与可检索的会议记录（代码 GPL-3.0；Pro 权重 CC-BY-4.0）。
 
 ### ASR > 多语言
 
@@ -813,6 +816,7 @@
 - [VITA-1.5](https://github.com/VITA-MLLM/VITA) - 腾讯 VITA-1.5 面向实时视觉与语音交互的全模态模型：音频与图像/视频输入，输出文本与语音，语音由接收 LLM embedding 的端到端 TTS 模块生成。代码与权重采用 VITA1.5 自定义条款，仅限学术、科研与教育用途。
 - [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) - Mistral 基于 Mistral Small 3 的 24B 音频-文本模型：32k 上下文可处理最长 30 分钟音频，支持多语种转写/翻译、音频问答与语音触发 function calling；仅音频输入、文本输出，权重为 Apache-2.0。
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google Gemma 3n E4B 全模态模型，接受音频、图像、视频与文本输入，仅输出文本，覆盖多语种 ASR 与语音翻译；权重需申请访问，采用 Gemma Terms of Use。
+- [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - 全模态模型，560B 参数（27B 激活），支持流式语音生成与低延迟音视频交互（代码与权重均为 MIT）。
 
 ### 语音大模型 > 全双工对话系统
 
@@ -822,7 +826,7 @@
 - [J-Moshi](https://github.com/nu-dialogue/j-moshi) - 日语全双工语音对话系统。
 - [FLM-Audio](https://github.com/cofe-ai/flm-audio) - 原生全双工音频-语言模型（同时听/说/内心独白）。
 - [FireRedChat](https://github.com/FireRedTeam/FireRedChat) - 全双工语音交互自托管方案（含 ASR/TTS/回合管理）。
-- [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) - 可自托管的全双工语音到语音模型系列，支持实时打断，共用 32B 主模型（代码和已发布的系列权重为 Apache-2.0）。
+- [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) - 可自托管的全双工语音到语音系列；v2 为 29B 模型，在并行思考流推理时持续发声，提供 4-bit、MLX 与 GGUF 版本（代码与权重 Apache-2.0）。
 - [Haru-122B-A10B-Preview / Haru-4B](https://github.com/higurashi-ai/Haru) - 支持多语言全双工语音对话，提供 PyTorch、MLX、vLLM-Omni 与 llama.cpp 实现，原生 7.5 Hz 音频/文本全双工；仓库与列出的发布物采用 Apache-2.0，转换版本和依赖仍须分别核对。
 - [RightNow Duplex v0](https://huggingface.co/RightNowAI/duplex-v0) - 采用 Apache-2.0 的全双工语音推理与回合控制层，运行时原样依赖 Step-Audio R1.1；该依赖不包含在本项目中，许可需单独核对。
 - [AmphionLive](https://github.com/AmphionTeam/AmphionLive) - 开源全双工语音助手栈，包含 0.6B 至 9B 语音模型、EmiliaDuplex 数据集，以及面向本地编码代理的运行框架。
