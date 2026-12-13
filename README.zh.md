@@ -151,7 +151,7 @@
 - [Parler-tts-streaming (SSE)](https://github.com/inferless/Parler-tts-streaming) ![stars](https://img.shields.io/github/stars/inferless/Parler-tts-streaming.svg?cacheSeconds=86400) - Parler-TTS 的 SSE 流式音频输出示例。
 - [Home Assistant Piper Add-on](https://github.com/home-assistant/app-piper) ![stars](https://img.shields.io/github/stars/home-assistant/app-piper.svg?cacheSeconds=86400) - Home Assistant 官方 Piper 插件。
 - [StyleTTS-WebUI](https://github.com/JarodMica/StyleTTS-WebUI) ![stars](https://img.shields.io/github/stars/JarodMica/StyleTTS-WebUI.svg?cacheSeconds=86400) - StyleTTS2 的 WebUI 封装。
-- [StyleTTS2_GUI](https://github.com/effusiveperiscope/StyleTTS2_GUI) ![stars](https://img.shields.io/github/stars/effusiveperiscope/StyleTTS2_GUI.svg?cacheSeconds=86400) - StyleTTS2 的 Windows GUI 打包。
+- [StyleTTS2_GUI](https://github.com/effusiveperiscope/StyleTTS2_GUI) ![stars](https://img.shields.io/github/stars/effusiveperiscope/StyleTTS2_GUI.svg?cacheSeconds=86400) - StyleTTS2 的 Windows GUI 打包（仓库无许可证文件）。
 - [SilentVoice](https://github.com/blaite164/SilentVoice-TTS) ![stars](https://img.shields.io/github/stars/blaite164/SilentVoice-TTS.svg?cacheSeconds=86400) - Windows 实时语音合成桌面应用，集成本地 CPU/GPU 模型、OpenVoice v2 和云端 TTS API，支持本地或云端大模型纠错、游戏内浮层和 OBS 字幕。
 - [any-tts](https://github.com/Rheosoph/any-tts) ![stars](https://img.shields.io/github/stars/Rheosoph/any-tts.svg?cacheSeconds=86400) - 通过统一接口在本地运行 Kokoro、Qwen3-TTS 等模型的 Rust 推理库（模型许可各异）。
 - [Minimal TTS](https://github.com/alirezazd/minimal-tts) ![stars](https://img.shields.io/github/stars/alirezazd/minimal-tts.svg?cacheSeconds=86400) - 支持逐词同步高亮和命令行批量转换的离线桌面朗读工具，使用 Kokoro-82M 模型。
