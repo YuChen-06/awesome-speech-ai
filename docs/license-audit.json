@@ -21960,6 +21960,482 @@
           "note": "The card lists many public and proprietary corpora; their terms were not audited here."
         }
       ]
+    },
+    {
+      "url": "https://github.com/baichuan-inc/Baichuan-Omni-1.5",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Baichuan-Omni-1.5 repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/baichuan-inc/Baichuan-Omni-1.5/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Baichuan-Omni-1.5 and Base checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/baichuan-inc/Baichuan-Omni-1d5"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "OpenAudioBench / OpenMM-Medical linked datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/VITA-MLLM/VITA",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "VITA-1.5 inference and training code",
+          "terms": "Custom VITA1.5 terms: academic, research and education use only; no commercial or production use",
+          "sources": [
+            "https://github.com/VITA-MLLM/VITA/blob/main/License.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "VITA-1.5 and VITA-1.5-Text checkpoints",
+          "terms": "Custom VITA1.5 terms: academic, research and education use only",
+          "sources": [
+            "https://github.com/VITA-MLLM/VITA/blob/main/License.txt",
+            "https://huggingface.co/VITA-MLLM/VITA-1.5"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/mistralai/Voxtral-Small-24B-2507",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Modeling code shipped in the HF repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Voxtral Small 24B 2507 checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-3n-E4B-it",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Gemma 3n E4B instruction-tuned checkpoint (gated)",
+          "terms": "Gemma Terms of Use",
+          "sources": [
+            "https://huggingface.co/google/gemma-3n-E4B-it"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Inference code lives in separate Google repositories",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/krafton-ai/Raon-Speech",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Raon-Speech training/inference repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/krafton-ai/Raon-Speech/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Raon-Speech-9B and Raon-SpeechChat-9B checkpoints",
+          "terms": "CC BY-NC 4.0",
+          "sources": [
+            "https://huggingface.co/KRAFTON/Raon-Speech-9B",
+            "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/bolna-ai/bolna",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Bolna orchestration platform",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/bolna-ai/bolna/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No first-party model weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No first-party datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "xiaozhi-esp32-server backend",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/xinnan-tech/xiaozhi-esp32-server/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Delegates to external ASR/TTS/LLM providers or local FunASR",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No first-party datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/rasonyang/ai-native-callcenter",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Call centre server, flow engine and web UI",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/rasonyang/ai-native-callcenter/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No first-party model weights; provider S2S or self-hosted gateway",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No first-party datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/livekit/turn-detector",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Turn-detector checkpoints (base, multilingual, ONNX/int8)",
+          "terms": "LiveKit Model License: use only with the LiveKit Agents framework",
+          "sources": [
+            "https://huggingface.co/livekit/turn-detector/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "livekit-plugins-turn-detector integration plugin",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/livekit/agents/tree/main/livekit-plugins/livekit-plugins-turn-detector"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Distillation/training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/maai-kyoto/maai",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MaAI real-time VAP implementation",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/maai-kyoto/maai/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "VAP/CPC checkpoints bundled under asset/",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data (private VAP corpus)",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/78/xiaozhi-esp32",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ESP32 assistant firmware and board matrix",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/78/xiaozhi-esp32/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No first-party model weights (uses ESP-SR and cloud/local models)",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No first-party datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/HeyWillow/willow",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Willow ESP32-S3 firmware",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/HeyWillow/willow/blob/main/LICENSE.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No in-repo model weights; inference server supplies models",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No first-party datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OHF-Voice/wyoming",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Wyoming protocol library and example servers",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/OHF-Voice/wyoming/blob/main/LICENSE.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights in this repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No datasets in this repository",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mbailey/voicemode",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MCP server, CLI and local voice-service setup",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mbailey/voicemode/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Uses separately licensed Whisper.cpp and Kokoro models",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No first-party datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/AudioLLMs/AudioBench",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Evaluation harness",
+          "terms": "CC BY-NC (non-commercial)",
+          "sources": [
+            "https://github.com/AudioLLMs/AudioBench/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "50+ aggregated evaluation datasets under the AudioLLMs HF org",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA-NeMo/labs-Voice-Agent",
+      "checkedOn": "2026-12-13",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Voice-agent server, configs and evaluation harness",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NVIDIA-NeMo/labs-Voice-Agent/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Consumes separately licensed Nemotron checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Scenario definitions and benchmark tasks",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }

@@ -685,6 +685,8 @@
 - [dscore](https://github.com/nryant/dscore) ![stars](https://img.shields.io/github/stars/nryant/dscore.svg?cacheSeconds=86400) - 说话人日志评分参考工具，可从 RTTM 参考与系统输出计算 DER 与 JER，并做最优说话人映射（BSD-2-Clause）。
 - [sacreBLEU](https://github.com/mjpost/sacrebleu) ![stars](https://img.shields.io/github/stars/mjpost/sacrebleu.svg?cacheSeconds=86400) - 可复现的 BLEU 实现，内置标准分词器与测试集管理，常用于语音翻译、描述生成等文本生成任务的评测打分（Apache-2.0）。
 - [MIVAS Bench](https://github.com/bluejay-ai-dev/mivas-bench) ![stars](https://img.shields.io/github/stars/bluejay-ai-dev/mivas-bench.svg?cacheSeconds=86400) - MIT 许可的基准，将语音到语音模型放入医疗、法律和客服等多智能体行业工作流，用确定性验证器评分工具使用、转接路径和最终数据库状态。
+- [AudioBench](https://github.com/AudioLLMs/AudioBench) ![stars](https://img.shields.io/github/stars/AudioLLMs/AudioBench.svg?cacheSeconds=86400) - 面向音频大模型的评测框架与基准，覆盖语音、音频场景与声音理解，聚合 50+ 数据集并提供公开榜单；源码为 CC BY-NC（非商业），各数据集沿用各自条款。
+- [NVIDIA NeMo Voice Agent](https://github.com/NVIDIA-NeMo/labs-Voice-Agent) ![stars](https://img.shields.io/github/stars/NVIDIA-NeMo/labs-Voice-Agent.svg?cacheSeconds=86400) - Apache-2.0 的 NVIDIA NeMo 框架：用 Nemotron 等开放模型跑 WebSocket 语音 Agent（流式 ASR、话轮结束检测、TTS、说话人分离），并附带语音 Agent 评测工具，含 4 个基准套件（eva_airline、tau2_airline、tau2_retail、tau2_telecom）共 328 个场景。
 
 ## 语音大模型与实时系统
 
@@ -725,6 +727,10 @@
 - [MOSS-Audio](https://github.com/OpenMOSS/MOSS-Audio) ![stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-Audio.svg?cacheSeconds=86400) - OpenMOSS 的音频理解大模型，提供 4B/8B 的 Instruct 与 Thinking 版本；音频输入、文本输出，面向语音、环境声和音乐理解、音频描述、带时间戳 ASR 与时间感知问答，不合成语音。
 - [Apriel Voice 27B Preview](https://huggingface.co/ServiceNow-AI/Apriel-Voice-27B-preview) - ServiceNow 基于 Gemma 4 主干的 27B 语音接口模型：音频输入，输出文本与工具调用，支持多语种 ASR、语音翻译和语音函数调用；它不是原生全双工语音生成模型，需要外接 TTS。
 - [LFM3-Omni-2B](https://huggingface.co/LiquidAI/LFM3-Omni-2B) - Liquid AI 的 2B 端侧全模态模型，接收文本、图像、视频和音频，以文本或 24 kHz 语音作答，用单模型替代独立的 ASR、VLM、LLM 与 TTS；权重采用 LFM Open License v1.0。
+- [Baichuan-Omni-1.5](https://github.com/baichuan-inc/Baichuan-Omni-1.5) ![stars](https://img.shields.io/github/stars/baichuan-inc/Baichuan-Omni-1.5.svg?cacheSeconds=86400) - 百川 7B 全模态模型，基于 Qwen2.5-7B 主干，音频侧使用 12.5 Hz、8 层 RVQ tokenizer：输入文本、图像、视频与音频，输出文本与语音；代码与权重均为 Apache-2.0。
+- [VITA-1.5](https://github.com/VITA-MLLM/VITA) ![stars](https://img.shields.io/github/stars/VITA-MLLM/VITA.svg?cacheSeconds=86400) - 腾讯 VITA-1.5 面向实时视觉与语音交互的全模态模型：音频与图像/视频输入，输出文本与语音，语音由接收 LLM embedding 的端到端 TTS 模块生成。代码与权重采用 VITA1.5 自定义条款，仅限学术、科研与教育用途。
+- [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) - Mistral 基于 Mistral Small 3 的 24B 音频-文本模型：32k 上下文可处理最长 30 分钟音频，支持多语种转写/翻译、音频问答与语音触发 function calling；仅音频输入、文本输出，权重为 Apache-2.0。
+- [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google Gemma 3n E4B 全模态模型，接受音频、图像、视频与文本输入，仅输出文本，覆盖多语种 ASR 与语音翻译；权重需申请访问，采用 Gemma Terms of Use。
 
 ### 语音大模型 > 全双工对话系统
 
@@ -741,6 +747,7 @@
 - [hertz-dev](https://github.com/Standard-Intelligence/hertz-dev) ![stars](https://img.shields.io/github/stars/Standard-Intelligence/hertz-dev.svg?cacheSeconds=86400) - 面向全双工对话音频的开源基础模型，提供流式麦克风与 WebRTC 推理客户端。
 - [Gander (Omni-Interaction-Agent)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) ![stars](https://img.shields.io/github/stars/Omni-Interaction-Gander/Omni-Interaction-Agent.svg?cacheSeconds=86400) - 开源的原生双工音视频交互智能体，基于 MiniCPM-o 4.5 主干：流式 Talker 输出 24 kHz 语音，Thinker 异步运行智能体循环，具备学习式轮次切换、打断、附和与函数调用能力。
 - [X-Talk](https://github.com/xcc-zach/xtalk) ![stars](https://img.shields.io/github/stars/xcc-zach/xtalk.svg?cacheSeconds=86400) - 纯 Python 的全双工级联对话框架，支持可打断流式交互、并行副语言信息编码、WebSocket 传输和单脚本替换模型；它是 ASR+LLM+TTS 级联系统，不是端到端语音模型。
+- [Raon-Speech / Raon-SpeechChat](https://github.com/krafton-ai/Raon-Speech) ![stars](https://img.shields.io/github/stars/krafton-ai/Raon-Speech.svg?cacheSeconds=86400) - KRAFTON 的 9B 英/韩语音语言模型：Raon-Speech 覆盖 STT、TTS、语音对话与文本问答，Raon-SpeechChat 检查点提供全双工对话，处理停顿、附和与打断。仓库代码为 Apache-2.0，9B 权重为 CC BY-NC 4.0。
 
 ### 语音大模型 > 实时处理框架
 
@@ -760,6 +767,9 @@
 - [OpenLive](https://github.com/katipally/openlive) ![stars](https://img.shields.io/github/stars/katipally/openlive.svg?cacheSeconds=86400) - 为现有 AI 智能体提供桌面语音和视觉交互，支持端侧语音处理以及 Agent Client Protocol 接入。
 - [jambonz](https://github.com/jambonz/jambonz-feature-server) ![stars](https://img.shields.io/github/stars/jambonz/jambonz-feature-server.svg?cacheSeconds=86400) - 可自托管的 SIP 电话平台，其核心服务可将通话接入流式语音和语音 AI 服务。
 - [Dograh](https://github.com/dograh-hq/dograh) ![stars](https://img.shields.io/github/stars/dograh-hq/dograh.svg?cacheSeconds=86400) - 自托管语音智能体平台，定位为 Vapi/Retell 的开源替代：可视化工作流、语音到语音或 STT+LLM+TTS 管线、自带模型密钥、MCP 工具和电话接入，采用 BSD-2-Clause。
+- [Bolna](https://github.com/bolna-ai/bolna) ![stars](https://img.shields.io/github/stars/bolna-ai/bolna.svg?cacheSeconds=86400) - MIT 许可的自托管语音 Agent 平台（v0.11.86）：用 JSON 定义 Agent，通过 WebSocket 编排 ASR + LLM + TTS，并支持 Twilio/Plivo 电话接入；托管 API 与无代码控制台为独立的闭源产品。它属于级联编排，不是语音到语音模型。
+- [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) ![stars](https://img.shields.io/github/stars/xinnan-tech/xiaozhi-esp32-server.svg?cacheSeconds=86400) - MIT 许可的 xiaozhi-esp32 设备后端（v0.9.8）：支持 MQTT+UDP 与 WebSocket 传输、流式 ASR、流式 TTS、VAD 与声纹识别，FunASR 可本地运行。属于级联服务端，不是端到端语音模型。
+- [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) ![stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter.svg?cacheSeconds=86400) - Apache-2.0 自托管呼叫中心（v0.9.8）：单个 Go 二进制配合 FreeSWITCH 与 PostgreSQL，接听 SIP 来电并转给云端口语模型（OpenAI、Gemini Live、Grok、Qwen、Doubao）或 ASR+LLM+TTS 网关；语音模型本身在外部。
 
 ### 语音大模型 > 回合管理与生态组件
 
@@ -777,6 +787,12 @@
 - [ServiceNow EVA](https://github.com/ServiceNow/eva) ![stars](https://img.shields.io/github/stars/ServiceNow/eva.svg?cacheSeconds=86400) - 面向完整语音对话的机器人对机器人评测框架，在 213 个企业场景中评分任务准确性（EVA-A）与对话体验（EVA-X），提供评审代码、扰动套件和公开数据集。
 - [DuplexJev](https://github.com/adventists-ai/duplexjev) ![stars](https://img.shields.io/github/stars/adventists-ai/duplexjev.svg?cacheSeconds=86400) - Apache-2.0 语音决策模型系列（4B/27B/32B），单次前向读取原始音频并输出类型化的轮次切换、打断和副语言决策；它是全双工智能体的决策层，不生成语音。
 - [Cue v1](https://github.com/PYPE-AI-MAIN/cue-v1) ![stars](https://img.shields.io/github/stars/PYPE-AI-MAIN/cue-v1.svg?cacheSeconds=86400) - 轮次决策模型，将 Gemma 4 E4B 文本上下文分类器与 Smart Turn v3.2 音频 logits 结合，判断回复、等待或保持，并区分真实打断与附和，提供 LiveKit 集成。
+- [LiveKit Turn Detector](https://huggingface.co/livekit/turn-detector) - LiveKit 的开权重话轮结束（EOU）模型，根据转写文本判断用户是否说完：Qwen2.5-0.5B 主干、14 种语言、提供 ONNX 导出。LiveKit Model License 限定只能与 LiveKit Agents 框架一起使用，不能单独部署。
+- [MaAI](https://github.com/maai-kyoto/maai) ![stars](https://img.shields.io/github/stars/maai-kyoto/maai.svg?cacheSeconds=86400) - 京都大学 MaAI：用 Voice Activity Projection 从双通道或单通道音频实时预测轮次交接、附和与点头，支持英/中/日，可在 CPU 上运行；PyPI 包名为 maai。
+- [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ![stars](https://img.shields.io/github/stars/78/xiaozhi-esp32.svg?cacheSeconds=86400) - MIT 许可的 ESP-IDF 固件（v2.6.0），把 ESP32、ESP32-S3、C3、C5、C6、P4 开发板变成语音助手：ESP-SR 离线唤醒、WebSocket 或 MQTT+UDP 传输 Opus 音频、设备端 MCP 控制，共 171 个板级发布变体。
+- [Willow](https://github.com/HeyWillow/willow) ![stars](https://img.shields.io/github/stars/HeyWillow/willow.svg?cacheSeconds=86400) - Apache-2.0 的 ESP-IDF 固件，面向 ESP32-S3 语音助手（默认板型 S3-BOX-3），把音频流式送到自托管推理服务器完成 STT、LLM 与 TTS；项目定位为本地版 Echo/Google Home 替代。
+- [Wyoming Protocol](https://github.com/OHF-Voice/wyoming) ![stars](https://img.shields.io/github/stars/OHF-Voice/wyoming.svg?cacheSeconds=86400) - Open Home Foundation 的 Wyoming 协议：在点对点 TCP 连接上用 JSONL 加 PCM 音频通信，Home Assistant 用它连接 STT、TTS 与唤醒词服务；按设计不提供认证与加密，只适用于可信网络。
+- [VoiceMode](https://github.com/mbailey/voicemode) ![stars](https://img.shields.io/github/stars/mbailey/voicemode.svg?cacheSeconds=86400) - MIT 许可的 MCP 语音层，为 Claude Code 等 MCP 客户端提供语音对话，可选 Whisper.cpp 本地 STT 与 Kokoro 本地 TTS，因而可完全离线运行；PyPI 包名为 voice-mode。
 
 ### 语音大模型 > 资源聚合
 
