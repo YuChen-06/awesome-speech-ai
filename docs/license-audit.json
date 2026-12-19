@@ -521,7 +521,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Maintained Piper engine",
           "terms": "GPL-3.0-or-later",
           "sources": [
@@ -1385,7 +1385,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Myna project code (or-later per upstream README)",
           "terms": "AGPL-3.0-or-later",
           "sources": [
@@ -2461,7 +2461,7 @@
         },
         {
           "kind": "weights",
-          "status": "declared",
+          "status": "restricted",
           "scope": "vosk-model-en-us-daanzu-20200905 and its lgraph flavor",
           "terms": "AGPL (version unspecified by this linked catalog)",
           "sources": [
@@ -8246,7 +8246,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "restricted",
+          "status": "declared",
           "scope": "RHVoice main library without MAGE",
           "terms": "LGPL-2.1-or-later",
           "sources": [
@@ -8362,7 +8362,7 @@
         },
         {
           "kind": "weights",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Third-party voice files and backends not reviewed",
           "terms": "GPL-3.0",
           "sources": [
@@ -12358,7 +12358,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "restricted",
+          "status": "declared",
           "scope": "Neutone Python SDK source",
           "terms": "GNU LGPL v2.1",
           "sources": [
@@ -18615,7 +18615,7 @@
         },
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Publisher prebuilt vox release binaries as a whole",
           "terms": "GPL-3.0-only",
           "sources": [
@@ -19858,7 +19858,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "model code and examples",
           "terms": "AGPL-3.0",
           "sources": [
@@ -19893,7 +19893,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "training, inference, editor and API server",
           "terms": "AGPL-3.0",
           "sources": [
@@ -20338,7 +20338,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Repository code and baseline scripts",
           "terms": "GPL-3.0",
           "sources": [
@@ -20356,7 +20356,7 @@
         },
         {
           "kind": "data",
-          "status": "declared",
+          "status": "restricted",
           "scope": "MELD audio, transcripts and features",
           "terms": "GPL-3.0 (dataset-card declaration)",
           "sources": [
@@ -20784,7 +20784,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "C++ library, CLI and tests",
           "terms": "GPL-3.0",
           "sources": [
@@ -21750,7 +21750,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "aTrain desktop application source",
           "terms": "AGPL-3.0",
           "sources": [
@@ -23530,7 +23530,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Gradio application, dubbing pipeline and installer scripts",
           "terms": "GPL-3.0 (repository LICENSE; the README metadata line still says LGPL)",
           "sources": [
@@ -24299,7 +24299,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Declipping algorithm implementations and evaluation scripts (MATLAB)",
           "terms": "GPL-3.0",
           "sources": [
@@ -24572,7 +24572,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Anonymization pipeline scripts and configs",
           "terms": "GPL-3.0",
           "sources": [
@@ -24602,7 +24602,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Baseline anonymization systems, track scripts, evaluation software",
           "terms": "GPL-3.0",
           "sources": [
@@ -24691,7 +24691,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Rust DSP engine, CLI, WebSocket control",
           "terms": "GPL-3.0 or MPL-2.0 (dual)",
           "sources": [
@@ -25239,7 +25239,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "macOS app source",
           "terms": "GPL-3.0",
           "sources": [
@@ -25458,7 +25458,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "Sokuji desktop app and browser extension source",
           "terms": "AGPL-3.0",
           "sources": [
@@ -26392,7 +26392,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "VoiceInk source code",
           "terms": "GPL-3.0",
           "sources": [
@@ -26562,7 +26562,7 @@
       "artifacts": [
         {
           "kind": "code",
-          "status": "declared",
+          "status": "restricted",
           "scope": "tinyasr repository source",
           "terms": "GPL-3.0-or-later",
           "sources": [
@@ -26572,7 +26572,7 @@
         },
         {
           "kind": "weights",
-          "status": "declared",
+          "status": "restricted",
           "scope": "TelegramMessenger/TinyASR INT4 and float checkpoints",
           "terms": "GPL-3.0-or-later",
           "sources": [

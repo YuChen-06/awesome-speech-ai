@@ -44,6 +44,13 @@ voice packs, or hosted APIs. A download gate is an access condition, not an
 extra license conclusion. These are source checks, not local model tests or
 legal clearance.
 
+Copyleft convention: strong copyleft licenses (`GPL-*`, `AGPL-*`) are recorded
+as `restricted` because distribution or network-service use carries
+source-disclosure obligations. Pure weak copyleft licenses (`LGPL-*`,
+`MPL-2.0`) are recorded as `declared`. Records with GPL-triggering build
+options or additional commercial licensing terms (for example FFmpeg and
+Rubber Band) remain `restricted`.
+
 ## 中文说明
 
 覆盖率以英文 README 的正式目录条目为分母，中英文镜像计一次；论文、
@@ -65,5 +72,7 @@ legal clearance.
 - `explicit-unknown`：上游明确注明条款未知。
 - `unclear`：来源冲突，或不能确认最终条款；见备注和证据。
 - `not-reviewed`：该发布物未核对，不推断许可。
+
+Copyleft 口径：强传染性协议（`GPL-*`、`AGPL-*`）因分发或网络服务触发源码披露义务，统一记为 `restricted`；纯粹弱传染性协议（`LGPL-*`、`MPL-2.0`）记为 `declared`；若包含可触发 GPL 的构建开关或附加商用许可条款（如 FFmpeg、Rubber Band），仍保持 `restricted`。
 
 此表仅核对上游信息，不代表模型实测或对使用方式的法律确认。
