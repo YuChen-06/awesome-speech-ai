@@ -242,6 +242,59 @@
           "identifier": null
         }
       }
+    },
+    {
+      "id": "fun-asr-nano-2512",
+      "task": "asr",
+      "project": "FunASR",
+      "artifact": "Fun-ASR-Nano-2512 (native)",
+      "languageFocus": [
+        "cmn",
+        "en"
+      ],
+      "offline": {
+        "mode": "local-after-download",
+        "workflow": "file-transcription"
+      },
+      "usage": {
+        "en": "Try this for newer local Mandarin file transcription. Use the native `Fun-ASR-Nano-2512` checkpoint with the FunASR runtime; the card lists Chinese, English, Japanese and Cantonese, with a CPU example. Do not substitute the separate `-hf` Transformers export.",
+        "zh": "想试较新的本地普通话录音转写可选它。使用原生 `Fun-ASR-Nano-2512` 权重和 FunASR 运行时；模型卡列出中文、英语、日语及粤语，并提供 CPU 示例。不要换成单独的 `-hf` Transformers 导出。"
+      },
+      "evidence": {
+        "status": "upstream-reviewed",
+        "checkedOn": "2026-12-19",
+        "localTest": "not-run",
+        "sources": {
+          "project": "https://github.com/modelscope/FunASR",
+          "artifact": "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512",
+          "recipe": "https://github.com/QwenAudio/Fun-ASR",
+          "codeLicense": "https://github.com/QwenAudio/Fun-ASR/blob/main/LICENSE"
+        }
+      },
+      "licenses": {
+        "code": {
+          "status": "verified",
+          "identifier": "Apache-2.0",
+          "source": "codeLicense",
+          "scope": {
+            "en": "QwenAudio/Fun-ASR repository code only; the separate modelscope/FunASR toolkit is MIT-licensed.",
+            "zh": "仅指 QwenAudio/Fun-ASR 仓库代码；modelscope/FunASR 工具包另行采用 MIT 许可。"
+          }
+        },
+        "model": {
+          "status": "publisher-tag",
+          "identifier": "Apache-2.0",
+          "source": "artifact",
+          "scope": {
+            "en": "Native Fun-ASR-Nano-2512 checkpoint only, per its model-card license metadata; not the separate -hf export.",
+            "zh": "仅指原生 Fun-ASR-Nano-2512 权重，依据其模型卡许可元数据；不包括单独的 -hf 导出。"
+          }
+        },
+        "voice": {
+          "status": "not-applicable",
+          "identifier": null
+        }
+      }
     }
   ]
 }
