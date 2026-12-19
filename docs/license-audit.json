@@ -81,7 +81,7 @@
     },
     {
       "url": "https://github.com/NVIDIA-NeMo/Speech",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -104,6 +104,16 @@
             "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
           ],
           "note": "Per-family terms; newer Nemotron cards differ."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "terms": "OpenMDW-1.1",
+          "scope": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B official model card",
+          "sources": [
+            "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+            "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+          ]
         },
         {
           "kind": "data",
@@ -370,7 +380,7 @@
     },
     {
       "url": "https://github.com/idiap/coqui-ai-TTS",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -437,7 +447,7 @@
     },
     {
       "url": "https://github.com/fishaudio/fish-speech",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -517,7 +527,7 @@
     },
     {
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -6529,7 +6539,7 @@
     },
     {
       "url": "https://github.com/index-tts/index-tts",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",

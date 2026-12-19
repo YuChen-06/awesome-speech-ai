@@ -34,7 +34,7 @@ The list includes public code, released weights, and research artifacts. Some en
 
 - [ESPnet](https://github.com/espnet/espnet) - End-to-end speech processing toolkit (ASR/TTS/translation/enhancement).
 - [FunASR](https://github.com/modelscope/FunASR) - End-to-end speech toolkit covering ASR, VAD, punctuation, diarization, and deployment workflows.
-- [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA speech framework for training and deploying ASR, TTS, speaker, and speech-LLM models.
+- [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA speech framework for training and deploying ASR, TTS, speaker, and speech-LLM models; v3.1.0 (Dec 2026) adds serving and fine-tuning for Nemotron 3.5 Transcribe (40 languages) and cache-aware streaming ASR.
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) - PyTorch-based speech toolkit (ASR/speaker/enhancement/separation and more).
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) - Speech toolkit covering ASR/TTS/speaker/KWS with recipes and deployment tools.
 - [Izwi](https://github.com/izwi-ai/izwi) - Local speech toolkit for transcription, speaker diarization, and synthesis, with a self-hosted OpenAI-compatible API.
@@ -59,7 +59,7 @@ The list includes public code, released weights, and research artifacts. Some en
 ### TTS > Foundation Models
 
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) - Open-source TTS family by Resemble AI with multilingual support, zero-shot cloning, and paralinguistic tag control.
-- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) - Maintained Idiap fork of the Coqui text-to-speech toolkit with training and inference support (MPL-2.0 code; model licenses vary).
+- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) - Maintained Idiap fork of the Coqui TTS toolkit for training and inference; v0.28 adds Hugging Face Hub model downloads and v0.29 unifies model loading under `load_model_by_name` (MPL-2.0 code; model licenses vary).
 - [Bark](https://github.com/suno-ai/bark) - Text-prompted audio/speech generation model.
 - [StyleTTS 2](https://github.com/yl4579/StyleTTS2) - TTS implementation based on style diffusion + adversarial training.
 - [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) - Multi-speaker TTS reference implementation (slower inference).
@@ -67,7 +67,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [CosyVoice](https://github.com/QwenAudio/CosyVoice) - LLM-based TTS full-stack; Fun-CosyVoice 3.0 covers 9 languages and 18+ Chinese dialects with 150 ms bi-streaming plus training and deployment code.
 - [Parler-TTS](https://github.com/huggingface/parler-tts) - High-quality TTS with natural language prompting.
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) - Multilingual TTS library.
-- [Fish Speech](https://github.com/fishaudio/fish-speech) - Multilingual expressive TTS; current code and Drama 3 license files use custom community terms, while S2-Pro weights use a separate research license.
+- [Fish Speech](https://github.com/fishaudio/fish-speech) - Multilingual expressive TTS; v3.0.0-beta ships Drama 3, a 35B-A3B MoE model covering about 80 languages at 44.1 kHz. Current code and Drama 3 use custom community terms; S2-Pro weights use a separate research license.
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly TTS library with KittenTTS 2 Mini, Nano, and Pico ONNX models (repository code: Apache-2.0; model terms vary, and the full KittenTTS 2 checkpoint uses the Stellon Labs Community License).
 - [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) - Llama-3b based TTS with emotion control and streaming inference.
 - [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) - Long-form spoken dialogue generation model for expressive multi-speaker synthesis and zero-shot voice cloning.
@@ -104,7 +104,7 @@ The list includes public code, released weights, and research artifacts. Some en
 
 - [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - Open 0.6B/1.7B TTS series for 10 languages with voice cloning, natural-language voice design, and streaming inference.
 - [Zonos](https://github.com/Zyphra/Zonos) - Open multilingual TTS model with strong expressiveness.
-- [Index-TTS](https://github.com/index-tts/index-tts) - Controllable zero-shot TTS.
+- [Index-TTS](https://github.com/index-tts/index-tts) - Controllable zero-shot TTS; IndexTTS-2.5 adds Chinese, English, Japanese, Spanish and Arabic, emotion/speed/pronunciation controls, faster inference than IndexTTS-2, and vLLM deployment.
 - [VoxCPM](https://github.com/OpenBMB/VoxCPM) - Tokenizer-free TTS family; VoxCPM2 (2B) generates 48 kHz speech in 30 languages with voice design and controllable cloning from short references.
 - [GLM-TTS](https://github.com/zai-org/GLM-TTS) - Controllable/emotional zero-shot TTS with multi-reward RL, supports streaming.
 - [Sopro](https://github.com/samuel-vitorino/sopro) - Lightweight real-time TTS with zero-shot voice cloning.
@@ -165,7 +165,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) - Real-time Qwen3-TTS inference acceleration using CUDA Graph capture.
 - [Wyoming Piper](https://github.com/OHF-Voice/wyoming-piper) - Wyoming protocol server for Piper (Home Assistant integration).
 - [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) - Unified WebUI aggregating multiple TTS/VC/Audio models (extensible).
-- [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) - Fast local neural TTS engine with GPL-3.0-or-later code; check each voice’s terms separately.
+- [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) - Fast local neural TTS engine with Japanese/OpenJTalk and Thai/TLTK phonemizers; v1.9 renames the Python package to `piper_tts` while keeping deprecated `piper` import aliases (GPL-3.0-or-later code; check each voice’s terms separately).
 - [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) - Local C#/.NET TTS server combining Piper synthesis with OpenVoice V2 voice cloning, real-time streaming, and an OpenAI-compatible API for Windows and Linux.
 - [VibeVoice](https://github.com/microsoft/VibeVoice) - Speech research toolkit with streaming text input in Realtime-0.5B; the original long-form multi-speaker TTS code was removed.
 - [Parler-tts-streaming (SSE)](https://github.com/inferless/Parler-tts-streaming) - SSE streaming audio output example for Parler-TTS.
