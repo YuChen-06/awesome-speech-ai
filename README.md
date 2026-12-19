@@ -309,6 +309,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) - Sunbird's Apache-2.0 ASR checkpoint covering 51 African languages, distributed as safetensors with gated access.
 - [gipformer](https://github.com/ggroup-ai-lab/gipformer) - 68M-parameter Zipformer-RNNT Vietnamese ASR family (gipformer and gipformer1.5) aimed at telephony and on-device use, with MIT weights on Hugging Face (2026-09-17).
 - [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Japanese FastConformer-TDT recognizer whose authors report 6.12% weighted strict CER across five Japanese test sets at RTFx 3,236, with Apache-2.0 inference code and weights (2026-10-30).
+- [Audar-ASR-V1](https://github.com/AudarAI/Audar-ASR-V1) - Arabic-first generative ASR family with a 0.78B real-time/edge Flash model and 2.35B Turbo model, covering Modern Standard Arabic, major Arabic dialects, code-switched Arabic-English and English, with Transformers, GGUF/llama.cpp and vLLM inference paths (Apache-2.0 code; separate model licenses).
 
 ### ASR > VAD & Voice Activity Detection
 
@@ -388,6 +389,10 @@ The list includes public code, released weights, and research artifacts. Some en
 - [ctc-segmentation](https://github.com/lumaku/ctc-segmentation) - Python library for aligning utterances to long recordings using outputs from a CTC model.
 - [Batchalign](https://github.com/TalkBank/batchalign) - TalkBank pipeline for transcribing recordings and adding word-level forced alignment to CHAT transcripts (BSD-3-Clause).
 - [Subaligner](https://github.com/baxtree/subaligner) - Subtitle alignment toolkit that synchronizes existing subtitles or creates new ones using pretrained DNNs, forced alignment and Whisper transcription; v0.3.15 released 2026-06-01 (MIT).
+- [Pronunciada](https://github.com/moglearn/pronunciada) - Offline pronunciation scoring at sound, word and sentence levels in 10 languages, with a 52 MB default acoustic model, Python API and CPU timing measurements (Apache-2.0 code; models and bundled data have separate terms).
+- [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) - Phoneme-level pronunciation assessment that returns overall, accuracy, fluency and prosody scores plus mispronounced-word feedback on CPU, with optional espeak-ng and Piper components (AGPL-3.0-or-later; releases 0.1–0.4 remain MIT).
+- [nyra forced aligner](https://github.com/nyrahealth/nyra-forced-aligner) - Multilingual forced aligner for 16 languages that timestamps words and vocal events such as fillers, laughter, breaths and coughs; supports longform audio, optional denoising and pip installation (MIT code; non-commercial model and output license).
+- [Bournemouth Forced Aligner (BFA)](https://github.com/speech-industry/bournemouth-forced-aligner) - Multilingual neural forced aligner for 82 languages that outputs phoneme and word boundaries as Praat TextGrids or JSON, with neural G2P and built-in VAD for breaths, noise and pauses (GPL-3.0 code; AGPL-3.0 model cards).
 
 ### ASR > Speech Translation
 
@@ -602,6 +607,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [utaformatix3](https://github.com/sdercolin/utaformatix3) - Multi-voice-synthesis software project format converter.
 - [vLabeler](https://github.com/sdercolin/vlabeler) - GUI for labeling singing recordings and editing UTAU voicebank timing, with configurable labelers.
 - [Cantor](https://github.com/apothecary103/Cantor) - Local Rust singing workstation with a browser piano-roll editor, built-in UTAU resampling, and MIDI, USTX, and MusicXML import.
+- [YingMusic-Singer-Plus](https://github.com/ASLP-lab/YingMusic-Singer-Plus) - Controllable singing voice synthesis with flexible lyric editing and annotation-free melody guidance, with inference and training code, weights and a demo (CC BY 4.0; bundled Stable Audio VAE and LyricEditBench have separate terms).
 
 ### Audio Engineering > Visualization & Data Analysis
 
@@ -657,6 +663,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) - GPL-3.0 baseline recipe for the VoicePrivacy Challenge 2026, providing per-track anonymization systems, download scripts for models and trial data, and the official anonymization evaluation code last updated 2026-09-01.
 - [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) - Partially spoofed speech database (CC BY 4.0 on Zenodo) paired with a BSD-3-Clause countermeasure baseline that adds SegmentEER and RangeEER metrics for segment-level spoofing localisation.
 - [VeriSpoof](https://github.com/swagshaw/VeriSpoof) - Unified audio LLM for speech deepfake forensics that goes beyond binary real/fake detection to identify generation systems and provide evidence.
+- [FakeMark](https://github.com/nii-yamagishilab/fakemark) - Watermark-based deepfake speech attribution framework that embeds system-specific acoustic artifacts and uses an MMS-300M collaborator to identify the source generator (BSD-3-Clause code; CC BY 4.0 weights).
 
 ## Datasets & Benchmarks
 
@@ -734,6 +741,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [VoxCanvas-41M](https://huggingface.co/datasets/zkniu/VoxCanvas) - Bilingual Chinese–English corpus of about 41 million instruction-based speech-editing pairs covering content edits and paralinguistic vocal edits.
 - [TAGARELA](https://huggingface.co/datasets/freds0/TAGARELA) - Portuguese podcast speech dataset with 8,972 hours of Brazilian and European Portuguese audio, including an ASR subset and a clean TTS subset.
 - [AffectSpeech](https://github.com/jeremychee4/AffectSpeech) - English emotional speech dataset with 253,799 utterances and 1.52 million fine-grained textual descriptions for speech emotion captioning and emotional TTS.
+- [OMPAL Corpus](https://github.com/phantomhsieh/OMPAL-corpus) - Mandarin pronunciation-assessment corpus of 1,850 utterances from 49 speakers (82 native and 1,768 French-L1 learner recordings), with expert word-level accuracy, fluency and prosody annotations (CC BY 4.0).
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -823,6 +831,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) - Collaboratively expanding instruction-based benchmark for universal spoken language models, organised in phases (Phase-2 covers 180 tasks) and open to community-contributed tasks.
 - [Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval) - Open TTS benchmark for zero-shot voice cloning across 110 languages and more than 8,000 speakers: 100 evaluation items per language with a 16 kHz reference clip, transcript and distinct target text sourced from 13 public corpora. Evaluation code is Apache-2.0 and the dataset is CC-BY-SA-4.0.
 - [μ-Bench](https://huggingface.co/datasets/linqihao/mu-bench) - Closed-loop full-duplex multi-user voice-agent benchmark with simulated participants holding isolated goals, knowledge and permissions: 100 scenarios across 20 domains and 800 baseline cases, scored with session-level Joint Task Success, Pure JTS and ATC diagnostics. Released with simulator/runner, case data, reference audio, system adapters and judges; code and authored benchmark content are Apache-2.0.
+- [FMSU-Bench](https://github.com/ASLP-lab/FMSU-Bench) - Fine-grained multi-dimensional speech-understanding data pipeline, benchmark and FM-Speech model built on Qwen3-Omni, released with code, weights and dataset (Apache-2.0).
+- [SoulX-Singer-Eval](https://github.com/Soul-AILab/SoulX-Singer-Eval) - Evaluation suite for zero-shot singing voice synthesis covering aesthetic quality, signal quality, pronunciation, speaker similarity and melodic precision, with MOS predictors and MCD metrics (Apache-2.0 code; CC BY-NC 4.0 dataset).
+- [tts-bench](https://github.com/5uck1ess/tts-bench) - Local TTS benchmark measuring time to first audio, real-time factor, memory, WER, similarity and listener preference across 109 models on CPU, CUDA and Apple Silicon (MIT code; each TTS model has separate terms).
 
 ## Speech LLM & Real-time Systems
 
@@ -914,6 +925,10 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Bolna](https://github.com/bolna-ai/bolna) - MIT-licensed self-hosted platform (v0.11.86) that defines voice agents in JSON and runs ASR + LLM + TTS over WebSockets with Twilio/Plivo telephony; the hosted API and no-code dashboard are separate closed-source products. It is an orchestration cascade, not a speech-to-speech model.
 - [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) - MIT backend (v0.9.8) for xiaozhi-esp32 devices: MQTT+UDP and WebSocket transports, streaming ASR, streaming TTS, VAD and speaker recognition, with FunASR able to run locally. A cascade server, not an end-to-end speech model.
 - [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) - Apache-2.0 self-hosted call centre (v0.9.8): one Go binary with FreeSWITCH and PostgreSQL answers SIP calls and routes them to provider speech-to-speech models (OpenAI, Gemini Live, Grok, Qwen, Doubao) or a cascaded ASR+LLM+TTS gateway. The speech models themselves are external.
+- [Jargo](https://github.com/gojargo/jargo) - Go framework for real-time voice agents with WebRTC, WebSocket, LiveKit and telephony transports, a streaming STT-to-LLM-to-TTS pipeline, function calling, VAD and Smart Turn turn-taking with barge-in (BSD-2-Clause).
+- [rvoip](https://github.com/eisenzopf/rvoip) - Rust library for communications and voice-AI applications that combines SIP, RTP, WebRTC, QUIC/WebTransport and WebSocket media in one call model, without a separately installed SIP proxy or media server (MIT).
+- [SIP-to-AI](https://github.com/aicc2025/sip-to-ai) - Pure-Python SIP/RTP bridge that streams G.711 telephony audio from FreeSWITCH, OpenSIPS or Asterisk to realtime speech-to-speech models including OpenAI Realtime, Deepgram Voice Agent, Gemini Live and xAI Grok Voice (Apache-2.0).
+- [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) - FreeSWITCH module that streams call audio to external WebSocket servers, with an open-source Community Edition and a separate commercial release adding full-duplex features such as barge-in (AGPL-3.0-only with FreeSWITCH linking exception).
 
 ### Speech LLM > Turn-taking & Ecosystem Components
 
@@ -1036,8 +1051,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **VoxCanvas-41M: A Large-Scale Bilingual Dataset for Instruction-Based Speech Editing and Its Learning Dynamics** (2026), Niu et al. [pdf](https://arxiv.org/abs/2611.08251) [code](https://github.com/ZhikangNiu/VoxCanvas) - Introduces about 41 million Chinese–English instruction-based speech-editing pairs and analyzes learning dynamics across content and paralinguistic edits.
 - **VoxMel TTS Technical Report** (2026), Guan et al. [pdf](https://arxiv.org/abs/2611.20254) [code](https://github.com/VoxDance-Lab/VoxMel) - Factorizes mel-spectrograms with an invertible Haar transform and combines a coarse autoregressive flow-matching tier with non-autoregressive residual tiers for zero-shot TTS.
 - **Confucius4-TTS: Transcript-Free Cross-Lingual Zero-Shot TTS with a Learnable Speaker Encoder** (2026), Wang et al. [pdf](https://arxiv.org/abs/2608.11650) [code](https://github.com/netease-youdao/Confucius4-TTS) - Presents a transcript-free cross-lingual zero-shot TTS system with a learnable speaker encoder covering 14 languages while preserving speaker identity.
-
-
+- **TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis** (2025), Zhang et al. [pdf](https://arxiv.org/abs/2505.14910) [code](https://github.com/AaronZ345/TCSinger2) - Multilingual zero-shot singing voice synthesis with multi-level style control from text or audio prompts and reduced reliance on phoneme and note-boundary annotations; Findings of ACL 2025.
+- **YingMusic-Singer: Controllable Singing Voice Synthesis with Flexible Lyric Manipulation and Annotation-free Melody Guidance** (2026), Hao et al. [pdf](https://arxiv.org/abs/2603.24589) [code](https://github.com/ASLP-lab/YingMusic-Singer-Plus) - Diffusion-based singing voice synthesis that preserves melody while allowing flexible lyric edits and annotation-free melody guidance; INTERSPEECH 2026.
+- **SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis** (2026), Qian et al. [pdf](https://arxiv.org/abs/2602.07803) [code](https://github.com/Soul-AILab/SoulX-Singer) - Technical report on the SoulX-Singer open-source singing voice synthesis system, focused on zero-shot generalization and controllable generation.
+- **One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning** (2026), Han et al. [pdf](https://arxiv.org/abs/2612.10275) - Zero-shot singing voice cloning from a short speech reference recording without symbolic scores, note timings or frame-level F0 contours; accepted to AAAI 2027 (arXiv comment).
 
 </details>
 
@@ -1121,7 +1138,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **HOJO-ASR Technical Report** (2026), HojoAI Team [pdf](https://arxiv.org/abs/2612.19049) [code](https://github.com/HojoAI/Hojo-ASR) - Introduces an encoder-adapter-LLM conversational ASR model with a Qwen3 decoder, targeting noisy conversational speech, code-switching, and Chinese dialects.
 - **YODAS v3: Over 1 Million Hours of High-Bandwidth, Stereophonic, Multilingual Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2609.29448) [dataset](https://huggingface.co/datasets/espnet/yodas3.1) - Scales the YODAS corpus to over 1.1 million hours of high-bandwidth stereophonic speech in more than 100 languages for ASR, TTS, translation, and audio representation learning.
 - **VibeVoice-ASR-BitNet Technical Report** (2026), Xu et al. [pdf](https://arxiv.org/abs/2607.21075) [code](https://github.com/microsoft/VibeASR.cpp) - Describes a BitNet-style quantized 1.5B ASR model with a VAE encoder and Qwen2.5 decoder for real-time multilingual CPU transcription.
-
+- **BFA: Multilingual Neural Forced Alignment with Boundary-Trained Phone Posteriors** (2025), Rehman et al. [pdf](https://arxiv.org/abs/2509.23147) [code](https://github.com/speech-industry/bournemouth-forced-aligner) - Neural forced aligner that places phone and word boundaries across languages, including unseen ones, without per-language pronunciation dictionaries or acoustic models.
+- **Noise-Robust Forced Alignment for Spontaneous Speech** (2026), Wagner and Zusag [pdf](https://arxiv.org/abs/2610.22583) [code](https://github.com/nyrahealth/nyra-forced-aligner) - Revisits GMM-HMM forced alignment with upsampled WavLM features and explicit phone units for fillers, laughter and disfluencies in spontaneous speech.
+- **SHAMS: An Audio-Grounded Pronunciation Benchmark for Levantine Arabic** (2026), Sapirstein et al. [pdf](https://arxiv.org/abs/2610.01427) [project](https://shams-nlp.github.io/) - Benchmark of 1,300 Levantine Arabic utterances balanced across five varieties for audio-grounded pronunciation assessment; accepted to ArabicNLP 2026 (arXiv comment).
+- **OMPAL: Bridging Speech and Learning with an Open-Source Mandarin Pronunciation Assessment Corpus for Global Learners** (2025), Hsieh et al. [pdf](https://www.isca-archive.org/interspeech_2025/hsieh25b_interspeech.html) - ISCA Archive paper introducing the OMPAL Mandarin pronunciation-assessment corpus for native speakers and French-L1 learners.
 
 </details>
 
@@ -1289,8 +1309,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.15668) [code](https://github.com/dingdongwang/EmotionThinker) - Reformulates speech emotion recognition as explainable reasoning using prosody-enhanced SpeechLLMs, the EmotionCoT-35K chain-of-thought dataset and GRPO-PTR reinforcement learning with progressive, trust-aware reasoning rewards; ICLR 2026 Oral.
 - **Factorized Self-Supervised Speech Tokenization** (2026), Van Niekerk et al. [pdf](https://arxiv.org/abs/2611.18898) [code](https://github.com/ubisoft/ubisoft-laforge-facto) - Introduces Facto, a factorized speech tokenizer that separates time-varying content and prosody from static speaker and recording factors, improving token stability under noise and downstream TTS, voice conversion and spoken language modeling; NeurIPS 2026.
 - **MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models** (2026), Chien et al. [pdf](https://arxiv.org/abs/2604.12928) [code](https://github.com/kyutai-labs/moshi-rag) - Equips the full-duplex Moshi model with asynchronous knowledge retrieval that predicts when to retrieve references and grounds responses without sacrificing real-time interaction.
-
-
+- **Towards Fine-Grained Multi-Dimensional Speech Understanding: Data Pipeline, Benchmark, and Model** (2026), Li et al. [pdf](https://arxiv.org/abs/2605.12036) [code](https://github.com/ASLP-lab/FMSU-Bench) - Introduces a multi-dimensional speech annotation pipeline, the FMSU-Bench benchmark and the FM-Speech model built on Qwen3-Omni.
+- **Kezek: Splitting Mono Two-Person Conversations into Per-Speaker Tracks for Full-Duplex Dialogue Data** (2026), Karl and Karl [pdf](https://arxiv.org/abs/2611.16933) [code](https://github.com/Manifestro/kezek) - Splits a mono recording of two speakers into per-speaker tracks while preserving timing, overlaps and short backchannels for full-duplex dialogue data.
+- **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** (2026), Choi et al. [pdf](https://arxiv.org/abs/2612.29415) [code](https://github.com/jungwon-choi/DuplexKV) - Analyzes KV-cache growth and studies content- and role-aware eviction to reduce memory growth during continuous two-sided audio; accepted to ICLR 2027 (arXiv comment).
 
 </details>
 
@@ -1315,6 +1336,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Averaging Collusion Breaks Traceability in Personalized Neural Audio Watermarking** (2026), Liu et al. [pdf](https://arxiv.org/abs/2611.04400) [code](https://github.com/Silwan5z/neural-audio-watermark-collusion-attack) - Shows that sample-wise averaging of as few as two personalized watermarked copies breaks traceability across five neural watermarking systems, and proposes confidence screening as a partial defence.
 - **Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors** (2026), Jung et al. [pdf](https://arxiv.org/abs/2611.37187) [code](https://github.com/Bongsujung/E2E-SD) - E2E-SD reformulates spoof diarization as variable-cardinality temporal set prediction, jointly localizing spoofed regions and assigning spoofing methods with dynamic attractors instead of post-hoc clustering.
 - **VeriSpoof: Beyond Real or Fake with One Audio LLM** (2026), Xiao and Dang [pdf](https://arxiv.org/abs/2611.04634) [code](https://github.com/swagshaw/VeriSpoof) - Uses one audio LLM for speech deepfake forensics, extending detection beyond binary real/fake classification to system attribution and evidence generation.
+- **FakeMark: Deepfake Speech Attribution With Watermarked Artifacts** (2025), Ge et al. [pdf](https://arxiv.org/abs/2510.12042) [code](https://github.com/nii-yamagishilab/fakemark) - Injects artifact-correlated watermarks tied to deepfake systems so a trained collaborator can attribute the source generator and withstand distortions.
 
 </details>
 

@@ -27334,6 +27334,567 @@
           "note": "No training dataset is released with this repository."
         }
       ]
+    },
+    {
+      "url": "https://github.com/moglearn/pronunciada",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code (pronunciada/, bench/, scripts/, tests/)",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/moglearn/pronunciada/blob/main/LICENSE",
+            "https://github.com/moglearn/pronunciada/blob/main/docs/LICENSING.md"
+          ],
+          "note": "Project licensing audit separates code, model weights, and bundled data.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Default 52 MB quantized acoustic model and project-trained models",
+          "terms": "CC-BY-4.0 for the ZIPA-small derivative; Apache-2.0 for project-trained models",
+          "sources": [
+            "https://github.com/moglearn/pronunciada/blob/main/docs/LICENSING.md",
+            "https://huggingface.co/kimitonatsu/pronunciada"
+          ],
+          "note": "The default 52 MB model is a modified copy of ZIPA-small (CC-BY-4.0); project-trained models and calibration files are Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Bundled lexicons, adapters, calibration files, FLEURS carrier clips and samples",
+          "terms": "Apache-2.0 for project-made data; source lexicons keep BSD-2-Clause-style, MIT and CC-BY-SA-4.0 terms; FLEURS clips and samples are CC-BY-4.0",
+          "sources": [
+            "https://github.com/moglearn/pronunciada/blob/main/docs/LICENSING.md",
+            "https://github.com/moglearn/pronunciada/blob/main/pronunciada/data/LICENSES_SHIPPED.json"
+          ],
+          "note": "File-level exceptions are documented in docs/LICENSING.md; non-commercial benchmark data was removed from shipped fits."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OpenPronounce/OpenPronounce",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Repository code and optional integration code",
+          "terms": "AGPL-3.0-or-later; releases 0.1-0.4 remain MIT",
+          "sources": [
+            "https://github.com/OpenPronounce/OpenPronounce/blob/main/LICENSE",
+            "https://github.com/OpenPronounce/OpenPronounce/blob/main/LICENSE-MIT-0.x",
+            "https://github.com/OpenPronounce/OpenPronounce/blob/main/LICENSING.md"
+          ],
+          "note": "Commercial licenses are offered separately; external espeak-ng (GPL-3.0) and Piper voices (GPL-3.0) keep their own terms.",
+          "sourceBlob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Shipped pronunciation models",
+          "terms": "AGPL-3.0-or-later (follows repository code)",
+          "sources": [
+            "https://github.com/OpenPronounce/OpenPronounce/blob/main/LICENSING.md"
+          ],
+          "note": "Models state their license in a file key and shipped models follow the code license; releases 0.1-0.4 remain MIT."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Training data references and bundled dictionary metadata",
+          "terms": "CC-BY-4.0 for speechocean762 training data; bundled dictionary provenance noted separately",
+          "sources": [
+            "https://github.com/OpenPronounce/OpenPronounce/blob/main/LICENSING.md",
+            "https://github.com/OpenPronounce/OpenPronounce/blob/main/NOTICE"
+          ],
+          "note": "speechocean762 training data is not bundled; third-party notices are retained."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/phantomhsieh/OMPAL-corpus",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Corpus repository scripts and metadata",
+          "terms": null,
+          "sources": [],
+          "note": "No separate code license file or license statement found in the repository."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": [],
+          "note": "No model weights released."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "OMPAL Mandarin pronunciation-assessment corpus",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/phantomhsieh/OMPAL-corpus/blob/main/LICENSE"
+          ],
+          "note": "1,850 utterances from 49 speakers with expert word-level annotations.",
+          "sourceBlob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nyrahealth/nyra-forced-aligner",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository inference and evaluation code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/nyrahealth/nyra-forced-aligner/blob/main/LICENSE"
+          ],
+          "note": "Code license only; does not cover model weights or outputs.",
+          "sourceBlob": "cd7c00b775f69a78f4938152fb636df6820ea20f"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Nyra multilingual speech and language model weights",
+          "terms": "Nyra Health Non-Commercial Research License v1.0",
+          "sources": [
+            "https://github.com/nyrahealth/nyra-forced-aligner/blob/main/LICENSE",
+            "https://huggingface.co/nyralabs/nyra_forced_aligner_multilingual/blob/main/LICENSE.md"
+          ],
+          "note": "Weights and outputs are limited to non-commercial research use."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation datasets",
+          "terms": null,
+          "sources": [],
+          "note": "Training data is not released."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/speech-industry/bournemouth-forced-aligner",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository aligner code",
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/speech-industry/bournemouth-forced-aligner/blob/main/LICENSE"
+          ],
+          "note": "GPL-3.0 code terms; bundled third-party G2P components have their own notices.",
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "mbfa and CUPE-3 model checkpoints",
+          "terms": "AGPL-3.0 (Hugging Face model cards)",
+          "sources": [
+            "https://huggingface.co/Tabahi/mbfa-latin",
+            "https://huggingface.co/Tabahi/CUPE-3-en"
+          ],
+          "note": "Model cards state AGPL-3.0 separately from the repository code license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and pronunciation lexicons",
+          "terms": null,
+          "sources": [],
+          "note": "Training data and third-party lexicon terms were not separately reviewed."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nii-yamagishilab/fakemark",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/nii-yamagishilab/fakemark/blob/main/LICENSE"
+          ],
+          "note": "Code license only; weights and data have separate records.",
+          "sourceBlob": "854714abab16287e6959e761370bc0f8c56e8814"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "FakeMark pretrained model checkpoint",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/nii-yamagishilab/fakemark"
+          ],
+          "note": "Hugging Face model card declares CC-BY-4.0."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and evaluation artifacts",
+          "terms": null,
+          "sources": [],
+          "note": "No first-party dataset release identified in the repository."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/YingMusic-Singer-Plus",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository inference and training code",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/ASLP-lab/YingMusic-Singer-Plus/blob/main/LICENSE"
+          ],
+          "note": "Code and first-party project materials are CC-BY-4.0; third-party components keep separate terms.",
+          "sourceBlob": "b3b09666b16c359c8ca48ad8bf85c32d41e25c42"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "YingMusic-Singer-Plus checkpoints",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/YingMusic-Singer-Plus"
+          ],
+          "note": "Hugging Face model card declares CC-BY-4.0."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Bundled Stable Audio Open 1.0 VAE",
+          "terms": "Stability AI Community License Agreement",
+          "sources": [
+            "https://github.com/ASLP-lab/YingMusic-Singer-Plus/blob/main/LICENSE-STABILITY",
+            "https://huggingface.co/stabilityai/stable-audio-open-1.0"
+          ],
+          "note": "Third-party component with separate commercial-use terms.",
+          "sourceBlob": "0185d288a70eeb98e961ace1af3a0ba2c306a7bf"
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "LyricEditBench evaluation dataset",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/LyricEditBench"
+          ],
+          "note": "Non-commercial dataset terms; other training data such as Emilia keeps its own terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/FMSU-Bench",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository benchmark and model code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/FMSU-Bench/blob/main/LICENSE"
+          ],
+          "note": "Apache-2.0 repository license.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "FM-Speech model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/FM-Speech"
+          ],
+          "note": "Hugging Face model card declares Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "FMSU-Bench dataset",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/ASLP-lab/FMSU-Bench"
+          ],
+          "note": "Hugging Face dataset card declares Apache-2.0."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/AudarAI/Audar-ASR-V1",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository example code, reference helpers and docs",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/AudarAI/Audar-ASR-V1/blob/main/LICENSE",
+            "https://github.com/AudarAI/Audar-ASR-V1/blob/main/NOTICE"
+          ],
+          "note": "Repository license does not cover model weights.",
+          "sourceBlob": "2aeb5eb3df55e9bb34093e38976a96bde4aa9e68"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Audar-ASR-V1-Flash weights and quantized GGUF builds",
+          "terms": "AudarAI Open License v1.0",
+          "sources": [
+            "https://www.audarai.com/license/audarai-open-license-v1.0/",
+            "https://huggingface.co/AudarAI/Audar-ASR-V1-Flash"
+          ],
+          "note": "Permits commercial use, redistribution and fine-tuning under custom license conditions, including attribution and acceptable-use terms."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Audar-ASR-V1-Turbo weights and quantized builds",
+          "terms": "AudarAI Community License v1.0",
+          "sources": [
+            "https://www.audarai.com/license/audarai-community-license-v1.0/",
+            "https://huggingface.co/AudarAI/Audar-ASR-V1-Turbo"
+          ],
+          "note": "Research and limited commercial use for qualifying Community Entities; enterprise-scale or model-as-a-service use requires a separate license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "In-house ASR training data",
+          "terms": null,
+          "sources": [],
+          "note": "Training audio and annotations are not released."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Soul-AILab/SoulX-Singer-Eval",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository evaluation code and metrics",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Soul-AILab/SoulX-Singer-Eval/blob/main/LICENSE"
+          ],
+          "note": "Code license only; dataset and third-party checkpoints have separate terms.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "First-party model weights and evaluation predictors",
+          "terms": null,
+          "sources": [],
+          "note": "No first-party pretrained weights reviewed; evaluation loads third-party checkpoints and metrics with their own licenses."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "SoulX-Singer-Eval-Dataset",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Soul-AILab/SoulX-Singer-Eval-Dataset"
+          ],
+          "note": "Hugging Face dataset card declares CC-BY-NC-4.0 (non-commercial)."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/5uck1ess/tts-bench",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository benchmark code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/5uck1ess/tts-bench/blob/master/LICENSE"
+          ],
+          "note": "Code license only; benchmarked TTS models are not bundled under MIT.",
+          "sourceBlob": "31220ab7d99aa17cab4e34c5f9dd87feda1e2412"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Benchmarked third-party TTS models",
+          "terms": null,
+          "sources": [],
+          "note": "No first-party model weights released; each benchmarked model keeps its own license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Benchmark prompts, generated audio and results",
+          "terms": null,
+          "sources": [],
+          "note": "No separate dataset license reviewed for benchmark outputs."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gojargo/jargo",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Go framework repository code",
+          "terms": "BSD-2-Clause",
+          "sources": [
+            "https://github.com/gojargo/jargo/blob/main/LICENSE",
+            "https://github.com/gojargo/jargo/blob/main/NOTICE"
+          ],
+          "note": "Derived from Pipecat under BSD-2-Clause; upstream copyright notice retained.",
+          "sourceBlob": "88cf66570d9c1e77bcb44f9eeacfa051d840267c"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Embedded Silero VAD v6.2 and Smart Turn v3.2 ONNX models",
+          "terms": "MIT (Silero VAD); BSD-2-Clause (Smart Turn v3)",
+          "sources": [
+            "https://github.com/gojargo/jargo/blob/main/NOTICE"
+          ],
+          "note": "Embedded models are unmodified third-party assets; other model providers are external."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Embedded test audio fixture and release eval assets",
+          "terms": "BSD-2-Clause (Pipecat-origin assets); synthesized test speech",
+          "sources": [
+            "https://github.com/gojargo/jargo/blob/main/NOTICE"
+          ],
+          "note": "Test and eval assets are copied from Pipecat; production provider data is external."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/eisenzopf/rvoip",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Rust workspace crates",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/eisenzopf/rvoip/blob/main/LICENSE",
+            "https://github.com/eisenzopf/rvoip/blob/main/THIRD_PARTY_NOTICES.md"
+          ],
+          "note": "Code license only; examples may call third-party providers.",
+          "sourceBlob": "cdc300da44aa237578e5e967ed38a35c0e12f97b"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Voice-AI model weights",
+          "terms": null,
+          "sources": [],
+          "note": "No model weights released; examples call external providers."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and benchmark evidence",
+          "terms": null,
+          "sources": [],
+          "note": "No separate dataset release reviewed."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/aicc2025/sip-to-ai",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Pure-Python SIP/RTP bridge code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/aicc2025/sip-to-ai/blob/main/LICENSE"
+          ],
+          "note": "Code license only; provider models are external services.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Hosted realtime voice models",
+          "terms": null,
+          "sources": [],
+          "note": "No first-party model weights released."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets and test recordings",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release reviewed."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/amigniter/mod_audio_stream",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "FreeSWITCH Community Edition module",
+          "terms": "AGPL-3.0-only with FreeSWITCH linking exception; commercial licensing available separately",
+          "sources": [
+            "https://github.com/amigniter/mod_audio_stream/blob/main/LICENSE",
+            "https://github.com/amigniter/mod_audio_stream/blob/main/LICENSE_EXCEPTION"
+          ],
+          "note": "AGPL-3.0-only applies except for the limited permission to link with FreeSWITCH; commercial editions are separately licensed.",
+          "sourceBlob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": [],
+          "note": "No model weights released."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Datasets",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset released."
+        }
+      ]
     }
   ]
 }

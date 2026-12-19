@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **750 entries**, with **1552** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **765 entries**, with **1584** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -244,6 +244,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [gipformer](https://github.com/ggroup-ai-lab/gipformer) | Unclear | MIT | Not reviewed | — |
 | [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) | Apache-2.0 | Apache-2.0 | Per-subset terms (dataset card licence: other) † | — |
+| [Audar-ASR-V1](https://github.com/AudarAI/Audar-ASR-V1) | Apache-2.0 | Audar-ASR-V1-Flash weights and quantized GGUF builds: AudarAI Open License v1.0 †; Audar-ASR-V1-Turbo weights and quantized builds: AudarAI Community License v1.0 † | Not reviewed | — |
 | [inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter) | MIT | Unclear | Not reviewed | — |
 | [Silero VAD](https://github.com/snakers4/silero-vad) | MIT | MIT | Not reviewed | — |
 | [WebRTC VAD](https://github.com/wiseman/py-webrtcvad) | Python wrapper: MIT; Bundled WebRTC C VAD under cbits/webrtc: BSD-3-Clause | Not reviewed | Not reviewed | — |
@@ -305,6 +306,10 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [ctc-segmentation](https://github.com/lumaku/ctc-segmentation) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Batchalign](https://github.com/TalkBank/batchalign) | BSD-3-Clause | Not reviewed | Not reviewed | — |
 | [Subaligner](https://github.com/baxtree/subaligner) | MIT | Not reviewed | Not reviewed | — |
+| [Pronunciada](https://github.com/moglearn/pronunciada) | Apache-2.0 | CC-BY-4.0 for the ZIPA-small derivative; Apache-2.0 for project-trained models | Apache-2.0 for project-made data; source lexicons keep BSD-2-Clause-style, MIT and CC-BY-SA-4.0 terms; FLEURS clips and samples are CC-BY-4.0 | — |
+| [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) | AGPL-3.0-or-later; releases 0.1-0.4 remain MIT † | AGPL-3.0-or-later (follows repository code) † | CC-BY-4.0 for speechocean762 training data; bundled dictionary provenance noted separately | — |
+| [nyra forced aligner](https://github.com/nyrahealth/nyra-forced-aligner) | MIT | Nyra Health Non-Commercial Research License v1.0 † | Not reviewed | — |
+| [Bournemouth Forced Aligner (BFA)](https://github.com/speech-industry/bournemouth-forced-aligner) | GPL-3.0 | AGPL-3.0 (Hugging Face model cards) † | Not reviewed | — |
 | [VideoLingo](https://github.com/Huanshere/VideoLingo) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [pyvideotrans](https://github.com/jianchang512/pyvideotrans) | GNU GPL v3 † | Not reviewed | Not reviewed | Provider-specific registration, authorization, and fees where applicable † |
 | [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -460,6 +465,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [utaformatix3](https://github.com/sdercolin/utaformatix3) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [vLabeler](https://github.com/sdercolin/vlabeler) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Cantor](https://github.com/apothecary103/Cantor) | MIT OR Apache-2.0 | Not reviewed | Not reviewed | — |
+| [YingMusic-Singer-Plus](https://github.com/ASLP-lab/YingMusic-Singer-Plus) | CC-BY-4.0 | YingMusic-Singer-Plus checkpoints: CC-BY-4.0; Bundled Stable Audio Open 1.0 VAE: Stability AI Community License Agreement † | CC-BY-NC-SA-4.0 † | — |
 | [librosa](https://github.com/librosa/librosa) | ISC | Not reviewed | Not reviewed | — |
 | [openSMILE](https://github.com/audeering/opensmile) | audEERING Research License Agreement † | Not reviewed | Not reviewed | — |
 | [Praat](https://github.com/praat/praat.github.io) | Praat distributed as a whole: GPL-3.0-or-later †; Praat-owned source portions as described in the official acknowledgments: File-specific GPL-2.0-or-later or GPL-3.0-or-later † | Not reviewed | Not reviewed | — |
@@ -500,6 +506,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) | GPL-3.0 † | Not reviewed | Not reviewed | — |
 | [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) | BSD-3-Clause | Not reviewed | CC BY 4.0 | — |
 | [VeriSpoof](https://github.com/swagshaw/VeriSpoof) | CC-BY-NC-4.0 † | CC-BY-NC-4.0 † | VeriSpoof-Bench evaluation corpus: Unclear; Training corpus behind VeriSpoof models: Not reviewed | — |
+| [FakeMark](https://github.com/nii-yamagishilab/fakemark) | BSD-3-Clause | CC-BY-4.0 | Not reviewed | — |
 | [Emilia Dataset](https://huggingface.co/datasets/amphion/Emilia-Dataset) | MIT | Not reviewed | Original Emilia component (101k hours): CC-BY-NC-4.0 †; Emilia-YODAS component (114k hours): CC-BY-4.0 | Hugging Face gated access (auto-approval) and Amphion Terms of Access † |
 | [LibriSpeech](https://www.openslr.org/12) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [Common Voice](https://github.com/common-voice/common-voice) | MPL-2.0 | Not reviewed | CC0-1.0 | Distribution through Mozilla Data Collective † |
@@ -572,6 +579,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [VoxCanvas-41M](https://huggingface.co/datasets/zkniu/VoxCanvas) | MIT | Not reviewed | Unclear | — |
 | [TAGARELA](https://huggingface.co/datasets/freds0/TAGARELA) | Unclear | Not reviewed | CC-BY-NC-SA-4.0 † | — |
 | [AffectSpeech](https://github.com/jeremychee4/AffectSpeech) | Unclear | Not reviewed | AffectSpeech EULA (non-commercial academic research; approval required) † | Institutional faculty-signed EULA request and approval † |
+| [OMPAL Corpus](https://github.com/phantomhsieh/OMPAL-corpus) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [DNS Challenge](https://github.com/microsoft/DNS-Challenge) | MIT | Not reviewed | Original source-specific terms † | — |
 | [AEC Challenge](https://github.com/microsoft/AEC-Challenge) | MIT | Not reviewed | Named clean-speech and noise inputs covered by AEC's component notice: Original source-specific terms †; Independently downloaded AEC challenge archives beyond the listed inputs: Unclear | — |
 | [Clarity Enhancement Challenge (CEC)](https://claritychallenge.org/docs/cec3/cec3_intro) | MIT | Not reviewed | Official CEC3 Zenodo Task 1, Task 2 and Task 3 deposits: CC-BY-4.0; Other CEC3 archive versions and evaluation materials: Unclear | — |
@@ -655,6 +663,9 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) | Unclear | Not reviewed | Unclear | — |
 | [Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval) | Apache-2.0 | Not reviewed | CC-BY-SA-4.0 | — |
 | [μ-Bench](https://huggingface.co/datasets/linqihao/mu-bench) | Apache-2.0 | Not reviewed | Apache-2.0 | — |
+| [FMSU-Bench](https://github.com/ASLP-lab/FMSU-Bench) | Apache-2.0 | Apache-2.0 | Apache-2.0 | — |
+| [SoulX-Singer-Eval](https://github.com/Soul-AILab/SoulX-Singer-Eval) | Apache-2.0 | Not reviewed | CC-BY-NC-4.0 † | — |
+| [tts-bench](https://github.com/5uck1ess/tts-bench) | MIT | Not reviewed | Not reviewed | — |
 | [Mini-Omni2](https://github.com/gpt-omni/mini-omni2) | MIT | MIT | Unclear | — |
 | [Fun-Audio-Chat](https://github.com/QwenAudio/Fun-Audio-Chat) | Apache-2.0 | FunAudioLLM/Fun-Audio-Chat-8B exact model release: Apache-2.0; FunAudioLLM/Fun-CosyVoice3-0.5B-2512 companion checkpoint: Apache-2.0 | FunAudioLLM/SpeechFCEval evaluation deposit: Apache-2.0; Fun-Audio-Chat full training mixture: Unclear | — |
 | [Qwen2.5-Omni](https://github.com/QwenLM/Qwen2.5-Omni) | Apache-2.0 | Official 7B, 7B-AWQ and 7B-GPTQ-Int4 checkpoint deposits: Apache-2.0; Official Qwen2.5-Omni-3B checkpoint and materials in its deposit: Qwen Research License Agreement (noncommercial research or evaluation) † | Unclear | — |
@@ -735,6 +746,10 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Bolna](https://github.com/bolna-ai/bolna) | MIT | Not reviewed | Not reviewed | — |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | MIT | Not reviewed | Not reviewed | — |
 | [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [Jargo](https://github.com/gojargo/jargo) | BSD-2-Clause | MIT (Silero VAD); BSD-2-Clause (Smart Turn v3) | BSD-2-Clause (Pipecat-origin assets); synthesized test speech | — |
+| [rvoip](https://github.com/eisenzopf/rvoip) | MIT | Not reviewed | Not reviewed | — |
+| [SIP-to-AI](https://github.com/aicc2025/sip-to-ai) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) | AGPL-3.0-only with FreeSWITCH linking exception; commercial licensing available separately † | Not reviewed | Not reviewed | — |
 | [SAVA](https://github.com/inworld-ai/sava) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [LiveKit Adaptive Interruption Handling](https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling) | Apache-2.0 | Unclear | Not reviewed | LiveKit Cloud credentials and deployment/plan conditions † |
 | [Smart Turn (Pipecat)](https://github.com/pipecat-ai/smart-turn) | BSD-2-Clause | BSD-2-Clause | CC-BY-4.0 | — |

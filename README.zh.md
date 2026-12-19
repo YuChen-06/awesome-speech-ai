@@ -310,6 +310,7 @@
 - [SunflowerASR 51 African Languages](https://huggingface.co/Sunbird/SunflowerASR-51-african-languages) - Sunbird 的 Apache-2.0 ASR 检查点，覆盖 51 种非洲语言，以 safetensors 格式发布并需申请访问。
 - [gipformer](https://github.com/ggroup-ai-lab/gipformer) - 68M 参数的 Zipformer-RNNT 越南语 ASR 系列（gipformer 与 gipformer1.5），面向电话场景与端侧使用，权重以 MIT 发布在 Hugging Face（2026-09-17）。
 - [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - 日语 FastConformer-TDT 识别器，作者报告在五个日语测试集上加权严格 CER 为 6.12%、RTFx 为 3,236，推理代码与权重均为 Apache-2.0（2026-10-30）。
+- [Audar-ASR-V1](https://github.com/AudarAI/Audar-ASR-V1) - 阿拉伯语优先的生成式 ASR 系列，包含 0.78B 实时/端侧 Flash 与 2.35B Turbo 模型，覆盖现代标准阿拉伯语、主要方言、阿英混说及英语，支持 Transformers、GGUF/llama.cpp 与 vLLM（代码 Apache-2.0；模型许可独立）。
 
 ### ASR > VAD 与语音活动检测
 
@@ -389,6 +390,10 @@
 - [ctc-segmentation](https://github.com/lumaku/ctc-segmentation) - 使用 CTC 模型输出将语句与长录音对齐的 Python 库。
 - [Batchalign](https://github.com/TalkBank/batchalign) - TalkBank 的录音转写与标注工具，为 CHAT 格式的转写稿添加词级强制对齐时间戳（BSD-3-Clause）。
 - [Subaligner](https://github.com/baxtree/subaligner) - 字幕对齐工具，可用预训练 DNN、强制对齐与 Whisper 转写同步或生成字幕；v0.3.15 于 2026-06-01 发布（MIT）。
+- [Pronunciada](https://github.com/moglearn/pronunciada) - 离线发音评分工具，可按音节、单词和句子打分，支持 10 种语言与 52 MB 默认声学模型，提供 Python API 和 CPU 计时数据（代码 Apache-2.0；模型与内置数据条款不同）。
+- [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) - 音素级发音评测工具，可在 CPU 上输出整体、准确度、流利度和韵律分数及错词反馈，可选接入 espeak-ng 与 Piper 组件（AGPL-3.0-or-later；0.1–0.4 版本仍为 MIT）。
+- [nyra forced aligner](https://github.com/nyrahealth/nyra-forced-aligner) - 面向 16 种语言的强制对齐器，可标注词及语气词、笑声、呼吸、咳嗽等发声事件的时间戳，支持长音频与可选降噪，可通过 pip 安装（代码 MIT；模型及输出采用非商业许可）。
+- [Bournemouth Forced Aligner (BFA)](https://github.com/speech-industry/bournemouth-forced-aligner) - 支持 82 种语言的神经强制对齐器，可输出 Praat TextGrid 或 JSON 格式的音素与词边界，内置神经 G2P 及用于呼吸、噪声和停顿的 VAD（代码 GPL-3.0；模型卡为 AGPL-3.0）。
 
 ### ASR > 语音翻译
 
@@ -603,6 +608,7 @@
 - [utaformatix3](https://github.com/sdercolin/utaformatix3) - 多歌声合成软件工程文件格式互转。
 - [vLabeler](https://github.com/sdercolin/vlabeler) - 用于标注歌唱录音及编辑 UTAU 音色库时序的图形工具，支持自定义标注器。
 - [Cantor](https://github.com/apothecary103/Cantor) - Rust 本地歌声合成工作站，提供浏览器钢琴卷帘编辑器和内置 UTAU 重采样器，支持导入 MIDI、USTX 和 MusicXML。
+- [YingMusic-Singer-Plus](https://github.com/ASLP-lab/YingMusic-Singer-Plus) - 可控歌声合成系统，支持灵活歌词编辑与无需标注的旋律引导，提供训练/推理代码、权重与演示（CC BY 4.0；随附 Stable Audio VAE 与 LyricEditBench 另有条款）。
 
 ### 音频工程 > 可视化与数据分析
 
@@ -658,6 +664,7 @@
 - [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) - VoicePrivacy Challenge 2026 的 GPL-3.0 基线方案，提供各 Track 的匿名化系统、模型与试次数据下载脚本，以及 2026-09-01 更新的官方匿名化评测代码。
 - [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) - 部分伪造语音数据库（Zenodo，CC BY 4.0）与 BSD-3-Clause 反欺骗基线配套，并加入 SegmentEER 与 RangeEER 用于片段级伪造定位。
 - [VeriSpoof](https://github.com/swagshaw/VeriSpoof) - 面向语音深度伪造取证的统一音频 LLM，不仅判断真伪，还识别生成系统并提供证据。
+- [FakeMark](https://github.com/nii-yamagishilab/fakemark) - 基于水印的深度伪造语音溯源框架，通过嵌入系统特定的声学痕迹并由 MMS-300M 协作分类器识别来源生成系统（代码 BSD-3-Clause；权重 CC BY 4.0）。
 
 ## 数据集与评测基准
 
@@ -735,6 +742,7 @@
 - [VoxCanvas-41M](https://huggingface.co/datasets/zkniu/VoxCanvas) - 中英双语指令式语音编辑数据集，包含约 4100 万个编辑对，涵盖内容编辑与副语言人声编辑。
 - [TAGARELA](https://huggingface.co/datasets/freds0/TAGARELA) - 葡萄牙语播客语音数据集，包含 8,972 小时巴西葡萄牙语与欧洲葡萄牙语音频，并提供 ASR 子集和干净 TTS 子集。
 - [AffectSpeech](https://github.com/jeremychee4/AffectSpeech) - 英语情感语音数据集，包含 253,799 条语音和 152 万条细粒度文本描述，用于语音情感描述生成与情感 TTS。
+- [OMPAL Corpus](https://github.com/phantomhsieh/OMPAL-corpus) - 普通话发音评测语料库，包含 49 名说话人的 1,850 条语音（82 条母语者、1,768 条法语母语学习者录音），附专家词级准确度、流利度与韵律标注（CC BY 4.0）。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -824,6 +832,9 @@
 - [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) - 面向通用语音语言模型的协作式指令基准，按阶段扩展（Phase-2 含 180 项任务），并开放社区贡献新任务。
 - [Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval) - 面向 110 种语言、8000 多名说话人的零样本语音克隆 TTS 开放基准：每种语言 100 条评测样本，包含 16 kHz 参考音频、转写和不同的目标文本，素材来自 13 个公开语料库。评测代码采用 Apache-2.0，数据集采用 CC-BY-SA-4.0。
 - [μ-Bench](https://huggingface.co/datasets/linqihao/mu-bench) - 闭环全双工多用户语音智能体基准，模拟参与者拥有彼此隔离的目标、知识和权限：覆盖 20 个领域的 100 个场景、800 个基础用例，以会话级 Joint Task Success、Pure JTS 和 ATC 诊断评分。发布包包含模拟器/运行器、用例数据、参考音频、系统适配器与评审器；代码和原创基准内容采用 Apache-2.0。
+- [FMSU-Bench](https://github.com/ASLP-lab/FMSU-Bench) - 细粒度多维语音理解的数据管线、评测基准与基于 Qwen3-Omni 的 FM-Speech 模型，代码、权重与数据集均已发布（Apache-2.0）。
+- [SoulX-Singer-Eval](https://github.com/Soul-AILab/SoulX-Singer-Eval) - 零样本歌声合成评测套件，覆盖美感质量、信号质量、发音、说话人相似度与旋律精度，提供 MOS 预测模型与 MCD 指标（代码 Apache-2.0；数据集 CC BY-NC 4.0）。
+- [tts-bench](https://github.com/5uck1ess/tts-bench) - 本地 TTS 基准，在 CPU、CUDA 与 Apple Silicon 上评测 109 个模型的首包时间、实时因子、内存、WER、相似度与听感偏好（代码 MIT；各 TTS 模型许可独立）。
 
 ## 语音大模型与实时系统
 
@@ -915,6 +926,10 @@
 - [Bolna](https://github.com/bolna-ai/bolna) - MIT 许可的自托管语音 Agent 平台（v0.11.86）：用 JSON 定义 Agent，通过 WebSocket 编排 ASR + LLM + TTS，并支持 Twilio/Plivo 电话接入；托管 API 与无代码控制台为独立的闭源产品。它属于级联编排，不是语音到语音模型。
 - [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) - MIT 许可的 xiaozhi-esp32 设备后端（v0.9.8）：支持 MQTT+UDP 与 WebSocket 传输、流式 ASR、流式 TTS、VAD 与声纹识别，FunASR 可本地运行。属于级联服务端，不是端到端语音模型。
 - [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) - Apache-2.0 自托管呼叫中心（v0.9.8）：单个 Go 二进制配合 FreeSWITCH 与 PostgreSQL，接听 SIP 来电并转给云端口语模型（OpenAI、Gemini Live、Grok、Qwen、Doubao）或 ASR+LLM+TTS 网关；语音模型本身在外部。
+- [Jargo](https://github.com/gojargo/jargo) - Go 实时语音 Agent 框架，支持 WebRTC、WebSocket、LiveKit 与电话接入，提供流式 STT→LLM→TTS 管线、函数调用、VAD 与 Smart Turn 轮次判断及打断处理（BSD-2-Clause）。
+- [rvoip](https://github.com/eisenzopf/rvoip) - Rust 通信与语音 AI 库，在统一呼叫模型中整合 SIP、RTP、WebRTC、QUIC/WebTransport 与 WebSocket 媒体，无需另装 SIP 代理或媒体服务器（MIT）。
+- [SIP-to-AI](https://github.com/aicc2025/sip-to-ai) - 纯 Python SIP/RTP 桥接器，将 FreeSWITCH、OpenSIPS 或 Asterisk 的 G.711 电话音频流式转发至 OpenAI Realtime、Deepgram Voice Agent、Gemini Live 与 xAI Grok Voice 等实时语音模型（Apache-2.0）。
+- [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) - FreeSWITCH 模块，可将通话音频流式发送至外部 WebSocket 服务器；开源 Community Edition 与另行发布的商业版区分，后者增加打断等全双工功能（AGPL-3.0-only，附 FreeSWITCH 链接例外）。
 
 ### 语音大模型 > 回合管理与生态组件
 
@@ -1037,8 +1052,10 @@
 - **VoxCanvas-41M: A Large-Scale Bilingual Dataset for Instruction-Based Speech Editing and Its Learning Dynamics** (2026), Niu et al. [pdf](https://arxiv.org/abs/2611.08251) [code](https://github.com/ZhikangNiu/VoxCanvas) - 提出约 4100 万条中英双语指令式语音编辑对，并分析内容编辑与副语言编辑中的学习动态。
 - **VoxMel TTS Technical Report** (2026), Guan et al. [pdf](https://arxiv.org/abs/2611.20254) [code](https://github.com/VoxDance-Lab/VoxMel) - 通过可逆 Haar 变换分解梅尔频谱，将粗粒度自回归流匹配层与非自回归残差层结合用于零样本 TTS。
 - **Confucius4-TTS: Transcript-Free Cross-Lingual Zero-Shot TTS with a Learnable Speaker Encoder** (2026), Wang et al. [pdf](https://arxiv.org/abs/2608.11650) [code](https://github.com/netease-youdao/Confucius4-TTS) - 提出免转写的跨语言零样本 TTS 系统，通过可学习说话人编码器在 14 种语言中保持说话人音色。
-
-
+- **TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis** (2025), Zhang et al. [pdf](https://arxiv.org/abs/2505.14910) [code](https://github.com/AaronZ345/TCSinger2) - 多语言零样本歌声合成，支持文本或音频提示的多级风格控制，并减少对音素与音符边界标注的依赖；Findings of ACL 2025。
+- **YingMusic-Singer: Controllable Singing Voice Synthesis with Flexible Lyric Manipulation and Annotation-free Melody Guidance** (2026), Hao et al. [pdf](https://arxiv.org/abs/2603.24589) [code](https://github.com/ASLP-lab/YingMusic-Singer-Plus) - 基于扩散的歌声合成，在保留旋律的同时支持灵活歌词编辑与无需标注的旋律引导；INTERSPEECH 2026。
+- **SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis** (2026), Qian et al. [pdf](https://arxiv.org/abs/2602.07803) [code](https://github.com/Soul-AILab/SoulX-Singer) - 介绍 SoulX-Singer 开源歌声合成系统的技术报告，关注零样本泛化与可控生成。
+- **One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning** (2026), Han et al. [pdf](https://arxiv.org/abs/2612.10275) - 仅凭短语音参考录音即可进行零样本歌声克隆，无需乐谱、音符时值或帧级 F0 轮廓；据 arXiv 注释被 AAAI 2027 接收。
 
 </details>
 
@@ -1123,7 +1140,10 @@
 - **HOJO-ASR Technical Report** (2026), HojoAI Team [pdf](https://arxiv.org/abs/2612.19049) [code](https://github.com/HojoAI/Hojo-ASR) - 提出采用 Qwen3 解码器的 encoder-adapter-LLM 对话语音识别模型，面向噪声对话语音、中英混合和中文方言。
 - **YODAS v3: Over 1 Million Hours of High-Bandwidth, Stereophonic, Multilingual Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2609.29448) [dataset](https://huggingface.co/datasets/espnet/yodas3.1) - 将 YODAS 语料库扩展至超过 110 万小时、覆盖 100 多种语言的高带宽立体声语音，面向 ASR、TTS、翻译和音频表征学习。
 - **VibeVoice-ASR-BitNet Technical Report** (2026), Xu et al. [pdf](https://arxiv.org/abs/2607.21075) [code](https://github.com/microsoft/VibeASR.cpp) - 介绍采用 BitNet 风格量化的 1.5B ASR 模型，结合 VAE 编码器与 Qwen2.5 解码器实现实时多语言 CPU 转写。
-
+- **BFA: Multilingual Neural Forced Alignment with Boundary-Trained Phone Posteriors** (2025), Rehman et al. [pdf](https://arxiv.org/abs/2509.23147) [code](https://github.com/speech-industry/bournemouth-forced-aligner) - 神经强制对齐器，无需逐语言发音词典或声学模型即可跨语言（包括未见语言）定位音素与词边界。
+- **Noise-Robust Forced Alignment for Spontaneous Speech** (2026), Wagner and Zusag [pdf](https://arxiv.org/abs/2610.22583) [code](https://github.com/nyrahealth/nyra-forced-aligner) - 使用上采样 WavLM 特征与语气词、笑声、不流畅现象等显式音素单元，重新审视 GMM-HMM 强制对齐在自发语音上的表现。
+- **SHAMS: An Audio-Grounded Pronunciation Benchmark for Levantine Arabic** (2026), Sapirstein et al. [pdf](https://arxiv.org/abs/2610.01427) [project](https://shams-nlp.github.io/) - 包含 1,300 条黎凡特阿拉伯语语音、覆盖五种变体的音频驱动发音评测基准；据 arXiv 注释被 ArabicNLP 2026 接收。
+- **OMPAL: Bridging Speech and Learning with an Open-Source Mandarin Pronunciation Assessment Corpus for Global Learners** (2025), Hsieh et al. [pdf](https://www.isca-archive.org/interspeech_2025/hsieh25b_interspeech.html) - 介绍面向母语者与法语母语学习者的 OMPAL 普通话发音评测语料库；Interspeech 2025 论文。
 
 </details>
 
@@ -1291,8 +1311,9 @@
 - **EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.15668) [code](https://github.com/dingdongwang/EmotionThinker) - 将语音情感识别重构为可解释推理，使用韵律增强的 SpeechLLM、EmotionCoT-35K 思维链数据集，以及带渐进可信推理奖励的 GRPO-PTR 强化学习；ICLR 2026 Oral。
 - **Factorized Self-Supervised Speech Tokenization** (2026), Van Niekerk et al. [pdf](https://arxiv.org/abs/2611.18898) [code](https://github.com/ubisoft/ubisoft-laforge-facto) - 提出因子化语音分词器 Facto，将随时间变化的内容与韵律同说话人和录音环境等静态因素解耦，提高含噪条件下的 token 稳定性，并改善 TTS、语音转换与口语语言建模表现；NeurIPS 2026。
 - **MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models** (2026), Chien et al. [pdf](https://arxiv.org/abs/2604.12928) [code](https://github.com/kyutai-labs/moshi-rag) - 为全双工 Moshi 模型加入异步知识检索，预测何时检索参考资料并在保持实时交互的同时增强回答依据。
-
-
+- **Towards Fine-Grained Multi-Dimensional Speech Understanding: Data Pipeline, Benchmark, and Model** (2026), Li et al. [pdf](https://arxiv.org/abs/2605.12036) [code](https://github.com/ASLP-lab/FMSU-Bench) - 提出多维语音标注管线、FMSU-Bench 评测基准与基于 Qwen3-Omni 的 FM-Speech 模型。
+- **Kezek: Splitting Mono Two-Person Conversations into Per-Speaker Tracks for Full-Duplex Dialogue Data** (2026), Karl and Karl [pdf](https://arxiv.org/abs/2611.16933) [code](https://github.com/Manifestro/kezek) - 将双人单声道录音拆分为逐说话人音轨，保留原始时序、重叠语音与简短反馈词，用于全双工对话数据。
+- **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** (2026), Choi et al. [pdf](https://arxiv.org/abs/2612.29415) [code](https://github.com/jungwon-choi/DuplexKV) - 分析全双工语音模型的 KV 缓存增长，并研究内容与角色感知的淘汰策略以降低持续双向音频中的内存增长；据 arXiv 注释被 ICLR 2027 接收。
 
 </details>
 
@@ -1317,6 +1338,7 @@
 - **Averaging Collusion Breaks Traceability in Personalized Neural Audio Watermarking** (2026), Liu et al. [pdf](https://arxiv.org/abs/2611.04400) [code](https://github.com/Silwan5z/neural-audio-watermark-collusion-attack) - 指出仅对两份个性化水印副本做逐样本平均即可在五个神经水印系统中破坏溯源，并提出置信度筛选作为部分防御手段。
 - **Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors** (2026), Jung et al. [pdf](https://arxiv.org/abs/2611.37187) [code](https://github.com/Bongsujung/E2E-SD) - E2E-SD 将伪造日志任务重构为可变基数的时间集合预测，用动态吸引子同时定位伪造片段并判定伪造方法，免去后处理聚类。
 - **VeriSpoof: Beyond Real or Fake with One Audio LLM** (2026), Xiao and Dang [pdf](https://arxiv.org/abs/2611.04634) [code](https://github.com/swagshaw/VeriSpoof) - 使用单一音频 LLM 进行语音深度伪造取证，将检测从二分类真伪判断扩展到生成系统归因与证据生成。
+- **FakeMark: Deepfake Speech Attribution With Watermarked Artifacts** (2025), Ge et al. [pdf](https://arxiv.org/abs/2510.12042) [code](https://github.com/nii-yamagishilab/fakemark) - 注入与深度伪造系统痕迹相关联的水印，通过训练协作模型在失真条件下溯源生成系统。
 
 </details>
 
