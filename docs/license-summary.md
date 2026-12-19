@@ -57,8 +57,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [MagpieTTS Multilingual 357M](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) | Not reviewed | NVIDIA Open Model License Agreement | Not reviewed | — |
 | [FireRedTTS3](https://github.com/FireRedTeam/FireRedTTS3) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [dots.tts](https://github.com/studio-dots-ai/dots.tts) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [ChatTTS](https://github.com/2noise/ChatTTS) | AGPL-3.0 | CC-BY-NC-4.0 † | Unclear | — |
-| [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) | AGPL-3.0 | Per-voice terms in docs/TERMS_OF_USE.md † | CC-BY-SA-4.0 | — |
+| [ChatTTS](https://github.com/2noise/ChatTTS) | AGPL-3.0 † | CC-BY-NC-4.0 † | Unclear | — |
+| [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) | AGPL-3.0 † | Per-voice terms in docs/TERMS_OF_USE.md † | CC-BY-SA-4.0 | — |
 | [Silero Models](https://github.com/snakers4/silero-models) | CC-BY-NC-SA-4.0 † | CC-BY-NC-SA-4.0 † | Not reviewed | — |
 | [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) | MIT | MIT (model card licence field) | Not reviewed | — |
 | [Maya-1](https://huggingface.co/maya-research/maya1) | Not reviewed | Apache-2.0 | Not reviewed | — |
@@ -114,7 +114,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) | MIT | Apache-2.0 | Not reviewed | — |
 | [Wyoming Piper](https://github.com/OHF-Voice/wyoming-piper) | MIT | Not reviewed | Not reviewed | — |
 | [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) | MIT | Not reviewed | Not reviewed | — |
-| [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) | GPL-3.0-or-later | MIT for the piper-voices collection; per-voice cards vary | Unknown upstream | — |
+| [Piper (maintained)](https://github.com/OHF-Voice/piper1-gpl) | GPL-3.0-or-later † | MIT for the piper-voices collection; per-voice cards vary | Unknown upstream | — |
 | [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) | GNU GPL v3 † | Not reviewed | Not reviewed | — |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | MIT | MIT declaration with publisher-stated model use limitations † | Not reviewed | — |
 | [Parler-tts-streaming (SSE)](https://github.com/inferless/Parler-tts-streaming) | Unclear | Apache-2.0 | Not reviewed | — |
@@ -127,7 +127,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Inknarrate](https://github.com/NadirWeb-App/Inknarrate-OS) | GPL-3.0-or-later † | Linked Hexgrad Kokoro-82M model weights: Apache-2.0; Publisher deposit Kitten TTS Nano 0.8 int8 named by Inknarrate: Apache-2.0 | Not reviewed | — |
 | [Abogen](https://github.com/denizsafak/abogen) | MIT | Apache-2.0 | Not reviewed | — |
 | [Chickadee](https://github.com/sahilmahendrakar/chickadee) | Apache-2.0 | Paradee-8M-v1.3 model deposit explicitly linked by Chickadee: Apache-2.0; Linked Hexgrad Kokoro-82M model weights: Apache-2.0 | Not reviewed | — |
-| [RHVoice](https://github.com/RHVoice/RHVoice) | RHVoice main library without MAGE: LGPL-2.1-or-later †; RHVoice combined with MAGE as described by upstream: GPL-3.0-or-later † | Voice packages from RHVoice Lab's site: CC-BY-NC-ND-4.0 †; RHVoice Letícia-F123 named voice package: CC-BY-SA-4.0 | Not reviewed | — |
+| [RHVoice](https://github.com/RHVoice/RHVoice) | RHVoice main library without MAGE: LGPL-2.1-or-later; RHVoice combined with MAGE as described by upstream: GPL-3.0-or-later † | Voice packages from RHVoice Lab's site: CC-BY-NC-ND-4.0 †; RHVoice Letícia-F123 named voice package: CC-BY-SA-4.0 | Not reviewed | — |
 | [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine) | LGPL v3 OR separate license from the publisher † | Unclear | Not reviewed | — |
 | [mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | MIT | Not reviewed | Not reviewed | — |
 | [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Apache-2.0 | Apache-2.0 (upstream Kokoro-82M model card) | Not reviewed | — |
@@ -135,8 +135,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Audiblez](https://github.com/santinic/audiblez) | MIT | Apache-2.0 (upstream Kokoro-82M model card) | Not reviewed | — |
 | [Speech Note (dsnote)](https://github.com/mkiol/dsnote) | MPL-2.0 | Unclear | Not reviewed | — |
-| [Voice-Pro](https://github.com/abus-aikorea/voice-pro) | GPL-3.0 (repository LICENSE; the README metadata line still says LGPL) | Unclear | Not reviewed | — |
-| [eSpeak NG](https://github.com/espeak-ng/espeak-ng) | eSpeak NG Text-to-Speech source: GPL-3.0-or-later †; NetBSD-derived getopt_long implementation only: BSD-2-Clause | GPL-3.0 | Not reviewed | — |
+| [Voice-Pro](https://github.com/abus-aikorea/voice-pro) | GPL-3.0 (repository LICENSE; the README metadata line still says LGPL) † | Unclear | Not reviewed | — |
+| [eSpeak NG](https://github.com/espeak-ng/espeak-ng) | eSpeak NG Text-to-Speech source: GPL-3.0-or-later †; NetBSD-derived getopt_long implementation only: BSD-2-Clause | GPL-3.0 † | Not reviewed | — |
 | [phonemizer](https://github.com/bootphon/phonemizer) | GPL-3.0-or-later † | Not reviewed | Not reviewed | — |
 | [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [NeMo Text Processing](https://github.com/NVIDIA/NeMo-text-processing) | Apache-2.0 | Not reviewed | Not reviewed | — |
@@ -156,7 +156,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [SenseVoice](https://github.com/QwenAudio/SenseVoice) | MIT | FunASR Model Open Source License Agreement v1.1 † | Not reviewed | — |
 | [Kaldi](https://github.com/kaldi-asr/kaldi) | Apache-2.0 | Unclear | Not reviewed | — |
 | [WeNet](https://github.com/wenet-e2e/wenet) | Apache-2.0 | Unclear | Not reviewed | — |
-| [Vosk](https://github.com/alphacep/vosk-api) | Apache-2.0 | vosk-model-en-us-0.22-lgraph and 0.42-gigaspeech as shown in official catalog: Apache-2.0; vosk-model-en-us-daanzu-20200905 and its lgraph flavor: AGPL (version unspecified by this linked catalog) | Not reviewed | — |
+| [Vosk](https://github.com/alphacep/vosk-api) | Apache-2.0 | vosk-model-en-us-0.22-lgraph and 0.42-gigaspeech as shown in official catalog: Apache-2.0; vosk-model-en-us-daanzu-20200905 and its lgraph flavor: AGPL (version unspecified by this linked catalog) † | Not reviewed | — |
 | [Voxtral Mini 3B](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [VibeVoice-ASR](https://huggingface.co/microsoft/VibeVoice-ASR) | Not reviewed | MIT | Not reviewed | — |
 | [FireRedASR2S](https://github.com/FireRedTeam/FireRedASR2S) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -193,7 +193,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Handy](https://github.com/cjpais/Handy) | MIT | NVIDIA Open Model License † | Not reviewed | — |
 | [FluidAudio](https://github.com/FluidInference/FluidAudio) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Google AI Edge Gallery / LiteRT Speech](https://github.com/google-ai-edge/gallery) | Apache-2.0 | Not reviewed | Not reviewed | — |
-| [Myna](https://github.com/canonical/myna) | AGPL-3.0-or-later | Not reviewed | Not reviewed | — |
+| [Myna](https://github.com/canonical/myna) | AGPL-3.0-or-later † | Not reviewed | Not reviewed | — |
 | [Transcriptor](https://github.com/shimadachi/transcriptor) | MIT | Not reviewed | Not reviewed | — |
 | [Hush (khawkins98)](https://github.com/khawkins98/Hush) | Unclear | Not reviewed | Not reviewed | — |
 | [OSTT](https://github.com/kristoferlund/ostt) | MIT | CC-BY-4.0 | Not reviewed | — |
@@ -203,12 +203,12 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [text-processing-rs](https://github.com/FluidInference/text-processing-rs) | Apache-2.0 | Not reviewed | Apache-2.0 | — |
 | [Buzz](https://github.com/chidiwilliams/buzz) | MIT | MIT | Not reviewed | — |
 | [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | MIT | Not reviewed | Not reviewed | — |
-| [FluidVoice](https://github.com/altic-dev/FluidVoice) | GPL-3.0 | CC-BY-4.0 | Not reviewed | — |
+| [FluidVoice](https://github.com/altic-dev/FluidVoice) | GPL-3.0 † | CC-BY-4.0 | Not reviewed | — |
 | [voxtype](https://github.com/peteonrails/voxtype) | MIT | Not reviewed | Not reviewed | — |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | MIT | Not reviewed | Not reviewed | — |
 | [whisper.rn](https://github.com/mybigday/whisper.rn) | MIT | Not reviewed | Not reviewed | — |
-| [VoiceInk](https://github.com/Beingpax/VoiceInk) | GPL-3.0 | Not reviewed | Not reviewed | — |
-| [tinyasr](https://github.com/dkaraush/tinyasr) | GPL-3.0-or-later | GPL-3.0-or-later | Not reviewed | — |
+| [VoiceInk](https://github.com/Beingpax/VoiceInk) | GPL-3.0 † | Not reviewed | Not reviewed | — |
+| [tinyasr](https://github.com/dkaraush/tinyasr) | GPL-3.0-or-later † | GPL-3.0-or-later † | Not reviewed | — |
 | [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) | Not reviewed | Apache-2.0 | Not reviewed | Hugging Face login and publisher conditions † |
 | [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) | Apache-2.0 | Apache-2.0 | CC-BY-4.0 | — |
 | [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
@@ -268,7 +268,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Pandemonium](https://github.com/BUTSpeechFIT/Pandemonium) | Pandemonium GitHub implementation: Apache-2.0; YODAS-2-MT recipe scripts on Hugging Face: CC-BY-4.0 | CC-BY-4.0 | CC-BY-4.0 | — |
 | [VBx](https://github.com/BUTSpeechFIT/VBx) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Sommelier](https://github.com/naver-ai/sommelier) | MIT | Not reviewed | Not reviewed | — |
-| [aTrain](https://github.com/aTrainTranscription/aTrain) | AGPL-3.0 | faster-whisper MIT; pyannote models require accepting Hugging Face access conditions † | Not reviewed | — |
+| [aTrain](https://github.com/aTrainTranscription/aTrain) | AGPL-3.0 † | faster-whisper MIT; pyannote models require accepting Hugging Face access conditions † | Not reviewed | — |
 | [Sortformer 4spk v1 (offline)](https://huggingface.co/nvidia/diar_sortformer_4spk-v1) | Apache-2.0 | CC-BY-NC-4.0 † | Not reviewed | — |
 | [pyannote/segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) | MIT | MIT | Not reviewed | — |
 | [senko](https://github.com/narcotic-sh/senko) | MIT | Apache-2.0 AND MIT | Not reviewed | — |
@@ -303,7 +303,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) | Apache-2.0 | CC-BY-4.0 | Unclear | — |
 | [whisper_streaming](https://github.com/ufal/whisper_streaming) | MIT | Not reviewed | Not reviewed | — |
-| [Sokuji](https://github.com/kizuna-ai-lab/sokuji) | AGPL-3.0 | Not reviewed | Not reviewed | — |
+| [Sokuji](https://github.com/kizuna-ai-lab/sokuji) | AGPL-3.0 † | Not reviewed | Not reviewed | — |
 | [k2](https://github.com/k2-fsa/k2) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [icefall](https://github.com/k2-fsa/icefall) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [lhotse](https://github.com/lhotse-speech/lhotse) | Apache-2.0 | Not reviewed | Not reviewed | — |
@@ -365,7 +365,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [AudioSR](https://github.com/haoheliu/versatile_audio_super_resolution) | MIT | Apache-2.0 for haoheliu/audiosr_basic | Not reviewed | — |
 | [WeSep](https://github.com/wenet-e2e/wesep) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Falcon (Audio-Visual Target Speaker Extraction)](https://github.com/JusperLee/Falcon) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) | GPL-3.0 | Not reviewed | Unclear | — |
+| [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) | GPL-3.0 † | Not reviewed | Unclear | — |
 | [TIGER](https://github.com/JusperLee/TIGER) | MIT | Apache-2.0 | Apache-2.0 | — |
 | [speechmetrics](https://github.com/aliutkus/speechmetrics) | speechmetrics wrapper authored in the linked repository: MIT; PESQ reference C component used through the ludlows/PESQ dependency: PESQ Intellectual Property Rights Notice † | Not reviewed | Not reviewed | — |
 | [pystoi](https://github.com/mpariente/pystoi) | MIT | Not reviewed | Not reviewed | — |
@@ -401,7 +401,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [EmoBox](https://github.com/emo-box/EmoBox) | Unclear | Not reviewed | Unclear | — |
 | [audEERING Dimensional Emotion Model (Wav2Vec2)](https://huggingface.co/audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim) | Not reviewed | CC BY-NC-SA 4.0; card additionally states the model is for research purposes only, with a commercial model available from audEERING † | Unclear | — |
 | [SpeechBrain Emotion Diarization (WavLM Large)](https://huggingface.co/speechbrain/emotion-diarization-wavlm-large) | Apache-2.0 | Apache-2.0 | Unclear | — |
-| [MELD](https://github.com/declare-lab/MELD) | GPL-3.0 | Not reviewed | GPL-3.0 (dataset-card declaration) | — |
+| [MELD](https://github.com/declare-lab/MELD) | GPL-3.0 † | Not reviewed | GPL-3.0 (dataset-card declaration) † | — |
 | [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) | MIT | Not reviewed | Signed licence form; research use only (requests to zhoukun@u.nus.edu) † | — |
 | [nkululeko](https://github.com/felixbur/nkululeko) | MIT | Not reviewed | Not reviewed | — |
 | [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) | Not reviewed | Not reviewed | CC0-1.0 | — |
@@ -468,13 +468,13 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) | IPlugRNNoise plugin glue source: Unclear; Linked rnnoise-nu dependency source: BSD-3-Clause | Not reviewed | Not reviewed | — |
 | [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) | BSD-3-Clause | BSD-2-Clause | Not reviewed | — |
 | [RTNeural](https://github.com/jatinchowdhury18/RTNeural) | BSD-3-Clause | Not reviewed | Not reviewed | — |
-| [Neutone SDK](https://github.com/Neutone/neutone_sdk) | GNU LGPL v2.1 † | Not reviewed | Not reviewed | — |
+| [Neutone SDK](https://github.com/Neutone/neutone_sdk) | GNU LGPL v2.1 | Not reviewed | Not reviewed | — |
 | [webrtc-audio-processing](https://github.com/alfatraining/webrtc-audio-processing) | BSD-3-Clause | Not reviewed | Not reviewed | — |
 | [Lyra](https://github.com/google/lyra) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Opus codec](https://github.com/xiph/opus) | BSD-3-Clause | Not reviewed | Not reviewed | — |
 | [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) | MIT OR Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Codec 2](https://github.com/drowe67/codec2) | LGPL-2.1 | Not reviewed | Not reviewed | — |
-| [CamillaDSP](https://github.com/HEnquist/camilladsp) | GPL-3.0 or MPL-2.0 (dual) | Not reviewed | Not reviewed | — |
+| [CamillaDSP](https://github.com/HEnquist/camilladsp) | GPL-3.0 or MPL-2.0 (dual) † | Not reviewed | Not reviewed | — |
 | [AudioSeal](https://github.com/facebookresearch/audioseal) | MIT | MIT | Not reviewed | — |
 | [WavMark](https://github.com/wavmark/wavmark) | MIT | MIT | Not reviewed | — |
 | [SilentCipher](https://github.com/sony/silentcipher) | MIT | Unclear | Not reviewed | — |
@@ -483,11 +483,11 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [SSL_Anti-spoofing](https://github.com/TakHemlata/SSL_Anti-spoofing) | MIT | Unclear | Unclear | — |
 | [deepfake-whisper-features](https://github.com/piotrkawa/deepfake-whisper-features) | MIT | Unclear | Unclear | — |
 | [AntiDeepfake](https://github.com/nii-yamagishilab/AntiDeepfake) | BSD-3-Clause | CC BY-NC-SA 4.0 (non-commercial, share-alike) † | Not reviewed | — |
-| [audiowmark](https://github.com/swesterfeld/audiowmark) | GPL-3.0 | Not reviewed | Not reviewed | — |
+| [audiowmark](https://github.com/swesterfeld/audiowmark) | GPL-3.0 † | Not reviewed | Not reviewed | — |
 | [AudioMarkBench](https://github.com/mileskuo42/AudioMarkBench) | MPL-2.0 | Not reviewed | Unclear | — |
 | [SA-toolkit](https://github.com/deep-privacy/SA-toolkit) | Apache-2.0 | Not reviewed | Not reviewed | — |
-| [Speaker Anonymization Pipeline (DigitalPhonetics)](https://github.com/DigitalPhonetics/speaker-anonymization) | GPL-3.0 | Not reviewed | Not reviewed | — |
-| [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) | GPL-3.0 | Not reviewed | Not reviewed | — |
+| [Speaker Anonymization Pipeline (DigitalPhonetics)](https://github.com/DigitalPhonetics/speaker-anonymization) | GPL-3.0 † | Not reviewed | Not reviewed | — |
+| [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) | GPL-3.0 † | Not reviewed | Not reviewed | — |
 | [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) | BSD-3-Clause | Not reviewed | CC BY 4.0 | — |
 | [Emilia Dataset](https://huggingface.co/datasets/amphion/Emilia-Dataset) | MIT | Not reviewed | Original Emilia component (101k hours): CC-BY-NC-4.0 †; Emilia-YODAS component (114k hours): CC-BY-4.0 | Hugging Face gated access (auto-approval) and Amphion Terms of Access † |
 | [LibriSpeech](https://www.openslr.org/12) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
@@ -712,7 +712,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [vLLM-Omni](https://github.com/vllm-project/vllm-omni) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [SGLang-Omni](https://github.com/sgl-project/sglang-omni) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Qwen Audio Agent](https://github.com/QwenAudio/qwen-audio-agent) | Apache-2.0 | Unclear | Not reviewed | Service credentials required for the documented Model Studio route † |
-| [vox](https://github.com/mrtozner/vox) | vox first-party Rust source: MIT OR Apache-2.0; Publisher prebuilt vox release binaries as a whole: GPL-3.0-only | Unclear | Not reviewed | — |
+| [vox](https://github.com/mrtozner/vox) | vox first-party Rust source: MIT OR Apache-2.0; Publisher prebuilt vox release binaries as a whole: GPL-3.0-only † | Unclear | Not reviewed | — |
 | [OpenLive](https://github.com/katipally/openlive) | Apache-2.0 | Unknown upstream | Not reviewed | — |
 | [jambonz](https://github.com/jambonz/jambonz-feature-server) | MIT | Not reviewed | Not reviewed | — |
 | [Dograh](https://github.com/dograh-hq/dograh) | BSD-2-Clause | Not reviewed | Not reviewed | — |
