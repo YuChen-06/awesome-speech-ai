@@ -26448,6 +26448,307 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/fishaudio/fish-realtime",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "fishaudio/fish-realtime repository source",
+          "terms": "Fish Audio Community License Agreement v1.1",
+          "sources": [
+            "https://github.com/fishaudio/fish-realtime/blob/main/LICENSE"
+          ],
+          "note": "Research and non-commercial use free; commercial use limited by an annual-revenue threshold (USD 500,000) and hosted-service use requires a separate licence."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Realtime1-Mini-Thinker weights (speech-in/text-out)",
+          "terms": "Fish Audio Community License Agreement v1.1",
+          "sources": [
+            "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+          ],
+          "note": "Speech-in/text-out model; speech output requires a separate TTS model such as S2-Pro under its own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Realtime1-Mini-ATD streaming turn-detector weights",
+          "terms": "Fish Audio Community License Agreement v1.1",
+          "sources": [
+            "https://huggingface.co/fishaudio/realtime1-mini-atd"
+          ],
+          "note": "Detector weights are under the same community licence; S2-Pro TTS is not part of this weight record."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/InternLM/Sage-Interaction",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Sage-Interaction repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/InternLM/Sage-Interaction/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Sage-Interaction 9B model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/internlm/Sage-Interaction"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/inclusionAI/Realtime-Venus",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Realtime-Venus repository source, excluding third-party components with separate notices",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/inclusionAI/Realtime-Venus/blob/main/LICENSE"
+          ],
+          "note": "Third-party components retain their separate notices."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Realtime-Venus-Omni and Realtime-Venus-Audio released checkpoints, excluding third-party components",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/inclusionAI/Realtime-Venus/blob/main/LICENSE"
+          ],
+          "note": "Check third-party component notices before redistribution or use."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/dkaraush/tinyasr",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "tinyasr repository source",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://github.com/dkaraush/tinyasr/blob/main/LICENSE"
+          ],
+          "note": "Repository licence and README state GPL-3.0 or later; GitHub metadata summarizes it as GPL-3.0."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "TelegramMessenger/TinyASR INT4 and float checkpoints",
+          "terms": "GPL-3.0-or-later",
+          "sources": [
+            "https://huggingface.co/TelegramMessenger/TinyASR/blob/main/LICENSE"
+          ],
+          "note": "The model files are distributed under GPL-3.0-or-later; training data such as YODAS v3 is separate."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/VoxRT/LinnetTTS",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LinnetTTS runtime and bindings source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/VoxRT/LinnetTTS/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "linnet-en-35m fp16/fp32 weights, tokenizer and two built-in voices",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/VoxRT/linnet-en-35m",
+            "https://github.com/VoxRT/LinnetTTS/releases/tag/weights-v2"
+          ],
+          "note": "The encoder for cloning custom voices from new recordings is not published; VoxRT Studio custom-voice services are separate."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Higgs-Multilingual-Eval evaluation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/boson-ai/Higgs-Multilingual-Eval/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": [],
+          "note": "The benchmark evaluates external TTS systems whose weights keep their own terms."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Higgs-Multilingual-Eval benchmark data",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval"
+          ],
+          "note": "Dataset card declares CC-BY-SA-4.0 for the benchmark compilation; the 13 source corpora may carry their own terms."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/linqihao/mu-bench",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "μ-Bench simulator, runner, adapters and judges code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/lqh1106/mu-bench/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": [],
+          "note": "The benchmark evaluates external voice systems; their weights and services are not covered."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "μ-Bench authored case data, profiles and reference audio",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/linqihao/mu-bench"
+          ],
+          "note": "Dataset card declares Apache-2.0 for the authored benchmark contents."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/naklecha/caramel",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "caramel model and training code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/naklecha/caramel/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "caramel-1 released weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/naklecha/caramel-1"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Public conversation audio used for training",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Zyphra/ZONOS3-Mini",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "ZONOS3-Mini inference code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Zyphra/ZONOS3-Mini/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Zyphra/ZONOS3-Mini model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Zyphra/ZONOS3-Mini"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }

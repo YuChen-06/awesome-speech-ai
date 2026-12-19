@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **725 entries**, with **1497** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **734 entries**, with **1516** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -64,6 +64,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Maya-1](https://huggingface.co/maya-research/maya1) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [AuK](https://github.com/Tencent-Hunyuan/AuK) | MIT | MIT | Not reviewed | — |
+| [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) | MIT | Apache-2.0 | Not reviewed | — |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Zonos](https://github.com/Zyphra/Zonos) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Index-TTS](https://github.com/index-tts/index-tts) | bilibili Model Use License Agreement † | IndexTTS-2 official Hugging Face deposit: bilibili Model Use License Agreement †; IndexTTS-2.5 Hugging Face publisher deposit: bilibili Model Use License Agreement †; Earlier IndexTTS checkpoint deposits: Unclear | Not reviewed | — |
@@ -106,6 +107,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [canto-tts](https://github.com/typangaa/canto-tts) | Apache-2.0 | Apache-2.0 | Unclear | — |
 | [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) | Apache-2.0 | BreezeBlue Research and Non-Commercial License † | Not reviewed | — |
 | [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) | MIT | Apache-2.0 (upstream Kokoro-82M model card) | Not reviewed | — |
+| [LinnetTTS](https://github.com/VoxRT/LinnetTTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [parler-tts-server](https://github.com/fedirz/parler-tts-server) | MIT | Apache-2.0 | Not reviewed | — |
 | [parler-tts-fastapi](https://github.com/parisneo/parler-tts-fastapi) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Qwen3-TTS OpenAI FastAPI](https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -206,6 +208,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | MIT | Not reviewed | Not reviewed | — |
 | [whisper.rn](https://github.com/mybigday/whisper.rn) | MIT | Not reviewed | Not reviewed | — |
 | [VoiceInk](https://github.com/Beingpax/VoiceInk) | GPL-3.0 | Not reviewed | Not reviewed | — |
+| [tinyasr](https://github.com/dkaraush/tinyasr) | GPL-3.0-or-later | GPL-3.0-or-later | Not reviewed | — |
 | [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) | Not reviewed | Apache-2.0 | Not reviewed | Hugging Face login and publisher conditions † |
 | [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) | Apache-2.0 | Apache-2.0 | CC-BY-4.0 | — |
 | [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
@@ -635,6 +638,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [NVIDIA NeMo Voice Agent](https://github.com/NVIDIA-NeMo/labs-Voice-Agent) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [AIR-Bench](https://github.com/OFA-Sys/AIR-Bench) | Apache-2.0 | Not reviewed | Unclear | — |
 | [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) | Unclear | Not reviewed | Unclear | — |
+| [Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval) | Apache-2.0 | Not reviewed | CC-BY-SA-4.0 | — |
+| [μ-Bench](https://huggingface.co/datasets/linqihao/mu-bench) | Apache-2.0 | Not reviewed | Apache-2.0 | — |
 | [Mini-Omni2](https://github.com/gpt-omni/mini-omni2) | MIT | MIT | Unclear | — |
 | [Fun-Audio-Chat](https://github.com/QwenAudio/Fun-Audio-Chat) | Apache-2.0 | FunAudioLLM/Fun-Audio-Chat-8B exact model release: Apache-2.0; FunAudioLLM/Fun-CosyVoice3-0.5B-2512 companion checkpoint: Apache-2.0 | FunAudioLLM/SpeechFCEval evaluation deposit: Apache-2.0; Fun-Audio-Chat full training mixture: Unclear | — |
 | [Qwen2.5-Omni](https://github.com/QwenLM/Qwen2.5-Omni) | Apache-2.0 | Official 7B, 7B-AWQ and 7B-GPTQ-Int4 checkpoint deposits: Apache-2.0; Official Qwen2.5-Omni-3B checkpoint and materials in its deposit: Qwen Research License Agreement (noncommercial research or evaluation) † | Unclear | — |
@@ -691,6 +696,10 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Gander (Omni-Interaction-Agent)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [X-Talk](https://github.com/xcc-zach/xtalk) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Raon-Speech / Raon-SpeechChat](https://github.com/krafton-ai/Raon-Speech) | Apache-2.0 | CC BY-NC 4.0 † | Not reviewed | — |
+| [Fish Audio Realtime1-Mini](https://github.com/fishaudio/fish-realtime) | Fish Audio Community License Agreement v1.1 † | Realtime1-Mini-Thinker weights (speech-in/text-out): Fish Audio Community License Agreement v1.1 †; Realtime1-Mini-ATD streaming turn-detector weights: Fish Audio Community License Agreement v1.1 † | Not reviewed | — |
+| [Sage-Interaction](https://github.com/InternLM/Sage-Interaction) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
+| [Realtime-Venus](https://github.com/inclusionAI/Realtime-Venus) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
+| [caramel-1](https://github.com/naklecha/caramel) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Agent Voice Response (AVR)](https://github.com/agentvoiceresponse/avr-infra) | MIT | Not reviewed | Not reviewed | — |
 | [FastRTC](https://github.com/gradio-app/fastrtc) | MIT | Unclear | Not reviewed | — |
 | [Pipecat](https://github.com/pipecat-ai/pipecat) | BSD-2-Clause | BSD-2-Clause | Not reviewed | — |
