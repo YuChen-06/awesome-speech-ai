@@ -108,12 +108,12 @@
         "workflow": "preset-tts"
       },
       "usage": {
-        "en": "Use the maintained Piper engine. Keep the ONNX voice model and its matching configuration together. Do not infer redistribution rights from the engine license or the collection tag.",
-        "zh": "使用维护中的 Piper 引擎。保留配套的 ONNX 音色模型和配置文件；不要从引擎许可或集合标签推断音色的分发权限。"
+        "en": "Use the maintained Piper engine. Keep the ONNX voice model and its matching configuration together. v1.9 renamed the Python package to `piper_tts`; legacy `piper` imports remain deprecated aliases until 2.0. Do not infer redistribution rights from the engine license or the collection tag.",
+        "zh": "使用维护中的 Piper 引擎。保留配套的 ONNX 音色模型和配置文件。v1.9 将 Python 包更名为 `piper_tts`，旧 `piper` 导入是将在 2.0 移除的弃用别名；不要从引擎许可或集合标签推断音色的分发权限。"
       },
       "evidence": {
         "status": "upstream-reviewed",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-19",
         "localTest": "not-run",
         "sources": {
           "project": "https://github.com/OHF-Voice/piper1-gpl",

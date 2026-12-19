@@ -34,7 +34,7 @@
 
 - [ESPnet](https://github.com/espnet/espnet) - 端到端语音处理工具箱（ASR/TTS/翻译/增强）。
 - [FunASR](https://github.com/modelscope/FunASR) - 端到端语音工具箱，覆盖 ASR、VAD、标点恢复、说话人分段与部署流程。
-- [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA 语音框架，覆盖 ASR、TTS、说话人与语音大模型的训练和部署。
+- [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA 语音框架，覆盖 ASR、TTS、说话人与语音大模型的训练和部署；v3.1.0（2026-12）新增 Nemotron 3.5 Transcribe（40 种语言）的推理与微调支持，以及缓存感知流式 ASR。
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) - 基于 PyTorch 的语音工具箱（ASR/说话人/增强/分离等）。
 - [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) - 语音工具箱，覆盖 ASR/TTS/说话人/KWS，提供 recipes 与部署工具。
 - [Izwi](https://github.com/izwi-ai/izwi) - 本地语音工具箱，支持转写、说话人分段和语音合成，并提供可自托管的 OpenAI 兼容 API。
@@ -59,7 +59,7 @@
 ### TTS > 基础模型
 
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) - Resemble AI 开源的 TTS 模型族，支持多语言、零样本克隆与副语言标签控制。
-- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) - 由 Idiap 维护的 Coqui 语音合成工具分支，支持训练和推理（代码为 MPL-2.0，模型许可证各异）。
+- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) - Idiap 维护的 Coqui TTS 工具分支，支持训练与推理；v0.28 增加从 Hugging Face Hub 下载模型，v0.29 将模型加载统一为 `load_model_by_name`（代码为 MPL-2.0，模型许可证各异）。
 - [Bark](https://github.com/suno-ai/bark) - 文本提示驱动的语音/音频生成模型。
 - [StyleTTS 2](https://github.com/yl4579/StyleTTS2) - 基于 style diffusion + adversarial training 的 TTS 实现。
 - [Tortoise-TTS](https://github.com/neonbjb/tortoise-tts) - 多说话人 TTS 参考实现（推理速度相对较慢）。
@@ -67,7 +67,7 @@
 - [CosyVoice](https://github.com/QwenAudio/CosyVoice) - 基于 LLM 的 TTS 全栈；Fun-CosyVoice 3.0 覆盖 9 种语言和 18 种以上中文方言，支持 150 ms 双向流式，并提供训练与部署代码。
 - [Parler-TTS](https://github.com/huggingface/parler-tts) - 自然语言提示控制的 TTS 实现。
 - [MeloTTS](https://github.com/myshell-ai/MeloTTS) - 多语言 TTS 库。
-- [Fish Speech](https://github.com/fishaudio/fish-speech) - 多语言表现力语音合成工具；当前代码和 Drama 3 权重的许可文件是自定义社区协议，S2-Pro 权重另用研究协议。
+- [Fish Speech](https://github.com/fishaudio/fish-speech) - 多语言表现力语音合成工具；v3.0.0-beta 发布 Drama 3，采用 35B-A3B MoE 架构，覆盖约 80 种语言并以 44.1 kHz 输出。当前代码与 Drama 3 使用自定义社区协议，S2-Pro 权重另用研究协议。
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - 适合 CPU 运行的 TTS 库，提供 KittenTTS 2 Mini、Nano 和 Pico 多语种 ONNX 模型（仓库代码为 Apache-2.0；模型条款需分别核对，完整 KittenTTS 2 权重采用 Stellon Labs Community License）。
 - [Orpheus-TTS](https://github.com/canopyai/orpheus-tts) - 基于 Llama-3b 的 TTS，支持情感控制与流式推理.
 - [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) - 长时对话语音生成模型，支持多说话人表达式合成与零样本语音克隆。
@@ -104,7 +104,7 @@
 
 - [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - 开源 0.6B/1.7B TTS 系列，覆盖 10 种语言，支持语音克隆、自然语言音色设计与流式推理。
 - [Zonos](https://github.com/Zyphra/Zonos) - 开源多语言 TTS，表现力强。
-- [Index-TTS](https://github.com/index-tts/index-tts) - 工业级可控零样本 TTS。
+- [Index-TTS](https://github.com/index-tts/index-tts) - 可控零样本 TTS；IndexTTS-2.5 支持中、英、日、西、阿五种语言，提供情感、语速与发音控制，推理快于 IndexTTS-2，并支持 vLLM 部署。
 - [VoxCPM](https://github.com/OpenBMB/VoxCPM) - 无 tokenizer 的 TTS 系列；VoxCPM2（2B）支持 30 种语言、48 kHz 输出、音色设计与短参考可控克隆。
 - [GLM-TTS](https://github.com/zai-org/GLM-TTS) - 可控/情感表达零样本 TTS（多奖励 RL），支持流式推理.
 - [Sopro](https://github.com/samuel-vitorino/sopro) - 轻量级实时 TTS + 零样本语音克隆。
@@ -165,7 +165,7 @@
 - [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) - Qwen3-TTS 的实时推理加速实现（CUDA Graph，MIT）。
 - [Wyoming Piper](https://github.com/OHF-Voice/wyoming-piper) - Piper 的 Wyoming 协议服务端（Home Assistant 集成）。
 - [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) - 单一 WebUI 聚合多种 TTS/VC/Audio 模型（扩展式）。
-- [Piper (维护版)](https://github.com/OHF-Voice/piper1-gpl) - 快速本地神经语音合成引擎，代码采用 GPL-3.0-or-later；音色模型须分别核对使用条款。
+- [Piper (维护版)](https://github.com/OHF-Voice/piper1-gpl) - 本地快速神经语音合成引擎，提供日语 OpenJTalk 与泰语 TLTK 音素化支持；v1.9 将 Python 包更名为 `piper_tts`，旧 `piper` 导入保留为已弃用别名（代码采用 GPL-3.0-or-later；音色模型须分别核对使用条款）。
 - [Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner) - 本地 C#/.NET TTS 服务端，结合 Piper 语音合成与 OpenVoice V2 声音克隆，支持实时流式输出、OpenAI 兼容 API，并可在 Windows 和 Linux 上运行。
 - [VibeVoice](https://github.com/microsoft/VibeVoice) - 语音研究工具库，Realtime-0.5B 支持流式文本输入；原版长对话多说话人 TTS 代码已移除。
 - [Parler-tts-streaming (SSE)](https://github.com/inferless/Parler-tts-streaming) - Parler-TTS 的 SSE 流式音频输出示例。

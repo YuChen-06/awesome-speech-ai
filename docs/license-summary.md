@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **750 entries**, with **1551** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **750 entries**, with **1552** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -10,7 +10,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | --- | --- | --- | --- | --- |
 | [ESPnet](https://github.com/espnet/espnet) | Apache-2.0 | CC-BY-4.0 for the ESPnet model zoo | Not reviewed | — |
 | [FunASR](https://github.com/modelscope/FunASR) | MIT | funasr/paraformer-zh and compatible Hugging Face checkpoint cards: Apache-2.0; FunASR industrial models and derivatives covered by repository MODEL_LICENSE: FunASR Model Open Source License Agreement v1.1 † | Not reviewed | — |
-| [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) | Apache-2.0 | CC-BY-4.0 for Canary/Parakeet cards; Nemotron releases use other NVIDIA terms | Not reviewed | — |
+| [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) | Apache-2.0 | Model or voice weights: CC-BY-4.0 for Canary/Parakeet cards; Nemotron releases use other NVIDIA terms; NVIDIA-Nemotron-3.5-Transcribe-30B-A4B official model card: OpenMDW-1.1 | Not reviewed | — |
 | [SpeechBrain](https://github.com/speechbrain/speechbrain) | Apache-2.0 | Apache-2.0 for SpeechBrain checkpoints | Not reviewed | — |
 | [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Izwi](https://github.com/izwi-ai/izwi) | Apache-2.0 | Mixed per-model terms: Voxtral CC-BY-NC-4.0, Fish research/community terms, LFM Open License 1.0 † | Not reviewed | — |
