@@ -448,7 +448,7 @@
 
 ### Voice Cloning > 歌声转换
 
-- [RVC WebUI](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) - 基于检索的语音转换：训练 + 实时变声/歌声转换 WebUI.
+- [RVC WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - 基于检索的语音转换：训练 + 实时变声/歌声转换 WebUI.
 - [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) - 基于 DDSP 的端到端实时歌声转换系统，强调较低硬件成本。
 - [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) - 官方 any-to-any 歌声转换系统，结合 neural concatenative 建模与基于 WavLM 的特征匹配。
 - [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) - 零样本歌声转换模型，支持多语言音色/风格迁移与免转录 audio-to-audio 推理。
