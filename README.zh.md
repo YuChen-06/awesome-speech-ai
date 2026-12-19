@@ -96,6 +96,7 @@
 - [Maya-1](https://huggingface.co/maya-research/maya1) - 33 亿参数的 Llama 式 TTS 模型，根据文本与自然语言音色描述预测 SNAC 24 kHz 音频码，模型仓库内含参考推理代码。
 - [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) - 8B 多语言长文本 TTS，支持 31 种语言的语音克隆；4B Local Transformer 变体面向更低显存部署（代码与权重 Apache-2.0）。
 - [AuK](https://github.com/Tencent-Hunyuan/AuK) - 统一的 1.5B 语音生成与编辑模型，支持零样本合成、指令编辑、语音增强和音源分离，并发布 4 步蒸馏的 AuK-Flash 变体。
+- [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) - 超紧凑零样本声音克隆 TTS，采用 886M 参数、每 token 激活 100M 的潜在 MoE 主干，配合 15 Hz 帧率、44.1 kHz 的 ZAC-1 音频编解码器，支持 43 种语言，面向手机、笔记本和浏览器实时推理。代码采用 MIT，权重采用 Apache-2.0。
 
 ### TTS > 零样本/少样本
 
@@ -150,6 +151,7 @@
 - [canto-tts](https://github.com/typangaa/canto-tts) - 粤语（香港）TTS SDK，基于 ONNX Runtime 在 CPU 运行，使用粤拼音素输入和 0.1B MOSS-TTS-Nano 主干。
 - [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) - Breeze TTS 2 的 C++/ggml 运行时，支持 GGUF 权重、Vulkan 或 CPU 推理、音色设计与克隆及流式 HTTP/WebSocket 服务。
 - [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) - Kokoro-82M 的 ONNX Runtime 实现，在 GitHub Release 发布约 300 MB 的 fp32 模型与约 80 MB 的量化模型，提供 pip 包，CPU 上接近实时。
+- [LinnetTTS](https://github.com/VoxRT/LinnetTTS) - 轻量级端侧流式 TTS 运行时，包含 4100 万参数英语模型 linnet-en-35m、fp16 权重、两个内置合成音色、24 kHz 输出，并从首个 80 ms 步进开始流式生成。采用 25 Hz 连续潜变量编解码器上的因果 flow LM 与 Vocos 风格解码器，提供 Rust 运行时及 Python/Android/iOS 绑定。代码、权重、分词器和内置音色采用 Apache-2.0；用于从新录音克隆自定义音色的编码器未公开。
 
 ### TTS > 服务端与部署
 
@@ -267,6 +269,7 @@
 - [Meetily](https://github.com/Zackriya-Solutions/meetily) - MIT 的本地优先会议助手，支持 Windows 与 macOS，实时转写并用本地 Ollama 模型生成纪要；说话人识别属于付费 PRO 功能（v0.5.0，2026-11-14）。
 - [whisper.rn](https://github.com/mybigday/whisper.rn) - whisper.cpp 的 MIT React Native 绑定，提供 RealtimeTranscriber、iOS Core ML 与 Android Hexagon NPU 路径，并集成 Silero 或 FireRedVAD 语音活动检测（v0.7.4，2026-08-27）。
 - [VoiceInk](https://github.com/Beingpax/VoiceInk) - macOS 原生本地听写应用，可使用 whisper.cpp、FluidAudio/Parakeet 和 TranscribeCpp 等引擎。源代码采用 GPL-3.0，项目网站另行提供商业预编译版本，第三方本地模型保留各自条款。
+- [tinyasr](https://github.com/dkaraush/tinyasr) - Rust 运行时与一组 INT4 量化 Zipformer 流式 ASR 模型，覆盖 75 种语言及文字变体，支持流式与二遍解码以及 WebAssembly。代码和模型文件采用 GPL-3.0-or-later；INT4 权重于 2026 年 12 月发布于 Hugging Face。
 
 ### ASR > 多语言
 
@@ -804,6 +807,8 @@
 - [NVIDIA NeMo Voice Agent](https://github.com/NVIDIA-NeMo/labs-Voice-Agent) - Apache-2.0 的 NVIDIA NeMo 框架：用 Nemotron 等开放模型跑 WebSocket 语音 Agent（流式 ASR、话轮结束检测、TTS、说话人分离），并附带语音 Agent 评测工具，含 4 个基准套件（eva_airline、tau2_airline、tau2_retail、tau2_telecom）共 328 个场景。
 - [AIR-Bench](https://github.com/OFA-Sys/AIR-Bench) - 面向大型音频语言模型的音频指令基准：19 项基础任务（约 1.9 万道单选）与 2,000 条开放式对话实例，由 GPT-4 类裁判打分；代码采用 Apache-2.0。
 - [Dynamic-SUPERB](https://github.com/dynamic-superb/dynamic-superb) - 面向通用语音语言模型的协作式指令基准，按阶段扩展（Phase-2 含 180 项任务），并开放社区贡献新任务。
+- [Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval) - 面向 110 种语言、8000 多名说话人的零样本语音克隆 TTS 开放基准：每种语言 100 条评测样本，包含 16 kHz 参考音频、转写和不同的目标文本，素材来自 13 个公开语料库。评测代码采用 Apache-2.0，数据集采用 CC-BY-SA-4.0。
+- [μ-Bench](https://huggingface.co/datasets/linqihao/mu-bench) - 闭环全双工多用户语音智能体基准，模拟参与者拥有彼此隔离的目标、知识和权限：覆盖 20 个领域的 100 个场景、800 个基础用例，以会话级 Joint Task Success、Pure JTS 和 ATC 诊断评分。发布包包含模拟器/运行器、用例数据、参考音频、系统适配器与评审器；代码和原创基准内容采用 Apache-2.0。
 
 ## 语音大模型与实时系统
 
@@ -868,6 +873,10 @@
 - [Gander (Omni-Interaction-Agent)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) - 开源的原生双工音视频交互智能体，基于 MiniCPM-o 4.5 主干：流式 Talker 输出语音，Thinker 异步运行智能体循环，具备学习式轮次切换、打断、附和与函数调用能力。
 - [X-Talk](https://github.com/xcc-zach/xtalk) - 纯 Python 的全双工级联对话框架，支持可打断流式交互、并行副语言信息编码、WebSocket 传输和单脚本替换模型；它是 ASR+LLM+TTS 级联系统，不是端到端语音模型。
 - [Raon-Speech / Raon-SpeechChat](https://github.com/krafton-ai/Raon-Speech) - KRAFTON 的 9B 英/韩语音语言模型：Raon-Speech 覆盖 STT、TTS、语音对话与文本问答，Raon-SpeechChat 检查点提供全双工对话，处理停顿、附和与打断。仓库代码为 Apache-2.0，9B 权重为 CC BY-NC 4.0。
+- [Fish Audio Realtime1-Mini](https://github.com/fishaudio/fish-realtime) - 开放权重的全双工语音智能体栈：因果流式音频编码器搭配 35B-A3B 混合线性注意力 MoE Realtime1-Mini-Thinker（语音输入、文本输出）、320 ms ATD 流式轮次检测器，以及兼容 OpenAI Realtime 协议的本地服务，并与 S2-Pro TTS 组合输出语音。Thinker 与 ATD 采用 Fish Audio 社区许可 1.1（研究/非商业免费；商用受年营收 50 万美元门槛限制；托管服务须另行授权）。
+- [Sage-Interaction](https://github.com/InternLM/Sage-Interaction) - 基于 MiniCPM-o 4.5 的 9B 全模态交互模型，将全双工音视频流式交互与异步智能体任务委托结合，采用角色扮演多智能体数据和非对称音视频监督。代码与权重采用 Apache-2.0。
+- [Realtime-Venus](https://github.com/inclusionAI/Realtime-Venus) - 全双工交互系统，包含分别训练的 9B Realtime-Venus-Omni（音视频）与 Realtime-Venus-Audio（语音）模型，并配有双循环运行时与 Harness，支持异步后台任务委托、原生流式语音生成和可处理打断的对话。代码与权重采用 Apache-2.0，第三方组件保留各自声明。
+- [caramel-1](https://github.com/naklecha/caramel) - 413M 参数的全双工语音到语音模型，以两条输入流分别接收模型自身与对方语音，仅使用口语对话音频训练，不使用文本或转写。模型直接从音频学习轮次时机、打断和反馈信号，无需 VAD 或外部轮次切换规则。代码与权重采用 Apache-2.0。
 
 ### 语音大模型 > 实时处理框架
 
@@ -1007,6 +1016,8 @@
 - **JVS Corpus: Free Japanese Multi-Speaker Voice Corpus** (2019), Takamichi et al. [pdf](https://arxiv.org/abs/1908.06248) [code](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 提出 JVS：含 100 名说话人的日语语料，提供普通、耳语与假声的平行风格，面向多说话人语音合成。
 - **UnivNet: A Neural Vocoder with Multi-Resolution Spectrogram Discriminators for High-Fidelity Waveform Generation** (2021), Jang et al. [pdf](https://arxiv.org/abs/2106.07889) [code](https://github.com/maum-ai/univnet) - 提出多分辨率频谱判别器，缓解全频带梅尔声码器的过度平滑问题并提升实时波形保真度。
 - **iSTFTNet: Fast and Lightweight Mel-Spectrogram Vocoder Incorporating Inverse Short-Time Fourier Transform** (2022), Kaneko et al. [pdf](https://arxiv.org/abs/2203.02395) [code](https://github.com/rishikksh20/iSTFTNet-pytorch) - 将精简的神经网络上采样与短时傅里叶逆变换结合，得到更快更小的梅尔声码器；发表于 ICASSP 2022。
+- **ZONOS3-Mini Technical Report** (2026), Clark et al. [pdf](https://arxiv.org/abs/2611.16525) [code](https://github.com/Zyphra/ZONOS3-Mini) - 介绍超紧凑零样本声音克隆 TTS 模型：采用 886M 参数、每 token 激活 100M 参数的潜在 MoE 主干，以及以 15 Hz 帧率表示 44.1 kHz 音频的 ZAC-1 编解码器，实现端侧实时合成。
+
 
 
 </details>
@@ -1116,6 +1127,8 @@
 - **Translatotron 2: High-quality direct speech-to-speech translation with voice preservation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2107.08661) - 把语音编码器、语言解码器和声学合成器连成一体，直接完成语音到语音翻译，并能在不切分说话人的情况下保留每个源说话人的音色。
 - **SimulEval: An Evaluation Toolkit for Simultaneous Translation** (2020), Ma et al. [pdf](https://arxiv.org/abs/2007.16193) [code](https://github.com/facebookresearch/SimulEval) - 用平均时延（AL）、连续平均时延（CA）和平均比例（AP）等指标统一同传评测，通过模拟流式 agent 同时覆盖文本与语音同传。
 - **Simulstream: Open-Source Toolkit for Evaluation and Demonstration of Streaming Speech-to-Text Translation Systems** (2026), Gaido et al. [pdf](https://arxiv.org/abs/2512.17648) [code](https://github.com/hlt-mt/simulstream) - 面向流式语音翻译的开源框架，可在长音频上评测增量解码与重译解码，记录质量与时延，并提供可实时对比的网页演示。
+- **Ouvia: A User-centered Framework for Measuring Usability of Speech Translation in Real-World Communication Scenarios** (2026), Attanasio et al. [pdf](https://aclanthology.org/2026.emnlp-main.2667.pdf) [code](https://github.com/g8a9/ouvia) - 面向真实场景语音翻译可用性的以用户为中心评测框架，基于四个语音翻译系统收集的 1,750 余次英译葡医疗与日常交互；发表于 EMNLP 2026 主会。
+
 
 </details>
 
@@ -1168,6 +1181,8 @@
 - **DeepFilterNet: A Low Complexity Speech Enhancement Framework for Full-Band Audio based on Deep Filtering** (2022), Schröter et al. [pdf](https://arxiv.org/abs/2110.05588) [code](https://github.com/Rikorose/DeepFilterNet) - 面向 48 kHz 全频带语音增强，在 ERB 特征域预测深度滤波器，并用紧凑循环网络在低算力下实时抑制噪声。
 - **MetricGAN+: An Improved Version of MetricGAN for Speech Enhancement** (2021), Fu et al. [pdf](https://arxiv.org/abs/2104.03538) [code](https://github.com/JasonSWFu/MetricGAN) - 用可微的 PESQ 估计器训练增强生成器，并加入基于掩码的修正和训练稳定化，使指标驱动的语音增强能用于真实录音。
 - **TF-GridNet: Integrating Full- and Sub-Band Modeling for Speech Separation** (2023), Wang et al. [pdf](https://arxiv.org/abs/2211.12433) [code](https://github.com/espnet/espnet) - 在时间-频率网格上交替进行全带与子带处理，结合自注意力与跨帧层，用于含噪、带混响混合语音的分离与目标说话人提取。
+- **UniPASE: A Generative Model for Universal Speech Enhancement with High Fidelity and Low Hallucinations** (2026), Rong et al. [pdf](https://arxiv.org/abs/2604.14606) [code](https://github.com/xiaobin-rong/unipase) - 将低幻觉 PASE 扩展为跨采样率的通用语音增强模型：以 DeWavLM-Omni 提纯音素表征，经适配器、16 kHz 神经声码器和 48 kHz PostNet 重建高保真波形；IEEE TASLP 2026。
+
 
 </details>
 
@@ -1244,6 +1259,12 @@
 - **Step-Audio 2 Technical Report** (2025), Wu et al. [pdf](https://arxiv.org/abs/2507.16632) [code](https://github.com/stepfun-ai/Step-Audio2) - 端到端音频大模型，直接生成离散音频 token 进行语音对话，加入面向推理的强化学习与副语言建模，并可调用检索或网络工具减少幻觉。
 - **Voxtral** (2025), Liu et al. [pdf](https://arxiv.org/abs/2507.13264) [code](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - 开源的音频对话模型，把 Whisper 式音频编码器接到 Mistral 文本解码器上，在 32K 上下文内做多语种转写、语音翻译和长音频理解。
 - **UniAudio 2.0: A Unified Audio Language Model with Text-Aligned Factorized Audio Tokenization** (2026), Yang et al. [pdf](https://arxiv.org/abs/2602.04683) [code](https://github.com/yangdongchao/UniAudio2) - 提出 ReasoningCodec 离散音频分词器，将音频分解为推理 token 与重建 token，用于覆盖语音、音效和音乐的统一音频语言模型。
+- **Fish Audio Realtime1-Mini Technical Report** (2026), Cheng et al. [pdf](https://arxiv.org/abs/2612.21664) [code](https://github.com/fishaudio/fish-realtime) - Fish Audio Realtime1-Mini 技术报告：将因果流式音频编码器对齐到冻结的 35B-A3B 混合线性注意力 MoE Thinker，经音频-文本中期训练、SFT 和三阶段强化学习训练，其中包括带打断的模拟嘈杂电话通话。
+- **Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation** (2026), Xu et al. [pdf](https://arxiv.org/abs/2612.02084) [code](https://github.com/InternLM/Sage-Interaction) - 提出 Sage-Interaction：基于 MiniCPM-o 4.5 的 9B 全模态模型，通过角色扮演多智能体数据生成和非对称音视频监督，将全双工音视频流式交互与异步智能体任务委托相结合。
+- **μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents** (2026), Lin et al. [pdf](https://arxiv.org/abs/2611.34920) [code](https://github.com/lqh1106/mu-bench) - 提出 μ-Bench：闭环全双工多用户语音智能体基准，模拟参与者具有隔离的目标、知识和权限；20 个领域的 100 个场景构成 800 个用例，以 Joint Task Success、Pure JTS 和 ATC 诊断评分。
+- **EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.15668) [code](https://github.com/dingdongwang/EmotionThinker) - 将语音情感识别重构为可解释推理，使用韵律增强的 SpeechLLM、EmotionCoT-35K 思维链数据集，以及带渐进可信推理奖励的 GRPO-PTR 强化学习；ICLR 2026 Oral。
+- **Factorized Self-Supervised Speech Tokenization** (2026), Van Niekerk et al. [pdf](https://arxiv.org/abs/2611.18898) [code](https://github.com/ubisoft/ubisoft-laforge-facto) - 提出因子化语音分词器 Facto，将随时间变化的内容与韵律同说话人和录音环境等静态因素解耦，提高含噪条件下的 token 稳定性，并改善 TTS、语音转换与口语语言建模表现；NeurIPS 2026。
+
 
 
 </details>
