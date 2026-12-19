@@ -677,7 +677,7 @@
 - [LibriTTS-R](https://www.openslr.org/141) - 对约 585 小时的 LibriTTS 多说话人英语语料进行音质修复，保留原有话语和文本，采样率为 24 kHz（CC BY 4.0）。
 - [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) - 覆盖八种阿拉伯语方言的带转写语料，提供方言和语码切换标注（CC BY-NC-ND 4.0）。
 - [GTSinger](https://huggingface.co/datasets/GTSinger/GTSinger) - 多语种歌声语料，含乐谱、配对朗读和六种演唱技巧的音素级标注（CC BY-NC-SA 4.0）。
-- [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) - 面向全双工语音模型的 5.58 万小时双声道对话语料，覆盖十种语言，需申请访问权限。
+- [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) - 面向全双工语音模型的 5.58 万小时双声道对话语料，覆盖十种语言。
 - [DuplexChat](https://github.com/sarulab-speech/DuplexChat) - 日英双语双说话人全双工对话语料，仅以重建元数据发布，不重新分发源音频。
 - [VoxConverse](https://github.com/joonson/voxconverse) - 基于 YouTube 多说话人片段的音视频说话人分离数据集，超过 50 小时并附带 RTTM 标注（CC BY 4.0）。
 - [CN-Celeb](https://cnceleb.org/) - 多场景中文名人说话人识别语料：3,000 名说话人、60 万+ 条语音、1,200+ 小时，覆盖 11 类场景，分为互不重叠的 CN-Celeb1（997 人）与 CN-Celeb2（1,996 人）。对研究机构与个人免费，禁止商用，版权仍归原始媒体所有者。

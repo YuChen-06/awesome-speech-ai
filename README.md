@@ -676,7 +676,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [LibriTTS-R](https://www.openslr.org/141) - Restored 24 kHz audio for the 585-hour multi-speaker English LibriTTS corpus, preserving its original utterances and texts (CC BY 4.0).
 - [Casablanca](https://huggingface.co/datasets/UBC-NLP/Casablanca) - Transcribed ASR corpus spanning eight Arabic dialects with dialect and code-switching annotations (CC BY-NC-ND 4.0).
 - [GTSinger](https://huggingface.co/datasets/GTSinger/GTSinger) - Multilingual singing corpus with music scores, paired speech, and phoneme-level labels for six singing techniques (CC BY-NC-SA 4.0).
-- [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) - 55.8k-hour two-channel dialogue corpus for full-duplex speech models across ten languages, with gated access.
+- [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) - 55.8k-hour two-channel dialogue corpus for full-duplex speech models across ten languages.
 - [DuplexChat](https://github.com/sarulab-speech/DuplexChat) - Bilingual Japanese-English two-speaker full-duplex dialogue corpus distributed as reconstruction metadata; source audio is not redistributed.
 - [VoxConverse](https://github.com/joonson/voxconverse) - Audio-visual speaker-diarization dataset of over 50 hours of YouTube multispeaker clips with RTTM annotations (CC BY 4.0).
 - [CN-Celeb](https://cnceleb.org/) - Multi-genre Chinese celebrity speaker-recognition corpus: 3,000 speakers, 600k+ utterances and 1,200+ hours across 11 genres, split into non-overlapping CN-Celeb1 (997 speakers) and CN-Celeb2 (1,996 speakers). Free for research institutes and individuals; commercial use is not permitted and copyright stays with the original media owners.
