@@ -447,7 +447,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 
 ### Voice Cloning > Singing Voice Conversion
 
-- [RVC WebUI](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) - Retrieval-based Voice Conversion: Training + Real-time voice changing/singing voice conversion WebUI.
+- [RVC WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Retrieval-based Voice Conversion: Training + Real-time voice changing/singing voice conversion WebUI.
 - [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) - Real-time end-to-end singing voice conversion system based on DDSP with lower hardware cost.
 - [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) - Official any-to-any singing voice conversion system with neural concatenative modeling and WavLM-based feature matching.
 - [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) - Zero-shot singing voice conversion model for multilingual timbre/style transfer with transcription-free audio-to-audio inference.

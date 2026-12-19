@@ -342,7 +342,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Spark-TTS](https://github.com/SparkAudio/Spark-TTS) | Apache-2.0 | CC-BY-NC-SA-4.0 † | Not reviewed | — |
 | [XTTS v2](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) | Not reviewed | Coqui Public Model License 1.0.0 † | Not reviewed | — |
 | [YourTTS](https://github.com/Edresson/YourTTS) | Not reviewed | CC-BY-NC-ND-4.0 † | Not reviewed | — |
-| [RVC WebUI](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) | MIT | MIT | Not reviewed | — |
+| [RVC WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | MIT | MIT | Not reviewed | — |
 | [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) | MIT | Unclear | Not reviewed | — |
 | [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) | Unclear | Unclear | Not reviewed | — |
 | [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) | Apache-2.0 | Apache-2.0 | CC-BY-NC-4.0 † | — |
