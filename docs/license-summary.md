@@ -2,14 +2,14 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **717 entries**, with **1475** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **717 entries**, with **1481** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
 | Entry | Code | Weights | Data | Access |
 | --- | --- | --- | --- | --- |
 | [ESPnet](https://github.com/espnet/espnet) | Apache-2.0 | CC-BY-4.0 for the ESPnet model zoo | Not reviewed | — |
-| [FunASR](https://github.com/modelscope/FunASR) | MIT | Apache-2.0 for most funasr/* checkpoints; paraformer-en differs | Not reviewed | — |
+| [FunASR](https://github.com/modelscope/FunASR) | MIT | funasr/paraformer-zh and compatible Hugging Face checkpoint cards: Apache-2.0; FunASR industrial models and derivatives covered by repository MODEL_LICENSE: FunASR Model Open Source License Agreement v1.1 † | Not reviewed | — |
 | [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) | Apache-2.0 | CC-BY-4.0 for Canary/Parakeet cards; Nemotron releases use other NVIDIA terms | Not reviewed | — |
 | [SpeechBrain](https://github.com/speechbrain/speechbrain) | Apache-2.0 | Apache-2.0 for SpeechBrain checkpoints | Not reviewed | — |
 | [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) | Apache-2.0 | Unclear | Not reviewed | — |
@@ -72,7 +72,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) | MIT | MIT | CC-BY-NC-4.0 † | — |
 | [VoiceCraft](https://github.com/jasonppy/VoiceCraft) | CC-BY-NC-SA-4.0 † | Coqui Public Model License 1.0.0; HF card tag CC-BY-NC-SA-4.0 † | Not reviewed | — |
-| [IndicF5](https://github.com/AI4Bharat/IndicF5) | Unclear | MIT | Not reviewed | — |
+| [IndicF5](https://github.com/AI4Bharat/IndicF5) | Unclear | MIT | Not reviewed | Hugging Face gated access (automatic approval); accept repository conditions † |
 | [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | Apache-2.0 | Apache-2.0 (model card) | Unclear | — |
 | [F5-TTS](https://github.com/SWivid/F5-TTS) | MIT | CC-BY-NC-4.0 † | Not reviewed | — |
 | [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) | MIT | Unclear | Not reviewed | — |
@@ -517,7 +517,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) | Not reviewed | Not reviewed | Apache-2.0 | — |
 | [DuplexChat](https://github.com/sarulab-speech/DuplexChat) | MIT | Not reviewed | Metadata MIT; source audio terms vary by publisher † | — |
 | [VoxConverse](https://github.com/joonson/voxconverse) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
-| [CN-Celeb](https://cnceleb.org/) | Not reviewed | Not reviewed | Free for research institutes and individuals; commercial use not permitted | — |
+| [CN-Celeb](https://cnceleb.org/) | Not reviewed | Not reviewed | Free for research institutes and individuals; commercial use not permitted † | — |
 | [AliMeeting](https://www.openslr.org/119/) | Not reviewed | Not reviewed | CC-BY-SA-4.0 | — |
 | [CHiME-6](https://www.openslr.org/150/) | Not reviewed | Not reviewed | CC-BY-SA-4.0 | — |
 | [AISHELL-3](https://www.openslr.org/93/) | Not reviewed | Not reviewed | Apache-2.0 | — |
@@ -525,8 +525,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [MUSAN](https://www.openslr.org/17/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [LibriTTS](https://www.openslr.org/60/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [Hi-Fi Multi-Speaker English TTS Dataset (Hi-Fi TTS)](https://www.openslr.org/109/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
-| [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) | Not reviewed | Not reviewed | CoVoST 2 Hugging Face dataset deposit: CC-BY-NC-4.0 †; Components described in the official GitHub README: CoVoST data CC0; Tatoeba sentences CC-BY-2.0-FR; Tatoeba speech per-audio terms; other material CC-BY-NC-4.0 | — |
-| [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) | Apache-2.0 | Not reviewed | CC-BY-4.0 | — |
+| [CoVoST 2](https://huggingface.co/datasets/facebook/covost2) | Not reviewed | Not reviewed | CoVoST 2 Hugging Face dataset deposit: CC-BY-NC-4.0 †; Components described in the official GitHub README: Unclear | — |
+| [WenetSpeech](https://github.com/wenet-e2e/WenetSpeech) | Apache-2.0 | Not reviewed | CC-BY-4.0 | Password request required from the official download page † |
 | [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) | MIT | Not reviewed | CC BY 4.0 | — |
 | [WenetSpeech4TTS](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS) | Not reviewed | Not reviewed | CC-BY-4.0 | Non-commercial research and educational use only, subject to the HF Terms of Access † |
 | [MAGICDATA Mandarin Chinese Read Speech Corpus](https://www.openslr.org/68/) | Not reviewed | Not reviewed | CC-BY-NC-ND-4.0 † | — |
@@ -539,7 +539,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [The People's Speech](https://huggingface.co/datasets/MLCommons/peoples_speech) | Not reviewed | Not reviewed | Mixed CC-BY and CC-BY-SA variants (2.0 through 4.0) | — |
 | [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) | Not reviewed | Not reviewed | Kensho terms; non-commercial use † | — |
 | [ICSI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/icsi/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
-| [AISHELL-2](https://www.aishelltech.com/aishell_2) | Not reviewed | Not reviewed | Free for academic use; application required † | — |
+| [AISHELL-2](https://www.aishelltech.com/aishell_2) | Not reviewed | Not reviewed | Free for academic use; application required † | Academic-use application required † |
 | [EasyCall](https://huggingface.co/datasets/changelinglab/easycall-dysarthria) | Not reviewed | Not reviewed | CC BY-NC 2.0 † | — |
 | [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) | Not reviewed | Not reviewed | Public domain in the United States, as declared by the dataset publisher | — |
 | [THCHS-30](https://www.openslr.org/18) | Not reviewed | Not reviewed | Apache-2.0 | — |
@@ -668,7 +668,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) | Not reviewed | Gemma Terms of Use | Not reviewed | — |
 | [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) | MIT | MIT | Not reviewed | — |
-| [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
+| [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) | Apache-2.0 | Apache-2.0 | Not reviewed | Hugging Face gated access (automatic approval); accept repository conditions † |
 | [Moshi](https://github.com/kyutai-labs/moshi) | Moshi Python and web-client portions: MIT; Moshi Rust backend: Apache-2.0 | CC-BY-4.0 | Unclear | — |
 | [ELLSA](https://github.com/bytedance/SALMONN/tree/ELLSA) | Apache-2.0 | Apache-2.0 | ELLSA_test_data exact deposit: Apache-2.0; ELLSA_train_data exact deposit and complete training mixture: Unclear | — |
 | [PersonaPlex](https://github.com/NVIDIA/personaplex) | MIT | NVIDIA Open Model License | Unclear | Hugging Face login and model-license acceptance † |
@@ -712,7 +712,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [wavekat-turn](https://github.com/wavekat/wavekat-turn) | Apache-2.0 | WaveKat Smart Turn named Mandarin ONNX deposit and specified Pipecat base weights: BSD-2-Clause; Optional earlier LiveKit Turn Detector named backend: LiveKit Model License Agreement † | Not reviewed | — |
 | [Easy Turn](https://github.com/ASLP-lab/Easy-Turn) | Apache-2.0 | Apache-2.0 | Apache-2.0 | — |
 | [DuplexGen](https://github.com/duplexgen/duplexgen-code) | Apache-2.0 | Not reviewed | Mixed per-scenario licences † | — |
-| [Vogent Turn](https://github.com/vogent/vogent-turn) | Apache-2.0 | Modified Apache-2.0 with additional Section 10 restrictions; gated download † | Not reviewed | — |
+| [Vogent Turn](https://github.com/vogent/vogent-turn) | Apache-2.0 | Modified Apache-2.0 with additional Section 10 restrictions; gated download † | Not reviewed | Hugging Face gated access (automatic approval); accept repository conditions † |
 | [ServiceNow EVA](https://github.com/ServiceNow/eva) | MIT | Not reviewed | MIT | — |
 | [DuplexJev](https://github.com/adventists-ai/duplexjev) | Apache-2.0 | DuplexJev-27B v2.0 checkpoint (HF revision a03183f9a2132378d17fcee7458a676e0120f087): Apache-2.0; DuplexJev-4B checkpoint (archived; HF revision c2552405da01cb4b2a378dd95ac447e54a5103f3): CC-BY-NC-4.0 †; DuplexJev-32B-Vision research-preview checkpoint (HF revision 19b385dc0d210f9c828674da0dffee0e46bec168): CC-BY-NC-4.0 † | Not reviewed | — |
 | [Cue v1](https://github.com/PYPE-AI-MAIN/cue-v1) | Apache-2.0 | Apache-2.0 | Not reviewed | — |

@@ -37,7 +37,7 @@
     },
     {
       "url": "https://github.com/modelscope/FunASR",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -53,12 +53,22 @@
         {
           "kind": "weights",
           "status": "declared",
-          "scope": "Model or voice weights",
-          "terms": "Apache-2.0 for most funasr/* checkpoints; paraformer-en differs",
+          "scope": "funasr/paraformer-zh and compatible Hugging Face checkpoint cards",
+          "terms": "Apache-2.0",
           "sources": [
             "https://huggingface.co/funasr/paraformer-zh"
           ],
-          "note": "Named checkpoint release only; check each model card."
+          "note": "Named checkpoint cards only; verify each model card."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "FunASR industrial models and derivatives covered by repository MODEL_LICENSE",
+          "terms": "FunASR Model Open Source License Agreement v1.1",
+          "sources": [
+            "https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE"
+          ],
+          "note": "Requires attribution and retention of source/model names; separate from Apache-2.0 checkpoint cards."
         },
         {
           "kind": "data",
@@ -239,7 +249,7 @@
     },
     {
       "url": "https://github.com/s3prl/s3prl",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -276,7 +286,7 @@
           "sources": [
             "https://huggingface.co/s3prl"
           ],
-          "note": "The organization mixes untagged, CC BY-NC 4.0 and Apache-2.0 cards; only mr_hubert was confirmed."
+          "note": "The organization mixes untagged, CC BY-NC 4.0 and Apache-2.0 cards; mr_hubert (CC BY-NC 4.0) and MS-HuBERT (Apache-2.0) are confirmed, other cards remain untagged or mixed."
         },
         {
           "kind": "weights",
@@ -19340,7 +19350,7 @@
     },
     {
       "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -19365,7 +19375,7 @@
             "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
             "https://huggingface.co/api/datasets/AmphionLive/EmiliaDuplex"
           ],
-          "note": "Dataset card metadata declares Apache-2.0, but the repository is gated; access conditions and source-audio provenance still apply."
+          "note": "Dataset card metadata declares Apache-2.0. No access gate was recorded at review time; source-audio provenance and third-party rights still apply."
         }
       ]
     },
@@ -19755,7 +19765,7 @@
     },
     {
       "url": "https://huggingface.co/MERaLiON/MERaLiON-SER-v1",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -19773,7 +19783,7 @@
             "https://huggingface.co/MERaLiON/MERaLiON-SER-v1",
             "https://huggingface.co/MERaLiON/MERaLiON-SER-v1/resolve/main/MERaLiON-Public-Licence-SER-V1.pdf"
           ],
-          "note": "Gated download; the licence PDF sets the applicable terms."
+          "note": "Public click-through licence PDF sets the terms; the model repository is not access-gated."
         },
         {
           "kind": "data",
@@ -19889,7 +19899,7 @@
     },
     {
       "url": "https://github.com/AI4Bharat/IndicF5",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -19918,6 +19928,16 @@
           "terms": null,
           "sources": [],
           "note": "README lists four source corpora with different terms; not audited here"
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "IndicF5 checkpoint access",
+          "terms": "Hugging Face gated access (automatic approval); accept repository conditions",
+          "sources": [
+            "https://huggingface.co/ai4bharat/IndicF5"
+          ],
+          "note": "Weights remain MIT; gating is an access condition."
         }
       ]
     },
@@ -20802,7 +20822,7 @@
     },
     {
       "url": "https://cnceleb.org/",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -20820,12 +20840,13 @@
         },
         {
           "kind": "data",
-          "status": "declared",
+          "status": "restricted",
           "scope": "CN-Celeb audio and annotations",
           "terms": "Free for research institutes and individuals; commercial use not permitted",
           "sources": [
             "https://cnceleb.org/"
-          ]
+          ],
+          "note": "Free for research institutes and individuals; commercial use is not permitted."
         }
       ]
     },
@@ -21034,7 +21055,7 @@
     },
     {
       "url": "https://huggingface.co/datasets/facebook/covost2",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -21061,13 +21082,13 @@
         },
         {
           "kind": "data",
-          "status": "declared",
+          "status": "unclear",
           "scope": "Components described in the official GitHub README",
-          "terms": "CoVoST data CC0; Tatoeba sentences CC-BY-2.0-FR; Tatoeba speech per-audio terms; other material CC-BY-NC-4.0",
+          "terms": null,
           "sources": [
             "https://github.com/facebookresearch/covost/blob/main/README.md"
           ],
-          "note": "Component table, not a blanket corpus licence; it conflicts with the HF deposit tag for the packaged release."
+          "note": "Official component table mixes CC0, CC-BY-2.0-FR, per-audio Tatoeba terms and other material; it conflicts with the Hugging Face deposit tag CC-BY-NC-4.0."
         }
       ]
     },
@@ -21165,7 +21186,7 @@
     },
     {
       "url": "https://github.com/XiaomiMiMo/MiMo-Audio",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -21185,7 +21206,7 @@
           "sources": [
             "https://huggingface.co/XiaomiMiMo/MiMo-Audio-7B-Instruct"
           ],
-          "note": "HF model card declares MIT while the GitHub repository LICENSE is Apache-2.0; the conflict is recorded rather than resolved."
+          "note": "Checkpoint cards declare MIT; repository code is Apache-2.0, so code and weights terms are recorded separately."
         },
         {
           "kind": "data",
@@ -21389,7 +21410,7 @@
     },
     {
       "url": "https://github.com/vogent/vogent-turn",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -21417,6 +21438,16 @@
           "scope": "Training data",
           "terms": null,
           "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Vogent Turn checkpoint access",
+          "terms": "Hugging Face gated access (automatic approval); accept repository conditions",
+          "sources": [
+            "https://huggingface.co/vogent/Vogent-Turn-80M"
+          ],
+          "note": "Access gate for the Vogent Turn checkpoint."
         }
       ]
     },
@@ -22860,7 +22891,7 @@
     },
     {
       "url": "https://github.com/wenet-e2e/WenetSpeech",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -22887,6 +22918,17 @@
             "https://wenet-e2e.github.io/WenetSpeech/"
           ],
           "note": "Data is gated behind a password request; the official site links the CC BY 4.0 licence."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "WenetSpeech dataset download",
+          "terms": "Password request required from the official download page",
+          "sources": [
+            "https://wenet-e2e.github.io/WenetSpeech/",
+            "https://github.com/wenet-e2e/WenetSpeech"
+          ],
+          "note": "Data is CC BY 4.0; the password gate is an access condition."
         }
       ]
     },
@@ -25035,7 +25077,7 @@
     },
     {
       "url": "https://www.aishelltech.com/aishell_2",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -25059,6 +25101,16 @@
           "sources": [
             "https://www.aishelltech.com/aishell_2"
           ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "AISHELL-2 corpus access",
+          "terms": "Academic-use application required",
+          "sources": [
+            "https://www.aishelltech.com/aishell_2"
+          ],
+          "note": "Access gate separate from the academic-use data terms."
         }
       ]
     },
@@ -25436,7 +25488,7 @@
     },
     {
       "url": "https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -25463,6 +25515,16 @@
           "scope": "Not reviewed in this round",
           "terms": null,
           "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Chroma-4B checkpoint access",
+          "terms": "Hugging Face gated access (automatic approval); accept repository conditions",
+          "sources": [
+            "https://huggingface.co/FlashLabs/Chroma-4B"
+          ],
+          "note": "Apache-2.0 weights remain; gating is an access condition."
         }
       ]
     },
