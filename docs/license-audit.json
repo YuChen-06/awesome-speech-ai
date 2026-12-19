@@ -26749,6 +26749,581 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/inclusionAI/Ming-3.0-tts",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Ming-3.0-tts repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/inclusionAI/Ming-3.0-tts/blob/main/LICENSE"
+          ],
+          "note": "Repository license covers source code only."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Ming-3.0-tts 0.5B and tiny model checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5b/blob/main/README.md",
+            "https://huggingface.co/inclusionAI/Ming-3.0-tts-tiny/blob/main/README.md"
+          ],
+          "note": "Exact model cards declare MIT; no grant is inferred for separate data or third-party components."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/netease-youdao/Confucius4-TTS",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Confucius4-TTS repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/netease-youdao/Confucius4-TTS/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Confucius4-TTS released model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/netease-youdao/Confucius4-TTS/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/VoxDance-Lab/VoxMel",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoxMel repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/VoxDance-Lab/VoxMel/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "VoxMel-0.6B and VoxMel-0.3B model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/VoxDance-Lab/VoxMel-0.6B/blob/main/README.md",
+            "https://huggingface.co/VoxDance-Lab/VoxMel-0.3B/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Referenced Emilia training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "Project reports training on Emilia, but no separate dataset grant is inferred."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/krafton-ai/Raon-OpenTTS",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Raon-OpenTTS repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/krafton-ai/Raon-OpenTTS/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Raon-OpenTTS-0.3B and Raon-OpenTTS-1B model checkpoints",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/KRAFTON/Raon-OpenTTS-0.3B/blob/main/README.md",
+            "https://huggingface.co/KRAFTON/Raon-OpenTTS-1B/blob/main/README.md"
+          ],
+          "note": "Model cards declare non-commercial terms; the repository code license does not relicense the weights."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Raon-OpenTTS-Pool training data pool",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/KRAFTON/Raon-OpenTTS-Pool/blob/main/README.md",
+            "https://huggingface.co/api/datasets/KRAFTON/Raon-OpenTTS-Pool"
+          ],
+          "note": "HF metadata reports license other / mixed-per-dataset, while the card lists component terms including CC BY, CC BY-NC, CC BY-NC-ND, CC0/public-domain and UA sources; no uniform pool license is inferred."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Raon-OpenTTS-Eval evaluation release",
+          "terms": "CC-BY-NC-ND-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/KRAFTON/Raon-OpenTTS-Eval/blob/main/README.md",
+            "https://huggingface.co/api/datasets/KRAFTON/Raon-OpenTTS-Eval"
+          ],
+          "note": "Non-commercial and no-derivatives terms apply to this evaluation release."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/XiaomiMiMo/MiMo-V2.5-ASR",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MiMo-V2.5-ASR repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/XiaomiMiMo/MiMo-V2.5-ASR/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "MiMo-V2.5-ASR model weights",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-ASR/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/HojoAI/Hojo-ASR",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Hojo-ASR repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/HojoAI/Hojo-ASR/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Hojo-ASR-V1.5 model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/HojoAI/Hojo-ASR-V1.5/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/VibeASR.cpp",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VibeASR.cpp inference runtime source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/microsoft/VibeASR.cpp/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "VibeVoice-ASR-BitNet quantized checkpoints and GGUF artifacts",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/main/README.md"
+          ],
+          "note": "Exact model card covers the BitNet release; no grant is assumed for separate non-BitNet checkpoints."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/handy-computer/transcribe.cpp",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "transcribe.cpp library and CLI source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/handy-computer/transcribe.cpp/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights bundled; separately hosted GGUF conversions use upstream per-model terms",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No training data released with the library",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ysharma3501/LavaSR",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LavaSR repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ysharma3501/LavaSR/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "LavaSR model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/YatharthS/LavaSR/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ASLP-lab/OmniCodec",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "OmniCodec training and inference source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ASLP-lab/OmniCodec/blob/main/LICENSE.txt"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "OmniCodec released checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ASLP-lab/OmniCodec/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus and evaluation data",
+          "terms": null,
+          "sources": [],
+          "note": "No dataset release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/swagshaw/VeriSpoof",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "VeriSpoof repository code and evaluation scripts",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/swagshaw/VeriSpoof/blob/main/LICENSE"
+          ],
+          "note": "Non-commercial repository license; it does not establish terms for third-party benchmark subsets."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "VeriSpoof-Base and VeriSpoof-Plus released weights",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/AustinXiao/VeriSpoof-Plus/blob/main/README.md",
+            "https://huggingface.co/AustinXiao/VeriSpoof-Base/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "VeriSpoof-Bench evaluation corpus",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/AustinXiao/VeriSpoof-Bench/blob/main/README.md",
+            "https://huggingface.co/api/datasets/AustinXiao/VeriSpoof-Bench"
+          ],
+          "note": "HF metadata reports license other / per-subset-corpus-terms; component corpora retain separate terms, so no uniform benchmark dataset license is inferred."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpus behind VeriSpoof models",
+          "terms": null,
+          "sources": [],
+          "note": "No separate training-data release terms checked."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/espnet/yodas3.1",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Dataset card repository contains no separate software release",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are released with this dataset",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "YODAS v3 (espnet/yodas3.1) audio corpus",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/espnet/yodas3.1/blob/main/README.md",
+            "https://huggingface.co/api/datasets/espnet/yodas3.1"
+          ],
+          "note": "HF metadata declares cc-by-4.0, while the card text says the source audio was originally released under CC-BY-3.0; the two upstream statements do not reconcile to one license here."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/zkniu/VoxCanvas",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoxCanvas pipeline and example code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ZhikangNiu/VoxCanvas/blob/main/LICENSE"
+          ],
+          "note": "Code license only; it does not relicense the dataset."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are released in this dataset repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "VoxCanvas-41M speech-editing corpus",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/zkniu/VoxCanvas/blob/main/README.md",
+            "https://huggingface.co/api/datasets/zkniu/VoxCanvas",
+            "https://github.com/ZhikangNiu/VoxCanvas/blob/main/README.md"
+          ],
+          "note": "HF metadata and repository LICENSE state CC-BY-NC-SA-4.0, while the GitHub README says derived data follows Emilia CC-BY-NC-4.0; source-corpus terms also apply and the versions are not reconciled here."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/freds0/TAGARELA",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Podcast collection and preprocessing scripts in DosAnjos-AI/katube-2026",
+          "terms": null,
+          "sources": [
+            "https://github.com/DosAnjos-AI/katube-2026",
+            "https://github.com/DosAnjos-AI/katube-2026/blob/main/README.md"
+          ],
+          "note": "GitHub API reports no license and no root license file was found; no software grant is established by the dataset license."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are released in the dataset repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "TAGARELA Portuguese podcast corpus (ASR and clean TTS subsets)",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/freds0/TAGARELA/blob/main/README.md",
+            "https://huggingface.co/api/datasets/freds0/TAGARELA"
+          ],
+          "note": "Dataset card applies non-commercial and share-alike terms to the release and derivative subsets."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/jeremychee4/AffectSpeech",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "AffectSpeech repository distribution files",
+          "terms": null,
+          "sources": [
+            "https://github.com/jeremychee4/AffectSpeech",
+            "https://github.com/jeremychee4/AffectSpeech/blob/main/README.md"
+          ],
+          "note": "Repository API reports no software license; the EULA addresses dataset access and does not establish a code grant."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are released with this dataset",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "AffectSpeech emotional speech dataset",
+          "terms": "AffectSpeech EULA (non-commercial academic research; approval required)",
+          "sources": [
+            "https://github.com/jeremychee4/AffectSpeech/blob/main/README.md",
+            "https://github.com/jeremychee4/AffectSpeech/blob/main/EULA.pdf"
+          ],
+          "note": "EULA restricts use to approved non-commercial academic research and does not grant general redistribution or commercial use."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "AffectSpeech dataset download or request",
+          "terms": "Institutional faculty-signed EULA request and approval",
+          "sources": [
+            "https://github.com/jeremychee4/AffectSpeech/blob/main/README.md",
+            "https://github.com/jeremychee4/AffectSpeech/blob/main/EULA.pdf"
+          ],
+          "note": "Access is gated by the publisher approval process rather than open download."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kyutai-labs/moshi-rag",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MoshiRAG Python implementation and web client source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/kyutai-labs/moshi-rag/blob/main/LICENSE-MIT",
+            "https://github.com/kyutai-labs/moshi-rag/blob/main/README.md"
+          ],
+          "note": "README separates Python and web client MIT terms from the Rust backend license."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MoshiRAG Rust backend source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/kyutai-labs/moshi-rag/blob/main/LICENSE-APACHE",
+            "https://github.com/kyutai-labs/moshi-rag/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "MoshiRAG released model weights",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/kyutai/moshika-rag-pytorch-bf16/blob/main/README.md",
+            "https://github.com/kyutai-labs/moshi-rag/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training dataset",
+          "terms": null,
+          "sources": [],
+          "note": "No training dataset is released with this repository."
+        }
+      ]
     }
   ]
 }

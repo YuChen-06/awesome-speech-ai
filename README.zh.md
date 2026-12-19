@@ -97,6 +97,8 @@
 - [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) - 8B 多语言长文本 TTS，支持 31 种语言的语音克隆；4B Local Transformer 变体面向更低显存部署（代码与权重 Apache-2.0）。
 - [AuK](https://github.com/Tencent-Hunyuan/AuK) - 统一的 1.5B 语音生成与编辑模型，支持零样本合成、指令编辑、语音增强和音源分离，并发布 4 步蒸馏的 AuK-Flash 变体。
 - [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) - 超紧凑零样本声音克隆 TTS，采用 886M 参数、每 token 激活 100M 的潜在 MoE 主干，配合 15 Hz 帧率、44.1 kHz 的 ZAC-1 音频编解码器，支持 43 种语言，面向手机、笔记本和浏览器实时推理。代码采用 MIT，权重采用 Apache-2.0。
+- [Ming-3.0-TTS](https://github.com/inclusionAI/Ming-3.0-tts) - 开源多语言 TTS，支持自由形式的副语言控制；提供 0.5B 稠密模型和基于 Ling V3 的 MoE 模型。
+- [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) - 完全开放的英文 TTS 模型系列（0.3B 与 1B），基于 510.1K 小时筛选语音训练，同时发布训练池和评测数据。
 
 ### TTS > 零样本/少样本
 
@@ -111,6 +113,8 @@
 - [VoiceCraft](https://github.com/jasonppy/VoiceCraft) - 用于零样本语音编辑与 TTS 的 token infilling codec 语言模型；代码为 CC BY-NC-SA 4.0，发布权重采用非商业的 Coqui Public Model License。
 - [IndicF5](https://github.com/AI4Bharat/IndicF5) - 面向 11 种印度语言的零样本 TTS，使用 1,417 小时印度语语音训练，需参考音频及其转写文本。
 - [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) - 越南语端侧 TTS，支持即时声音克隆、48 kHz 输出与 25 个预设音色；v3 Turbo 是最新开源版本（权重 Apache-2.0），v4 仅提供 API。
+- [Confucius4-TTS](https://github.com/netease-youdao/Confucius4-TTS) - 基于 LLM 的多语言零样本 TTS，使用可学习说话人编码器，支持 14 种语言的免转写跨语言声音克隆。
+- [VoxMel](https://github.com/VoxDance-Lab/VoxMel) - 无分词器的连续自回归零样本 TTS，通过可逆 Haar 变换分解梅尔频谱，发布 0.3B 和 0.6B 权重。
 
 ### TTS > 扩散/流匹配方法
 
@@ -222,6 +226,8 @@
 - [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) - NVIDIA 语音增强语言模型，将 FastConformer 编码器与 Qwen 解码器结合用于英语转写，并提供 NeMo 推理代码。
 - [MMS-1B-all](https://huggingface.co/facebook/mms-1b-all) - Meta 的 1B 参数 MMS Wav2Vec2 ASR 检查点，通过切换各语言适配器覆盖 1162 种语言（权重 CC-BY-NC 4.0）。
 - [Granite Speech 5.0](https://huggingface.co/ibm-granite/granite-speech-5.0-2b) - IBM 语音模型系列，包含面向 ASR、双向语音翻译和关键词偏置的 2B 语音语言模型，以及覆盖七种语言的 470M 非自回归 TurboCTC 模型。主权重采用 Apache-2.0，独立的 470M TurboCTC-NC 变体采用 CC-BY-NC-SA-4.0。
+- [MiMo-V2.5-ASR](https://github.com/XiaomiMiMo/MiMo-V2.5-ASR) - 端到端 ASR 模型，面向普通话、英语、中文方言、中英混合、歌词以及噪声或多说话人语音。
+- [Hojo-ASR](https://github.com/HojoAI/Hojo-ASR) - 对话语音识别模型，采用 encoder-adapter-LLM 架构和 Qwen3 解码器，支持普通话、英语、粤语和四川话。
 
 ### ASR > 实时/流式
 
@@ -270,6 +276,8 @@
 - [whisper.rn](https://github.com/mybigday/whisper.rn) - whisper.cpp 的 MIT React Native 绑定，提供 RealtimeTranscriber、iOS Core ML 与 Android Hexagon NPU 路径，并集成 Silero 或 FireRedVAD 语音活动检测（v0.7.4，2026-08-27）。
 - [VoiceInk](https://github.com/Beingpax/VoiceInk) - macOS 原生本地听写应用，可使用 whisper.cpp、FluidAudio/Parakeet 和 TranscribeCpp 等引擎。源代码采用 GPL-3.0，项目网站另行提供商业预编译版本，第三方本地模型保留各自条款。
 - [tinyasr](https://github.com/dkaraush/tinyasr) - Rust 运行时与一组 INT4 量化 Zipformer 流式 ASR 模型，覆盖 75 种语言及文字变体，支持流式与二遍解码以及 WebAssembly。代码和模型文件采用 GPL-3.0-or-later；INT4 权重于 2026 年 12 月发布于 Hugging Face。
+- [VibeASR.cpp](https://github.com/microsoft/VibeASR.cpp) - VibeVoice-ASR-BitNet 的官方 C++/ggml 推理运行时，采用 I8_S VAE 与 I2_S LM 量化实现多语言 CPU 识别。
+- [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - C/C++ 语音转写推理库，通过 ggml 运行多种 GGUF 模型系列，支持 Metal、Vulkan、CUDA 和 CPU 后端以及流式与批量模式。
 
 ### ASR > 多语言
 
@@ -484,6 +492,7 @@
 - [Falcon (Audio-Visual Target Speaker Extraction)](https://github.com/JusperLee/Falcon) - 面向流式场景的因果音视频目标说话人提取模型，发布 Falcon 与 Falcon-Big 检查点、在线演示与 Studio 应用（NeurIPS 2026）。
 - [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) - 随 2021 年音频去削波综述（arXiv:2007.07663）发布的 MATLAB 工具箱，包含多种去削波算法实现与示例音频，并附带 crossfading 变体与分析型社会稀疏去削波器（GPL-3.0）。
 - [TIGER](https://github.com/JusperLee/TIGER) - 时频交错语音分离网络，提供少于 100 万参数的变体，附 MIT 代码、Apache-2.0 检查点与 Apache-2.0 的 EchoSet 混响双说话人语料（2026-04-20）。
+- [LavaSR](https://github.com/ysharma3501/LavaSR) - 轻量级 Vocos 语音增强与带宽扩展模型，面向低质量音频，支持 8 kHz 至 48 kHz 输入。
 
 ### 音频增强 > 评测指标与基准
 
@@ -557,6 +566,7 @@
 - [HILCodec](https://github.com/aask1357/hilcodec) - arXiv:2405.04752 提出的轻量流式卷积神经音频编解码器，提供完整训练/推理代码与 ONNX 导出 notebook；检查点与训练日志通过 README 中的 Google Drive 链接发布（代码 MIT）。
 - [SoCodec](https://github.com/hhguo/SoCodec) - 语义有序多流语音编解码器，以 0.47 kbps、120 ms 帧移把音频压缩为离散码，可直接替代语音语言模型中的 EnCodec 类多流编解码器。
 - [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer) - CosyVoice 监督语义语音分词器（S3Tokenizer）的独立纯 PyTorch 重实现，提供由 CosyVoice-300M ONNX 权重转换的 25 Hz 与 50 Hz 两个版本，README 称相比原始离线提取脚本约有 790 倍推理加速（Apache-2.0）。
+- [OmniCodec](https://github.com/ASLP-lab/OmniCodec) - 低帧率通用音频编解码器，通过语义–声学解耦建模，提供训练代码、推理脚本和已发布检查点。
 
 ### 音频工程 > I/O 与格式处理
 
@@ -647,6 +657,7 @@
 - [Speaker Anonymization Pipeline (DigitalPhonetics)](https://github.com/DigitalPhonetics/speaker-anonymization) - GPL-3.0 的说话人匿名化流水线，将 Whisper-large-v3 识别与 IMS-Toucan 合成栈串联以隐藏说话人身份，预训练组件从 IMS-Toucan v2.5 发布资源下载，并提供多语种配置变体。
 - [VoicePrivacy Challenge 2026](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026) - VoicePrivacy Challenge 2026 的 GPL-3.0 基线方案，提供各 Track 的匿名化系统、模型与试次数据下载脚本，以及 2026-09-01 更新的官方匿名化评测代码。
 - [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) - 部分伪造语音数据库（Zenodo，CC BY 4.0）与 BSD-3-Clause 反欺骗基线配套，并加入 SegmentEER 与 RangeEER 用于片段级伪造定位。
+- [VeriSpoof](https://github.com/swagshaw/VeriSpoof) - 面向语音深度伪造取证的统一音频 LLM，不仅判断真伪，还识别生成系统并提供证据。
 
 ## 数据集与评测基准
 
@@ -720,6 +731,10 @@
 - [JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - 约 10 小时的日语单说话人 TTS 语料；音频限研究与个人使用，商业使用需另行联系，文本组件另有条款。
 - [JVS Corpus](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 约 30 小时的日语多说话人语料，含 100 名专业说话人的普通、耳语与假声语音；音频与文本条款分开。
 - [Primewords Chinese Corpus Set 1](https://www.openslr.org/47) - 上海 Primewords 发布的 100 小时普通话朗读语音及转写，采用 CC BY-NC-ND 4.0 许可。
+- [YODAS v3](https://huggingface.co/datasets/espnet/yodas3.1) - 网络抓取的多语言语音语料库，包含超过 110 万小时高带宽立体声音频，覆盖 100 多种语言并附带元数据与转写。
+- [VoxCanvas-41M](https://huggingface.co/datasets/zkniu/VoxCanvas) - 中英双语指令式语音编辑数据集，包含约 4100 万个编辑对，涵盖内容编辑与副语言人声编辑。
+- [TAGARELA](https://huggingface.co/datasets/freds0/TAGARELA) - 葡萄牙语播客语音数据集，包含 8,972 小时巴西葡萄牙语与欧洲葡萄牙语音频，并提供 ASR 子集和干净 TTS 子集。
+- [AffectSpeech](https://github.com/jeremychee4/AffectSpeech) - 英语情感语音数据集，包含 253,799 条语音和 152 万条细粒度文本描述，用于语音情感描述生成与情感 TTS。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -877,6 +892,7 @@
 - [Sage-Interaction](https://github.com/InternLM/Sage-Interaction) - 基于 MiniCPM-o 4.5 的 9B 全模态交互模型，将全双工音视频流式交互与异步智能体任务委托结合，采用角色扮演多智能体数据和非对称音视频监督。代码与权重采用 Apache-2.0。
 - [Realtime-Venus](https://github.com/inclusionAI/Realtime-Venus) - 全双工交互系统，包含分别训练的 9B Realtime-Venus-Omni（音视频）与 Realtime-Venus-Audio（语音）模型，并配有双循环运行时与 Harness，支持异步后台任务委托、原生流式语音生成和可处理打断的对话。代码与权重采用 Apache-2.0，第三方组件保留各自声明。
 - [caramel-1](https://github.com/naklecha/caramel) - 413M 参数的全双工语音到语音模型，以两条输入流分别接收模型自身与对方语音，仅使用口语对话音频训练，不使用文本或转写。模型直接从音频学习轮次时机、打断和反馈信号，无需 VAD 或外部轮次切换规则。代码与权重采用 Apache-2.0。
+- [MoshiRAG](https://github.com/kyutai-labs/moshi-rag) - 基于 Moshi 的全双工语音大模型，在响应延迟内异步检索外部知识以提升事实依据。
 
 ### 语音大模型 > 实时处理框架
 
@@ -1017,6 +1033,10 @@
 - **UnivNet: A Neural Vocoder with Multi-Resolution Spectrogram Discriminators for High-Fidelity Waveform Generation** (2021), Jang et al. [pdf](https://arxiv.org/abs/2106.07889) [code](https://github.com/maum-ai/univnet) - 提出多分辨率频谱判别器，缓解全频带梅尔声码器的过度平滑问题并提升实时波形保真度。
 - **iSTFTNet: Fast and Lightweight Mel-Spectrogram Vocoder Incorporating Inverse Short-Time Fourier Transform** (2022), Kaneko et al. [pdf](https://arxiv.org/abs/2203.02395) [code](https://github.com/rishikksh20/iSTFTNet-pytorch) - 将精简的神经网络上采样与短时傅里叶逆变换结合，得到更快更小的梅尔声码器；发表于 ICASSP 2022。
 - **ZONOS3-Mini Technical Report** (2026), Clark et al. [pdf](https://arxiv.org/abs/2611.16525) [code](https://github.com/Zyphra/ZONOS3-Mini) - 介绍超紧凑零样本声音克隆 TTS 模型：采用 886M 参数、每 token 激活 100M 参数的潜在 MoE 主干，以及以 15 Hz 帧率表示 44.1 kHz 音频的 ZAC-1 编解码器，实现端侧实时合成。
+- **Raon-OpenTTS: Open Models and Data for Robust Text-to-Speech** (2026), Kim et al. [pdf](https://arxiv.org/abs/2605.20830) [code](https://github.com/krafton-ai/Raon-OpenTTS) - 发布 0.3B/1B TTS 模型，以及 61.5 万小时开放数据池和 51.01 万小时筛选训练集，构建权重与数据完全开放的鲁棒 TTS。
+- **VoxCanvas-41M: A Large-Scale Bilingual Dataset for Instruction-Based Speech Editing and Its Learning Dynamics** (2026), Niu et al. [pdf](https://arxiv.org/abs/2611.08251) [code](https://github.com/ZhikangNiu/VoxCanvas) - 提出约 4100 万条中英双语指令式语音编辑对，并分析内容编辑与副语言编辑中的学习动态。
+- **VoxMel TTS Technical Report** (2026), Guan et al. [pdf](https://arxiv.org/abs/2611.20254) [code](https://github.com/VoxDance-Lab/VoxMel) - 通过可逆 Haar 变换分解梅尔频谱，将粗粒度自回归流匹配层与非自回归残差层结合用于零样本 TTS。
+- **Confucius4-TTS: Transcript-Free Cross-Lingual Zero-Shot TTS with a Learnable Speaker Encoder** (2026), Wang et al. [pdf](https://arxiv.org/abs/2608.11650) [code](https://github.com/netease-youdao/Confucius4-TTS) - 提出免转写的跨语言零样本 TTS 系统，通过可学习说话人编码器在 14 种语言中保持说话人音色。
 
 
 
@@ -1099,6 +1119,10 @@
 - **Keyword Transformer: A Self-Attention Model for Keyword Spotting** (2021), Berg et al. [pdf](https://arxiv.org/abs/2104.00769) [code](https://github.com/ARM-software/keyword-transformer) - 将自注意力 Transformer 编码器用于关键词检测，并在 Speech Commands 基准上与卷积模型比较。
 - **Design of the IBM Granite 5.0 TurboCTC ASR Model** (2026), Kingsbury et al. [pdf](https://arxiv.org/abs/2609.20104) [code](https://github.com/ibm-granite/granite-speech-models) - 介绍 470M 参数纯编码器 CTC 识别器，采用金字塔下采样、块对角注意力和中间层预测条件化以实现快速语音识别。
 - **Streaming Keyword Spotting on Mobile Devices** (2020), Rybakov et al. [pdf](https://arxiv.org/abs/2005.06720) [code](https://github.com/google-research/google-research/tree/master/kws_streaming) - 研究手机端流式关键词唤醒的延迟与准确率权衡，并提出将非流式模型转换为流式推理图的 TensorFlow/Keras 库。
+- **Tagarela - A Portuguese speech dataset from podcasts** (2026), de Oliveira et al. [pdf](https://arxiv.org/abs/2603.15326) [dataset](https://huggingface.co/datasets/freds0/TAGARELA) - 构建大规模葡萄牙语播客语料库，提供覆盖巴西与欧洲口音的 ASR 和干净语音 TTS 子集。
+- **HOJO-ASR Technical Report** (2026), HojoAI Team [pdf](https://arxiv.org/abs/2612.19049) [code](https://github.com/HojoAI/Hojo-ASR) - 提出采用 Qwen3 解码器的 encoder-adapter-LLM 对话语音识别模型，面向噪声对话语音、中英混合和中文方言。
+- **YODAS v3: Over 1 Million Hours of High-Bandwidth, Stereophonic, Multilingual Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2609.29448) [dataset](https://huggingface.co/datasets/espnet/yodas3.1) - 将 YODAS 语料库扩展至超过 110 万小时、覆盖 100 多种语言的高带宽立体声语音，面向 ASR、TTS、翻译和音频表征学习。
+- **VibeVoice-ASR-BitNet Technical Report** (2026), Xu et al. [pdf](https://arxiv.org/abs/2607.21075) [code](https://github.com/microsoft/VibeASR.cpp) - 介绍采用 BitNet 风格量化的 1.5B ASR 模型，结合 VAE 编码器与 Qwen2.5 解码器实现实时多语言 CPU 转写。
 
 
 </details>
@@ -1182,6 +1206,8 @@
 - **MetricGAN+: An Improved Version of MetricGAN for Speech Enhancement** (2021), Fu et al. [pdf](https://arxiv.org/abs/2104.03538) [code](https://github.com/JasonSWFu/MetricGAN) - 用可微的 PESQ 估计器训练增强生成器，并加入基于掩码的修正和训练稳定化，使指标驱动的语音增强能用于真实录音。
 - **TF-GridNet: Integrating Full- and Sub-Band Modeling for Speech Separation** (2023), Wang et al. [pdf](https://arxiv.org/abs/2211.12433) [code](https://github.com/espnet/espnet) - 在时间-频率网格上交替进行全带与子带处理，结合自注意力与跨帧层，用于含噪、带混响混合语音的分离与目标说话人提取。
 - **UniPASE: A Generative Model for Universal Speech Enhancement with High Fidelity and Low Hallucinations** (2026), Rong et al. [pdf](https://arxiv.org/abs/2604.14606) [code](https://github.com/xiaobin-rong/unipase) - 将低幻觉 PASE 扩展为跨采样率的通用语音增强模型：以 DeWavLM-Omni 提纯音素表征，经适配器、16 kHz 神经声码器和 48 kHz PostNet 重建高保真波形；IEEE TASLP 2026。
+- **OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement** (2026), Hu et al. [pdf](https://arxiv.org/abs/2603.20638) [code](https://github.com/ASLP-lab/OmniCodec) - 解耦语义与声学信息，实现低帧率通用音频编码与重建。
+- **Fast and Flexible Audio Bandwidth Extension via Vocos** (2026), Sharma [pdf](https://arxiv.org/abs/2603.07285) [code](https://github.com/ysharma3501/LavaSR) - 提出基于 Vocos 的带宽扩展模型，从低采样率音频重建高频语音内容。
 
 
 </details>
@@ -1264,6 +1290,7 @@
 - **μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents** (2026), Lin et al. [pdf](https://arxiv.org/abs/2611.34920) [code](https://github.com/lqh1106/mu-bench) - 提出 μ-Bench：闭环全双工多用户语音智能体基准，模拟参与者具有隔离的目标、知识和权限；20 个领域的 100 个场景构成 800 个用例，以 Joint Task Success、Pure JTS 和 ATC 诊断评分。
 - **EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.15668) [code](https://github.com/dingdongwang/EmotionThinker) - 将语音情感识别重构为可解释推理，使用韵律增强的 SpeechLLM、EmotionCoT-35K 思维链数据集，以及带渐进可信推理奖励的 GRPO-PTR 强化学习；ICLR 2026 Oral。
 - **Factorized Self-Supervised Speech Tokenization** (2026), Van Niekerk et al. [pdf](https://arxiv.org/abs/2611.18898) [code](https://github.com/ubisoft/ubisoft-laforge-facto) - 提出因子化语音分词器 Facto，将随时间变化的内容与韵律同说话人和录音环境等静态因素解耦，提高含噪条件下的 token 稳定性，并改善 TTS、语音转换与口语语言建模表现；NeurIPS 2026。
+- **MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models** (2026), Chien et al. [pdf](https://arxiv.org/abs/2604.12928) [code](https://github.com/kyutai-labs/moshi-rag) - 为全双工 Moshi 模型加入异步知识检索，预测何时检索参考资料并在保持实时交互的同时增强回答依据。
 
 
 
@@ -1289,6 +1316,7 @@
 - **AASIST: Audio Anti-Spoofing using Integrated Spectro-Temporal Graph Attention Networks** (2021), Jung et al. [pdf](https://arxiv.org/abs/2110.01200) [code](https://github.com/clovaai/aasist) - ICASSP 2022 图注意力防伪检测模型。
 - **Averaging Collusion Breaks Traceability in Personalized Neural Audio Watermarking** (2026), Liu et al. [pdf](https://arxiv.org/abs/2611.04400) [code](https://github.com/Silwan5z/neural-audio-watermark-collusion-attack) - 指出仅对两份个性化水印副本做逐样本平均即可在五个神经水印系统中破坏溯源，并提出置信度筛选作为部分防御手段。
 - **Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors** (2026), Jung et al. [pdf](https://arxiv.org/abs/2611.37187) [code](https://github.com/Bongsujung/E2E-SD) - E2E-SD 将伪造日志任务重构为可变基数的时间集合预测，用动态吸引子同时定位伪造片段并判定伪造方法，免去后处理聚类。
+- **VeriSpoof: Beyond Real or Fake with One Audio LLM** (2026), Xiao and Dang [pdf](https://arxiv.org/abs/2611.04634) [code](https://github.com/swagshaw/VeriSpoof) - 使用单一音频 LLM 进行语音深度伪造取证，将检测从二分类真伪判断扩展到生成系统归因与证据生成。
 
 </details>
 
