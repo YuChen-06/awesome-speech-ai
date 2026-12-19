@@ -95,6 +95,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) - Japanese flow-matching TTS (rectified-flow DiT over DACVAE latents) whose v5-Small release supports text-described voice design, reference-audio cloning and up to 60 seconds per generation.
 - [Maya-1](https://huggingface.co/maya-research/maya1) - 3.30B-parameter Llama-style TTS model that predicts SNAC 24 kHz audio codes from text plus a natural-language voice description, with reference inference code in the model repository.
 - [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) - 8B multilingual long-form TTS with voice cloning across 31 languages; the 4B Local Transformer variant targets lower-memory deployment (Apache-2.0 code and weights).
+- [AuK](https://github.com/Tencent-Hunyuan/AuK) - Unified 1.5B speech generation and editing model with zero-shot synthesis, instruction-based editing, speech enhancement and source separation; a 4-step distilled AuK-Flash variant is also released.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -128,6 +129,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [WaveRNN](https://github.com/fatchord/WaveRNN) - PyTorch WaveRNN implementation from the DeepMind paper with a Tacotron front end; two LJSpeech pretrained models (WaveRNN with mixture-of-logistics output at 800k steps and Tacotron at 180k) ship in the repository's `pretrained/` folder.
 - [DiffWave](https://github.com/lmnt-com/diffwave) - LMNT's diffusion vocoder with a pip-installable package and a 31 MB 22.05 kHz LJSpeech checkpoint; the README reports a real-time factor of 0.87 for the released model.
 - [WaveGrad](https://github.com/lmnt-com/wavegrad) - Official WaveGrad diffusion vocoder with a 24 kHz pretrained checkpoint, CLI, and pip package (Apache-2.0 code; checkpoint terms are not separately stated).
+- [UnivNet](https://github.com/maum-ai/univnet) - Community PyTorch implementation of UnivNet, a GAN vocoder with multi-resolution spectrogram discriminators for high-fidelity waveform generation. Code is BSD-3-Clause with adapted files noted under MIT and Apache-2.0; Google Drive checkpoints have no stated licence.
+- [iSTFTNet-pytorch](https://github.com/rishikksh20/iSTFTNet-pytorch) - Community PyTorch implementation of iSTFTNet (C8C8I), a lightweight mel-spectrogram vocoder combining learned upsampling with inverse short-time Fourier transform. Code is Apache-2.0 except stft.py under BSD-3-Clause; pretrained weight terms are not specified.
 
 ### TTS > Low-Latency / Real-time
 
@@ -139,7 +142,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) - Low-latency streaming TTS library wrapping multiple local and cloud engines.
 - [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - Single-voice English streaming TTS with local CPU, GPU, and browser inference.
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - Single-voice Turkish TTS model with 7.6 million parameters and local CPU or browser inference.
-- [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) - Rust runtime for streaming English text-to-speech on CPU and in the browser (31M English weights are Apache-2.0).
+- [Phonon (xn-ptts)](https://github.com/gradium-ai/xn-ptts) - Rust runtime for streaming text-to-speech on CPU and in the browser; the 2026-12 releases add 4.5M, 6.8M and 13.3M English models under CC-BY-NC-4.0 with gated Hugging Face downloads, alongside Apache-2.0 31M English weights.
 - [Flock Speech](https://github.com/flockspeech/flockspeech) - Local CPU text-to-speech with ONNX models and two US English voices for narration and dialogue.
 - [Paradee 8M](https://github.com/sahilmahendrakar/paradee) - Small CPU-friendly Kokoro-82M distillation with an 8.5 MB INT8 ONNX checkpoint, eight preset voices, and four languages.
 - [sanoTTS](https://github.com/Ampixa/sanoTTS) - Tiny neural speech synthesis family with offline inference on supported ESP32-S3 configurations and in the browser via WebAssembly.
@@ -216,6 +219,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - Speech recognition model with prompt-selectable speaker-attributed transcription or word-level timestamps (Apache-2.0 weights).
 - [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) - NVIDIA speech-augmented language model that pairs a FastConformer encoder with a Qwen decoder for English transcription, released with NeMo inference code.
 - [MMS-1B-all](https://huggingface.co/facebook/mms-1b-all) - Meta's 1B-parameter MMS Wav2Vec2 ASR checkpoint that swaps per-language adapters to cover 1,162 languages (CC-BY-NC 4.0 weights).
+- [Granite Speech 5.0](https://huggingface.co/ibm-granite/granite-speech-5.0-2b) - IBM speech family with a 2B speech LLM for ASR, bidirectional speech translation and keyword biasing, and a 470M-parameter non-autoregressive TurboCTC model covering seven languages. Main weights are Apache-2.0; the separate 470M TurboCTC-NC variant is CC-BY-NC-SA-4.0.
 
 ### ASR > Real-time / Streaming
 
@@ -262,6 +266,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [voxtype](https://github.com/peteonrails/voxtype) - MIT push-to-talk dictation for Wayland compositors that switches among nine local engines, including Cohere Transcribe, Parakeet, Whisper and Moonshine (v1.3.2, 2026-11-28).
 - [Meetily](https://github.com/Zackriya-Solutions/meetily) - MIT local-first meeting assistant for Windows and macOS that transcribes recordings in real time and summarizes them with a local Ollama model; speaker identification is a paid PRO feature (v0.5.0, 2026-11-14).
 - [whisper.rn](https://github.com/mybigday/whisper.rn) - MIT React Native binding for whisper.cpp with a RealtimeTranscriber, iOS Core ML and Android Hexagon NPU paths, and Silero or FireRedVAD voice activity detection (v0.7.4, 2026-08-27).
+- [VoiceInk](https://github.com/Beingpax/VoiceInk) - Native macOS dictation app for local speech-to-text with engines such as whisper.cpp, FluidAudio/Parakeet and TranscribeCpp. Source code is GPL-3.0, while commercial prebuilt builds are offered through the project website and third-party local models keep their own terms.
 
 ### ASR > Multilingual
 
@@ -315,6 +320,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet's end-to-end keyword-spotting toolkit for streaming wake-word detection on IoT devices, with recipes for single, multiple, customizable and personalized wake words (Apache-2.0).
 - [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 framework that trains and deploys custom wake-word models from Raspberry Pi Zero-class devices to servers, with selectable DNN/CNN architectures and a training Colab (v3.0.1, 2026-08-28).
 - [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) - ARM's official Keyword Transformer implementation with KWT models, training and evaluation code for keyword spotting (Apache-2.0 code; pretrained weights are separate).
+- [kws_streaming](https://github.com/google-research/google-research/tree/master/kws_streaming) - TensorFlow/Keras streaming-aware wrappers, layers and model scripts for training keyword-spotting networks and converting them to stateful streaming inference on mobile devices. Repository code is Apache-2.0; no standalone pretrained checkpoint is published.
 
 ### ASR > Speaker Diarization
 
@@ -460,6 +466,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Spleeter](https://github.com/deezer/spleeter) - Classic source separation tool (2/4/5 stems; older dependencies, optional).
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - Multi-model stem separation CLI/library (UVR model ecosystem aggregation for easy engineering integration).
 - [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - Universal training code for music source separation with switchable MDX23C, Demucs4HT, BS-RoFormer, Mel-Band RoFormer and related architectures, plus a maintained list of pretrained checkpoints.
+- [AudioSep](https://github.com/Audio-AGI/AudioSep) - Language-queried audio source separation model that isolates arbitrary sound events from mixtures using natural-language descriptions and a joint audio-text embedding. Repository code is MIT; the self-hosted checkpoint has no separate licence.
 
 ### Audio Enhancement > Speech Enhancement / Super-resolution
 
@@ -842,6 +849,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google's Gemma 3n E4B omni model accepts audio, image, video and text and returns text only, covering multilingual ASR and speech translation. Weights are gated and released under the Gemma Terms of Use.
 - [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - Omni-modal model with 560B parameters and 27B active, streaming speech generation, and low-latency audio-visual interaction (MIT code and weights).
 - [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) - FlashLabs' 4B English spoken-dialogue model built from a Qwen2.5-Omni-3B reasoner, a Llama3-style backbone and a 24 kHz Mimi codec, emitting text and reference-cloned speech (Apache-2.0 code and weights).
+- [UniAudio 2.0](https://github.com/yangdongchao/UniAudio2) - Unified audio language model for speech, sound and music that combines reasoning tokens with reconstruction tokens from text-aligned factorized audio tokenization. Checkpoints are released under MIT; the code repository declares no license.
 
 ### Speech LLM > Full-Duplex Dialogue Systems
 
@@ -996,6 +1004,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing** (2026), Ma et al. [pdf](https://arxiv.org/abs/2609.08936) [code](https://github.com/Tencent-Hunyuan/AuK) - Unifies zero-shot speech generation with content, paralinguistic and acoustic editing under natural-language instructions, training an MLLM-conditioned rectified-flow model on ~1.95M hours of supervision.
 - **JSUT Corpus: Free Large-Scale Japanese Speech Corpus for End-to-End Speech Synthesis** (2017), Sonobe et al. [pdf](https://arxiv.org/abs/1711.00354) [code](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - Introduces JSUT, a roughly 10-hour single-speaker Japanese corpus for end-to-end speech synthesis.
 - **JVS Corpus: Free Japanese Multi-Speaker Voice Corpus** (2019), Takamichi et al. [pdf](https://arxiv.org/abs/1908.06248) [code](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - Introduces JVS, a 100-speaker Japanese corpus with parallel normal, whisper, and falsetto styles for multi-speaker speech synthesis.
+- **UnivNet: A Neural Vocoder with Multi-Resolution Spectrogram Discriminators for High-Fidelity Waveform Generation** (2021), Jang et al. [pdf](https://arxiv.org/abs/2106.07889) [code](https://github.com/maum-ai/univnet) - Proposes multi-resolution spectrogram discriminators to reduce over-smoothing in full-band mel-spectrogram vocoders and improve real-time waveform fidelity.
+- **iSTFTNet: Fast and Lightweight Mel-Spectrogram Vocoder Incorporating Inverse Short-Time Fourier Transform** (2022), Kaneko et al. [pdf](https://arxiv.org/abs/2203.02395) [code](https://github.com/rishikksh20/iSTFTNet-pytorch) - Combines a reduced neural upsampling stack with inverse short-time Fourier transform for a faster, smaller mel-spectrogram vocoder; published at ICASSP 2022.
+
 
 </details>
 
@@ -1073,6 +1084,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **PixIT: Joint Training of Speaker Diarization and Speech Separation from Real-world Multi-speaker Recordings** (2024), Kalda et al. [pdf](https://arxiv.org/abs/2403.02288) [code](https://github.com/joonaskalda/PixIT) - Combines permutation-invariant training for diarization with MixIT separation, so real meeting recordings replace synthetic mixtures and speaker-attributed ASR improves without fine-tuning.
 - **THCHS-30: A Free Chinese Speech Corpus** (2015), Wang et al. [pdf](https://arxiv.org/abs/1512.01882) [code](https://www.openslr.org/18) - Releases THCHS-30, a roughly 30-hour Mandarin read-speech corpus from Tsinghua CSLT with transcripts and recognition baselines.
 - **Keyword Transformer: A Self-Attention Model for Keyword Spotting** (2021), Berg et al. [pdf](https://arxiv.org/abs/2104.00769) [code](https://github.com/ARM-software/keyword-transformer) - Applies a self-attention Transformer encoder to keyword spotting and compares it with convolutional models on the Speech Commands benchmark.
+- **Design of the IBM Granite 5.0 TurboCTC ASR Model** (2026), Kingsbury et al. [pdf](https://arxiv.org/abs/2609.20104) [code](https://github.com/ibm-granite/granite-speech-models) - Describes a 470M-parameter encoder-only CTC recognizer with pyramidal subsampling, block-diagonal attention and middle-layer prediction conditioning for fast speech recognition.
+- **Streaming Keyword Spotting on Mobile Devices** (2020), Rybakov et al. [pdf](https://arxiv.org/abs/2005.06720) [code](https://github.com/google-research/google-research/tree/master/kws_streaming) - Studies latency and accuracy tradeoffs for streaming keyword spotting on phones and presents a TensorFlow/Keras library that converts non-streaming models into streaming inference graphs.
+
 
 </details>
 
@@ -1227,6 +1241,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **HiFi-Codec: Group-residual Vector quantization for High Fidelity Audio Codec** (2023), Yang et al. [pdf](https://arxiv.org/abs/2305.02765) [code](https://github.com/yangdongchao/AcademiCodec) - Replaces per-layer residual quantization with group-residual vector quantization, reaching high-fidelity reconstruction with fewer codebooks so language models can generate audio with shorter token sequences.
 - **Step-Audio 2 Technical Report** (2025), Wu et al. [pdf](https://arxiv.org/abs/2507.16632) [code](https://github.com/stepfun-ai/Step-Audio2) - End-to-end audio LLM that generates discrete audio tokens for speech conversation, adds reasoning-oriented RL and paralinguistic modeling, and calls retrieval or web tools to reduce hallucination.
 - **Voxtral** (2025), Liu et al. [pdf](https://arxiv.org/abs/2507.13264) [code](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - Open audio-chat models that pair a Whisper-style audio encoder with Mistral text decoders for multilingual transcription, speech translation and long-form audio understanding under a 32K context.
+- **UniAudio 2.0: A Unified Audio Language Model with Text-Aligned Factorized Audio Tokenization** (2026), Yang et al. [pdf](https://arxiv.org/abs/2602.04683) [code](https://github.com/yangdongchao/UniAudio2) - Introduces ReasoningCodec, a discrete audio tokenizer that factorizes audio into reasoning and reconstruction tokens for a unified audio language model covering speech, sound and music.
+
 
 </details>
 

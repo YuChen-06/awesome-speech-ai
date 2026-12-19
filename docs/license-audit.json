@@ -7325,7 +7325,7 @@
     },
     {
       "url": "https://github.com/gradium-ai/xn-ptts",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-19",
       "artifacts": [
         {
           "kind": "code",
@@ -7347,7 +7347,19 @@
           "sources": [
             "https://huggingface.co/gradium/phonon-31m-en#license"
           ],
-          "note": "This is the public 31M English deposit, not 40M."
+          "note": "Public 31M English deposit remains Apache-2.0; not the 4.5M/6.8M/13.3M or 40M deposits."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Phonon 4.5M, 6.8M and 13.3M English model weights and voices (2026-12)",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/gradium/phonon-4.5m-en-9voices",
+            "https://huggingface.co/gradium/phonon-6.8m-en",
+            "https://huggingface.co/gradium/phonon-13.3m-en"
+          ],
+          "note": "Non-commercial weights; distinct from the Apache-2.0 31M English deposit."
         },
         {
           "kind": "weights",
@@ -7365,6 +7377,18 @@
           "scope": "Separate training corpus terms not reviewed",
           "terms": null,
           "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Phonon 4.5M/6.8M/13.3M English files on Hugging Face",
+          "terms": "Hugging Face access gate (automatic approval)",
+          "sources": [
+            "https://huggingface.co/gradium/phonon-4.5m-en-9voices",
+            "https://huggingface.co/gradium/phonon-6.8m-en",
+            "https://huggingface.co/gradium/phonon-13.3m-en"
+          ],
+          "note": "The new small English deposits require accepting repository conditions; the 31M deposit is public."
         },
         {
           "kind": "access",
@@ -26148,6 +26172,280 @@
             "https://github.com/OlaWod/FreeVC/blob/main/README.md"
           ],
           "note": "Original VCTK release terms; FreeVC checkpoints and other training sources are separate."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Tencent-Hunyuan/AuK",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AuK repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Tencent-Hunyuan/AuK/blob/main/LICENSE"
+          ],
+          "note": "LICENSE states the project is licensed under MIT."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "AuK and AuK-Flash official weights",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/tencent/AuK",
+            "https://huggingface.co/tencent/AuK-Flash"
+          ],
+          "note": "Own weights are MIT; the required Qwen/Qwen2.5-Omni-3B backbone is under the separate Qwen Research License and is not covered here."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and editing data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "ibm-granite/granite-speech-models repository source",
+          "terms": null,
+          "sources": [
+            "https://github.com/ibm-granite/granite-speech-models"
+          ],
+          "note": "No repository license file was found; model cards cover weights rather than repository code."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "granite-speech-5.0-2b and granite-speech-5.0-470m-turboctc main checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ibm-granite/granite-speech-5.0-2b",
+            "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+          ],
+          "note": "Named main releases only; variants must be checked separately."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "granite-speech-5.0-470m-turboctc-nc research variant",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc-nc",
+            "https://github.com/ibm-granite/granite-speech-models"
+          ],
+          "note": "Non-commercial, share-alike research variant distinct from the Apache-2.0 release."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/yangdongchao/UniAudio2",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "UniAudio2 repository source",
+          "terms": null,
+          "sources": [
+            "https://github.com/yangdongchao/UniAudio2"
+          ],
+          "note": "README ends with an MIT License heading, but the repository has no LICENSE file and pyproject.toml states \"To be specified\"; code terms remain unclear."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "UniAudio2_ckpt Hugging Face checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/Dongchao/UniAudio2_ckpt"
+          ],
+          "note": "Model card declares MIT for the released checkpoints; distinct from repository code."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Audio-AGI/AudioSep",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AudioSep repository source",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Audio-AGI/AudioSep/blob/main/LICENSE"
+          ],
+          "note": "MIT applies to repository code; it does not establish terms for the checkpoint or training data."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Official AudioSep checkpoint in the project Hugging Face Space",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/spaces/Audio-AGI/AudioSep/tree/main/checkpoint",
+            "https://github.com/Audio-AGI/AudioSep"
+          ],
+          "note": "No separate licence is attached to the checkpoint; the Space app licence does not clearly establish weight terms. Third-party nielsr/audiosep-demo is not this release."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/maum-ai/univnet",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "UnivNet repository source",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/maum-ai/univnet/blob/master/LICENSE",
+            "https://github.com/maum-ai/univnet"
+          ],
+          "note": "This repository is a third-party/community implementation, not code from the paper authors. README notes adapted files under MIT and Apache-2.0 (HiFi-GAN, LVCNet, STFT loss); retain those notices."
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "UnivNet-c16 and UnivNet-c32 Google Drive checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/maum-ai/univnet"
+          ],
+          "note": "Pre-trained checkpoints are linked via Google Drive without separate terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "LibriTTS training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/rishikksh20/iSTFTNet-pytorch",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "iSTFTNet-pytorch repository source",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/rishikksh20/iSTFTNet-pytorch/blob/master/LICENSE"
+          ],
+          "note": "This repository is a third-party/community implementation, not code from the paper authors. stft.py is derived from a BSD-3-Clause implementation; preserve its notice."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No official pretrained weights released",
+          "terms": null,
+          "sources": [],
+          "note": "Repository links no pretrained checkpoint; there are no released weight terms to review."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Beingpax/VoiceInk",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoiceInk source code",
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/Beingpax/VoiceInk/blob/main/LICENSE"
+          ],
+          "note": "Commercial prebuilt builds offered via the project website are separate from the GPL source; local engines and models keep their own terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No bundled first-party model weights",
+          "terms": null,
+          "sources": [],
+          "note": "The app uses third-party local engines such as whisper.cpp, FluidAudio/Parakeet and TranscribeCpp; their weights are not covered by VoiceInk GPL."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User audio and training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/google-research/google-research/tree/master/kws_streaming",
+      "checkedOn": "2026-12-19",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "kws_streaming directory within google-research",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/google-research/google-research/blob/master/LICENSE",
+            "https://github.com/google-research/google-research/tree/master/kws_streaming"
+          ],
+          "note": "Apache-2.0 repository license covers this directory."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No standalone pretrained kws_streaming models released",
+          "terms": null,
+          "sources": [],
+          "note": "Scripts train and convert models locally; no official pretrained weight download is published."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Speech Commands and other training data",
+          "terms": null,
+          "sources": []
         }
       ]
     }

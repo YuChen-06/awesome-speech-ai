@@ -95,6 +95,7 @@
 - [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) - 日语流匹配 TTS（在 DACVAE 隐变量上使用整流流 DiT），v5-Small 支持文本描述音色设计、参考音频克隆，单次最长生成 60 秒。
 - [Maya-1](https://huggingface.co/maya-research/maya1) - 33 亿参数的 Llama 式 TTS 模型，根据文本与自然语言音色描述预测 SNAC 24 kHz 音频码，模型仓库内含参考推理代码。
 - [MOSS-TTS-v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5) - 8B 多语言长文本 TTS，支持 31 种语言的语音克隆；4B Local Transformer 变体面向更低显存部署（代码与权重 Apache-2.0）。
+- [AuK](https://github.com/Tencent-Hunyuan/AuK) - 统一的 1.5B 语音生成与编辑模型，支持零样本合成、指令编辑、语音增强和音源分离，并发布 4 步蒸馏的 AuK-Flash 变体。
 
 ### TTS > 零样本/少样本
 
@@ -128,6 +129,8 @@
 - [WaveRNN](https://github.com/fatchord/WaveRNN) - DeepMind WaveRNN 的 PyTorch 实现并附带 Tacotron 前端；仓库 `pretrained/` 目录内置两个 LJSpeech 预训练模型（80 万步的 MoL 输出 WaveRNN 与 18 万步的 Tacotron）。
 - [DiffWave](https://github.com/lmnt-com/diffwave) - LMNT 的扩散声码器，提供可 pip 安装的包和 31 MB 的 22.05 kHz LJSpeech 检查点；README 称发布模型的实时因子为 0.87。
 - [WaveGrad](https://github.com/lmnt-com/wavegrad) - 官方 WaveGrad 扩散声码器，提供 24 kHz 预训练检查点、命令行工具与 pip 包（代码 Apache-2.0；检查点未单独声明条款）。
+- [UnivNet](https://github.com/maum-ai/univnet) - UnivNet 的社区 PyTorch 实现，采用多分辨率频谱判别器生成高保真波形的 GAN 声码器。代码为 BSD-3-Clause，并注明部分改编文件采用 MIT 和 Apache-2.0；Google Drive 检查点未声明许可。
+- [iSTFTNet-pytorch](https://github.com/rishikksh20/iSTFTNet-pytorch) - iSTFTNet（C8C8I）的社区 PyTorch 实现，将可学习上采样与短时傅里叶逆变换结合为轻量梅尔声码器。除采用 BSD-3-Clause 的 stft.py 外，代码为 Apache-2.0；预训练权重条款未注明。
 
 ### TTS > 低延迟/实时
 
@@ -139,7 +142,7 @@
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) - 低延迟流式 TTS 库，封装多种本地与云端引擎。
 - [TontaubeV1.1 Flash](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash) - 单音色英语流式语音合成模型，支持本地 CPU、GPU 和浏览器推理。
 - [Antalia-2 Mini](https://huggingface.co/cloud0day3/antalia-mini) - 约 760 万参数的单音色土耳其语合成模型，支持本地 CPU 或浏览器推理。
-- [Phonon 31M EN](https://github.com/gradium-ai/xn-ptts) - 面向 CPU 和浏览器的 Rust 流式英语 TTS 运行时（31M 英语权重为 Apache-2.0）。
+- [Phonon (xn-ptts)](https://github.com/gradium-ai/xn-ptts) - 面向 CPU 和浏览器的 Rust 流式 TTS 运行时；2026-12 新增采用 CC-BY-NC-4.0 且需在 Hugging Face 申请访问的 4.5M、6.8M 和 13.3M 英语模型，同时保留 Apache-2.0 许可的 31M 英语权重。
 - [Flock Speech](https://github.com/flockspeech/flockspeech) - 使用 ONNX 模型在 CPU 本地合成语音，提供两种美式英语音色，适用于旁白和对话。
 - [Paradee 8M](https://github.com/sahilmahendrakar/paradee) - 基于 Kokoro-82M 蒸馏的轻量端侧模型，8.5 MB INT8 ONNX 权重支持四种语言和八种预设音色。
 - [sanoTTS](https://github.com/Ampixa/sanoTTS) - 微型端侧语音合成模型族，可在支持的 ESP32-S3 配置和浏览器 WebAssembly 中离线推理。
@@ -216,6 +219,7 @@
 - [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) - 支持通过提示词切换带说话人标签的转写或词级时间戳（权重为 Apache-2.0）。
 - [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) - NVIDIA 语音增强语言模型，将 FastConformer 编码器与 Qwen 解码器结合用于英语转写，并提供 NeMo 推理代码。
 - [MMS-1B-all](https://huggingface.co/facebook/mms-1b-all) - Meta 的 1B 参数 MMS Wav2Vec2 ASR 检查点，通过切换各语言适配器覆盖 1162 种语言（权重 CC-BY-NC 4.0）。
+- [Granite Speech 5.0](https://huggingface.co/ibm-granite/granite-speech-5.0-2b) - IBM 语音模型系列，包含面向 ASR、双向语音翻译和关键词偏置的 2B 语音语言模型，以及覆盖七种语言的 470M 非自回归 TurboCTC 模型。主权重采用 Apache-2.0，独立的 470M TurboCTC-NC 变体采用 CC-BY-NC-SA-4.0。
 
 ### ASR > 实时/流式
 
@@ -262,6 +266,7 @@
 - [voxtype](https://github.com/peteonrails/voxtype) - 面向 Wayland 合成器的 MIT 按键说话听写工具，可在九个本地引擎间切换，包括 Cohere Transcribe、Parakeet、Whisper 和 Moonshine（v1.3.2，2026-11-28）。
 - [Meetily](https://github.com/Zackriya-Solutions/meetily) - MIT 的本地优先会议助手，支持 Windows 与 macOS，实时转写并用本地 Ollama 模型生成纪要；说话人识别属于付费 PRO 功能（v0.5.0，2026-11-14）。
 - [whisper.rn](https://github.com/mybigday/whisper.rn) - whisper.cpp 的 MIT React Native 绑定，提供 RealtimeTranscriber、iOS Core ML 与 Android Hexagon NPU 路径，并集成 Silero 或 FireRedVAD 语音活动检测（v0.7.4，2026-08-27）。
+- [VoiceInk](https://github.com/Beingpax/VoiceInk) - macOS 原生本地听写应用，可使用 whisper.cpp、FluidAudio/Parakeet 和 TranscribeCpp 等引擎。源代码采用 GPL-3.0，项目网站另行提供商业预编译版本，第三方本地模型保留各自条款。
 
 ### ASR > 多语言
 
@@ -316,6 +321,7 @@
 - [WeKws](https://github.com/wenet-e2e/wekws) - WeNet 的端到端关键词唤醒工具包，面向 IoT 设备流式唤醒词检测，提供单唤醒词、多唤醒词、可定制与个性化配方（Apache-2.0）。
 - [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 框架，可从 Raspberry Pi Zero 级设备到服务器训练并部署自定义唤醒词模型，提供可选 DNN/CNN 结构与训练 Colab（v3.0.1，2026-08-28）。
 - [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) - ARM 官方的 Keyword Transformer 实现，提供 KWT 模型与关键词检测训练、评测代码（代码 Apache-2.0；预训练权重另行判断）。
+- [kws_streaming](https://github.com/google-research/google-research/tree/master/kws_streaming) - TensorFlow/Keras 流式封装、层与模型脚本，用于训练关键词唤醒网络并转换为移动端有状态流式推理。仓库代码为 Apache-2.0；未发布独立预训练检查点。
 
 ### ASR > 说话人分离与 Diarization
 
@@ -461,6 +467,7 @@
 - [Spleeter](https://github.com/deezer/spleeter) - 经典源分离工具（2/4/5 stems；依赖偏旧，作为可选项）。
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - 多模型 stem 分离 CLI/库（UVR 模型生态聚合，便于工程集成）。
 - [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - 音乐源分离通用训练代码，可切换 MDX23C、Demucs4HT、BS-RoFormer、Mel-Band RoFormer 等架构，并维护预训练检查点清单。
+- [AudioSep](https://github.com/Audio-AGI/AudioSep) - 基于语言查询的音源分离模型，通过自然语言描述和联合音频-文本嵌入从混合音频中分离任意声音事件。仓库代码为 MIT；自托管检查点未注明独立许可。
 
 ### 音频增强 > 语音增强/超分
 
@@ -843,6 +850,7 @@
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google Gemma 3n E4B 全模态模型，接受音频、图像、视频与文本输入，仅输出文本，覆盖多语种 ASR 与语音翻译；权重需申请访问，采用 Gemma Terms of Use。
 - [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - 全模态模型，560B 参数（27B 激活），支持流式语音生成与低延迟音视频交互（代码与权重均为 MIT）。
 - [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) - FlashLabs 的 4B 英文口语对话模型，由 Qwen2.5-Omni-3B 推理器、Llama3 风格骨干与 24 kHz Mimi 编解码器组成，可输出文本与参考音频克隆语音（代码与权重 Apache-2.0）。
+- [UniAudio 2.0](https://github.com/yangdongchao/UniAudio2) - 面向语音、音效和音乐的统一音频语言模型，通过文本对齐的因子化音频分词组合推理 token 与重建 token。检查点以 MIT 发布；代码仓库未声明许可证。
 
 ### 语音大模型 > 全双工对话系统
 
@@ -997,6 +1005,9 @@
 - **AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing** (2026), Ma et al. [pdf](https://arxiv.org/abs/2609.08936) [code](https://github.com/Tencent-Hunyuan/AuK) - 以自然语言指令统一零样本语音生成与内容、副语言、声学编辑，在多模态大模型条件下训练整流流模型，使用约 195 万小时监督数据。
 - **JSUT Corpus: Free Large-Scale Japanese Speech Corpus for End-to-End Speech Synthesis** (2017), Sonobe et al. [pdf](https://arxiv.org/abs/1711.00354) [code](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - 提出 JSUT：约 10 小时的日语单说话人语料，面向端到端语音合成。
 - **JVS Corpus: Free Japanese Multi-Speaker Voice Corpus** (2019), Takamichi et al. [pdf](https://arxiv.org/abs/1908.06248) [code](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 提出 JVS：含 100 名说话人的日语语料，提供普通、耳语与假声的平行风格，面向多说话人语音合成。
+- **UnivNet: A Neural Vocoder with Multi-Resolution Spectrogram Discriminators for High-Fidelity Waveform Generation** (2021), Jang et al. [pdf](https://arxiv.org/abs/2106.07889) [code](https://github.com/maum-ai/univnet) - 提出多分辨率频谱判别器，缓解全频带梅尔声码器的过度平滑问题并提升实时波形保真度。
+- **iSTFTNet: Fast and Lightweight Mel-Spectrogram Vocoder Incorporating Inverse Short-Time Fourier Transform** (2022), Kaneko et al. [pdf](https://arxiv.org/abs/2203.02395) [code](https://github.com/rishikksh20/iSTFTNet-pytorch) - 将精简的神经网络上采样与短时傅里叶逆变换结合，得到更快更小的梅尔声码器；发表于 ICASSP 2022。
+
 
 </details>
 
@@ -1075,6 +1086,9 @@
 - **PixIT: Joint Training of Speaker Diarization and Speech Separation from Real-world Multi-speaker Recordings** (2024), Kalda et al. [pdf](https://arxiv.org/abs/2403.02288) [code](https://github.com/joonaskalda/PixIT) - 把 diarization 的排列不变训练与 MixIT 分离联合起来，用真实会议录音替代合成混合数据，无需微调即可改善带说话人归属的 ASR。
 - **THCHS-30: A Free Chinese Speech Corpus** (2015), Wang et al. [pdf](https://arxiv.org/abs/1512.01882) [code](https://www.openslr.org/18) - 发布 THCHS-30：清华大学 CSLT 的约 30 小时普通话朗读语料，含转写与识别基线。
 - **Keyword Transformer: A Self-Attention Model for Keyword Spotting** (2021), Berg et al. [pdf](https://arxiv.org/abs/2104.00769) [code](https://github.com/ARM-software/keyword-transformer) - 将自注意力 Transformer 编码器用于关键词检测，并在 Speech Commands 基准上与卷积模型比较。
+- **Design of the IBM Granite 5.0 TurboCTC ASR Model** (2026), Kingsbury et al. [pdf](https://arxiv.org/abs/2609.20104) [code](https://github.com/ibm-granite/granite-speech-models) - 介绍 470M 参数纯编码器 CTC 识别器，采用金字塔下采样、块对角注意力和中间层预测条件化以实现快速语音识别。
+- **Streaming Keyword Spotting on Mobile Devices** (2020), Rybakov et al. [pdf](https://arxiv.org/abs/2005.06720) [code](https://github.com/google-research/google-research/tree/master/kws_streaming) - 研究手机端流式关键词唤醒的延迟与准确率权衡，并提出将非流式模型转换为流式推理图的 TensorFlow/Keras 库。
+
 
 </details>
 
@@ -1229,6 +1243,8 @@
 - **HiFi-Codec: Group-residual Vector quantization for High Fidelity Audio Codec** (2023), Yang et al. [pdf](https://arxiv.org/abs/2305.02765) [code](https://github.com/yangdongchao/AcademiCodec) - 用分组残差向量量化替代逐层残差量化，以更少码本实现高保真重建，使语言模型能用更短的 token 序列生成音频。
 - **Step-Audio 2 Technical Report** (2025), Wu et al. [pdf](https://arxiv.org/abs/2507.16632) [code](https://github.com/stepfun-ai/Step-Audio2) - 端到端音频大模型，直接生成离散音频 token 进行语音对话，加入面向推理的强化学习与副语言建模，并可调用检索或网络工具减少幻觉。
 - **Voxtral** (2025), Liu et al. [pdf](https://arxiv.org/abs/2507.13264) [code](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) - 开源的音频对话模型，把 Whisper 式音频编码器接到 Mistral 文本解码器上，在 32K 上下文内做多语种转写、语音翻译和长音频理解。
+- **UniAudio 2.0: A Unified Audio Language Model with Text-Aligned Factorized Audio Tokenization** (2026), Yang et al. [pdf](https://arxiv.org/abs/2602.04683) [code](https://github.com/yangdongchao/UniAudio2) - 提出 ReasoningCodec 离散音频分词器，将音频分解为推理 token 与重建 token，用于覆盖语音、音效和音乐的统一音频语言模型。
+
 
 </details>
 
