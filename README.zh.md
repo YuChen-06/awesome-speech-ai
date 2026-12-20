@@ -103,6 +103,7 @@
 - [Ming-3.0-TTS](https://github.com/inclusionAI/Ming-3.0-tts) - 开源多语言 TTS，支持自由形式的副语言控制；提供 0.5B 稠密模型和基于 Ling V3 的 MoE 模型。
 - [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) - 英文 TTS 模型系列（0.3B 与 1B），基于 510.1K 小时筛选语音训练，同时发布训练池和评测数据；权重采用 CC-BY-NC-4.0，数据各组件许可不一。
 - [GPA](https://github.com/AutoArk/GPA) - 统一自回归语音模型，覆盖语音识别、文本转语音和语音转换，提供 GPA-v1.5 检查点以及 ONNX Runtime CLI、FastAPI 和 Web UI 服务方式。
+- [Indic Parler-TTS](https://huggingface.co/ai4bharat/indic-parler-tts) - Hugging Face 上的 0.9B 参数 Parler-TTS 模型，覆盖 18 个语言标签（包含多种印度语言和英语），支持自然语言音色与风格提示条件控制；模型卡采用 Apache-2.0 且需申请访问权限。
 
 ### TTS > 零样本/少样本
 
@@ -122,6 +123,7 @@
 - [BlueMagpie-TTS](https://github.com/OpenFormosa/BlueMagpie-TTS) - 基于 VoxCPM 的开放台湾华语 TTS 系统，支持零样本音色克隆、流式合成与 MLX 推理；代码和权重采用 Apache-2.0，但随附说话人向量仅限非商业研究。
 - [VoiceTuT-TTS](https://github.com/MohammedAly22/VoiceTuT-TTS) - 基于 OmniVoice 微调的埃及阿拉伯语及阿拉伯语-英语语码转换 TTS 模型，内置 19 个音色并支持参考音频音色克隆（Apache-2.0）。
 - [Habibi-TTS](https://github.com/SWivid/Habibi-TTS) - 覆盖现代标准阿拉伯语与 11 种方言变体的零样本阿拉伯语 TTS，提供开放训练/评测配方与已发布检查点。
+- [Reverb-TTS](https://github.com/software-mansion-labs/Reverb-TTS) - 297M 参数零样本声音克隆 TTS 模型（另含 22M 参数编解码器解码器），支持英语、德语、法语、西班牙语、意大利语、波兰语和葡萄牙语，提供多种精度的 safetensors 权重以及面向 MLX、Vulkan 和 QNN 的 ExecuTorch 构建；代码采用 Apache-2.0，权重采用 CC-BY-NC-4.0。
 
 ### TTS > 扩散/流匹配方法
 
@@ -201,6 +203,7 @@
 - [Speech Note (dsnote)](https://github.com/mkiol/dsnote) - 面向 Linux 与 Sailfish OS 的离线语音转写、语音合成与翻译桌面应用，以 `net.mkiol.SpeechNote` Flatpak 分发，支持 Coqui、Parler-TTS、F5-TTS 与 Qwen3-TTS 引擎。
 - [Voice-Pro](https://github.com/abus-aikorea/voice-pro) - 用于多语种配音与翻译的 Gradio WebUI，整合 Whisper 转写、Demucs 分离，以及 Edge-TTS、Kokoro、F5-TTS、CosyVoice、VoxCPM2 等合成与克隆引擎。
 - [phoonnx](https://github.com/TigreGotico/phoonnx) - Python 端 ONNX TTS 语音运行时，可加载多个生态的语音模型，并提供构建和训练自定义语音包的配套工具。
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) - 本地优先的语音工作室应用，通过可下载模型包提供声音克隆、音色设计、配音、听写、转写和有声书生成；仓库代码采用 AGPL-3.0，第三方模型仍适用各自条款。
 
 ### TTS > 文本前端（G2P/文本归一化）
 
@@ -244,6 +247,8 @@
 - [MiMo-V2.5-ASR](https://github.com/XiaomiMiMo/MiMo-V2.5-ASR) - 端到端 ASR 模型，面向普通话、英语、中文方言、中英混合、歌词以及噪声或多说话人语音。
 - [Hojo-ASR](https://github.com/HojoAI/Hojo-ASR) - 对话语音识别模型，采用 encoder-adapter-LLM 架构和 Qwen3 解码器，支持普通话、英语、粤语和四川话。
 - [Fun-ASR](https://github.com/QwenAudio/Fun-ASR) - 通义实验室端到端 ASR 系列，包含面向中英日及中文方言口音的 Fun-ASR-Nano-2512，以及覆盖 31 种语言的 800M 参数 Fun-ASR-MLT-Nano-2512 检查点，并集成 FunASR 服务。
+- [MedASR](https://github.com/Google-Health/medasr) - 面向医疗听写的医疗领域自动语音识别模型；仓库代码采用 Apache-2.0，受限访问的 `google/medasr` 权重适用 Health AI Developer Foundations License。
+- [GLM-ASR](https://github.com/zai-org/GLM-ASR) - GLM-ASR 官方仓库，提供 1.5B 参数的 GLM-ASR-Nano-2512 模型，支持中英文识别，并增强粤语、方言和低音量音频处理；仓库代码采用 Apache-2.0，Hugging Face 权重采用 MIT。
 
 ### ASR > 实时/流式
 
@@ -263,6 +268,7 @@
 - [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) - 带缓存的 RNN-T 流式语音识别模型，32 个语言区域可直接转写，另有 8 个需微调（权重为 OpenMDW-1.1）。
 - [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - 流式语音转写模型系列：1B 英法双语模型延迟 0.5 秒，另有 2.6B 英语模型，基于 Mimi 音频 token 与语义 VAD。
 - [Vexa](https://github.com/Vexa-ai/vexa) - Apache-2.0 的会议转写 API，机器人可加入 Google Meet、Microsoft Teams 与 Zoom，并通过 WebSocket 推送转写；ASR 与 LLM 模型均由部署方自备（v0.12.28，2026-10-09）。
+- [voxtral-mini-realtime-rs](https://github.com/TrevorS/voxtral-mini-realtime-rs) - Mistral Voxtral Mini 4B Realtime 模型的纯 Rust 实现，支持流式语音识别和文本转语音，提供原生与浏览器/WebAssembly 构建并使用转换后的 GGUF 权重；代码及提供的权重采用 Apache-2.0。
 
 ### ASR > 端侧优化
 
@@ -297,6 +303,7 @@
 - [Chaplin](https://github.com/amanvirparhar/chaplin) - 本地实时视觉语音识别工具，通过外部 Auto-AVSR LRS3 模型读取唇语并输出识别文本（MIT 代码）。
 - [speech-android](https://github.com/soniqo/speech-android) - 基于 ONNX Runtime 与 speech-core 的 Android 端侧语音 SDK，支持流式 ASR、可选 TDT 模型、TTS、VAD 与降噪，覆盖 25 种欧洲语言。
 - [Cactus](https://github.com/cactus-compute/cactus) - 本地文本、语音和视觉模型推理框架，支持工具调用、转写与微调，并包含支持七种语言、词级时间戳与语音嵌入的 Whistle 语音模型。
+- [parakeet-rs](https://github.com/altunenes/parakeet-rs) - 面向本地 NVIDIA Parakeet 语音识别和说话人分离的 Rust 工具包，支持 ONNX Runtime 或纯 Rust burn 后端；模型需从 NVIDIA 仓库单独下载，工具包代码采用 MIT OR Apache-2.0。
 
 ### ASR > 多语言
 
@@ -636,6 +643,7 @@
 - [OmniCodec](https://github.com/ASLP-lab/OmniCodec) - 低帧率通用音频编解码器，通过语义–声学解耦建模，提供训练代码、推理脚本和已发布检查点。
 - [Unified Audio（QuarkAudio / UniSE）](https://github.com/alibaba/unified-audio) - 无提示词、仅解码器自回归的 QuarkAudio 与 UniSE 研究仓库，覆盖语音增强、分离、目标说话人提取、编辑、语音转换及神经音频编解码组件。
 - [MOSS-Audio-Tokenizer](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - 面向音频基础模型的开放离散音频分词器，提供多种规模权重与 ONNX 变体。
+- [NeuCodec](https://github.com/neuphonic/neucodec) - 0.8 kbps 有限标量量化（FSQ）语音编解码器，以每 token 16 bit 生成每秒 50 个 token，并将 16 kHz 输入上采样至 24 kHz 输出；提供蒸馏模型和预编码 Emilia-YODAS 数据集，代码与权重采用 Apache-2.0，预编码数据集采用 CC-BY-4.0。
 
 ### 音频工程 > I/O 与格式处理
 
@@ -833,6 +841,10 @@
 - [GigaSpeech 3](https://huggingface.co/datasets/speechcolab/gigaspeech3) - 39,000 小时弱标注阿拉伯语 ASR 语料库，约 1,000 万条语音片段，覆盖阿尔及利亚、埃及、伊拉克、沙特和叙利亚方言；以仅限研究用途的条款发布。
 - [Basis Global Emotions](https://huggingface.co/datasets/basis-ai/basis-global-emotions) - 525 小时多语言表现力语音数据集，包含 137,696 条录音、54,575 个系列、10,420 位说话人和 108 个语言区域，配有情绪或表达方式指令，需人工审核访问申请并遵循 Basis Data License 1.0。
 - [ParaSpeechCaps](https://huggingface.co/datasets/ajd12342/paraspeechcaps) - 大规模语音风格标注资源，覆盖 59 个说话人级与情境级风格标签，包含 282 小时人工标注和 2,427 小时自动标注训练数据；仅提供标注、不包含源音频，采用 CC-BY-NC-SA-4.0 许可。
+- [AppTek Call-Center Dialogues](https://huggingface.co/datasets/apptek-com/apptek_callcenter_dialogues) - 128.6 小时长时英语呼叫中心语料，覆盖 14 种口音群体和 16 个服务领域，提供用于 ASR 与说话人分离的分离声道音频标注；采用 CC-BY-SA-4.0。
+- [DongLaoAudio Vi-En 2000h](https://huggingface.co/datasets/DongLao/DongLaoAudio-Vi-En-2000h) - 约 2,009 小时的合成越南语-英语语码转换语音数据集，覆盖 4,690 个声音和 24 kHz FLAC 音频；采用 CC-BY-4.0。
+- [Kazakh Speech Dataset](https://huggingface.co/datasets/Flamme-VRM/kazakh-speech-dataset) - 约 726 小时众包哈萨克语 ASR 语料，采用 16 kHz FLAC，基于 KSC2 语料构建；数据集卡声明采用 CC-BY-4.0。
+- [Latin-Audio](https://huggingface.co/datasets/Ken-Z/Latin-Audio) - Vox Classica 古典拉丁语语音-文本数据集，包含约 73 小时音频与转写文本（Parquet 格式），音频来自 DCC、Nuntii Latini 与 LibriVox 拉丁语收藏；采用 CC-BY-4.0。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -928,6 +940,9 @@
 - [HiKE](https://github.com/ThetaOne-AI/HiKE) - 韩语-英语语码转换 ASR 基准，包含 1,121 条测试语音及短语级与句子级分层评测指标（Apache-2.0）。
 - [MSEB Simple Voice Questions（MSEB SVQ）](https://huggingface.co/datasets/google/mseb_svq) - Massive Sound Embedding Benchmark 的短音频问题评测集，覆盖 26 个地区、17 种语言及多种声学条件，用于音频问答、检索、分类与聚类等任务。
 - [AU-Harness](https://github.com/ServiceNow/AU-Harness) - 面向音频大语言模型的开源评测工具包，支持跨任务与推理后端的统一高效评测。
+- [Nanori](https://huggingface.co/datasets/fishaudio/nanori) - 面向日语 TTS 专有名词发音评测的基准，包含 777 个覆盖地名、药名和企业名的句子，评测代码采用 Apache-2.0，数据采用 CC-BY-4.0。
+- [Yomiwake](https://huggingface.co/datasets/fishaudio/yomiwake) - 面向日语 TTS 上下文读音评测的基准，包含 500 个评分句子，覆盖日语、西班牙语和英语，并标注 577 处数字与缩写片段；评测代码采用 Apache-2.0，数据采用 CC-BY-4.0。
+- [VoxSafeBench](https://github.com/AmphionTeam/VoxSafeBench) - 面向语音语言模型社会对齐的两层基准，从安全性、公平性和隐私三个维度评估内容相关风险与音频条件风险；仓库代码和受限访问的数据集采用 Apache-2.0。
 
 ## 语音大模型与实时系统
 
@@ -976,6 +991,9 @@
 - [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) - FlashLabs 的 4B 英文口语对话模型，由 Qwen2.5-Omni-3B 推理器、Llama3 风格骨干与 24 kHz Mimi 编解码器组成，可输出文本与参考音频克隆语音（代码与权重 Apache-2.0）。
 - [UniAudio 2.0](https://github.com/yangdongchao/UniAudio2) - 面向语音、音效和音乐的统一音频语言模型，通过文本对齐的因子化音频分词组合推理 token 与重建 token。检查点以 MIT 发布；代码仓库未声明许可证。
 - [Qwen-Audio-Jev](https://github.com/QwenAudio/Qwen-Audio-Jev) - 统一的音频决策接口，可在单次前向计算中对一段或两段录音完成选择、匹配、评分和流式查询，并提供可在 CPU 上运行的 Tiny 检查点。
+- [Liquid Audio](https://github.com/Liquid4All/liquid-audio) - Liquid AI 端到端语音到语音及音频-文本模型官方代码库，包含 LFM2.5-Audio-1.5B 及其日语版本，支持交错与顺序生成及微调；仓库与权重采用 LFM Open License v1.0。
+- [FlexiSLM](https://github.com/AmphionTeam/FlexiSLM) - 支持动态可控帧率语音输入与输出的语音语言模型，发布训练与推理代码以及 0.5B 和 7B Stage-2 权重；代码采用 MIT，Stage-2 权重采用 Apache-2.0。
+- [d1-Omni-2B](https://huggingface.co/LiquidAI/d1-Omni-2B) - 基于 LFM3-Omni-2B 的音频-文本决策模型，可在单次前向计算中返回校准答案，用于文本、图像和音频的分类、抽取与路由；并非生成式对话模型，采用 LFM Open License v1.0。
 
 ### 语音大模型 > 全双工对话系统
 
@@ -1093,6 +1111,7 @@
 </details>
 - **WavJEPA: Semantic learning unlocks robust audio foundation models for raw waveforms** (2025), Goksenin Yuksel et al. [pdf](https://arxiv.org/abs/2509.23238) [code](https://github.com/labhamlet/wavjepa) - 直接从原始波形学习鲁棒语音与音频表征的联合预测嵌入框架。
 - **MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models** (2026), Yitian Gong et al. [pdf](https://arxiv.org/abs/2602.10934) [code](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - 面向音频基础模型的离散音频分词器与模型系列，用于原生音频处理与生成。
+- **Difference in Task Performance on Sparse Speech Representations** (2026), Peng et al. [pdf](https://arxiv.org/abs/2612.18817) - 在信息瓶颈框架下分析稀疏语音自监督表征如何影响下游任务性能，并解释不同任务之间的权衡（ACL 2026 主会口头报告）。
 
 ### Papers > TTS
 
@@ -1175,6 +1194,10 @@
 - **FreyaTTS: A Compact Tokenizer-Free Flow-Matching Transformer for Turkish-First Speech Synthesis** (2026), Ahmet Erdem Pamuk et al. [pdf](https://arxiv.org/abs/2607.09530) [code](https://github.com/freyavoiceai/FreyaTTS) - 面向土耳其语优先会话合成的紧凑型 183.2M 参数无分词器流匹配 Diffusion Transformer。
 - **Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech** (2026), Dong Yang et al. [pdf](https://arxiv.org/abs/2605.09386) [code](https://github.com/ydqmkkx/GibbsTTS) - 面向度量诱导离散流匹配的动力学最优调度与矩修正方法，并应用于零样本 TTS。
 - **DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching** (2025), Ngoc-Son Nguyen et al. [pdf](https://arxiv.org/abs/2509.09631) - 基于离散流匹配的紧凑低延迟零样本 TTS。
+- **EmoPilot: Label-Free Emotion Cue Prediction for Zero-Shot Text-to-Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2612.05671) [demo](https://emopilot-demo.pages.dev/) - 无需人工标注即可预测情感线索，用于引导富有表现力的零样本 TTS，避免长文本生成中逐句提供情感提示（SLT 2026）。
+- **WaveGen: Truly End-to-End Waveform Generation via Internal Spectral Trajectory Learning** (2026), Lee and Choi [pdf](https://arxiv.org/abs/2611.12527) - 基于 Spectral Forcing 的端到端扩散文本到波形框架，联合学习内部频谱轨迹与目标波形，无需分离的声学 token 或声码器阶段（NeurIPS 2026）。
+- **SEAM: Spectral Embedding Alignment and Merging for Low-Resource TTS** (2026), Othman et al. [pdf](https://arxiv.org/abs/2610.26252) - 零音频初始化方法，通过频谱嵌入对齐与合并为未见过文本 token 构建嵌入，无需配对音频微调即可支持低资源与跨语言 TTS 适配（EMNLP 2026 Findings）。
+- **No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices** (2026), Francis et al. [pdf](https://arxiv.org/abs/2611.20822) - 在性别多元与非性别多元声音数据上评估六种零样本 TTS 模型，揭示声音相似度与自动化评测方法的局限（Interspeech 2026）。
 
 ### Papers > ASR
 
@@ -1276,6 +1299,9 @@
 - **GigaSpeech 3: Scaling Multi-Dialect Arabic Speech Recognition with Weakly Labeled Data** (2026), Liu et al. [pdf](https://arxiv.org/abs/2611.02476) - 构建 39,000 小时弱标注阿拉伯语语料库，并针对五个方言组评估方言阿拉伯语 ASR。
 
 </details>
+- **A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels** (2026), Naske et al. [pdf](https://arxiv.org/abs/2612.13859) - 跨不同病因和严重程度系统评估构音障碍语音识别，揭示限制辅助技术及下游应用的性能差距（SLT 2026）。
+- **VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings** (2026), Kumar et al. [pdf](https://arxiv.org/abs/2612.13852) - 面向低资源语言可扩展对话语音语料构建的人机协作框架，并以印地语农业语音数据集 KrishiVani 为案例进行验证（Interspeech 2026）。
+- **Exploring Text-to-Speech as a Data Source for Speaker Diarization** (2026), Kostandian et al. [pdf](https://arxiv.org/abs/2612.01804) - 研究将文本转语音生成的音频作为说话人分离训练的补充数据来源（SLT 2026）。
 
 ### Papers > 语音翻译
 
@@ -1331,6 +1357,7 @@
 
 </details>
 - **FreeSVC: Towards Zero-shot Multilingual Singing Voice Conversion** (2025), Alef Iury Siqueira Ferreira et al. [pdf](https://arxiv.org/abs/2501.05586) [code](https://github.com/freds0/free-svc) - 采用 SPIN 内容表征、ECAPA2 说话人嵌入与可训练语言嵌入的零样本多语言歌声转换。
+- **VIPBench: A Human-Aligned Benchmark for Voice Identity Perception in the Age of Voice Cloning** (2026), Tang and Groh [pdf](https://arxiv.org/abs/2611.05638) [dataset](https://huggingface.co/datasets/sendfuze/vipbench) - 提出面向声音克隆时代的 VIPBench 基准，以人类感知对齐的方式评估语音身份判断（NeurIPS 2026 评估与数据集方向）。
 
 ### Papers > 音频增强
 
@@ -1379,6 +1406,7 @@
 - **Meta Audiobox Aesthetics: Unified Automatic Quality Assessment for Speech, Music, and Sound** (2025), Andros Tjandra et al. [pdf](https://arxiv.org/abs/2502.05139) [code](https://github.com/facebookresearch/audiobox-aesthetics) - 面向语音、音乐与通用声音美学评估的统一自动质量评估模型与基准。
 - **The T05 System for The VoiceMOS Challenge 2024: Transfer Learning from Deep Image Classifier to Naturalness MOS Prediction of High-Quality Synthetic Speech** (2024), Kaito Baba et al. [pdf](https://arxiv.org/abs/2409.09305) [code](https://github.com/sarulab-speech/UTMOSv2) - VoiceMOS Challenge 2024 T05 系统，采用深度图像分类器迁移学习预测高质量合成语音的自然度 MOS。
 - **MAPSS: Manifold-based Assessment of Perceptual Source Separation** (2025), Amir Ivry et al. [pdf](https://arxiv.org/abs/2509.09212) - 面向音频源分离客观评估的流形感知分离度与匹配度指标。
+- **Speaker Separation via Audio Language Modeling** (2026), Lanzendörfer et al. [pdf](https://arxiv.org/abs/2612.01470) - LlaSep 将说话人分离建模为离散音频 token 上的自回归音频语言建模，无需专用频谱组件即可生成式分离混合语音（Interspeech 2026）。
 
 ### Papers > 语音大模型
 
@@ -1477,6 +1505,12 @@
 - **AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AUdio-LLMs** (2025), Hoang Nguyen et al. [pdf](https://arxiv.org/abs/2509.08031) [code](https://github.com/ServiceNow/AU-Harness) - 面向音频大语言模型的开源评测工具包，支持跨任务与推理后端的统一高效评测。
 - **AudioTrust: Benchmarking the Multifaceted Trustworthiness of Audio Large Language Models** (2025), Kai Li et al. [pdf](https://arxiv.org/abs/2505.16211) - 评测音频大语言模型多方面可信度的基准，覆盖安全性与可靠性等维度。
 - **SoundMind: RL-Incentivized Logic Reasoning for Audio-Language Models** (2025), Xingjian Diao et al. [pdf](https://arxiv.org/abs/2506.12935) - 面向音频-语言模型的强化学习激励逻辑推理基准与训练框架。
+- **Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models** (2026), Cao et al. [pdf](https://arxiv.org/abs/2612.28142) - 以数据为中心的半自回归生成框架，仅通过数据构造即在预训练大型音频语言模型中激活并行序列预测，从而降低音频解码延迟（Interspeech 2026）。
+- **Speech Tokenizers are Vulnerable: Transferable Semantic Attack and Robust Tokenizer** (2026), Zhang et al. [pdf](https://arxiv.org/abs/2611.14929) - 提出可迁移语义攻击 T-SemAttack，通过扰动语音 tokenizer 表征破坏下游 ASR 与音频语言模型，并提出鲁棒 tokenizer 防御（NeurIPS 2026）。
+- **BiMTokenizer: Preserving Semantic-Acoustic Balance in Low-Bitrate Speech Tokenization via Bidirectional State-Space Modeling** (2026), Zhang et al. [pdf](https://arxiv.org/abs/2609.00562) [code](https://github.com/ZhangXinWhut/BiMTokenizer) - 单塔式约 1.1 kbps 低比特率语音编解码器，结合双向状态空间骨干与残差球面 Leech 量化，在声学保真度与语义保留之间取得平衡（EMNLP 2026 主会）。
+- **Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models** (2026), Godiva et al. [pdf](https://arxiv.org/abs/2609.08390) [code](https://github.com/bellagodiva/av-ste) - 噪声自适应的流式语音 token 增强方法，利用视觉语音线索提升全双工对话模型在背景噪声和重叠语音下的鲁棒性（EMNLP 2026）。
+- **StreamAlign: Streaming Text-Aligned Speech Tokenization** (2026), Kim et al. [pdf](https://arxiv.org/abs/2609.09719) [project](https://ishlove77.github.io/StreamAlign/) - 流式文本对齐语音 tokenization 方法，去除对离线 ASR 的依赖，可在线生成与语言模型 token 空间对齐的语音 token（EMNLP 2026 Findings）。
+- **ChildVox: A Speech, Audio, and Large Audio-Language Model Benchmark in Understanding and Characterizing Sound across Childhood** (2026), Feng et al. [pdf](https://arxiv.org/abs/2605.29257) [code](https://github.com/tiantiaf0627/childvox-release) - 覆盖语音、音频与大型音频语言模型的基准，用于刻画儿童期从生理声音、非语言发声到口语的声学信号（EMNLP 2026 主会）。
 
 ### Papers > 水印与防伪
 

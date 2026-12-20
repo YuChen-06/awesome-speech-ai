@@ -31307,6 +31307,610 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/ai4bharat/indic-parler-tts",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Indic Parler-TTS model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ai4bharat/indic-parler-tts"
+          ],
+          "note": "Model card declares Apache-2.0; repository access is gated."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": [],
+          "note": "No standalone code license is declared in the model repository."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets and voice data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/software-mansion-labs/Reverb-TTS",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/software-mansion-labs/Reverb-TTS/blob/main/LICENSE",
+            "https://github.com/software-mansion-labs/Reverb-TTS/blob/main/README.md"
+          ],
+          "note": "Repository LICENSE governs code; weights use a separate noncommercial license."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Reverb-TTS checkpoints and ExecuTorch builds",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/software-mansion/Reverb-TTS",
+            "https://github.com/software-mansion-labs/Reverb-TTS/blob/main/README.md"
+          ],
+          "note": "Weights are noncommercial; commercial use requires separate permission."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Repository source code",
+          "terms": "AGPL-3.0",
+          "sources": [
+            "https://github.com/debpalash/VoiceStudio/blob/main/LICENSE",
+            "https://github.com/debpalash/VoiceStudio/blob/main/README.md"
+          ],
+          "note": "AGPL-3.0 network-use copyleft applies; downloadable third-party model packs have separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Downloadable third-party model packs and weights",
+          "terms": null,
+          "sources": [],
+          "note": "No model weights are distributed in the repository."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User recordings and generated audio",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Google-Health/medasr",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Google-Health/medasr/blob/main/LICENSE",
+            "https://github.com/Google-Health/medasr/blob/main/README.md"
+          ],
+          "note": "Repository code license; does not establish model weight terms."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Gated google/medasr model weights",
+          "terms": "Health AI Developer Foundations License",
+          "sources": [
+            "https://huggingface.co/google/medasr",
+            "https://developers.google.com/health-ai-developer-foundations/terms",
+            "https://github.com/Google-Health/medasr/blob/main/README.md"
+          ],
+          "note": "Weights are gated under the Health AI Developer Foundations License; not the Apache-2.0 code license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zai-org/GLM-ASR",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/zai-org/GLM-ASR/blob/main/LICENSE",
+            "https://github.com/zai-org/GLM-ASR/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "GLM-ASR-Nano-2512 model weights",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/zai-org/GLM-ASR-Nano-2512",
+            "https://github.com/zai-org/GLM-ASR/blob/main/README.md"
+          ],
+          "note": "Model card license is MIT; repository code remains Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/TrevorS/voxtral-mini-realtime-rs",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/TrevorS/voxtral-mini-realtime-rs/blob/main/LICENSE",
+            "https://github.com/TrevorS/voxtral-mini-realtime-rs/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Converted Voxtral Mini Realtime and TTS GGUF weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/TrevorJS/voxtral-mini-realtime-gguf",
+            "https://huggingface.co/TrevorJS/voxtral-tts-q4-gguf",
+            "https://github.com/TrevorS/voxtral-mini-realtime-rs/blob/main/README.md"
+          ],
+          "note": "Linked GGUF conversion cards declare Apache-2.0; see cards for conversion details."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Upstream training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/altunenes/parakeet-rs",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/altunenes/parakeet-rs/blob/master/LICENSE",
+            "https://github.com/altunenes/parakeet-rs/blob/master/README.md"
+          ],
+          "note": "Dual-licensed repository code; model weights are not included."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "NVIDIA Parakeet ONNX model weights (downloaded separately)",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data of upstream models",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/neuphonic/neucodec",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/neuphonic/neucodec/blob/main/LICENSE",
+            "https://github.com/neuphonic/neucodec/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "NeuCodec and distilled NeuCodec model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/neuphonic/neucodec",
+            "https://huggingface.co/neuphonic/distill-neucodec",
+            "https://github.com/neuphonic/neucodec/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Pre-encoded Emilia-YODAS English dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/neuphonic/emilia-yodas-english-neucodec",
+            "https://github.com/neuphonic/neucodec/blob/main/README.md"
+          ],
+          "note": "Dataset card declares CC-BY-4.0; README states Emilia-YODAS source audio is CC-BY-4.0 or CC0."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/AmphionTeam/VoxSafeBench",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository code and evaluation scripts",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/AmphionTeam/VoxSafeBench/blob/main/LICENSE",
+            "https://github.com/AmphionTeam/VoxSafeBench/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": [],
+          "note": "Benchmark does not release its own model weights."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VoxSafeBench evaluation dataset",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/YuxiangW/VoxSafeBench",
+            "https://github.com/AmphionTeam/VoxSafeBench/blob/main/README.md"
+          ],
+          "note": "Dataset is gated and its card declares Apache-2.0."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/AmphionTeam/FlexiSLM",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository training and inference code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/AmphionTeam/FlexiSLM/blob/main/LICENSE",
+            "https://github.com/AmphionTeam/FlexiSLM/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "FlexiSLM-7B-Stage2 and FlexiSLM-0_5B-Stage2 checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/FlexiSLM/FlexiSLM-7B-Stage2",
+            "https://huggingface.co/FlexiSLM/FlexiSLM-0_5B-Stage2",
+            "https://github.com/AmphionTeam/FlexiSLM/blob/main/README.md"
+          ],
+          "note": "Stage-2 checkpoint cards declare Apache-2.0; code is MIT."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "FlexiSLM training datasets (s2s and t2t)",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/FlexiSLM/FlexiSLM-Data-4M-s2s",
+            "https://huggingface.co/datasets/FlexiSLM/FlexiSLM-Data-2M-s2s-compact",
+            "https://huggingface.co/datasets/FlexiSLM/FlexiSLM-Data-5M-t2t"
+          ],
+          "note": "Dataset cards do not declare a license; upstream data terms require separate review."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/LiquidAI/d1-Omni-2B",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Model repository code",
+          "terms": "LFM Open License v1.0",
+          "sources": [
+            "https://huggingface.co/LiquidAI/d1-Omni-2B",
+            "https://huggingface.co/LiquidAI/d1-Omni-2B/blob/main/LICENSE"
+          ],
+          "note": "Model repository is governed by the LFM Open License v1.0, not an OSI open-source license."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "d1-Omni-2B model weights",
+          "terms": "LFM Open License v1.0",
+          "sources": [
+            "https://huggingface.co/LiquidAI/d1-Omni-2B",
+            "https://huggingface.co/LiquidAI/d1-Omni-2B/blob/main/LICENSE"
+          ],
+          "note": "Open weights under LFM Open License v1.0 with revenue threshold and use conditions."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Liquid4All/liquid-audio",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Repository code",
+          "terms": "LFM Open License v1.0",
+          "sources": [
+            "https://github.com/Liquid4All/liquid-audio/blob/main/LICENSE",
+            "https://github.com/Liquid4All/liquid-audio/blob/main/README.md"
+          ],
+          "note": "LFM Open License v1.0 restricts commercial use to entities under US$10M annual revenue and imposes conditions."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "LFM2.5-Audio-1.5B and related weights",
+          "terms": "LFM Open License v1.0",
+          "sources": [
+            "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B",
+            "https://github.com/Liquid4All/liquid-audio/blob/main/README.md"
+          ],
+          "note": "Weights follow LFM Open License v1.0; code and weights are not OSI open-source."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/apptek-com/apptek_callcenter_dialogues",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "AppTek Call-Center Dialogues corpus",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/apptek-com/apptek_callcenter_dialogues"
+          ],
+          "note": "ShareAlike terms apply to derivative datasets; attribution is required."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/DongLao/DongLaoAudio-Vi-En-2000h",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "DongLaoAudio Vietnamese-English 2000h synthetic speech dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/DongLao/DongLaoAudio-Vi-En-2000h"
+          ],
+          "note": "Dataset card declares CC-BY-4.0."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/Flamme-VRM/kazakh-speech-dataset",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Kazakh Speech Dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Flamme-VRM/kazakh-speech-dataset",
+            "https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2"
+          ],
+          "note": "Card declares CC-BY-4.0 and identifies KSC2 as origin; upstream KSC2 HF metadata lists MIT while its card text states CC BY 4.0, so upstream terms should be rechecked."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/Ken-Z/Latin-Audio",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Latin-Audio (Vox Classica) speech-text dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Ken-Z/Latin-Audio"
+          ],
+          "note": "Card declares CC-BY-4.0; source attribution and permission notes for DCC, Nuntii Latini, and LibriVox are recorded on the card."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/fishaudio/nanori",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Nanori Japanese proper-noun TTS evaluation dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/fishaudio/nanori"
+          ],
+          "note": "Dataset card declares CC-BY-4.0."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Evaluation code under eval/",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/fishaudio/nanori"
+          ],
+          "note": "Dataset card states code in eval/ is Apache-2.0."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/fishaudio/yomiwake",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Yomiwake contextual TTS reading evaluation dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/fishaudio/yomiwake"
+          ],
+          "note": "Dataset card declares CC-BY-4.0."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Evaluation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/fishaudio/yomiwake"
+          ],
+          "note": "Dataset card declares Apache-2.0 for evaluation code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
