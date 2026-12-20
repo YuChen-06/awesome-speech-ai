@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **796 entries**, with **1647** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **819 entries**, with **1682** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -87,6 +87,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) | MIT | Unclear | Not reviewed | — |
 | [Grad-TTS](https://github.com/WelkinYang/GradTTS) | WelkinYang/GradTTS unofficial PyTorch implementation: MIT; Official huawei-noah Grad-TTS implementation under Speech-Backbones: MIT-style Huawei license | Unclear | Not reviewed | — |
 | [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) | Apache-2.0 | Unclear | Not reviewed | — |
+| [F5R-TTS](https://github.com/FrontierLabs/F5R-TTS) | MIT | Not reviewed | Not reviewed | — |
 | [HiFi-GAN](https://github.com/jik876/hifi-gan) | MIT | Unclear | Not reviewed | — |
 | [BigVGAN](https://github.com/NVIDIA/BigVGAN) | MIT | MIT | Not reviewed | — |
 | [Vocos](https://github.com/gemelo-ai/vocos) | MIT | MIT | Not reviewed | — |
@@ -116,6 +117,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) | MIT | Apache-2.0 (upstream Kokoro-82M model card) | Not reviewed | — |
 | [LinnetTTS](https://github.com/VoxRT/LinnetTTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [piper-plus](https://github.com/ayutaz/piper-plus) | MIT | zs-v1 base model weights and example code: MIT (external CAM++ encoder under Apache-2.0); Legacy root piper-plus-base model weights: CC-BY-4.0; Tsukuyomi-chan and other dataset-specific fine-tuned voice models: Not reviewed | Not reviewed | — |
+| [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [parler-tts-server](https://github.com/fedirz/parler-tts-server) | MIT | Apache-2.0 | Not reviewed | — |
 | [parler-tts-fastapi](https://github.com/parisneo/parler-tts-fastapi) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Qwen3-TTS OpenAI FastAPI](https://github.com/groxaxo/Qwen3-TTS-Openai-Fastapi) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -269,6 +271,9 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [nanowakeword](https://github.com/arcosoph/nanowakeword) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) | Apache-2.0 | Unclear | Not reviewed | — |
 | [kws_streaming](https://github.com/google-research/google-research/tree/master/kws_streaming) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [MM-KWS](https://github.com/aizhiqi-work/MM-KWS) | Apache-2.0 | Not reviewed | Unclear | — |
+| [wakeword-forge](https://github.com/H-Ali13381/wakeword-forge) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [onnx-wakeword](https://github.com/voicute/onnx-wakeword) | MIT | Not reviewed | Not reviewed | — |
 | [pyannote-audio](https://github.com/pyannote/pyannote-audio) | MIT | Not reviewed | Not reviewed | — |
 | [diart](https://github.com/juanmc2005/diart) | MIT | MIT | Not reviewed | Hugging Face gated access; accept each model's terms † |
 | [simple_diarizer](https://github.com/cvqluu/simple_diarizer) | GNU GPL v3 † | Silero VAD MIT; SpeechBrain Apache-2.0; ESPnet CC-BY-4.0 | Not reviewed | — |
@@ -298,6 +303,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [ECAPA-TDNN VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [x-vector VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-xvect-voxceleb) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [pyannote/embedding](https://huggingface.co/pyannote/embedding) | MIT | MIT | Not reviewed | — |
+| [BUT Speech SSL Speaker Verification](https://github.com/BUTSpeechFIT/wespeaker_ssl_public) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [CAM++ Vietnamese Speaker Embeddings](https://github.com/hoannh2004/campplus-vi-spk) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [WhisperX](https://github.com/m-bain/whisperX) | BSD-2-Clause | CC-BY-4.0 | Not reviewed | Hugging Face gated agreement † |
 | [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) | Unclear | OpenAI Whisper MIT | Not reviewed | — |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | MIT | MIT | Not reviewed | — |
@@ -359,6 +366,9 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) | Unclear | Unclear | Not reviewed | — |
 | [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) | Apache-2.0 | Apache-2.0 | CC-BY-NC-4.0 † | — |
 | [HQ-SVC](https://github.com/ShawnPi233/HQ-SVC) | Unclear | Apache-2.0 | Not reviewed | — |
+| [RIFT-SVC](https://github.com/Pur1zumu/RIFT-SVC) | CC-BY-NC-SA-4.0 † | CC-BY-NC-SA-4.0 † | Not reviewed | — |
+| [kNN-SVC](https://github.com/SmoothKen/knn-svc) | MIT | Unclear | Not reviewed | — |
+| [LeapSVC](https://github.com/ayutaz/LeapSVC) | MIT | Not reviewed | Not reviewed | — |
 | [RNNoise](https://github.com/xiph/rnnoise) | BSD-3-Clause | Unclear | Not reviewed | — |
 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Apache-2.0 OR MIT | Apache-2.0 OR MIT | Not reviewed | — |
 | [DCCRN](https://github.com/wangtianrui/DCCRN) | Unclear | Not reviewed | Not reviewed | — |
@@ -382,6 +392,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) | MIT | Unclear | Not reviewed | — |
 | [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) | MIT | Unclear | Not reviewed | — |
 | [AudioSep](https://github.com/Audio-AGI/AudioSep) | MIT | MIT | Not reviewed | — |
+| [DeFormer](https://github.com/facebookresearch/DeFormer) | CC-BY-NC-4.0 † | CC-BY-NC-4.0 † | Not reviewed | — |
+| [SubRoformer](https://github.com/ArchiMickey/SubRoformer) | MIT | MIT | Not reviewed | — |
 | [VoiceFixer](https://github.com/haoheliu/voicefixer) | MIT | Unclear | Not reviewed | — |
 | [Resemble Enhance](https://github.com/resemble-ai/resemble-enhance) | MIT | MIT | Not reviewed | — |
 | [NovaSR](https://github.com/ysharma3501/NovaSR) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -415,6 +427,9 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [aec3-rs](https://github.com/RubyBit/aec3-rs) | New Rust implementation contributions in aec3-rs: MIT; WebRTC-derived portions of aec3-rs: BSD-3-Clause with separate upstream WebRTC patent grant | Not reviewed | Not reviewed | — |
 | [NKF-AEC](https://github.com/fjiang9/NKF-AEC) | Unclear | Unclear | Not reviewed | — |
 | [LocalVQE](https://github.com/localai-org/LocalVQE) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
+| [deepvqe-ggml](https://github.com/richiejp/deepvqe-ggml) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
+| [decibri-aec](https://github.com/decibri/decibri-aec) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [Auto-DSP Echo Cancellation](https://github.com/mahdieslaminet/echo_cancellation) | MIT | Not reviewed | Not reviewed | — |
 | [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) | Apache-2.0 | Unclear | Unclear | — |
 | [StoRM](https://github.com/sp-uhh/storm) | MIT | Unclear | Not reviewed | — |
 | [SGMSE](https://github.com/sp-uhh/sgmse) | MIT | Unclear | Not reviewed | — |
@@ -437,6 +452,11 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [nkululeko](https://github.com/felixbur/nkululeko) | MIT | Not reviewed | Not reviewed | — |
 | [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) | Not reviewed | Not reviewed | CC0-1.0 | — |
 | [EMO-SUPERB](https://github.com/ag027592/EMO-SUPERB) | MIT | Unclear | MIT | Separate dataset EULAs and request/application procedures; audio not redistributed † |
+| [KuralHub](https://github.com/aaivu/KuralHub) | MIT | Not reviewed | Not reviewed | — |
+| [FAS](https://github.com/24DavidHuang/FAS) | Apache-2.0 | Unclear | Unclear | — |
+| [EmoSphere-SER](https://github.com/Choddeok/EmoSphere-SER) | MIT | Not reviewed | Not reviewed | — |
+| [Whisper Large-v3 SER (firdhokk)](https://huggingface.co/firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3) | Not reviewed | Apache-2.0 | Not reviewed | — |
+| [Aniemore Cross-Lingual SER](https://huggingface.co/Aniemore/wav2vec2-emotion-v1-crosslingual) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [EnCodec](https://github.com/facebookresearch/encodec) | MIT | MIT | Not reviewed | — |
 | [Descript Audio Codec (DAC)](https://github.com/descriptinc/descript-audio-codec) | MIT | MIT | Not reviewed | — |
 | [SpeechTokenizer](https://github.com/ZhangXInFD/SpeechTokenizer) | Apache-2.0 | Unclear | Not reviewed | — |
@@ -498,10 +518,13 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [torch-audiomentations](https://github.com/iver56/torch-audiomentations) | MIT | Not reviewed | Not reviewed | — |
 | [AugLy](https://github.com/facebookresearch/AugLy) | MIT | Not reviewed | CC-BY-4.0 | — |
 | [TorchRIR](https://github.com/taishi-n/torchrir) | Apache-2.0 | Not reviewed | CC-BY-4.0 | — |
+| [wav2aug](https://github.com/gfdb/wav2aug) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [Semantic Audio Filtering](https://github.com/my-north-ai/semantic_audio_filtering) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [DeepFilterNet LADSPA Plugin](https://github.com/Rikorose/DeepFilterNet/tree/main/ladspa) | MIT OR Apache-2.0 | MIT OR Apache-2.0 | Not reviewed | — |
 | [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) | Repository's noise-suppression plugin source: GNU GPL v3 †; Vendored Xiph RNNoise component source: BSD-3-Clause | Not reviewed | Not reviewed | — |
 | [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) | IPlugRNNoise plugin glue source: Unclear; Linked rnnoise-nu dependency source: BSD-3-Clause | Not reviewed | Not reviewed | — |
 | [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) | BSD-3-Clause | BSD-2-Clause | Not reviewed | — |
+| [DeepFilterAU](https://github.com/junyudev/DeepFilterAU) | Apache-2.0 OR MIT | Apache-2.0 OR MIT | Not reviewed | — |
 | [RTNeural](https://github.com/jatinchowdhury18/RTNeural) | BSD-3-Clause | Not reviewed | Not reviewed | — |
 | [Neutone SDK](https://github.com/Neutone/neutone_sdk) | GNU LGPL v2.1 | Not reviewed | Not reviewed | — |
 | [webrtc-audio-processing](https://github.com/alfatraining/webrtc-audio-processing) | BSD-3-Clause | Not reviewed | Not reviewed | — |

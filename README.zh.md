@@ -125,6 +125,7 @@
 - [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) - Conditional flow matching TTS（ICASSP 2024 官方实现）。
 - [Grad-TTS](https://github.com/WelkinYang/GradTTS) - 扩散式 TTS（Grad-TTS）PyTorch 实现.
 - [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) - Interspeech 2025 官方 TTS 实现，采用改进的一致性 flow matching，以更少步数实现快速高保真合成。
+- [F5R-TTS](https://github.com/FrontierLabs/F5R-TTS) - 将 Group Relative Policy Optimization (GRPO) 应用于 flow-matching TTS 的训练与推理代码（MIT；未发布预训练 TTS checkpoint）。
 
 ### TTS > 声码器
 
@@ -160,6 +161,7 @@
 - [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) - Kokoro-82M 的 ONNX Runtime 实现，在 GitHub Release 发布约 300 MB 的 fp32 模型与约 80 MB 的量化模型，提供 pip 包，CPU 上接近实时。
 - [LinnetTTS](https://github.com/VoxRT/LinnetTTS) - 轻量级端侧流式 TTS 运行时，包含 4100 万参数英语模型 linnet-en-35m、fp16 权重、两个内置合成音色、24 kHz 输出，并从首个 80 ms 步进开始流式生成。采用 25 Hz 连续潜变量编解码器上的因果 flow LM 与 Vocos 风格解码器，提供 Rust 运行时及 Python/Android/iOS 绑定。代码、权重、分词器和内置音色采用 Apache-2.0；用于从新录音克隆自定义音色的编码器未公开。
 - [piper-plus](https://github.com/ayutaz/piper-plus) - Piper 的 MIT 分支，扩展至六种语言 TTS、流式合成与 ONNX 推理，覆盖 Python、C++、Rust、Go、WebAssembly 及 npm，可在 CPU 上运行。
+- [LuxTTS](https://github.com/ysharma3501/LuxTTS) - 轻量级 ZipVoice 零样本 TTS，面向 CPU/GPU 快速声音克隆（代码与权重 Apache-2.0）。
 
 ### TTS > 服务端与部署
 
@@ -341,6 +343,9 @@
 - [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 框架，可从 Raspberry Pi Zero 级设备到服务器训练并部署自定义唤醒词模型，提供可选 DNN/CNN 结构与训练 Colab（v3.0.1，2026-08-28）。
 - [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) - ARM 官方的 Keyword Transformer 实现，提供 KWT 模型与关键词检测训练、评测代码（代码 Apache-2.0；预训练权重另行判断）。
 - [kws_streaming](https://github.com/google-research/google-research/tree/master/kws_streaming) - TensorFlow/Keras 流式封装、层与模型脚本，用于训练关键词唤醒网络并转换为移动端有状态流式推理。仓库代码为 Apache-2.0；未发布独立预训练检查点。
+- [MM-KWS](https://github.com/aizhiqi-work/MM-KWS) - Interspeech 2024 多模态文本与语音提示的多语言自定义关键词检测官方实现（代码 Apache-2.0；关联 WenetSpeech 派生数据另有限制）。
+- [wakeword-forge](https://github.com/H-Ali13381/wakeword-forge) - 本地唤醒词训练工具，支持录制、TTS 增强与浏览器面板以构建自定义 ONNX 检测器（代码 Apache-2.0；不提供固定预训练唤醒词模型）。
+- [onnx-wakeword](https://github.com/voicute/onnx-wakeword) - 面向桌面、移动端、浏览器与嵌入式目标的离线 ONNX/TFLite 唤醒词与关键词检测推理运行时（代码 MIT；演示模型包另行托管）。
 
 ### ASR > 说话人分离与 Diarization
 
@@ -376,6 +381,8 @@
 - [ECAPA-TDNN VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) - 预训练 ECAPA-TDNN 说话人嵌入模型，在 VoxCeleb 1+2 上训练，清洗后的 VoxCeleb1 测试集 EER 为 0.80%（Apache-2.0）。
 - [x-vector VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-xvect-voxceleb) - SpeechBrain 的 x-vector 说话人嵌入检查点（TDNN + 统计池化），在 VoxCeleb 1+2 上训练，VoxCeleb1 测试集 EER 为 3.2%（Apache-2.0）。
 - [pyannote/embedding](https://huggingface.co/pyannote/embedding) - pyannote 的说话人嵌入检查点（pytorch_model.bin），在 VoxCeleb 上训练，用于说话人验证与识别；MIT 许可，但需在 Hugging Face 申请访问。
+- [BUT Speech SSL Speaker Verification](https://github.com/BUTSpeechFIT/wespeaker_ssl_public) - 自监督 Transformer 说话人验证模型与 WeSpeaker 训练配方的公开发布（代码 Apache-2.0；预训练 checkpoint 另行链接）。
+- [CAM++ Vietnamese Speaker Embeddings](https://github.com/hoannh2004/campplus-vi-spk) - 面向越南语的 CAM++ 说话人验证与嵌入模型，提供 PyTorch/ONNX 推理、微调配方与已发布权重（代码与权重 Apache-2.0）。
 
 ### ASR > 服务端/部署工具
 
@@ -465,6 +472,9 @@
 - [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) - 官方 any-to-any 歌声转换系统，结合 neural concatenative 建模与基于 WavLM 的特征匹配。
 - [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) - 零样本歌声转换模型，支持多语言音色/风格迁移与免转录 audio-to-audio 推理。
 - [HQ-SVC](https://github.com/ShawnPi233/HQ-SVC) - 零样本歌声转换，面向单张消费级 GPU、少于 80 小时数据的低资源训练（AAAI 2026），提供推理代码与权重。
+- [RIFT-SVC](https://github.com/Pur1zumu/RIFT-SVC) - 基于 rectified flow 的歌声转换实现，发布预训练 checkpoint（代码与权重 CC BY-NC-SA 4.0，非商用）。
+- [kNN-SVC](https://github.com/SmoothKen/knn-svc) - 结合加法合成与拼接平滑优化的零样本歌声转换，ICASSP 2025 官方实现（代码 MIT；Release checkpoint 未单独声明许可）。
+- [LeapSVC](https://github.com/ayutaz/LeapSVC) - 基于 LeapSinger 谐波激励与 rectified-flow 建模的歌声转换，提供训练/推理流程及第三方声明（代码 MIT；第三方声码器资产另有限制）。
 
 ## 音频增强
 
@@ -496,6 +506,8 @@
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - 多模型 stem 分离 CLI/库（UVR 模型生态聚合，便于工程集成）。
 - [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - 音乐源分离通用训练代码，可切换 MDX23C、Demucs4HT、BS-RoFormer、Mel-Band RoFormer 等架构，并维护预训练检查点清单。
 - [AudioSep](https://github.com/Audio-AGI/AudioSep) - 基于语言查询的音源分离模型，通过自然语言描述和联合音频-文本嵌入从混合音频中分离任意声音事件。仓库代码及托管检查点的项目自有 Hugging Face Space 均为 MIT 许可。
+- [DeFormer](https://github.com/facebookresearch/DeFormer) - 基于潜空间表示并扩展至四轨以上的音乐源分离，发布 12 类乐器族目标的 checkpoint（代码与权重 CC BY-NC 4.0）。
+- [SubRoformer](https://github.com/ArchiMickey/SubRoformer) - 面向音乐源分离的子带时域 Transformer，提供实时应用与 GGUF checkpoint（代码与权重 MIT）。
 
 ### 音频增强 > 语音增强/超分
 
@@ -538,6 +550,9 @@
 - [aec3-rs](https://github.com/RubyBit/aec3-rs) - WebRTC AEC3 的 Rust 移植。
 - [NKF-AEC](https://github.com/fjiang9/NKF-AEC) - 官方低复杂度神经 Kalman filtering 声学回声消除实现，提供预训练推理代码。
 - [LocalVQE](https://github.com/localai-org/LocalVQE) - 基于 DeepVQE 的 16 kHz 流式回声消除、降噪与去混响模型，提供 C++/GGML 运行时、PyTorch 参考实现，以及 Hugging Face 上的 Apache-2.0 权重。
+- [deepvqe-ggml](https://github.com/richiejp/deepvqe-ggml) - DeepVQE 声学回声消除的 PyTorch 与 GGML 实现，包含软延迟估计以支持实时处理（代码与 GGUF 权重 Apache-2.0）。
+- [decibri-aec](https://github.com/decibri/decibri-aec) - 基于确定性信号处理的 Rust 实时声学回声消除库（Apache-2.0；不附带预训练模型权重）。
+- [Auto-DSP Echo Cancellation](https://github.com/mahdieslaminet/echo_cancellation) - Auto-DSP 官方研究代码，通过元学习神经优化器更新自适应滤波器参数以实现声学回声消除（代码 MIT；未附预训练权重或数据）。
 
 ### 音频增强 > 去混响 (Dereverb)
 
@@ -566,6 +581,11 @@
 - [nkululeko](https://github.com/felixbur/nkululeko) - 面向说话人属性（如情感识别）的实验框架，把特征提取、模型训练与报告生成（含 emoDB 等语料的混淆矩阵）封装在高层次接口后，配套 JOSS 论文与在线文档（MIT）。
 - [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) - audEERING 打包的柏林情感语音数据库 v2.0.0：10 名演员、七类情感的德语情感语音，元数据以 CC0-1.0 发布（与原始数据库发布物不同）。
 - [EMO-SUPERB](https://github.com/ag027592/EMO-SUPERB) - 可复现的语音情感识别基准，对六个数据集提供标准化且避免数据泄漏的划分，并评估 15 个自监督语音模型。
+- [KuralHub](https://github.com/aaivu/KuralHub) - 面向多语言语音情感数据集与 SER 模型的目录及可复现评测框架（代码 MIT；各数据集保留自身条款）。
+- [FAS](https://github.com/24DavidHuang/FAS) - 融合声学与语义信息的语音情感识别框架，包含 CASE 冲突情感基准与训练代码（代码 Apache-2.0；checkpoint 与 CASE 数据条款未另行声明）。
+- [EmoSphere-SER](https://github.com/Choddeok/EmoSphere-SER) - Interspeech 2025 球形情感表征方法的官方实现，使用监督对比学习与辅助情感分类（MIT）。
+- [Whisper Large-v3 SER (firdhokk)](https://huggingface.co/firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3) - 基于 Whisper large-v3 微调的语音情感识别模型，附 Transformers 推理示例（模型 Apache-2.0）。
+- [Aniemore Cross-Lingual SER](https://huggingface.co/Aniemore/wav2vec2-emotion-v1-crosslingual) - 跨语言 wav2vec2 语音情感识别模型，面向多语言音频推理（模型 Apache-2.0）。
 
 ## 音频工程与开发工具
 
@@ -647,6 +667,8 @@
 - [torch-audiomentations](https://github.com/iver56/torch-audiomentations) - PyTorch 音频数据增强库。
 - [AugLy](https://github.com/facebookresearch/AugLy) - Meta 开源的多模态增强库，含专门的音频模块、可组合变换与变换元数据，适合鲁棒性训练与评测。
 - [TorchRIR](https://github.com/taishi-n/torchrir) - 基于 PyTorch 的房间脉冲响应仿真工具，支持静态场景、移动声源或移动麦克风（两者不同时移动）。
+- [wav2aug](https://github.com/gfdb/wav2aug) - 任务无关的语音数据增强库，提供可组合策略与训练集成（代码 Apache-2.0；外部增强语料保留自身条款）。
+- [Semantic Audio Filtering](https://github.com/my-north-ai/semantic_audio_filtering) - 利用 LLM 语义过滤与增强 ASR 训练音频的管线，并在 Hugging Face 发布微调 Whisper 模型（代码与权重 Apache-2.0）。
 
 ### 音频工程 > 降噪插件
 
@@ -654,6 +676,7 @@
 - [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) - 基于 RNNoise 的实时降噪插件（VST2/VST3/LV2/LADSPA/AU/AUv3）。
 - [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) - iPlug2 框架 RNNoise 降噪插件.
 - [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) - RNNoise fork，符号不冲突，CMake 支持。
+- [DeepFilterAU](https://github.com/junyudev/DeepFilterAU) - 将 DeepFilterNet3 语音增强接入宿主音频应用的 macOS Audio Unit v2 插件（插件代码 Apache-2.0；上游权重 Apache-2.0 OR MIT）。
 
 ### 音频工程 > 实时音频处理
 
@@ -1090,6 +1113,9 @@
 - **SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis** (2026), Qian et al. [pdf](https://arxiv.org/abs/2602.07803) [code](https://github.com/Soul-AILab/SoulX-Singer) - 介绍 SoulX-Singer 开源歌声合成系统的技术报告，关注零样本泛化与可控生成。
 - **One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning** (2026), Han et al. [pdf](https://arxiv.org/abs/2612.10275) - 仅凭短语音参考录音即可进行零样本歌声克隆，无需乐谱、音符时值或帧级 F0 轮廓；据 arXiv 注释被 AAAI 2027 接收。
 - **Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations** (2026), Kothari et al. [pdf](https://www.isca-archive.org/interspeech_2026/kothari26_interspeech.pdf) - Interspeech 2026 研究，系统分析 BigVGAN 单元声码器在四种印度语言上的表现，考察聚类规模、条件设置与多说话人混合带来的影响。
+- **F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization** (2025), Sun 等 [pdf](https://arxiv.org/abs/2504.02407) [code](https://github.com/FrontierLabs/F5R-TTS) - 将 Group Relative Policy Optimization 应用于 flow-matching TTS 训练。
+- **Irodori-TTS v5 Technical Report** (2026), Arata [pdf](https://arxiv.org/abs/2612.20156) [code](https://github.com/Aratako/Irodori-TTS) - 开放日语扩散 Transformer TTS 模型技术报告，支持音色设计与风格控制。
+- **Cross-Lingual F5-TTS 2: A Simplified Framework for Language-Agnostic Voice Cloning** (2026), Liu 等 [pdf](https://arxiv.org/abs/2609.15184) - 扩展 F5-TTS 的简化语言无关零样本声音克隆框架。
 
 </details>
 
@@ -1187,6 +1213,8 @@
 - **UniCoM: A Universal Code-Switching Speech Generator** (2025), Lee et al. [pdf](https://aclanthology.org/2025.findings-emnlp.715.pdf) - EMNLP 2025 Findings 论文，提出通用语码混合生成流程，在不改变句子语义的前提下生成语码转换语音样本，用于缓解 ASR 数据稀缺。
 - **On-device Streaming Discrete Speech Units** (2025), Choi et al. [pdf](https://arxiv.org/abs/2506.01845) - Interspeech 2025 工作，研究在设备端流式提取离散语音单元，避免对自监督语音表征进行整段处理。
 - **DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units** (2026), Poli et al. [pdf](https://www.isca-archive.org/interspeech_2026/poli26_interspeech.pdf) - Interspeech 2026 基准，评估从离散语音单元中无监督发现音素清单的能力，覆盖六个开发语言与六个测试语言。
+- **Dual Data Scaling for Robust Two-Stage User-Defined Keyword Spotting** (2025), Ai 等 [pdf](https://arxiv.org/abs/2510.10740) [code](https://github.com/aizhiqi-work/MM-KWS) - 面向稳健自定义关键词检测的两阶段双数据扩展框架（ICASSP 2026）。
+- **MM-KWS: Multi-modal Prompts for Multilingual User-defined Keyword Spotting** (2024), Ai 等 [pdf](https://www.isca-archive.org/interspeech_2024/ai24_interspeech.html) [code](https://github.com/aizhiqi-work/MM-KWS) - 使用文本与语音多模态提示进行多语言自定义关键词检测（Interspeech 2024）。
 
 </details>
 
@@ -1239,6 +1267,8 @@
 - **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - 基于 StarGAN 的多对多声音转换：多个说话人对共享一个生成器，并以目标说话人属性为条件。
 - **Voice Conversion With Just Nearest Neighbors** (2023), Baas et al. [pdf](https://arxiv.org/abs/2305.18975) [code](https://github.com/bshall/knn-vc) - 无需训练的声音转换：用目标说话人的最近邻帧替换源语音的 WavLM 特征，再用 HiFi-GAN 声码器重合成。
 - **FreeVC: Towards High-Quality Text-Free One-Shot Voice Conversion** (2023), Li et al. [pdf](https://arxiv.org/abs/2210.15418) [code](https://github.com/OlaWod/FreeVC) - 无需文本标注的单样本声音转换，结合 WavLM 内容特征、VITS 解码器与数据增强策略。
+- **kNN-SVC: Robust Zero-Shot Singing Voice Conversion with Additive Synthesis and Concatenation Smoothness Optimization** (2025), Shao 等 [pdf](https://arxiv.org/abs/2504.05686) [code](https://github.com/SmoothKen/knn-svc) - 结合加法合成与拼接平滑优化的零样本歌声转换（ICASSP 2025）。
+- **VibE-SVC: Vibrato Extraction with High-frequency F0 Contour for Singing Voice Conversion** (2025), Choi 等 [pdf](https://arxiv.org/abs/2505.20794) - 从高频 F0 轮廓提取颤音以实现富有表现力的歌声转换（Interspeech 2025）。
 
 </details>
 
@@ -1277,6 +1307,9 @@
 - **E2E-AEC: Implementing an end-to-end neural network learning approach for acoustic echo cancellation** (2026), Jiang et al. [pdf](https://arxiv.org/abs/2601.16774) - 无需独立线性 AEC 或时延估计阶段的端到端流式神经回声消除，采用渐进式学习并由预训练线性 AEC 模型初始化（ICASSP 2026）。
 - **IIANet: An Intra- and Inter-Modality Attention Network for Audio-Visual Speech Separation** (2024), Li et al. [pdf](https://arxiv.org/abs/2308.08143) [code](https://github.com/JusperLee/IIANet) - ICML 2024 提出模态内与模态间注意力网络，用于音视频语音分离。
 
+- **DeFormer: Latent-Based Music Source Separation Beyond Four Stems** (2026), Tal 与 Adi [pdf](https://arxiv.org/abs/2612.27220) [code](https://github.com/facebookresearch/DeFormer) - 基于潜空间表示并扩展至四轨以上目标的音乐源分离。
+- **SubRoformer: Subband Time-Domain Representation for Music Source Separation** (2026), Wu 等 [pdf](https://arxiv.org/abs/2611.08130) [code](https://github.com/ArchiMickey/SubRoformer) - 面向音乐源分离的子带时域 Transformer 表示（投稿 IEEE/ACM TASLP）。
+- **Your U-Net Dereverberation Model is Secretly an RIR Encoder** (2026), Khanagha 与 Gerkmann [pdf](https://arxiv.org/abs/2606.09557) - 揭示 NCSN++ U-Net 去混响模型隐含可用于盲 RIR 估计的房间脉冲响应信息（Interspeech 2026）。
 
 </details>
 
@@ -1364,6 +1397,11 @@
 - **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** (2026), Choi et al. [pdf](https://arxiv.org/abs/2612.29415) [code](https://github.com/jungwon-choi/DuplexKV) - 分析全双工语音模型的 KV 缓存增长，并研究内容与角色感知的淘汰策略以降低持续双向音频中的内存增长；据 arXiv 注释被 ICLR 2027 接收。
 - **EMO-SUPERB: An In-depth Look at Speech Emotion Recognition** (2024), Wu et al. [pdf](https://arxiv.org/abs/2402.13018) - 可复现的语音情感识别基准，覆盖六个数据集与 15 个自监督语音模型，并提供标准化且避免数据泄漏的评测划分（IEEE SLT 2024）。
 - **DualSpeechLM: Towards Unified Speech Understanding and Generation via Dual Speech Token Modeling with Large Language Models** (2025), Wang et al. [pdf](https://arxiv.org/abs/2508.08961) - 基于文本大语言模型与双语音 token 建模的统一语音理解与生成模型（AAAI 2026）。
+- **ACR-Net: Mitigating Semantic Dominance via Contrastive Acoustic-Semantic Decoupling** (2026), Zhang 等 [pdf](https://arxiv.org/abs/2610.20114) - 通过对比式声学-语义解耦缓解多模态语音情感识别中的语义主导问题（Interspeech 2026）。
+- **SETEAB: Multiscale approach with Squeeze-and-Excitation Temporal Enhanced Aware Block for Speech Emotion Recognition** (2026), Vo 等 [pdf](https://arxiv.org/abs/2609.06101) - 面向语音情感识别的轻量级多尺度挤压激励时间增强块架构（Interspeech 2026）。
+- **SISER: Speaker-Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training** (2026), Choi 等 [pdf](https://arxiv.org/abs/2609.02941) - 采用基于熵的对抗训练实现说话人不变的语音情感识别（Interspeech 2026）。
+- **Learning from Annotation Uncertainty: Entropy-Aware Curriculum for Speech Emotion Recognition** (2026), Omidi 与 Hansen [pdf](https://arxiv.org/abs/2606.27536) - 通过熵感知课程学习建模标注者分歧以训练语音情感识别模型（Interspeech 2026）。
+- **SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models** (2026), Wu 等 [pdf](https://arxiv.org/abs/2606.25990) - 评测社会感知语音对话模型情感智商的基准。
 
 </details>
 
