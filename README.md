@@ -125,6 +125,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) - Fast non-autoregressive TTS with conditional flow matching (official ICASSP 2024 code).
 - [Grad-TTS](https://github.com/WelkinYang/GradTTS) - PyTorch implementation of Grad-TTS (diffusion probabilistic model for TTS).
 - [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) - Official Interspeech 2025 TTS implementation using improved consistency flow matching for rapid high-fidelity synthesis with fewer steps.
+- [F5R-TTS](https://github.com/FrontierLabs/F5R-TTS) - Flow-matching TTS training and inference code applying Group Relative Policy Optimization (GRPO) to improve synthesis quality (MIT; no pretrained TTS checkpoint released).
 
 ### TTS > Vocoders
 
@@ -160,6 +161,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) - ONNX Runtime port of Kokoro-82M with ~300 MB fp32 and ~80 MB quantized models published as GitHub release assets, plus a pip package and near-real-time CPU synthesis.
 - [LinnetTTS](https://github.com/VoxRT/LinnetTTS) - Lightweight on-device streaming TTS runtime with a 41M-parameter English model (linnet-en-35m), fp16 weights, two built-in synthetic voices, 24 kHz output and streaming from the first 80 ms step. A causal flow LM over a 25 Hz continuous-latent codec with a Vocos-style decoder ships with a Rust runtime and Python/Android/iOS bindings. Code, weights, tokenizer and built-in voices are Apache-2.0; the encoder for cloning custom voices from new recordings is not published.
 - [piper-plus](https://github.com/ayutaz/piper-plus) - MIT fork of Piper adding six-language TTS, streaming synthesis and ONNX inference across Python, C++, Rust, Go, WebAssembly and npm on CPU.
+- [LuxTTS](https://github.com/ysharma3501/LuxTTS) - Lightweight ZipVoice-based zero-shot TTS designed for fast voice cloning on CPU and GPU (code and weights: Apache-2.0).
 
 ### TTS > Server / Deployment
 
@@ -340,6 +342,9 @@ The list includes public code, released weights, and research artifacts. Some en
 - [nanowakeword](https://github.com/arcosoph/nanowakeword) - Apache-2.0 framework that trains and deploys custom wake-word models from Raspberry Pi Zero-class devices to servers, with selectable DNN/CNN architectures and a training Colab (v3.0.1, 2026-08-28).
 - [Keyword Transformer](https://github.com/ARM-software/keyword-transformer) - ARM's official Keyword Transformer implementation with KWT models, training and evaluation code for keyword spotting (Apache-2.0 code; pretrained weights are separate).
 - [kws_streaming](https://github.com/google-research/google-research/tree/master/kws_streaming) - TensorFlow/Keras streaming-aware wrappers, layers and model scripts for training keyword-spotting networks and converting them to stateful streaming inference on mobile devices. Repository code is Apache-2.0; no standalone pretrained checkpoint is published.
+- [MM-KWS](https://github.com/aizhiqi-work/MM-KWS) - Official Interspeech 2024 implementation of multi-modal text and speech prompts for multilingual user-defined keyword spotting (Apache-2.0 code; linked WenetSpeech-derived data has separate terms).
+- [wakeword-forge](https://github.com/H-Ali13381/wakeword-forge) - Local wake-word training toolkit for custom ONNX detectors with audio recording, TTS augmentation, and a browser dashboard (Apache-2.0 code; no pretrained wake-word models).
+- [onnx-wakeword](https://github.com/voicute/onnx-wakeword) - Offline wake-word and keyword-spotting inference runtime for ONNX/TFLite models across desktop, mobile, browser, and embedded targets (MIT code; downloadable demo model bundles are hosted separately).
 
 ### ASR > Speaker Diarization
 
@@ -375,6 +380,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [ECAPA-TDNN VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) - Pretrained ECAPA-TDNN speaker-embedding model trained on VoxCeleb 1+2, reporting 0.80% EER on the cleaned VoxCeleb1 test set (Apache-2.0).
 - [x-vector VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-xvect-voxceleb) - SpeechBrain x-vector speaker-embedding checkpoint (TDNN with statistical pooling) trained on VoxCeleb 1+2, reporting 3.2% EER on VoxCeleb1 test (Apache-2.0).
 - [pyannote/embedding](https://huggingface.co/pyannote/embedding) - Speaker-embedding checkpoint from pyannote (pytorch_model.bin) trained on VoxCeleb for speaker verification and identification; MIT-licensed but gated on Hugging Face.
+- [BUT Speech SSL Speaker Verification](https://github.com/BUTSpeechFIT/wespeaker_ssl_public) - Public release of self-supervised transformer speaker verification models and WeSpeaker recipes (Apache-2.0 code; pretrained checkpoints are linked separately).
+- [CAM++ Vietnamese Speaker Embeddings](https://github.com/hoannh2004/campplus-vi-spk) - Vietnamese CAM++ speaker verification and embedding models with PyTorch/ONNX inference, fine-tuning recipes, and released weights (code and weights: Apache-2.0).
 
 ### ASR > Server / Deployment Tools
 
@@ -464,6 +471,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [NeuCoSVC](https://github.com/thuhcsi/NeuCoSVC) - Official any-to-any singing voice conversion system with neural concatenative modeling and WavLM-based feature matching.
 - [SoulX-Singer-SVC](https://github.com/Soul-AILab/SoulX-Singer) - Zero-shot singing voice conversion model for multilingual timbre/style transfer with transcription-free audio-to-audio inference.
 - [HQ-SVC](https://github.com/ShawnPi233/HQ-SVC) - Zero-shot singing voice conversion for low-resource training on one consumer GPU with under 80 hours of data (AAAI 2026), with inference code and weights.
+- [RIFT-SVC](https://github.com/Pur1zumu/RIFT-SVC) - Rectified-flow singing voice conversion implementation with released pretrained checkpoints (code and weights: CC BY-NC-SA 4.0, non-commercial).
+- [kNN-SVC](https://github.com/SmoothKen/knn-svc) - Zero-shot singing voice conversion using additive synthesis and concatenation smoothness optimization; official ICASSP 2025 implementation (MIT code; release checkpoints not separately licensed).
+- [LeapSVC](https://github.com/ayutaz/LeapSVC) - Singing voice conversion built on LeapSinger harmonic excitation and rectified-flow modeling, with training/inference pipelines and third-party notices (MIT code; third-party vocoder assets have separate terms).
 
 ## Audio Enhancement
 
@@ -495,6 +505,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - Multi-model stem separation CLI/library (UVR model ecosystem aggregation for easy engineering integration).
 - [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - Universal training code for music source separation with switchable MDX23C, Demucs4HT, BS-RoFormer, Mel-Band RoFormer and related architectures, plus a maintained list of pretrained checkpoints.
 - [AudioSep](https://github.com/Audio-AGI/AudioSep) - Language-queried audio source separation model that isolates arbitrary sound events from mixtures using natural-language descriptions and a joint audio-text embedding. Repository code and the project-owned Hugging Face Space distributing the checkpoint are MIT-licensed.
+- [DeFormer](https://github.com/facebookresearch/DeFormer) - Latent-based music source separation extending beyond four stems with released checkpoints for 12 instrument-family targets (code and weights: CC BY-NC 4.0).
+- [SubRoformer](https://github.com/ArchiMickey/SubRoformer) - Subband time-domain Transformer for music source separation with a real-time application and released GGUF checkpoints (code and weights: MIT).
 
 ### Audio Enhancement > Speech Enhancement / Super-resolution
 
@@ -537,6 +549,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [aec3-rs](https://github.com/RubyBit/aec3-rs) - WebRTC AEC3 port to Rust.
 - [NKF-AEC](https://github.com/fjiang9/NKF-AEC) - Official low-complexity acoustic echo cancellation implementation with neural Kalman filtering and pretrained inference code.
 - [LocalVQE](https://github.com/localai-org/LocalVQE) - Streaming 16 kHz acoustic echo cancellation, noise suppression and dereverberation models derived from DeepVQE, with a C++/GGML runtime, a PyTorch reference and Apache-2.0 weights on Hugging Face.
+- [deepvqe-ggml](https://github.com/richiejp/deepvqe-ggml) - PyTorch and GGML implementations of DeepVQE acoustic echo cancellation with soft delay estimation for real-time processing (code and GGUF weights: Apache-2.0).
+- [decibri-aec](https://github.com/decibri/decibri-aec) - Real-time Rust acoustic echo cancellation library using deterministic signal processing (Apache-2.0; ships no pretrained model weights).
+- [Auto-DSP Echo Cancellation](https://github.com/mahdieslaminet/echo_cancellation) - Official research code for Auto-DSP, a meta-learned neural optimizer for adaptive-filter acoustic echo cancellation (MIT code; no pretrained weights or data bundled).
 
 ### Audio Enhancement > Dereverb
 
@@ -565,6 +580,11 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [nkululeko](https://github.com/felixbur/nkululeko) - Experiment framework for speaker-characteristics tasks such as emotion recognition, wrapping feature extraction, model training and report generation (including confusion matrices for corpora like emoDB) behind a high-level interface, with a JOSS paper and hosted docs (MIT).
 - [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) - audEERING's packaged Berlin Emotional Speech Database v2.0.0: German emotional speech from 10 actors across seven emotions, released with CC0-1.0 metadata (the original database release is distinct).
 - [EMO-SUPERB](https://github.com/ag027592/EMO-SUPERB) - Reproducible speech emotion recognition benchmark with standardized, leakage-free splits over six datasets and an evaluation of 15 self-supervised speech models.
+- [KuralHub](https://github.com/aaivu/KuralHub) - Catalog and reproducible evaluation framework for multilingual speech emotion datasets and SER models (code: MIT; datasets retain their own terms).
+- [FAS](https://github.com/24DavidHuang/FAS) - Fusion Acoustic-Semantic framework for speech emotion recognition with the CASE conflict-emotion benchmark and training code (code: Apache-2.0; checkpoint and CASE data terms not separately stated).
+- [EmoSphere-SER](https://github.com/Choddeok/EmoSphere-SER) - Official Interspeech 2025 implementation of spherical emotion representations with supervised contrastive learning and auxiliary emotion classification (MIT).
+- [Whisper Large-v3 SER (firdhokk)](https://huggingface.co/firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3) - Fine-tuned Whisper large-v3 model for speech emotion recognition with Transformers inference examples (model: Apache-2.0).
+- [Aniemore Cross-Lingual SER](https://huggingface.co/Aniemore/wav2vec2-emotion-v1-crosslingual) - Cross-lingual wav2vec2 speech emotion recognition model for multilingual audio inference (model: Apache-2.0).
 
 ## Audio Engineering Tools
 
@@ -646,6 +666,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [torch-audiomentations](https://github.com/iver56/torch-audiomentations) - PyTorch audio data augmentation library.
 - [AugLy](https://github.com/facebookresearch/AugLy) - Meta's multimodal augmentation library with a dedicated audio module, composable transforms, and transform metadata for robustness workflows.
 - [TorchRIR](https://github.com/taishi-n/torchrir) - PyTorch room impulse response simulator for fixed scenes, moving sources, or moving microphones.
+- [wav2aug](https://github.com/gfdb/wav2aug) - Task-agnostic speech data augmentation library with composable policies and training integrations (Apache-2.0 code; external augmentation corpora retain their own terms).
+- [Semantic Audio Filtering](https://github.com/my-north-ai/semantic_audio_filtering) - LLM-guided semantic audio filtering and augmentation pipeline for ASR training data, with fine-tuned Whisper models released on Hugging Face (code and weights: Apache-2.0).
 
 ### Audio Engineering > Noise Suppression Plugins
 
@@ -653,6 +675,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) - RNNoise-based real-time noise suppression plugin (VST2/VST3/LV2/LADSPA/AU/AUv3).
 - [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) - RNNoise noise suppression plugin using iPlug2 framework.
 - [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) - RNNoise fork with non-conflicting symbols and CMake support.
+- [DeepFilterAU](https://github.com/junyudev/DeepFilterAU) - macOS Audio Unit v2 plugin exposing DeepFilterNet3 speech enhancement to host audio applications (plugin code: Apache-2.0; upstream weights: Apache-2.0 OR MIT).
 
 ### Audio Engineering > Real-time Audio Processing
 
@@ -1089,6 +1112,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis** (2026), Qian et al. [pdf](https://arxiv.org/abs/2602.07803) [code](https://github.com/Soul-AILab/SoulX-Singer) - Technical report on the SoulX-Singer open-source singing voice synthesis system, focused on zero-shot generalization and controllable generation.
 - **One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning** (2026), Han et al. [pdf](https://arxiv.org/abs/2612.10275) - Zero-shot singing voice cloning from a short speech reference recording without symbolic scores, note timings or frame-level F0 contours; accepted to AAAI 2027 (arXiv comment).
 - **Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations** (2026), Kothari et al. [pdf](https://www.isca-archive.org/interspeech_2026/kothari26_interspeech.pdf) - Interspeech 2026 analysis of a BigVGAN unit vocoder across four Indian languages, including cluster size, conditioning and speaker-mixing effects.
+- **F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization** (2025), Sun et al. [pdf](https://arxiv.org/abs/2504.02407) [code](https://github.com/FrontierLabs/F5R-TTS) - Applies Group Relative Policy Optimization to flow-matching TTS training.
+- **Irodori-TTS v5 Technical Report** (2026), Arata [pdf](https://arxiv.org/abs/2612.20156) [code](https://github.com/Aratako/Irodori-TTS) - Technical report for the open Japanese diffusion-transformer TTS model with voice design and style control.
+- **Cross-Lingual F5-TTS 2: A Simplified Framework for Language-Agnostic Voice Cloning** (2026), Liu et al. [pdf](https://arxiv.org/abs/2609.15184) - Simplified language-agnostic zero-shot voice-cloning framework extending F5-TTS.
 
 </details>
 
@@ -1185,6 +1211,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **UniCoM: A Universal Code-Switching Speech Generator** (2025), Lee et al. [pdf](https://aclanthology.org/2025.findings-emnlp.715.pdf) - Findings of EMNLP 2025 paper introducing a universal code-mixing pipeline that generates code-switched speech samples without changing sentence semantics to address ASR data scarcity.
 - **On-device Streaming Discrete Speech Units** (2025), Choi et al. [pdf](https://arxiv.org/abs/2506.01845) - Interspeech 2025 work on streaming extraction of discrete speech units on device, avoiding full-length processing of self-supervised speech representations.
 - **DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units** (2026), Poli et al. [pdf](https://www.isca-archive.org/interspeech_2026/poli26_interspeech.pdf) - Interspeech 2026 benchmark for unsupervised phoneme-inventory discovery from discrete speech units across six development and six test languages.
+- **Dual Data Scaling for Robust Two-Stage User-Defined Keyword Spotting** (2025), Ai et al. [pdf](https://arxiv.org/abs/2510.10740) [code](https://github.com/aizhiqi-work/MM-KWS) - Two-stage dual data-scaling framework for robust user-defined keyword spotting (ICASSP 2026).
+- **MM-KWS: Multi-modal Prompts for Multilingual User-defined Keyword Spotting** (2024), Ai et al. [pdf](https://www.isca-archive.org/interspeech_2024/ai24_interspeech.html) [code](https://github.com/aizhiqi-work/MM-KWS) - Multi-modal text and speech prompts for multilingual user-defined keyword spotting (Interspeech 2024).
 
 </details>
 
@@ -1237,6 +1265,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - StarGAN-based many-to-many voice conversion that shares one generator across speaker pairs and conditions it on target speaker attributes.
 - **Voice Conversion With Just Nearest Neighbors** (2023), Baas et al. [pdf](https://arxiv.org/abs/2305.18975) [code](https://github.com/bshall/knn-vc) - Training-free voice conversion that replaces WavLM features of the source with nearest-neighbour frames from the target speaker and resynthesizes with a HiFi-GAN vocoder.
 - **FreeVC: Towards High-Quality Text-Free One-Shot Voice Conversion** (2023), Li et al. [pdf](https://arxiv.org/abs/2210.15418) [code](https://github.com/OlaWod/FreeVC) - One-shot voice conversion without text annotations, combining WavLM content features with a VITS-based decoder and a data augmentation strategy.
+- **kNN-SVC: Robust Zero-Shot Singing Voice Conversion with Additive Synthesis and Concatenation Smoothness Optimization** (2025), Shao et al. [pdf](https://arxiv.org/abs/2504.05686) [code](https://github.com/SmoothKen/knn-svc) - Zero-shot singing voice conversion with additive synthesis and concatenation smoothness optimization (ICASSP 2025).
+- **VibE-SVC: Vibrato Extraction with High-frequency F0 Contour for Singing Voice Conversion** (2025), Choi et al. [pdf](https://arxiv.org/abs/2505.20794) - Vibrato extraction from high-frequency F0 contours for expressive singing voice conversion (Interspeech 2025).
 
 </details>
 
@@ -1275,6 +1305,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **E2E-AEC: Implementing an end-to-end neural network learning approach for acoustic echo cancellation** (2026), Jiang et al. [pdf](https://arxiv.org/abs/2601.16774) - End-to-end streaming neural acoustic echo cancellation without a separate linear AEC or time-delay estimation stage, using progressive learning and initialization from a pretrained linear-AEC model (ICASSP 2026).
 - **IIANet: An Intra- and Inter-Modality Attention Network for Audio-Visual Speech Separation** (2024), Li et al. [pdf](https://arxiv.org/abs/2308.08143) [code](https://github.com/JusperLee/IIANet) - ICML 2024 intra- and inter-modality attention network for audio-visual speech separation.
 
+- **DeFormer: Latent-Based Music Source Separation Beyond Four Stems** (2026), Tal and Adi [pdf](https://arxiv.org/abs/2612.27220) [code](https://github.com/facebookresearch/DeFormer) - Latent-based music source separation extending beyond four-stem targets.
+- **SubRoformer: Subband Time-Domain Representation for Music Source Separation** (2026), Wu et al. [pdf](https://arxiv.org/abs/2611.08130) [code](https://github.com/ArchiMickey/SubRoformer) - Subband time-domain Transformer representation for music source separation (submitted to IEEE/ACM TASLP).
+- **Your U-Net Dereverberation Model is Secretly an RIR Encoder** (2026), Khanagha and Gerkmann [pdf](https://arxiv.org/abs/2606.09557) - Shows NCSN++ U-Net dereverberation models encode room impulse response information usable for blind RIR estimation (Interspeech 2026).
 
 </details>
 
@@ -1362,6 +1395,11 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** (2026), Choi et al. [pdf](https://arxiv.org/abs/2612.29415) [code](https://github.com/jungwon-choi/DuplexKV) - Analyzes KV-cache growth and studies content- and role-aware eviction to reduce memory growth during continuous two-sided audio; accepted to ICLR 2027 (arXiv comment).
 - **EMO-SUPERB: An In-depth Look at Speech Emotion Recognition** (2024), Wu et al. [pdf](https://arxiv.org/abs/2402.13018) - Reproducible speech emotion recognition benchmark covering six datasets and 15 self-supervised speech models with standardized, leakage-free evaluation splits (IEEE SLT 2024).
 - **DualSpeechLM: Towards Unified Speech Understanding and Generation via Dual Speech Token Modeling with Large Language Models** (2025), Wang et al. [pdf](https://arxiv.org/abs/2508.08961) - Unified speech understanding and generation model built on a text LLM with dual speech token modeling (AAAI 2026).
+- **ACR-Net: Mitigating Semantic Dominance via Contrastive Acoustic-Semantic Decoupling** (2026), Zhang et al. [pdf](https://arxiv.org/abs/2610.20114) - Contrastive acoustic-semantic decoupling to mitigate semantic dominance in multimodal speech emotion recognition (Interspeech 2026).
+- **SETEAB: Multiscale approach with Squeeze-and-Excitation Temporal Enhanced Aware Block for Speech Emotion Recognition** (2026), Vo et al. [pdf](https://arxiv.org/abs/2609.06101) - Lightweight multiscale squeeze-and-excitation temporal block architecture for speech emotion recognition (Interspeech 2026).
+- **SISER: Speaker-Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training** (2026), Choi et al. [pdf](https://arxiv.org/abs/2609.02941) - Speaker-invariant speech emotion recognition using entropy-based adversarial training (Interspeech 2026).
+- **Learning from Annotation Uncertainty: Entropy-Aware Curriculum for Speech Emotion Recognition** (2026), Omidi and Hansen [pdf](https://arxiv.org/abs/2606.27536) - Entropy-aware curriculum learning that models annotator disagreement for speech emotion recognition (Interspeech 2026).
+- **SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models** (2026), Wu et al. [pdf](https://arxiv.org/abs/2606.25990) - Benchmark evaluating emotional intelligence in socially aware spoken conversational models.
 
 </details>
 

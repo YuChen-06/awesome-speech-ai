@@ -28965,6 +28965,742 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/aaivu/KuralHub",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "KuralHub catalog and evaluation framework code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/aaivu/KuralHub/blob/main/LICENSE",
+            "https://github.com/aaivu/KuralHub/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "External speech emotion datasets indexed by KuralHub",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/24DavidHuang/FAS",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "FAS speech emotion recognition framework code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/24DavidHuang/FAS/blob/main/LICENSE",
+            "https://github.com/24DavidHuang/FAS/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Bundled FAS checkpoint in the repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/24DavidHuang/FAS/blob/main/LICENSE",
+            "https://github.com/24DavidHuang/FAS/blob/main/README.md"
+          ],
+          "note": "Repository LICENSE does not separately state terms for the bundled checkpoint."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "CASE benchmark and third-party SER training corpora",
+          "terms": null,
+          "sources": [
+            "https://github.com/24DavidHuang/FAS/blob/main/README.md"
+          ],
+          "note": "External Google Drive links and third-party corpora carry no explicit dataset license in the README."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Choddeok/EmoSphere-SER",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "EmoSphere-SER official implementation code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Choddeok/EmoSphere-SER/blob/main/LICENSE",
+            "https://github.com/Choddeok/EmoSphere-SER/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained checkpoint released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation SER corpora",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No separate code repository; usage snippets on the model card",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Fine-tuned Whisper large-v3 SER model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Fine-tuning data not documented with separate terms",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/Aniemore/wav2vec2-emotion-v1-crosslingual",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "No separate code repository; usage snippets on the model card",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Aniemore cross-lingual wav2vec2 emotion model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Aniemore/wav2vec2-emotion-v1-crosslingual"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data not documented with separate terms",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Pur1zumu/RIFT-SVC",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "RIFT-SVC singing voice conversion code",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://github.com/Pur1zumu/RIFT-SVC/blob/master/LICENSE",
+            "https://github.com/Pur1zumu/RIFT-SVC/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "RIFT-SVC pretrained singing voice conversion checkpoints",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/Pur1zumu/RIFT-SVC-pretrained",
+            "https://github.com/Pur1zumu/RIFT-SVC/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets and third-party vocoder assets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SmoothKen/knn-svc",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "kNN-SVC zero-shot singing voice conversion code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/SmoothKen/knn-svc/blob/master/LICENSE",
+            "https://github.com/SmoothKen/knn-svc/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Checkpoints distributed through GitHub Releases",
+          "terms": null,
+          "sources": [
+            "https://github.com/SmoothKen/knn-svc/releases",
+            "https://github.com/SmoothKen/knn-svc/blob/master/README.md"
+          ],
+          "note": "Checkpoint assets have no separate license statement; the MIT repository license covers code."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/evaluation singing datasets and vocoder assets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ayutaz/LeapSVC",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LeapSVC singing voice conversion code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ayutaz/LeapSVC/blob/main/LICENSE",
+            "https://github.com/ayutaz/LeapSVC/blob/main/THIRD_PARTY_NOTICES.md",
+            "https://github.com/ayutaz/LeapSVC/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Third-party vocoder checkpoints and referenced pretrained assets",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Singing training/evaluation datasets referenced by the recipes",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/FrontierLabs/F5R-TTS",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "F5R-TTS training and inference code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/FrontierLabs/F5R-TTS/blob/master/LICENSE",
+            "https://github.com/FrontierLabs/F5R-TTS/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained F5R-TTS checkpoint released; relies on separately licensed base weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training/evaluation audio datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ysharma3501/LuxTTS",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "LuxTTS inference and training code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ysharma3501/LuxTTS/blob/master/LICENSE",
+            "https://github.com/ysharma3501/LuxTTS/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "LuxTTS released model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/YatharthS/LuxTTS",
+            "https://github.com/ysharma3501/LuxTTS/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and third-party ZipVoice components",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/richiejp/deepvqe-ggml",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "deepvqe-ggml PyTorch and GGML AEC implementation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/richiejp/deepvqe-ggml/blob/main/LICENSE",
+            "https://github.com/richiejp/deepvqe-ggml/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "deepvqe-ggml released GGUF AEC weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/richiejp/deepvqe-aec-gguf",
+            "https://github.com/richiejp/deepvqe-ggml/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data not distributed with repository",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/decibri/decibri-aec",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "decibri-aec Rust acoustic echo cancellation library code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/decibri/decibri-aec/blob/main/LICENSE",
+            "https://github.com/decibri/decibri-aec/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained model weights; deterministic DSP library",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No training data bundled",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mahdieslaminet/echo_cancellation",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Auto-DSP echo cancellation research code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/mahdieslaminet/echo_cancellation/blob/main/LICENSE",
+            "https://github.com/mahdieslaminet/echo_cancellation/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation audio not bundled",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/DeFormer",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "DeFormer music source separation research code",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/facebookresearch/DeFormer/blob/main/LICENSE",
+            "https://github.com/facebookresearch/DeFormer/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "DeFormer released model checkpoints",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/facebook/DeFormer",
+            "https://github.com/facebookresearch/DeFormer/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation music datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ArchiMickey/SubRoformer",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SubRoformer music source separation code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ArchiMickey/SubRoformer/blob/main/LICENSE",
+            "https://github.com/ArchiMickey/SubRoformer/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "SubRoformer model weights and GGUF checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/archimickey/SubRoformer",
+            "https://github.com/ArchiMickey/SubRoformer/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation music datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gfdb/wav2aug",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "wav2aug speech data augmentation library code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/gfdb/wav2aug/blob/main/LICENSE",
+            "https://github.com/gfdb/wav2aug/blob/main/readme.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "External noise and music augmentation archives downloaded separately",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/junyudev/DeepFilterAU",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DeepFilterAU macOS Audio Unit plugin code",
+          "terms": "Apache-2.0 OR MIT",
+          "sources": [
+            "https://github.com/junyudev/DeepFilterAU/blob/main/LICENSE-APACHE",
+            "https://github.com/junyudev/DeepFilterAU/blob/main/LICENSE-MIT",
+            "https://github.com/junyudev/DeepFilterAU/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Upstream DeepFilterNet3 model weights used by the plugin",
+          "terms": "Apache-2.0 OR MIT",
+          "sources": [
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/README.md#license",
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/LICENSE-APACHE",
+            "https://github.com/Rikorose/DeepFilterNet/blob/main/LICENSE-MIT",
+            "https://github.com/junyudev/DeepFilterAU/blob/main/NOTICE.md"
+          ],
+          "note": "Weights are provided by upstream DeepFilterNet3 under the cited upstream terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No data bundled; processed user audio is not distributed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/my-north-ai/semantic_audio_filtering",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "semantic_audio_filtering data augmentation pipeline code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/my-north-ai/semantic_audio_filtering/blob/main/LICENSE",
+            "https://github.com/my-north-ai/semantic_audio_filtering/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Fine-tuned Whisper filtering models released by the project",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/my-north-ai/whisper-small-pt",
+            "https://huggingface.co/my-north-ai/whisper-medium-pt",
+            "https://huggingface.co/my-north-ai/whisper-large-v3-pt",
+            "https://github.com/my-north-ai/semantic_audio_filtering/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora and generated augmentation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/aizhiqi-work/MM-KWS",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "MM-KWS official keyword spotting implementation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/aizhiqi-work/MM-KWS/blob/main/LICENSE",
+            "https://github.com/aizhiqi-work/MM-KWS/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained checkpoints bundled; users train from linked resources",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "WenetSpeech-derived WenetPhrase and LibriPhrase/GigaPhrase datasets",
+          "terms": null,
+          "sources": [
+            "https://github.com/aizhiqi-work/MM-KWS/blob/main/README.md",
+            "https://github.com/aizhiqi-work/MM-KWS/blob/main/LICENSE"
+          ],
+          "note": "README states WenetSpeech copyright restrictions; dataset access terms must be obtained separately."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/H-Ali13381/wakeword-forge",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "wakeword-forge local wake-word training toolkit code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/H-Ali13381/wakeword-forge/blob/main/LICENSE",
+            "https://github.com/H-Ali13381/wakeword-forge/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No fixed pretrained wake-word models; local training produces user models",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User audio and optional local TTS voices with separate terms",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/BUTSpeechFIT/wespeaker_ssl_public",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "BUT Speech SSL speaker verification code and recipes",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/BUTSpeechFIT/wespeaker_ssl_public/blob/hubert/LICENSE",
+            "https://github.com/BUTSpeechFIT/wespeaker_ssl_public/blob/hubert/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Pretrained checkpoints linked from docs/pretrained.md and hosted externally",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation speaker corpora",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/hoannh2004/campplus-vi-spk",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "CAM++ Vietnamese speaker embedding code and recipes",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/hoannh2004/campplus-vi-spk/blob/main/LICENSE",
+            "https://github.com/hoannh2004/campplus-vi-spk/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "CAM++ Vietnamese speaker embedding weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/hoannh2004/campplus-vi-spk/blob/main/README.md",
+            "https://huggingface.co/nhuyhoan2004/campplus-vi-spk",
+            "https://huggingface.co/nhuyhoan2004/campplus-vi-spk-onnx"
+          ],
+          "note": "README states that code and released model weights are Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Vietnamese training/evaluation speaker corpora",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/voicute/onnx-wakeword",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "onnx-wakeword inference runtime code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/voicute/onnx-wakeword/blob/main/LICENSE",
+            "https://github.com/voicute/onnx-wakeword/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "ONNX/TFLite model bundles distributed separately by the project platform",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No training data bundled",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
