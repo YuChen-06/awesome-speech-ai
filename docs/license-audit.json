@@ -493,7 +493,7 @@
     },
     {
       "url": "https://github.com/SWivid/F5-TTS",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -518,10 +518,16 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "restricted",
           "scope": "Datasets and training data",
-          "terms": null,
-          "sources": []
+          "terms": "Mixed training-data terms; Emilia is CC-BY-NC-4.0 and WenetSpeech4TTS is CC-BY-4.0; additional datasets are separately licensed",
+          "sources": [
+            "https://github.com/SWivid/F5-TTS/blob/main/README.md",
+            "https://github.com/SWivid/F5-TTS#license",
+            "https://huggingface.co/datasets/Amphion/Emilia",
+            "https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS"
+          ],
+          "note": "README lists training datasets including Emilia and WenetSpeech4TTS and notes pretrained models are CC-BY-NC due to Emilia. Emilia dataset card is CC-BY-NC-4.0 and WenetSpeech4TTS card is CC-BY-4.0, so the combined data is not uniformly permissive."
         }
       ]
     },
@@ -875,7 +881,7 @@
     },
     {
       "url": "https://github.com/ictnlp/StreamSpeech",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -892,9 +898,10 @@
           "scope": "Linked StreamSpeech_Models checkpoint collection",
           "terms": null,
           "sources": [
-            "https://huggingface.co/ICTNLP/StreamSpeech_Models"
+            "https://huggingface.co/ICTNLP/StreamSpeech_Models",
+            "https://huggingface.co/ICTNLP/StreamSpeech_Models/tree/main"
           ],
-          "note": "No explicit weight license established; repository code terms not inherited."
+          "note": "The Hugging Face ICTNLP/StreamSpeech_Models repository contains checkpoints without a LICENSE or README granting weight terms; the GitHub repository MIT license is not carried over to the checkpoints."
         },
         {
           "kind": "data",
@@ -1000,7 +1007,7 @@
     },
     {
       "url": "https://github.com/sbintuitions/hikari",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -1013,10 +1020,14 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
-          "scope": "Optional weights not reviewed in this batch",
-          "terms": null,
-          "sources": []
+          "status": "declared",
+          "scope": "Optional Hugging Face checkpoint (hikari-medium)",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/sbintuitions/hikari-medium",
+            "https://github.com/sbintuitions/hikari/blob/main/README.md"
+          ],
+          "note": "The Hugging Face model card for sbintuitions/hikari-medium declares MIT. This does not establish terms for alternative checkpoints or for training data."
         },
         {
           "kind": "data",
@@ -1360,7 +1371,7 @@
     },
     {
       "url": "https://github.com/FluidInference/FluidAudio",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -1375,10 +1386,14 @@
         },
         {
           "kind": "weights",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Exact supported model artifacts not reviewed in this batch",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://github.com/FluidInference/FluidAudio/blob/main/README.md",
+            "https://github.com/FluidInference/FluidAudio/blob/main/Documentation/Models.md"
+          ],
+          "note": "README states publicly available models with permissive licenses and points to Documentation/Models.md; the catalog does not provide a complete per-model license mapping, and only some models (for example LocalVQE and Phonon 31m) name Apache-2.0 explicitly, so the full bundle terms remain unclear."
         },
         {
           "kind": "data",
@@ -16626,7 +16641,7 @@
     },
     {
       "url": "https://github.com/QwenLM/Qwen2.5-Omni",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -16669,9 +16684,11 @@
           "terms": null,
           "sources": [
             "https://github.com/QwenLM/Qwen2.5-Omni/blob/main/README.md",
-            "https://arxiv.org/abs/2503.20215"
+            "https://arxiv.org/abs/2503.20215",
+            "https://huggingface.co/Qwen/Qwen2.5-Omni-7B/raw/main/README.md",
+            "https://huggingface.co/Qwen/Qwen2.5-Omni-7B/blob/main/LICENSE"
           ],
-          "note": "Technical material describes training and lists evaluation benchmarks; no uniform grant for the complete training mixture was established."
+          "note": "The model card and model LICENSE cover the Qwen2.5-Omni deposit; technical material lists evaluation benchmarks but establishes no uniform license for the complete training mixture."
         }
       ]
     },
@@ -16998,29 +17015,30 @@
     },
     {
       "url": "https://github.com/VITA-MLLM/Freeze-Omni",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "Freeze-Omni standalone GitHub implementation",
-          "terms": null,
+          "terms": "Tencent Freeze-Omni License: academic, research and education use only; no commercial or production use",
           "sources": [
-            "https://github.com/VITA-MLLM/Freeze-Omni",
+            "https://github.com/VITA-MLLM/Freeze-Omni/blob/main/License.txt",
             "https://github.com/VITA-MLLM/Freeze-Omni/blob/main/README.md"
           ],
-          "note": "No GitHub root code license or explicit code grant was established from the normal root paths and project README. Do not infer it from the model card."
+          "note": "The repository License.txt explicitly covers the Freeze-Omni model inference code and weights and limits use to academic, research and education purposes. Other dependencies retain their own terms."
         },
         {
           "kind": "weights",
           "status": "restricted",
           "scope": "VITA-MLLM/Freeze-Omni checkpoint deposit",
-          "terms": "Apache-2.0 card label subject to publisher Acceptable Use Policy",
+          "terms": "Tencent Freeze-Omni License: academic, research and education use only; no commercial or production use",
           "sources": [
+            "https://github.com/VITA-MLLM/Freeze-Omni/blob/main/License.txt",
             "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md",
             "https://github.com/VITA-MLLM/Freeze-Omni/blob/main/README.md"
           ],
-          "note": "The exact card explicitly conditions any model license on its Acceptable Use Policy. The separately downloaded Qwen base is not governed by this deposit statement."
+          "note": "The repository License.txt explicitly covers the Freeze-Omni weights and prohibits commercial or production use. The Hugging Face card tag says Apache-2.0, which conflicts with the repository's more specific license; the separately downloaded Qwen base is not covered."
         },
         {
           "kind": "data",
@@ -17037,7 +17055,7 @@
     },
     {
       "url": "https://github.com/MooreThreads/MooER",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -17064,13 +17082,16 @@
         },
         {
           "kind": "weights",
-          "status": "unclear",
+          "status": "declared",
           "scope": "ModelScope MooER-omni-v1, MooER-S2ST-v1 and 5K-1.5B variants",
-          "terms": null,
+          "terms": "Apache-2.0 (MooER-omni-v1, MooER-S2ST-v1); MIT (MooER-MTL-5K-1.5B)",
           "sources": [
+            "https://modelscope.cn/models/MooreThreadsSpeech/MooER-omni-v1",
+            "https://modelscope.cn/models/MooreThreadsSpeech/MooER-S2ST-v1",
+            "https://modelscope.cn/models/MooreThreadsSpeech/MooER-MTL-5K-1.5B",
             "https://github.com/MooreThreads/MooER/blob/main/README.md"
           ],
-          "note": "The repository names other publisher deposits separately. The exact variant terms were not independently established, so no MIT conclusion is carried forward."
+          "note": "ModelScope pages for the three named variants list Apache-2.0 for MooER-omni-v1 and MooER-S2ST-v1, and MIT for MooER-MTL-5K-1.5B. No blanket conclusion is drawn for other deposits."
         },
         {
           "kind": "data",
@@ -17136,7 +17157,7 @@
     },
     {
       "url": "https://github.com/humeai/tada",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -17190,10 +17211,11 @@
           "scope": "TADA training corpora and final training mixture",
           "terms": null,
           "sources": [
+            "https://huggingface.co/HumeAI/tada-3b-ml/raw/main/README.md",
             "https://arxiv.org/abs/2602.23068",
             "https://github.com/humeai/tada/blob/main/README.md"
           ],
-          "note": "No complete public training mixture plus reusable data terms was established."
+          "note": "No complete public training mixture plus reusable data terms was established. The HumeAI/tada-3b-ml model card carries Llama 3.2 terms for the model deposit, not for the training data."
         }
       ]
     },
@@ -17390,7 +17412,7 @@
     },
     {
       "url": "https://github.com/QwenLM/Qwen3-Omni",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -17421,9 +17443,10 @@
           "scope": "Qwen3-Omni full training mixture and evaluation input rights",
           "terms": null,
           "sources": [
-            "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md"
+            "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md",
+            "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"
           ],
-          "note": "Cookbooks and benchmark reports do not establish a uniform permission for their underlying data."
+          "note": "The Qwen3-Omni model card and license cover the model deposit; cookbooks and benchmark reports do not establish a uniform permission for the complete training mixture or evaluation input rights."
         }
       ]
     },
@@ -17517,7 +17540,7 @@
     },
     {
       "url": "https://github.com/QwenLM/Qwen2-Audio",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -17526,9 +17549,10 @@
           "terms": null,
           "sources": [
             "https://github.com/QwenLM/Qwen2-Audio/blob/main/README.md",
-            "https://github.com/QwenLM/Qwen2-Audio"
+            "https://github.com/QwenLM/Qwen2-Audio",
+            "https://huggingface.co/Qwen/Qwen2-Audio-7B-Instruct/raw/main/README.md"
           ],
-          "note": "Root README directs readers to per-model licenses; conventional root license paths checked did not establish a separate repository-code grant."
+          "note": "GitHub README directs readers to per-model Hugging Face licenses; Qwen2-Audio-7B-Instruct card is Apache-2.0, but no root LICENSE in the GitHub repository separately establishes the repository source terms."
         },
         {
           "kind": "weights",
@@ -17772,7 +17796,7 @@
     },
     {
       "url": "https://github.com/kyutai-labs/moshi",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -17816,9 +17840,10 @@
           "terms": null,
           "sources": [
             "https://huggingface.co/kyutai/moshiko-pytorch-bf16/raw/main/README.md",
+            "https://github.com/kyutai-labs/moshi/blob/main/README.md",
             "https://arxiv.org/abs/2410.00037"
           ],
-          "note": "Raw corpus access and reuse terms cannot be inferred from the checkpoint or paper."
+          "note": "The README releases models under CC-BY-4.0, but does not publish the full speech pretraining and fine-tuning mixture or its reuse terms; the paper description does not grant data reuse terms."
         }
       ]
     },
@@ -19255,7 +19280,7 @@
     },
     {
       "url": "https://github.com/nyosegawa/speech.cpp",
-      "checkedOn": "2026-12-09",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -19269,13 +19294,14 @@
         },
         {
           "kind": "weights",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "Supported speech model weights",
-          "terms": null,
+          "terms": "Mixed upstream model licenses: permissive terms (Apache-2.0, MIT, CC-BY-4.0, OpenMDW-1.1) plus restricted terms (Fish Audio Community License 1.0, Gemma Terms of Use, Irodori ethical-use conditions)",
           "sources": [
-            "https://github.com/nyosegawa/speech.cpp/blob/main/docs/models.md"
+            "https://github.com/nyosegawa/speech.cpp/blob/main/docs/models.md",
+            "https://github.com/nyosegawa/speech.cpp/blob/main/LICENSE"
           ],
-          "note": "Model-specific terms must be checked from each upstream model card."
+          "note": "docs/models.md contains the model-by-model license table for weights that speech.cpp downloads or converts. The repository MIT license applies to speech.cpp itself; several supported models have commercial, revenue-threshold, or ethical-use conditions."
         },
         {
           "kind": "data",
@@ -19935,7 +19961,7 @@
     },
     {
       "url": "https://github.com/AI4Bharat/IndicF5",
-      "checkedOn": "2026-12-19",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -19959,11 +19985,15 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Rasa, IndicTTS, LIMMITS and IndicVoices-R training data",
           "terms": null,
-          "sources": [],
-          "note": "README lists four source corpora with different terms; not audited here"
+          "sources": [
+            "https://github.com/AI4Bharat/IndicF5/blob/main/README.md",
+            "https://huggingface.co/datasets/ai4bharat/Rasa",
+            "https://huggingface.co/datasets/ai4bharat/indicvoices_r"
+          ],
+          "note": "README lists Rasa, IndicTTS, LIMMITS and IndicVoices-R as training sources. Rasa and IndicVoices-R dataset cards are CC-BY-4.0; terms for IndicTTS and LIMMITS were not established, so the combined training data terms remain unclear."
         },
         {
           "kind": "access",
