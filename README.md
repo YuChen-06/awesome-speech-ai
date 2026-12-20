@@ -99,7 +99,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [AuK](https://github.com/Tencent-Hunyuan/AuK) - Unified 1.5B speech generation and editing model with zero-shot synthesis, instruction-based editing, speech enhancement and source separation; a 4-step distilled AuK-Flash variant is also released.
 - [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) - Ultra-compact zero-shot voice-cloning TTS with an 886M-parameter latent MoE backbone (100M active per token), a 44.1 kHz ZAC-1 audio codec at a 15 Hz frame rate and support for 43 languages, designed for real-time inference on phones, laptops and browsers. Code is MIT; weights are Apache-2.0.
 - [Ming-3.0-TTS](https://github.com/inclusionAI/Ming-3.0-tts) - Open-weight multilingual TTS with free-form paralinguistic control, released as a 0.5B dense model and a Ling V3-based MoE model.
-- [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) - Fully open English TTS model family (0.3B and 1B) trained on 510.1K hours of filtered speech, with training-pool and evaluation data releases.
+- [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) - English TTS model family (0.3B and 1B) trained on 510.1K hours of filtered speech, with training-pool and evaluation data releases; weights are CC-BY-NC-4.0 and data components carry mixed licenses.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -487,7 +487,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Spleeter](https://github.com/deezer/spleeter) - Classic source separation tool (2/4/5 stems; older dependencies, optional).
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - Multi-model stem separation CLI/library (UVR model ecosystem aggregation for easy engineering integration).
 - [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - Universal training code for music source separation with switchable MDX23C, Demucs4HT, BS-RoFormer, Mel-Band RoFormer and related architectures, plus a maintained list of pretrained checkpoints.
-- [AudioSep](https://github.com/Audio-AGI/AudioSep) - Language-queried audio source separation model that isolates arbitrary sound events from mixtures using natural-language descriptions and a joint audio-text embedding. Repository code is MIT; the self-hosted checkpoint has no separate licence.
+- [AudioSep](https://github.com/Audio-AGI/AudioSep) - Language-queried audio source separation model that isolates arbitrary sound events from mixtures using natural-language descriptions and a joint audio-text embedding. Repository code and the project-owned Hugging Face Space distributing the checkpoint are MIT-licensed.
 
 ### Audio Enhancement > Speech Enhancement / Super-resolution
 

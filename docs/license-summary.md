@@ -67,10 +67,10 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [AuK](https://github.com/Tencent-Hunyuan/AuK) | MIT | MIT | Not reviewed | — |
 | [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) | MIT | Apache-2.0 | Not reviewed | — |
 | [Ming-3.0-TTS](https://github.com/inclusionAI/Ming-3.0-tts) | MIT | MIT | Not reviewed | — |
-| [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) | Apache-2.0 | CC-BY-NC-4.0 † | Raon-OpenTTS-Pool training data pool: Unclear; Raon-OpenTTS-Eval evaluation release: CC-BY-NC-ND-4.0 † | — |
+| [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) | Apache-2.0 | CC-BY-NC-4.0 † | Raon-OpenTTS-Pool training data pool: Mixed per-dataset licenses (CC-BY-4.0, CC-BY-NC-4.0, CC0, public domain, and Kensho User Agreement) †; Raon-OpenTTS-Eval evaluation release: CC-BY-NC-ND-4.0 † | — |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Zonos](https://github.com/Zyphra/Zonos) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [Index-TTS](https://github.com/index-tts/index-tts) | bilibili Model Use License Agreement † | IndexTTS-2 official Hugging Face deposit: bilibili Model Use License Agreement †; IndexTTS-2.5 Hugging Face publisher deposit: bilibili Model Use License Agreement †; Earlier IndexTTS checkpoint deposits: Unclear | Not reviewed | — |
+| [Index-TTS](https://github.com/index-tts/index-tts) | bilibili Model Use License Agreement † | IndexTTS-2 official Hugging Face deposit: bilibili Model Use License Agreement †; IndexTTS-2.5 Hugging Face publisher deposit: bilibili Model Use License Agreement †; Official Index-TTS and IndexTTS-1.5 Hugging Face deposits: Apache-2.0 | Not reviewed | — |
 | [VoxCPM](https://github.com/OpenBMB/VoxCPM) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [GLM-TTS](https://github.com/zai-org/GLM-TTS) | Apache-2.0 | MIT | CC-BY-NC-4.0 † | — |
 | [Sopro](https://github.com/samuel-vitorino/sopro) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -234,7 +234,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [NavAI Whisper Small Uzbek](https://huggingface.co/navai-uz/whisper-small-uzbek) | MIT | Apache-2.0 | CC-BY-4.0 | — |
 | [BuzzASR](https://github.com/lemn-lab/buzzasr-code) | MIT | MIT | CC-BY-4.0 | — |
 | [Klang Pianissimo](https://klang.ai/pianissimo/) | Not reviewed | CC-BY-4.0 | Not reviewed | — |
-| [Cohere Transcribe 2 / 2 Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | Unclear | Apache-2.0 | Not reviewed | — |
+| [Cohere Transcribe 2 / 2 Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Breeze-ASR-26 (Taigi)](https://huggingface.co/MediaTek-Research/Breeze-ASR-26) | Not reviewed | Apache-2.0 | Unclear | — |
 | [Breeze-ASR-25](https://huggingface.co/MediaTek-Research/Breeze-ASR-25) | MIT | Apache-2.0 | Not reviewed | — |
 | [MMS-LID-256](https://huggingface.co/facebook/mms-lid-256) | Apache-2.0 | CC-BY-NC-4.0 † | Not reviewed | — |
@@ -374,7 +374,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Spleeter](https://github.com/deezer/spleeter) | MIT | Original Deezer Spleeter checkpoints described in its JOSS paper: MIT; Exact current GitHub release assets beyond the paper-described scope: Unclear | CC-BY-3.0 | — |
 | [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) | MIT | Unclear | Not reviewed | — |
 | [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) | MIT | Unclear | Not reviewed | — |
-| [AudioSep](https://github.com/Audio-AGI/AudioSep) | MIT | Unclear | Not reviewed | — |
+| [AudioSep](https://github.com/Audio-AGI/AudioSep) | MIT | MIT | Not reviewed | — |
 | [VoiceFixer](https://github.com/haoheliu/voicefixer) | MIT | Unclear | Not reviewed | — |
 | [Resemble Enhance](https://github.com/resemble-ai/resemble-enhance) | MIT | MIT | Not reviewed | — |
 | [NovaSR](https://github.com/ysharma3501/NovaSR) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
