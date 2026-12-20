@@ -28374,6 +28374,597 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/OpenFormosa/BlueMagpie-TTS",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "BlueMagpie-TTS repository code and documentation",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenFormosa/BlueMagpie-TTS/blob/main/LICENSE",
+            "https://github.com/OpenFormosa/BlueMagpie-TTS/blob/main/README.md"
+          ],
+          "note": "Vendored VoxCPM components are Apache-2.0; bundled speaker vectors are excluded."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "V1 model weights, configuration and tokenizer files",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenFormosa/BlueMagpie-TTS/blob/main/README.md",
+            "https://huggingface.co/OpenFormosa/BlueMagpie-TTS"
+          ],
+          "note": "Excludes the bundled speaker-vector checkpoints."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Bundled speaker vectors and speech synthesized from them",
+          "terms": "Non-commercial research use only",
+          "sources": [
+            "https://github.com/OpenFormosa/BlueMagpie-TTS/blob/main/README.md",
+            "https://huggingface.co/OpenFormosa/BlueMagpie-TTS"
+          ],
+          "note": "README names speaker_centroids.pt, hung_yi_lee_speaker_centroids.pt and speaker_b_embedding.pt as excluded from Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MohammedAly22/VoiceTuT-TTS",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoiceTuT-TTS repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/MohammedAly22/VoiceTuT-TTS/blob/main/LICENSE",
+            "https://github.com/MohammedAly22/VoiceTuT-TTS/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "VoiceTuT-TTS released model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/mohammedaly22/VoiceTuT-TTS",
+            "https://github.com/MohammedAly22/VoiceTuT-TTS/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MohammedAly22/QwenCleo-ASR",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "QwenCleo-ASR repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/MohammedAly22/QwenCleo-ASR/blob/main/LICENSE",
+            "https://github.com/MohammedAly22/QwenCleo-ASR/blob/main/README.md"
+          ],
+          "note": "README states Apache-2.0 while inheriting Qwen3-ASR license terms."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "QwenCleo-ASR Hugging Face model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/mohammedaly22/QwenCleo-ASR"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/badrex/Ethio-ASR-multilingual-600M",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Training and inference code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Ethio-ASR-multilingual-600M model weights",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/badrex/Ethio-ASR-multilingual-600M"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data (WAXAL and related corpora)",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ThetaOne-AI/HiKE",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "HiKE repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ThetaOne-AI/HiKE/blob/main/LICENSE",
+            "https://github.com/ThetaOne-AI/HiKE/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released by the benchmark repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "HiKE Korean-English code-switching benchmark dataset",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/thetaone-ai/HiKE",
+            "https://github.com/ThetaOne-AI/HiKE/blob/main/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/Kennethdot/Ghana_English-Twi_Code-switching_Speech",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Dataset creation and loading code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "KasaSpeech English-Twi code-switching corpus",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/Kennethdot/Ghana_English-Twi_Code-switching_Speech"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/thetaone-ai/Korean-Japanese-Code-Switching-Speech",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Dataset construction and loading code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Korean-Japanese code-switching evaluation dataset",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/thetaone-ai/Korean-Japanese-Code-Switching-Speech"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/buumba641/Zambia-MultiLingual-ASR-Dataset",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Dataset collection and loading code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Zambia Multilingual ASR Dataset community recordings",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/buumba641/Zambia-MultiLingual-ASR-Dataset"
+          ],
+          "note": "Card warns that third-party recording rights and source provenance may require separate clearance."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ControlNet/AV-Deepfake1M",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Repository code and other non-dataset parts",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/ControlNet/AV-Deepfake1M/blob/master/LICENSE",
+            "https://github.com/ControlNet/AV-Deepfake1M/blob/master/README.md"
+          ],
+          "note": "Dataset access is governed separately by the signed EULA."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released by the dataset repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "AV-Deepfake1M video dataset",
+          "terms": "Signed EULA required for dataset access",
+          "sources": [
+            "https://github.com/ControlNet/AV-Deepfake1M/blob/master/README.md",
+            "https://github.com/ControlNet/AV-Deepfake1M/blob/master/eula.pdf"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Dataset download access",
+          "terms": "Signed EULA approval required",
+          "sources": [
+            "https://github.com/ControlNet/AV-Deepfake1M/blob/master/README.md",
+            "https://github.com/ControlNet/AV-Deepfake1M/blob/master/eula.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mpc001/auto_avsr",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "auto_avsr repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/mpc001/auto_avsr/blob/main/LICENSE",
+            "https://github.com/mpc001/auto_avsr/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Pre-trained Auto-AVSR checkpoints linked by the project",
+          "terms": null,
+          "sources": [
+            "https://github.com/mpc001/auto_avsr/blob/main/README.md"
+          ],
+          "note": "README states pre-trained models may have separate terms derived from training datasets and does not give one checkpoint license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/amanvirparhar/chaplin",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Chaplin repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/amanvirparhar/chaplin/blob/main/LICENSE",
+            "https://github.com/amanvirparhar/chaplin/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "External Auto-AVSR LRS3 model downloaded at setup",
+          "terms": null,
+          "sources": [
+            "https://github.com/amanvirparhar/chaplin/blob/main/README.md"
+          ],
+          "note": "README identifies the external Auto-AVSR model but states no separate weights license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Evaluation datasets and live camera input",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/JusperLee/IIANet",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "IIANet repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/JusperLee/IIANet/blob/main/LICENSE",
+            "https://github.com/JusperLee/IIANet/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Released pretrained checkpoints",
+          "terms": null,
+          "sources": [
+            "https://github.com/JusperLee/IIANet/blob/main/README.md"
+          ],
+          "note": "Release archives list checkpoints without a separate license statement."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets (LRS2, LRS3, VoxCeleb2)",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ayutaz/piper-plus",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "piper-plus repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ayutaz/piper-plus/blob/dev/LICENSE.md",
+            "https://github.com/ayutaz/piper-plus/blob/dev/README.md"
+          ],
+          "note": "Fork includes third-party components with separate notices."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "zs-v1 base model weights and example code",
+          "terms": "MIT (external CAM++ encoder under Apache-2.0)",
+          "sources": [
+            "https://huggingface.co/ayousanz/piper-plus-base/blob/main/releases/zs-v1/README.md",
+            "https://huggingface.co/ayousanz/piper-plus-base"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Legacy root piper-plus-base model weights",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/ayousanz/piper-plus-base/blob/main/releases/zs-v1/README.md",
+            "https://huggingface.co/ayousanz/piper-plus-base"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Tsukuyomi-chan and other dataset-specific fine-tuned voice models",
+          "terms": null,
+          "sources": [],
+          "note": "Published separately with their own dataset and voice terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/jcvasquezc/DisVoice",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DisVoice repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/jcvasquezc/DisVoice/blob/master/LICENSE",
+            "https://github.com/jcvasquezc/DisVoice/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights found in checked repository release",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Input speech datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/LetterLiGo/SafeEar",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "SafeEar repository code and original content",
+          "terms": "CC-BY-4.0 with third-party exclusions (custom license text)",
+          "sources": [
+            "https://github.com/LetterLiGo/SafeEar/blob/main/LICENSE",
+            "https://github.com/LetterLiGo/SafeEar/blob/main/README.md"
+          ],
+          "note": "Third-party components, datasets and downloaded model-zoo weights are excluded."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained detector weights bundled; model_zoos downloads are external",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "CVoiceFake sampled and full datasets",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://zenodo.org/records/11124319",
+            "https://zenodo.org/records/14062964"
+          ],
+          "note": "Zenodo record metadata for CVoiceFake and CVoiceFake-Full identifies CC-BY-4.0."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Yaselley/deepfense-framework",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DeepFense framework repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Yaselley/deepfense-framework/blob/master/LICENSE",
+            "https://github.com/Yaselley/deepfense-framework/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "DeepFense pretrained models published on Hugging Face",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/DeepFense",
+            "https://github.com/Yaselley/deepfense-framework/blob/master/README.md"
+          ],
+          "note": "README points to Hugging Face models but states no blanket checkpoint license; the repository license alone does not establish model terms."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "DeepFense datasets published on Hugging Face",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/DeepFense",
+            "https://github.com/Yaselley/deepfense-framework/blob/master/README.md"
+          ],
+          "note": "Hub datasets are listed separately and the repository license does not assign dataset terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/carlosfranzreb/spane",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "spane evaluation framework code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/carlosfranzreb/spane/blob/main/LICENSE",
+            "https://github.com/carlosfranzreb/spane/blob/main/README.md"
+          ],
+          "note": "Anonymizer models live in a separate spkanon_models repository and are not covered by this entry."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Anonymizer models referenced from spkanon_models and external pretrained components",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Evaluation datasets and VoicePrivacy Challenge data",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
