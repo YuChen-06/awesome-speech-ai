@@ -100,6 +100,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) - Ultra-compact zero-shot voice-cloning TTS with an 886M-parameter latent MoE backbone (100M active per token), a 44.1 kHz ZAC-1 audio codec at a 15 Hz frame rate and support for 43 languages, designed for real-time inference on phones, laptops and browsers. Code is MIT; weights are Apache-2.0.
 - [Ming-3.0-TTS](https://github.com/inclusionAI/Ming-3.0-tts) - Open-weight multilingual TTS with free-form paralinguistic control, released as a 0.5B dense model and a Ling V3-based MoE model.
 - [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) - English TTS model family (0.3B and 1B) trained on 510.1K hours of filtered speech, with training-pool and evaluation data releases; weights are CC-BY-NC-4.0 and data components carry mixed licenses.
+- [GPA](https://github.com/AutoArk/GPA) - Open unified autoregressive model for speech recognition, text-to-speech, and voice conversion, with GPA-v1.5 checkpoints and ONNX Runtime CLI, FastAPI, and web UI serving.
 
 ### TTS > Zero-Shot / Few-Shot
 
@@ -162,6 +163,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [LinnetTTS](https://github.com/VoxRT/LinnetTTS) - Lightweight on-device streaming TTS runtime with a 41M-parameter English model (linnet-en-35m), fp16 weights, two built-in synthetic voices, 24 kHz output and streaming from the first 80 ms step. A causal flow LM over a 25 Hz continuous-latent codec with a Vocos-style decoder ships with a Rust runtime and Python/Android/iOS bindings. Code, weights, tokenizer and built-in voices are Apache-2.0; the encoder for cloning custom voices from new recordings is not published.
 - [piper-plus](https://github.com/ayutaz/piper-plus) - MIT fork of Piper adding six-language TTS, streaming synthesis and ONNX inference across Python, C++, Rust, Go, WebAssembly and npm on CPU.
 - [LuxTTS](https://github.com/ysharma3501/LuxTTS) - Lightweight ZipVoice-based zero-shot TTS designed for fast voice cloning on CPU and GPU (code and weights: Apache-2.0).
+- [Vui](https://github.com/fluxions-ai/vui) - Real-time voice assistant server built around Vui Nano, a 219M-active/305M-total context-aware TTS model with voice cloning, streaming audio, and a dependency-free C CPU build; combines transcription, local LLM, and TTS in one Python server.
 
 ### TTS > Server / Deployment
 
@@ -193,6 +195,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Audiblez](https://github.com/santinic/audiblez) - Pip-installable EPUB-to-M4B audiobook generator built on Kokoro-82M, with a v4 GUI and optional CUDA acceleration.
 - [Speech Note (dsnote)](https://github.com/mkiol/dsnote) - Linux and Sailfish OS desktop app for offline speech-to-text, text-to-speech and translation, shipping as the `net.mkiol.SpeechNote` Flatpak and supporting Coqui, Parler-TTS, F5-TTS and Qwen3-TTS engines.
 - [Voice-Pro](https://github.com/abus-aikorea/voice-pro) - Gradio WebUI for multilingual dubbing and translation that combines Whisper transcription, Demucs separation and TTS/cloning engines such as Edge-TTS, Kokoro, F5-TTS, CosyVoice and VoxCPM2.
+- [phoonnx](https://github.com/TigreGotico/phoonnx) - Python runtime for ONNX text-to-speech voices that loads voices from multiple ecosystems and includes tooling to build and train custom voice packages.
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 
@@ -211,6 +214,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Epitran](https://github.com/dmort27/epitran) - Rule-based orthography-to-IPA transliteration library with mapping tables for many languages, including low-resource ones; Mandarin and Cantonese require CC-CEDICT/CC-Canto dictionaries that cannot be redistributed with the package.
 - [num2words](https://github.com/savoirfairelinux/num2words) - Number-to-words library for TTS text normalization that converts cardinals, ordinals and decimals from the Python API or the `num2words` command; the latest release is 0.5.14 (December 2024).
 - [pypinyin](https://github.com/mozillazg/python-pinyin) - Han-to-Pinyin converter that chooses readings by phrase to disambiguate polyphones and can also output zhuyin or Wade-Giles, commonly used to prepare Mandarin text for TTS front ends.
+- [MisakiSwift](https://github.com/mlalma/MisakiSwift) - Swift package porting the Misaki English grapheme-to-phoneme converter, producing phonetic representations for Kokoro TTS models.
 
 ## Automatic Speech Recognition (ASR)
 
@@ -234,6 +238,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Granite Speech 5.0](https://huggingface.co/ibm-granite/granite-speech-5.0-2b) - IBM speech family with a 2B speech LLM for ASR, bidirectional speech translation and keyword biasing, and a 470M-parameter non-autoregressive TurboCTC model covering seven languages. Main weights are Apache-2.0; the separate 470M TurboCTC-NC variant is CC-BY-NC-SA-4.0.
 - [MiMo-V2.5-ASR](https://github.com/XiaomiMiMo/MiMo-V2.5-ASR) - End-to-end ASR model targeting Mandarin, English, Chinese dialects, code-switching, song lyrics, and noisy or multi-speaker speech.
 - [Hojo-ASR](https://github.com/HojoAI/Hojo-ASR) - Conversational ASR model with an encoder-adapter-LLM architecture and Qwen3 decoder, covering Mandarin, English, Cantonese, and Sichuan dialect.
+- [Fun-ASR](https://github.com/QwenAudio/Fun-ASR) - Tongyi Lab end-to-end ASR family with Fun-ASR-Nano-2512 for Chinese, English, Japanese, and Chinese dialects/accents and an 800M-parameter Fun-ASR-MLT-Nano-2512 checkpoint covering 31 languages; integrates with FunASR serving.
 
 ### ASR > Real-time / Streaming
 
@@ -285,6 +290,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [VibeASR.cpp](https://github.com/microsoft/VibeASR.cpp) - Official C++/ggml inference runtime for VibeVoice-ASR-BitNet, using I8_S VAE and I2_S LM quantization for multilingual CPU recognition.
 - [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - C/C++ speech-to-text inference library that runs multiple GGUF model families through ggml with Metal, Vulkan, CUDA, and CPU backends, plus streaming and batch modes.
 - [Chaplin](https://github.com/amanvirparhar/chaplin) - Local real-time visual speech recognition tool that reads lips and types recognized text using an external Auto-AVSR LRS3 model (MIT code).
+- [speech-android](https://github.com/soniqo/speech-android) - On-device Android speech SDK built on ONNX Runtime and speech-core, with streaming ASR, an optional TDT model, TTS, VAD, and noise cancellation across 25 European languages.
+- [Cactus](https://github.com/cactus-compute/cactus) - Local inference framework for text, speech, and vision models with tool calling, transcription, and fine-tuning; includes the Whistle multilingual speech model with word timestamps and speech embeddings.
 
 ### ASR > Multilingual
 
@@ -431,6 +438,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [pyctcdecode](https://github.com/kensho-technologies/pyctcdecode) - Python CTC beam-search decoder with KenLM integration and hotword boosting.
 - [kaldifst](https://github.com/k2-fsa/kaldifst) - Python bindings for OpenFST and Kaldi FST extensions, used to build decoding graphs and read Kaldi ark/scp files.
 - [auto_avsr](https://github.com/mpc001/auto_avsr) - Apache-2.0 audio-visual speech recognition codebase accompanying the Auto-AVSR research line, including training recipes and linked checkpoints for LRS3, LRS2 and VoxCeleb2.
+- [tiny-audio](https://github.com/alexkroman/tiny-audio) - Minimal speech-to-text LLM codebase with a pretrained audio encoder, small MLP projector, and open-source LLM decoder, plus a course for training, evaluating, and shipping the model on one GPU.
 
 ## Voice Cloning
 
@@ -609,6 +617,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SoCodec](https://github.com/hhguo/SoCodec) - Semantic-ordered multi-stream speech codec that compresses audio to discrete codes at 0.47 kbps with a 120 ms frame shift, released as a drop-in replacement for EnCodec-style multi-stream codecs in speech language models.
 - [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer) - Standalone pure-PyTorch reimplementation of CosyVoice's supervised semantic speech tokenizer (S3Tokenizer), providing 25 Hz and 50 Hz variants converted from the CosyVoice-300M ONNX deposits and reporting a ~790x inference speedup over the original offline extraction script (Apache-2.0).
 - [OmniCodec](https://github.com/ASLP-lab/OmniCodec) - Low-frame-rate universal audio codec with semantic–acoustic disentanglement, including training code, inference scripts, and released checkpoints.
+- [Unified Audio (QuarkAudio / UniSE)](https://github.com/alibaba/unified-audio) - Research repository for the prompt-free, decoder-only autoregressive QuarkAudio and UniSE family covering speech enhancement, separation, target speaker extraction, editing, voice conversion, and neural audio codec components.
 
 ### Audio Engineering > I/O & Format Processing
 
@@ -647,6 +656,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [vLabeler](https://github.com/sdercolin/vlabeler) - GUI for labeling singing recordings and editing UTAU voicebank timing, with configurable labelers.
 - [Cantor](https://github.com/apothecary103/Cantor) - Local Rust singing workstation with a browser piano-roll editor, built-in UTAU resampling, and MIDI, USTX, and MusicXML import.
 - [YingMusic-Singer-Plus](https://github.com/ASLP-lab/YingMusic-Singer-Plus) - Controllable singing voice synthesis with flexible lyric editing and annotation-free melody guidance, with inference and training code, weights and a demo (CC BY 4.0; bundled Stable Audio VAE and LyricEditBench have separate terms).
+- [UtaiSynthesizer](https://github.com/yasoukyoku/UtaiSynthesizer) - Windows singing-voice synthesis DAW with a piano-roll editor, Score2ConVec-to-SVC rendering, per-clip node workflow, native vocal separation, and on-device voice-model training.
 
 ### Audio Engineering > Visualization & Data Analysis
 
@@ -676,6 +686,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [IPlugRNNoise](https://github.com/olilarkin/IPlugRNNoise) - RNNoise noise suppression plugin using iPlug2 framework.
 - [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) - RNNoise fork with non-conflicting symbols and CMake support.
 - [DeepFilterAU](https://github.com/junyudev/DeepFilterAU) - macOS Audio Unit v2 plugin exposing DeepFilterNet3 speech enhancement to host audio applications (plugin code: Apache-2.0; upstream weights: Apache-2.0 OR MIT).
+- [HushMic](https://github.com/Fovty/HushMic) - Linux real-time microphone noise-suppression frontend using a PipeWire filter chain and the DPDFNet LADSPA plugin, with a virtual microphone, watchdog recovery, and browser-based file cleaning.
 
 ### Audio Engineering > Real-time Audio Processing
 
@@ -794,6 +805,11 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Korean-Japanese Code-Switching Speech](https://huggingface.co/datasets/thetaone-ai/Korean-Japanese-Code-Switching-Speech) - Small Korean-Japanese code-switching ASR evaluation set with 450 utterances and sentence-level transcriptions (Apache-2.0).
 - [Zambia Multilingual ASR Dataset](https://huggingface.co/datasets/buumba641/Zambia-MultiLingual-ASR-Dataset) - Community-curated speech corpus for Bemba, Nyanja and Tonga from the ZamVoice project, combining benchmark recordings with growing real-world speech (CC-BY-4.0).
 - [AV-Deepfake1M](https://github.com/ControlNet/AV-Deepfake1M) - Large-scale audio-visual deepfake video benchmark (ACM MM 2024) with more than 1M videos and temporal localization annotations; dataset access requires a signed EULA and is non-commercial.
+- [Open Yap 1K](https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k) - 1,000-hour dual-channel English full-duplex conversation corpus recorded at 48 kHz; the public Hugging Face sample provides 8.92 hours and 16 conversations under CC-BY-4.0, while the full corpus is available on request under the Open Yap 1K Data Use Agreement.
+- [WorldSpeech](https://huggingface.co/datasets/disco-eth/WorldSpeech) - 65,072-hour multilingual ASR corpus with human transcripts across 88 languages and 127 language-region variants at 24 kHz, sourced from parliaments, broadcasters, public-domain audiobooks, and international institutions; CC-BY-NC-4.0.
+- [GigaSpeech 3](https://huggingface.co/datasets/speechcolab/gigaspeech3) - 39,000-hour weakly transcribed Arabic ASR corpus with about 10 million segments across Algerian, Egyptian, Iraqi, Saudi, and Syrian dialects; released under research-only terms.
+- [Basis Global Emotions](https://huggingface.co/datasets/basis-ai/basis-global-emotions) - 525-hour multilingual expressive speech dataset with 137,696 recordings, 54,575 series, 10,420 speakers, and 108 locales; paired with emotion or delivery-direction instructions and available through manually gated access under the Basis Data License 1.0.
+- [ParaSpeechCaps](https://huggingface.co/datasets/ajd12342/paraspeechcaps) - Large-scale style-caption annotation resource for speech with 59 speaker-level and situational tags across 282 human-labeled and 2,427 automatically annotated training hours; annotations only, no source audio, under CC-BY-NC-SA-4.0.
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -887,6 +903,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SoulX-Singer-Eval](https://github.com/Soul-AILab/SoulX-Singer-Eval) - Evaluation suite for zero-shot singing voice synthesis covering aesthetic quality, signal quality, pronunciation, speaker similarity and melodic precision, with MOS predictors and MCD metrics (Apache-2.0 code; CC BY-NC 4.0 dataset).
 - [tts-bench](https://github.com/5uck1ess/tts-bench) - Local TTS benchmark measuring time to first audio, real-time factor, memory, WER, similarity and listener preference across 109 models on CPU, CUDA and Apple Silicon (MIT code; each TTS model has separate terms).
 - [HiKE](https://github.com/ThetaOne-AI/HiKE) - Korean-English code-switching ASR benchmark with 1,121 test utterances and hierarchical phrase- and sentence-level evaluation metrics (Apache-2.0).
+- [MSEB Simple Voice Questions (MSEB SVQ)](https://huggingface.co/datasets/google/mseb_svq) - Evaluation set of short audio questions across 26 locales, 17 languages, and multiple acoustic conditions for the Massive Sound Embedding Benchmark, covering audio QA, retrieval, classification, and clustering tasks.
 
 ## Speech LLM & Real-time Systems
 
@@ -934,6 +951,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - Omni-modal model with 560B parameters and 27B active, streaming speech generation, and low-latency audio-visual interaction (MIT code and weights).
 - [FlashLabs Chroma 1.0](https://github.com/FlashLabs-AI-Corp/FlashLabs-Chroma) - FlashLabs' 4B English spoken-dialogue model built from a Qwen2.5-Omni-3B reasoner, a Llama3-style backbone and a 24 kHz Mimi codec, emitting text and reference-cloned speech (Apache-2.0 code and weights).
 - [UniAudio 2.0](https://github.com/yangdongchao/UniAudio2) - Unified audio language model for speech, sound and music that combines reasoning tokens with reconstruction tokens from text-aligned factorized audio tokenization. Checkpoints are released under MIT; the code repository declares no license.
+- [Qwen-Audio-Jev](https://github.com/QwenAudio/Qwen-Audio-Jev) - Unified audio-decision interface for choice, matching, scoring, and streaming queries over one or two recordings in a single forward pass, with a CPU-runnable Tiny checkpoint.
 
 ### Speech LLM > Full-Duplex Dialogue Systems
 
@@ -983,6 +1001,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SIP-to-AI](https://github.com/aicc2025/sip-to-ai) - Pure-Python SIP/RTP bridge that streams G.711 telephony audio from FreeSWITCH, OpenSIPS or Asterisk to realtime speech-to-speech models including OpenAI Realtime, Deepgram Voice Agent, Gemini Live and xAI Grok Voice (Apache-2.0).
 - [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) - FreeSWITCH module that streams call audio to external WebSocket servers, with an open-source Community Edition and a separate commercial release adding full-duplex features such as barge-in (AGPL-3.0-only with FreeSWITCH linking exception).
 - [speech-swift](https://github.com/soniqo/speech-swift) - Swift and MLX Swift on-device audio toolkit for Apple Silicon, covering ASR, forced alignment, TTS, speech translation, speech-to-speech, enhancement and separation, VAD, and diarization.
+- [specspeech](https://github.com/yaya-sy/specspeech) - Speculative-decoding runtime for faster ASR and TTS inference with speech LLMs, including TensorRT drafter export and an OpenAI-compatible ASR endpoint.
 
 ### Speech LLM > Turn-taking & Ecosystem Components
 
@@ -1006,6 +1025,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Willow](https://github.com/HeyWillow/willow) - Apache-2.0 ESP-IDF firmware for ESP32-S3 voice assistants (S3-BOX-3 is the default board target) that streams audio to a self-hosted inference server for STT, LLM and TTS; the project positions itself as a local Echo/Google Home alternative.
 - [Wyoming Protocol](https://github.com/OHF-Voice/wyoming) - Open Home Foundation's Wyoming protocol: JSONL plus PCM audio over a peer-to-peer TCP link, used by Home Assistant to reach STT, TTS and wake-word services. It has no authentication or encryption by design and is meant for trusted networks.
 - [VoiceMode](https://github.com/mbailey/voicemode) - MIT MCP voice layer for Claude Code and other MCP clients, with optional fully local Whisper.cpp speech-to-text and Kokoro text-to-speech so it can run offline; distributed on PyPI as voice-mode.
+- [VoiceMem](https://github.com/xzf-thu/VoiceMem) - Streaming dual-brain memory layer with informational and emotional memory paths, WebSocket I/O examples, and fine-tuned model families for Qwen2.5-Omni, Qwen3-Omni, and Step-Audio2-Mini.
 
 ### Speech LLM > Resource Aggregations
 
@@ -1040,6 +1060,11 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **MS-HuBERT: Mitigating Pre-training and Inference Mismatch in Masked Language Modelling methods for learning Speech Representations** (2024), Yadav et al. [pdf](https://arxiv.org/abs/2406.05661) [code](https://huggingface.co/s3prl/MS-HuBERT) - Addresses the mismatch between masked pre-training and inference in HuBERT-style speech models and releases a checkpoint through S3PRL.
 - **Slamming: Training a Speech Language Model on One GPU in a Day** (2025), Maimon et al. [pdf](https://arxiv.org/abs/2502.15814) - Recipe for training a speech language model on a single academic GPU in 24 hours, covering initialization, architecture, synthetic data, and preference optimization (ACL 2025 Findings).
 - **AudioSphere: Towards Self-Supervised Spatial Audio Representation Models** (2026), Yuksel et al. [pdf](https://arxiv.org/abs/2611.09275) - Self-supervised multi-channel masked autoencoder for spatial audio representation learning, evaluated on spatial localization and downstream audio benchmarks (NeurIPS 2026).
+- **Fun-ASR Technical Report** (2025), An et al. [pdf](https://arxiv.org/abs/2509.12508) [code](https://github.com/QwenAudio/Fun-ASR) - LLM-based ASR system combining data scaling, large model capacity, and LLM integration to reduce hallucination and support multilingual recognition.
+- **QuarkAudio Technical Report** (2025), Liu et al. [pdf](https://arxiv.org/abs/2512.20151) [code](https://github.com/alibaba/unified-audio) - Decoder-only autoregressive framework aiming to unify audio processing and generation tasks across speech, music, and general audio events.
+- **UniTok-Audio: A Unified Audio Generation Framework via Generative Modeling on Discrete Codec Tokens** (2025), Liu et al. [pdf](https://arxiv.org/abs/2510.26372) - Unified audio generation framework built on discrete codec tokens, targeting improved audio quality and cross-task generalization.
+- **Unifying Speech Recognition, Synthesis and Conversion with Autoregressive Transformers** (2026), Cai et al. [pdf](https://arxiv.org/abs/2601.10770) [code](https://github.com/AutoArk/GPA) - Presents GPA, a unified autoregressive transformer for speech recognition, synthesis, and voice conversion.
+- **Massive Sound Embedding Benchmark (MSEB)** (2026), Heigold et al. [pdf](https://arxiv.org/abs/2602.07143) - Introduces a benchmark spanning transcription, classification, retrieval, reasoning, segmentation, clustering, reranking, and reconstruction to evaluate audio embeddings.
 
 </details>
 
@@ -1115,6 +1140,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization** (2025), Sun et al. [pdf](https://arxiv.org/abs/2504.02407) [code](https://github.com/FrontierLabs/F5R-TTS) - Applies Group Relative Policy Optimization to flow-matching TTS training.
 - **Irodori-TTS v5 Technical Report** (2026), Arata [pdf](https://arxiv.org/abs/2612.20156) [code](https://github.com/Aratako/Irodori-TTS) - Technical report for the open Japanese diffusion-transformer TTS model with voice design and style control.
 - **Cross-Lingual F5-TTS 2: A Simplified Framework for Language-Agnostic Voice Cloning** (2026), Liu et al. [pdf](https://arxiv.org/abs/2609.15184) - Simplified language-agnostic zero-shot voice-cloning framework extending F5-TTS.
+- **Scaling Rich Style-Prompted Text-to-Speech Datasets** (2025), Diwan et al. [pdf](https://arxiv.org/abs/2503.04713) [code](https://github.com/ajd12342/paraspeechcaps) - Introduces ParaSpeechCaps, a large-scale dataset with 59 intrinsic and situational style tags for style-prompted TTS; EMNLP 2025.
+- **Accelerating Autoregressive Speech Synthesis Inference With Speech Speculative Decoding** (2025), Lin et al. [pdf](https://arxiv.org/abs/2505.15380) - Proposes Speech Speculative Decoding with a lightweight draft model to accelerate autoregressive speech synthesis; INTERSPEECH 2025.
+- **Principled Coarse-Grained Acceptance for Speculative Decoding in Speech** (2025), Yanuka et al. [pdf](https://arxiv.org/abs/2511.13732) - Introduces Principled Coarse-Graining, verifying speculative tokens via acoustic similarity groups to improve acceptance rates for speech LLMs; ICASSP 2026.
 
 </details>
 
@@ -1213,6 +1241,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units** (2026), Poli et al. [pdf](https://www.isca-archive.org/interspeech_2026/poli26_interspeech.pdf) - Interspeech 2026 benchmark for unsupervised phoneme-inventory discovery from discrete speech units across six development and six test languages.
 - **Dual Data Scaling for Robust Two-Stage User-Defined Keyword Spotting** (2025), Ai et al. [pdf](https://arxiv.org/abs/2510.10740) [code](https://github.com/aizhiqi-work/MM-KWS) - Two-stage dual data-scaling framework for robust user-defined keyword spotting (ICASSP 2026).
 - **MM-KWS: Multi-modal Prompts for Multilingual User-defined Keyword Spotting** (2024), Ai et al. [pdf](https://www.isca-archive.org/interspeech_2024/ai24_interspeech.html) [code](https://github.com/aizhiqi-work/MM-KWS) - Multi-modal text and speech prompts for multilingual user-defined keyword spotting (Interspeech 2024).
+- **WorldSpeech: A Multilingual Speech Corpus from Around the World** (2026), Asonitis et al. [pdf](https://arxiv.org/abs/2605.09167) - Introduces a 65,072-hour multilingual speech corpus spanning 88 languages and 127 language-region variants for ASR.
+- **GigaSpeech 3: Scaling Multi-Dialect Arabic Speech Recognition with Weakly Labeled Data** (2026), Liu et al. [pdf](https://arxiv.org/abs/2611.02476) - Builds a 39,000-hour weakly labeled Arabic corpus and benchmarks five dialect groups for dialectal Arabic ASR.
 
 </details>
 
@@ -1308,6 +1338,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **DeFormer: Latent-Based Music Source Separation Beyond Four Stems** (2026), Tal and Adi [pdf](https://arxiv.org/abs/2612.27220) [code](https://github.com/facebookresearch/DeFormer) - Latent-based music source separation extending beyond four-stem targets.
 - **SubRoformer: Subband Time-Domain Representation for Music Source Separation** (2026), Wu et al. [pdf](https://arxiv.org/abs/2611.08130) [code](https://github.com/ArchiMickey/SubRoformer) - Subband time-domain Transformer representation for music source separation (submitted to IEEE/ACM TASLP).
 - **Your U-Net Dereverberation Model is Secretly an RIR Encoder** (2026), Khanagha and Gerkmann [pdf](https://arxiv.org/abs/2606.09557) - Shows NCSN++ U-Net dereverberation models encode room impulse response information usable for blind RIR estimation (Interspeech 2026).
+- **A Hybrid Discriminative and Generative System for Universal Speech Enhancement** (2026), Liu et al. [pdf](https://arxiv.org/abs/2601.19113) - Combines discriminative signal fidelity with generative reconstruction for universal speech enhancement across diverse distortions; ICASSP 2026.
 
 </details>
 
@@ -1400,6 +1431,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **SISER: Speaker-Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training** (2026), Choi et al. [pdf](https://arxiv.org/abs/2609.02941) - Speaker-invariant speech emotion recognition using entropy-based adversarial training (Interspeech 2026).
 - **Learning from Annotation Uncertainty: Entropy-Aware Curriculum for Speech Emotion Recognition** (2026), Omidi and Hansen [pdf](https://arxiv.org/abs/2606.27536) - Entropy-aware curriculum learning that models annotator disagreement for speech emotion recognition (Interspeech 2026).
 - **SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models** (2026), Wu et al. [pdf](https://arxiv.org/abs/2606.25990) - Benchmark evaluating emotional intelligence in socially aware spoken conversational models.
+- **Qwen-Audio-Jev: A Unified Interface for Audio Decisions** (2026), Chen et al. [pdf](https://arxiv.org/abs/2610.21614) [code](https://github.com/QwenAudio/Qwen-Audio-Jev) - Unified interface that answers structured audio-decision queries over one or two recordings in a single forward pass.
+- **Closing the Modality Reasoning Gap for Speech Large Language Models** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.05543) - Analyzes the speech-text modality reasoning gap in speech LLMs, linking it to representational drift across Transformer layers and long-chain reasoning behavior; ACL 2026 Main.
+- **VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction** (2026), Xie et al. [pdf](https://arxiv.org/abs/2608.26005) [code](https://github.com/xzf-thu/VoiceMem) - Introduces a streaming dual-brain memory architecture with informational and emotional memory components for real-time conversational interaction.
 
 </details>
 
