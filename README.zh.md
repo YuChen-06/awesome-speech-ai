@@ -53,6 +53,7 @@
 - [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - 在 LibriSpeech 960 小时上微调为英语 ASR 的 data2vec 音频模型，自监督目标为掩码隐层表征。
 - [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - 在 Hugging Face 发布的日语 HuBERT base 语音表征模型，权重为 Apache-2.0，需要接受访问条件。
 - [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - 微软在 Hugging Face 发布的 SpeechT5 TTS、ASR 与声音转换检查点（MIT）；原训练代码仓库已归档。
+- [AudioSphere](https://github.com/labhamlet/AudioSphere) - 用于空间音频表征学习的自监督多通道掩码自编码器，提供 Hugging Face 官方权重及 NeurIPS 2026 论文。
 
 ## 文本转语音 TTS
 
@@ -357,6 +358,7 @@
 - [pyannote/segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) - MIT 许可的 pyannote 分割检查点，任务标签覆盖说话人分割、说话人切换与重叠语音检测以及重分割；下载需申请访问。
 - [senko](https://github.com/narcotic-sh/senko) - MIT 许可的说话人分离流水线，内置 CAM++ 说话人嵌入与 pyannote segmentation 3.0，在 VoxConverse 上报告 13.5% DER（PyPI 0.2.2）。
 - [FASTDIAR](https://github.com/microsoft/fastdiar) - 微软的流式说话人分离器，采用置信度门控在线聚类，固定延迟 960 毫秒；v0.1.0 发布 2.4M、4.6M 与 10.4M 参数检查点（MIT）。
+- [speakrs](https://github.com/avencera/speakrs) - Rust 实现的说话人分离（diarization）库，提供命令行与 Python 绑定、RTTM 输出、ONNX 说话人模型，以及 CPU、CUDA 和 CoreML 后端。
 
 ### ASR > 说话人验证/识别
 
@@ -381,6 +383,7 @@
 - [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) - 可自托管的 WebSocket 流式转写服务，支持可选的说话人分段和翻译。
 - [Wyoming Faster Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper) - 通过 Wyoming 协议把 faster-whisper 语音转写提供给 Home Assistant 等客户端的服务端；v3.12.0 于 2026-12-08 发布（MIT）。
 - [punct_cap_seg_47_language](https://huggingface.co/1-800-BAD-CODE/punct_cap_seg_47_language) - 面向 47 种语言的标点恢复、大小写还原与句子边界检测 ONNX 模型，配套 punctuators 推理包（Apache-2.0）。
+- [Qwen3-ASR Rust](https://github.com/second-state/qwen3_asr_rs) - Qwen3-ASR 的 Rust 本地推理运行时，提供命令行工具和 OpenAI 兼容 HTTP 服务，可直接加载 0.6B 与 1.7B safetensors 模型权重。
 
 ### ASR > 强制对齐
 
@@ -394,6 +397,7 @@
 - [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) - 音素级发音评测工具，可在 CPU 上输出整体、准确度、流利度和韵律分数及错词反馈，可选接入 espeak-ng 与 Piper 组件（AGPL-3.0-or-later；0.1–0.4 版本仍为 MIT）。
 - [nyra forced aligner](https://github.com/nyrahealth/nyra-forced-aligner) - 面向 16 种语言的强制对齐器，可标注词及语气词、笑声、呼吸、咳嗽等发声事件的时间戳，支持长音频与可选降噪，可通过 pip 安装（代码 MIT；模型及输出采用非商业许可）。
 - [Bournemouth Forced Aligner (BFA)](https://github.com/speech-industry/bournemouth-forced-aligner) - 支持 82 种语言的神经强制对齐器，可输出 Praat TextGrid 或 JSON 格式的音素与词边界，内置神经 G2P 及用于呼吸、噪声和停顿的 VAD（代码 GPL-3.0；模型卡为 AGPL-3.0）。
+- [FuseAlign multilingual](https://github.com/Zyphra/fusealign-multilingual) - 多语言词级强制对齐工具，提供 PyTorch 与 ggml 实现、1 ms 输出网格和 presence head，并发布包含 v2 CJK 微调在内的模型权重。
 
 ### ASR > 语音翻译
 
@@ -404,6 +408,7 @@
 - [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) - NVIDIA NeMo FastConformer 语音识别与语音翻译模型，支持英语、德语、西班牙语和法语，模型卡给出 FLEURS 英→德翻译结果（权重 CC BY 4.0）。
 - [whisper_streaming](https://github.com/ufal/whisper_streaming) - 基于 LocalAgreement 策略的实时 Whisper 流水线，可从麦克风或文件进行流式转写与语音翻译，附演示服务与命令行工具。
 - [Sokuji](https://github.com/kizuna-ai-lab/sokuji) - AGPL-3.0 的双向实时语音翻译应用，提供桌面端与 Chrome/Edge 扩展，可通过 WebAssembly 与 WebGPU 在本机完成 ASR、翻译和 TTS（v0.56.0，2026-12-12）。
+- [DuraS2ST](https://github.com/Mia11939/DuraS2ST) - 端到端语音到语音翻译框架，提供训练代码与 Hugging Face 权重，并配套 CC-BY-NC-4.0 许可的 DuraSet-440K 语料库。
 
 ### ASR > 训练与配方
 
@@ -498,6 +503,9 @@
 - [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) - 随 2021 年音频去削波综述（arXiv:2007.07663）发布的 MATLAB 工具箱，包含多种去削波算法实现与示例音频，并附带 crossfading 变体与分析型社会稀疏去削波器（GPL-3.0）。
 - [TIGER](https://github.com/JusperLee/TIGER) - 时频交错语音分离网络，提供少于 100 万参数的变体，附 MIT 代码、Apache-2.0 检查点与 Apache-2.0 的 EchoSet 混响双说话人语料（2026-04-20）。
 - [LavaSR](https://github.com/ysharma3501/LavaSR) - 轻量级 Vocos 语音增强与带宽扩展模型，面向低质量音频，支持 8 kHz 至 48 kHz 输入。
+- [VoxLock](https://github.com/arbazsiddiqui/voxlock) - 语音分离模型，可从嘈杂或多人重叠语音中提取主叫说话人语音，支持流式与离线推理并提供 ONNX 导出。
+- [HarmoChrono](https://github.com/vovanphuc/HarmoChrono) - 面向浏览器与 Python 的音频处理工具箱，支持语音清理、人声与伴奏分离及对话目标说话人保留，并提供 Chrome 扩展、WebGPU/WebAssembly 演示和 LiveKit 集成。
+- [PASE](https://github.com/cisco-open/pase) - PASE 与 StuPASE 生成式语音增强的官方研究代码，结合 WavLM 语音学特征与双流声码器以降低生成幻觉。
 
 ### 音频增强 > 评测指标与基准
 
@@ -533,6 +541,7 @@
 - [Neural-Speech-Dereverberation](https://github.com/DiegoLeon96/Neural-Speech-Dereverberation) - 语音去混响模型集合。
 - [NARA-WPE](https://github.com/fgnt/nara_wpe) - 基于加权预测误差（WPE）的语音去混响工具，支持在线和离线处理。
 - [NBSS / SpatialNet](https://github.com/Audio-WestlakeU/NBSS) - NBC/NBC2 与 SpatialNet 官方实现，用于多声道联合语音分离、降噪与去混响，包含 SMS-WSJ-Plus 房间冲激响应生成与训练脚本。
+- [VINP](https://github.com/Audio-WestlakeU/VINP) - 基于变分贝叶斯推断与神经语音先验的语音去混响及盲房间冲激响应识别官方实现，仓库内附带 TCNSAS 与 oSpatialNet 预训练检查点。
 
 ## 语音情感识别
 
@@ -548,6 +557,7 @@
 - [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) - 情感语音数据集（ESD），包含 10 位中文与 10 位英文说话人的 350 条平行语句、五种情感，面向情感音色转换与 TTS；需签署研究许可后获取。
 - [nkululeko](https://github.com/felixbur/nkululeko) - 面向说话人属性（如情感识别）的实验框架，把特征提取、模型训练与报告生成（含 emoDB 等语料的混淆矩阵）封装在高层次接口后，配套 JOSS 论文与在线文档（MIT）。
 - [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) - audEERING 打包的柏林情感语音数据库 v2.0.0：10 名演员、七类情感的德语情感语音，元数据以 CC0-1.0 发布（与原始数据库发布物不同）。
+- [EMO-SUPERB](https://github.com/ag027592/EMO-SUPERB) - 可复现的语音情感识别基准，对六个数据集提供标准化且避免数据泄漏的划分，并评估 15 个自监督语音模型。
 
 ## 音频工程与开发工具
 
@@ -743,6 +753,9 @@
 - [TAGARELA](https://huggingface.co/datasets/freds0/TAGARELA) - 葡萄牙语播客语音数据集，包含 8,972 小时巴西葡萄牙语与欧洲葡萄牙语音频，并提供 ASR 子集和干净 TTS 子集。
 - [AffectSpeech](https://github.com/jeremychee4/AffectSpeech) - 英语情感语音数据集，包含 253,799 条语音和 152 万条细粒度文本描述，用于语音情感描述生成与情感 TTS。
 - [OMPAL Corpus](https://github.com/phantomhsieh/OMPAL-corpus) - 普通话发音评测语料库，包含 49 名说话人的 1,850 条语音（82 条母语者、1,768 条法语母语学习者录音），附专家词级准确度、流利度与韵律标注（CC BY 4.0）。
+- [Granary-v2](https://huggingface.co/datasets/nvidia/Granary-v2) - 仅发布清单文件的语音数据集，覆盖 48 种语言、16 个来源语料的约 41.99 万小时标注数据，提供规范化转写、ITN、字幕、语码转换文本、语音问答与翻译等六类文本目标。
+- [CVSS-X](https://huggingface.co/datasets/lgris/CVSS-X) - 涵盖 28 种语言、总时长超过 16,000 小时的合成语音到语音翻译数据集，采用 CC-BY-NC-4.0 许可面向非商业研究发布。
+- [EmoTa](https://huggingface.co/datasets/aaivu-labs/EmoTa) - 泰米尔语情感语音语料库，包含 22 名说话人的 936 条语音及 9 类情感和 19 个语义标签，需接受学术/商业许可后通过 gated access 获取。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -930,6 +943,7 @@
 - [rvoip](https://github.com/eisenzopf/rvoip) - Rust 通信与语音 AI 库，在统一呼叫模型中整合 SIP、RTP、WebRTC、QUIC/WebTransport 与 WebSocket 媒体，无需另装 SIP 代理或媒体服务器（MIT）。
 - [SIP-to-AI](https://github.com/aicc2025/sip-to-ai) - 纯 Python SIP/RTP 桥接器，将 FreeSWITCH、OpenSIPS 或 Asterisk 的 G.711 电话音频流式转发至 OpenAI Realtime、Deepgram Voice Agent、Gemini Live 与 xAI Grok Voice 等实时语音模型（Apache-2.0）。
 - [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) - FreeSWITCH 模块，可将通话音频流式发送至外部 WebSocket 服务器；开源 Community Edition 与另行发布的商业版区分，后者增加打断等全双工功能（AGPL-3.0-only，附 FreeSWITCH 链接例外）。
+- [speech-swift](https://github.com/soniqo/speech-swift) - 面向 Apple Silicon 端侧推理的 Swift 与 MLX Swift 语音工具包，覆盖 ASR、强制对齐、TTS、语音翻译、语音到语音、语音增强与分离、VAD 及说话人分离。
 
 ### 语音大模型 > 回合管理与生态组件
 
@@ -985,6 +999,8 @@
 - **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - 将对比学习与掩码语言建模结合，预训练用于 ASR 的语音表征。
 - **wav2vec: Unsupervised Pre-training for Speech Recognition** (2019), Schneider et al. [pdf](https://arxiv.org/abs/1904.05862) - 最早的 wav2vec 论文，通过对比预测未来音频采样学习语音表示并微调用于 ASR，奠定了后续 wav2vec 2.0 的自监督路线。
 - **MS-HuBERT: Mitigating Pre-training and Inference Mismatch in Masked Language Modelling methods for learning Speech Representations** (2024), Yadav et al. [pdf](https://arxiv.org/abs/2406.05661) [code](https://huggingface.co/s3prl/MS-HuBERT) - 针对 HuBERT 类语音模型预训练与推理目标不一致的问题，并通过 S3PRL 发布检查点。
+- **Slamming: Training a Speech Language Model on One GPU in a Day** (2025), Maimon et al. [pdf](https://arxiv.org/abs/2502.15814) - 在单张学术 GPU 上于 24 小时内训练语音语言模型的配方，涵盖初始化、架构、合成数据与偏好优化（ACL 2025 Findings）。
+- **AudioSphere: Towards Self-Supervised Spatial Audio Representation Models** (2026), Yuksel et al. [pdf](https://arxiv.org/abs/2611.09275) - 面向空间音频表征学习的自监督多通道掩码自编码器，在空间定位与下游音频基准上评估（NeurIPS 2026）。
 
 </details>
 
@@ -1144,6 +1160,9 @@
 - **Noise-Robust Forced Alignment for Spontaneous Speech** (2026), Wagner and Zusag [pdf](https://arxiv.org/abs/2610.22583) [code](https://github.com/nyrahealth/nyra-forced-aligner) - 使用上采样 WavLM 特征与语气词、笑声、不流畅现象等显式音素单元，重新审视 GMM-HMM 强制对齐在自发语音上的表现。
 - **SHAMS: An Audio-Grounded Pronunciation Benchmark for Levantine Arabic** (2026), Sapirstein et al. [pdf](https://arxiv.org/abs/2610.01427) [project](https://shams-nlp.github.io/) - 包含 1,300 条黎凡特阿拉伯语语音、覆盖五种变体的音频驱动发音评测基准；据 arXiv 注释被 ArabicNLP 2026 接收。
 - **OMPAL: Bridging Speech and Learning with an Open-Source Mandarin Pronunciation Assessment Corpus for Global Learners** (2025), Hsieh et al. [pdf](https://www.isca-archive.org/interspeech_2025/hsieh25b_interspeech.html) - 介绍面向母语者与法语母语学习者的 OMPAL 普通话发音评测语料库；Interspeech 2025 论文。
+- **FuseAlign: Forced Alignment in the Wild** (2026), Vaidya et al. [pdf](https://arxiv.org/abs/2609.33650) - 多语言词级强制对齐器，采用 1 ms 输出网格与 presence head，并在 TIMIT、Buckeye、AMI 及多语言基准上评估（预印本，审稿中）。
+- **Nemotron 3 Diarization: Advancing the Accuracy-Efficiency Frontier in Streaming Speaker Diarization** (2026), Medennikov et al. [pdf](https://arxiv.org/abs/2611.12246) - 流式 Sortformer 扩展，将说话人跟踪扩展到八人并支持可配置延迟，改善准确率与计算量的权衡（预印本，已投稿 ICASSP 2027）。
+- **Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization** (2026), Jung et al. [pdf](https://arxiv.org/abs/2611.37193) - 揭示自条件端到端说话人分离中的层级置换不一致问题，提出 Group-Wise PIT 与连续推理变体以稳定说话人跟踪（Interspeech 2026）。
 
 </details>
 
@@ -1172,6 +1191,7 @@
 - **SimulEval: An Evaluation Toolkit for Simultaneous Translation** (2020), Ma et al. [pdf](https://arxiv.org/abs/2007.16193) [code](https://github.com/facebookresearch/SimulEval) - 用平均时延（AL）、连续平均时延（CA）和平均比例（AP）等指标统一同传评测，通过模拟流式 agent 同时覆盖文本与语音同传。
 - **Simulstream: Open-Source Toolkit for Evaluation and Demonstration of Streaming Speech-to-Text Translation Systems** (2026), Gaido et al. [pdf](https://arxiv.org/abs/2512.17648) [code](https://github.com/hlt-mt/simulstream) - 面向流式语音翻译的开源框架，可在长音频上评测增量解码与重译解码，记录质量与时延，并提供可实时对比的网页演示。
 - **Ouvia: A User-centered Framework for Measuring Usability of Speech Translation in Real-World Communication Scenarios** (2026), Attanasio et al. [pdf](https://aclanthology.org/2026.emnlp-main.2667.pdf) [code](https://github.com/g8a9/ouvia) - 面向真实场景语音翻译可用性的以用户为中心评测框架，基于四个语音翻译系统收集的 1,750 余次英译葡医疗与日常交互；发表于 EMNLP 2026 主会。
+- **S2SCORE: A Textless Unified Evaluation Metric for Speech-to-Speech Translation Systems** (2026), Arya et al. [pdf](https://arxiv.org/abs/2611.29557) - 无文本的多任务评价指标，在人工校准框架中联合评估语音到语音翻译的语义充分性、说话人相似度与声学自然度（SLT 2026）。
 
 
 </details>
@@ -1228,6 +1248,9 @@
 - **UniPASE: A Generative Model for Universal Speech Enhancement with High Fidelity and Low Hallucinations** (2026), Rong et al. [pdf](https://arxiv.org/abs/2604.14606) [code](https://github.com/xiaobin-rong/unipase) - 将低幻觉 PASE 扩展为跨采样率的通用语音增强模型：以 DeWavLM-Omni 提纯音素表征，经适配器、16 kHz 神经声码器和 48 kHz PostNet 重建高保真波形；IEEE TASLP 2026。
 - **OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement** (2026), Hu et al. [pdf](https://arxiv.org/abs/2603.20638) [code](https://github.com/ASLP-lab/OmniCodec) - 解耦语义与声学信息，实现低帧率通用音频编码与重建。
 - **Fast and Flexible Audio Bandwidth Extension via Vocos** (2026), Sharma [pdf](https://arxiv.org/abs/2603.07285) [code](https://github.com/ysharma3501/LavaSR) - 提出基于 Vocos 的带宽扩展模型，从低采样率音频重建高频语音内容。
+- **DPDFNet: Boosting DeepFilterNet2 via Dual-Path RNN** (2025), Rika et al. [pdf](https://arxiv.org/abs/2512.16420) - 因果单通道语音增强模型，在 DeepFilterNet2 基础上加入双路径 RNN 模块、抗过度衰减损失与 always-on 微调（Speech Communication）。
+- **LMPAN: A Lightweight Multi-Path Alignment Network for Joint Full-Duplex Acoustic Echo Cancellation and Noise Suppression** (2026), Liu et al. [pdf](https://arxiv.org/abs/2607.02062) - 面向端侧的轻量网络，通过注意力融合对齐参考信号、线性 AEC 与麦克风信号，联合完成回声消除和噪声抑制（Interspeech 2026）。
+- **E2E-AEC: Implementing an end-to-end neural network learning approach for acoustic echo cancellation** (2026), Jiang et al. [pdf](https://arxiv.org/abs/2601.16774) - 无需独立线性 AEC 或时延估计阶段的端到端流式神经回声消除，采用渐进式学习并由预训练线性 AEC 模型初始化（ICASSP 2026）。
 
 
 </details>
@@ -1314,6 +1337,8 @@
 - **Towards Fine-Grained Multi-Dimensional Speech Understanding: Data Pipeline, Benchmark, and Model** (2026), Li et al. [pdf](https://arxiv.org/abs/2605.12036) [code](https://github.com/ASLP-lab/FMSU-Bench) - 提出多维语音标注管线、FMSU-Bench 评测基准与基于 Qwen3-Omni 的 FM-Speech 模型。
 - **Kezek: Splitting Mono Two-Person Conversations into Per-Speaker Tracks for Full-Duplex Dialogue Data** (2026), Karl and Karl [pdf](https://arxiv.org/abs/2611.16933) [code](https://github.com/Manifestro/kezek) - 将双人单声道录音拆分为逐说话人音轨，保留原始时序、重叠语音与简短反馈词，用于全双工对话数据。
 - **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** (2026), Choi et al. [pdf](https://arxiv.org/abs/2612.29415) [code](https://github.com/jungwon-choi/DuplexKV) - 分析全双工语音模型的 KV 缓存增长，并研究内容与角色感知的淘汰策略以降低持续双向音频中的内存增长；据 arXiv 注释被 ICLR 2027 接收。
+- **EMO-SUPERB: An In-depth Look at Speech Emotion Recognition** (2024), Wu et al. [pdf](https://arxiv.org/abs/2402.13018) - 可复现的语音情感识别基准，覆盖六个数据集与 15 个自监督语音模型，并提供标准化且避免数据泄漏的评测划分（IEEE SLT 2024）。
+- **DualSpeechLM: Towards Unified Speech Understanding and Generation via Dual Speech Token Modeling with Large Language Models** (2025), Wang et al. [pdf](https://arxiv.org/abs/2508.08961) - 基于文本大语言模型与双语音 token 建模的统一语音理解与生成模型（AAAI 2026）。
 
 </details>
 
