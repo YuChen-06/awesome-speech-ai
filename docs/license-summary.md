@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **819 entries**, with **1682** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **819 entries**, with **1686** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -77,13 +77,13 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Audio8 TTS Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) | MIT | MIT | CC-BY-NC-4.0 † | — |
 | [VoiceCraft](https://github.com/jasonppy/VoiceCraft) | CC-BY-NC-SA-4.0 † | Coqui Public Model License 1.0.0; HF card tag CC-BY-NC-SA-4.0 † | Not reviewed | — |
-| [IndicF5](https://github.com/AI4Bharat/IndicF5) | Unclear | MIT | Not reviewed | Hugging Face gated access (automatic approval); accept repository conditions † |
+| [IndicF5](https://github.com/AI4Bharat/IndicF5) | Unclear | MIT | Unclear | Hugging Face gated access (automatic approval); accept repository conditions † |
 | [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | Apache-2.0 | Apache-2.0 (model card) | Unclear | — |
 | [Confucius4-TTS](https://github.com/netease-youdao/Confucius4-TTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [VoxMel](https://github.com/VoxDance-Lab/VoxMel) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [BlueMagpie-TTS](https://github.com/OpenFormosa/BlueMagpie-TTS) | Apache-2.0 | V1 model weights, configuration and tokenizer files: Apache-2.0; Bundled speaker vectors and speech synthesized from them: Non-commercial research use only † | Not reviewed | — |
 | [VoiceTuT-TTS](https://github.com/MohammedAly22/VoiceTuT-TTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [F5-TTS](https://github.com/SWivid/F5-TTS) | MIT | CC-BY-NC-4.0 † | Not reviewed | — |
+| [F5-TTS](https://github.com/SWivid/F5-TTS) | MIT | CC-BY-NC-4.0 † | Mixed training-data terms; Emilia is CC-BY-NC-4.0 and WenetSpeech4TTS is CC-BY-4.0; additional datasets are separately licensed † | — |
 | [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) | MIT | Unclear | Not reviewed | — |
 | [Grad-TTS](https://github.com/WelkinYang/GradTTS) | WelkinYang/GradTTS unofficial PyTorch implementation: MIT; Official huawei-noah Grad-TTS implementation under Speech-Backbones: MIT-style Huawei license | Unclear | Not reviewed | — |
 | [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) | Apache-2.0 | Unclear | Not reviewed | — |
@@ -190,7 +190,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Apache-2.0 | faster-whisper MIT; Silero VAD MIT | Not reviewed | — |
 | [WhisperLive](https://github.com/collabora/WhisperLive) | MIT | Not reviewed | Not reviewed | — |
 | [Voxtral Mini 4B Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | Not reviewed | Apache-2.0 | Not reviewed | — |
-| [Hikari](https://github.com/sbintuitions/hikari) | MIT | Not reviewed | Not reviewed | — |
+| [Hikari](https://github.com/sbintuitions/hikari) | MIT | MIT | Not reviewed | — |
 | [sys2txt](https://github.com/Joe-Heffer/sys2txt) | MIT | Not reviewed | Not reviewed | — |
 | [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) | Not reviewed | OpenMDW-1.1 | Not reviewed | — |
 | [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
@@ -200,10 +200,10 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Apache-2.0 | sherpa-onnx Zipformer English GigaSpeech 2023-12-12 checkpoint: Apache-2.0; sherpa-onnx Zipformer Korean 2024-06-24 checkpoint: Apache-2.0; sherpa-onnx streaming Zipformer multilingual zh-Hans 2023-12-12 checkpoint: Apache-2.0; Other sherpa-onnx and converted model artifacts: Unclear | Not reviewed | — |
 | [sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Moonshine](https://github.com/moonshine-ai/moonshine) | MIT | Streaming speech-to-text and English speech-to-text; other STT weights except the listed legacy releases: MIT; Enumerated legacy non-streaming non-English checkpoints, including legacy Mandarin Tiny/Base: Moonshine Community License † | Not reviewed | — |
-| [speech.cpp](https://github.com/nyosegawa/speech.cpp) | MIT | Unclear | Not reviewed | — |
+| [speech.cpp](https://github.com/nyosegawa/speech.cpp) | MIT | Mixed upstream model licenses: permissive terms (Apache-2.0, MIT, CC-BY-4.0, OpenMDW-1.1) plus restricted terms (Fish Audio Community License 1.0, Gemma Terms of Use, Irodori ethical-use conditions) † | Not reviewed | — |
 | [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
 | [Handy](https://github.com/cjpais/Handy) | MIT | NVIDIA Open Model License † | Not reviewed | — |
-| [FluidAudio](https://github.com/FluidInference/FluidAudio) | Apache-2.0 | Not reviewed | Not reviewed | — |
+| [FluidAudio](https://github.com/FluidInference/FluidAudio) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Google AI Edge Gallery / LiteRT Speech](https://github.com/google-ai-edge/gallery) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Myna](https://github.com/canonical/myna) | AGPL-3.0-or-later † | Not reviewed | Not reviewed | — |
 | [Transcriptor](https://github.com/shimadachi/transcriptor) | MIT | Not reviewed | Not reviewed | — |
@@ -729,8 +729,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) | Apache-2.0 | Apache-2.0 | StepEval-Audio-Toolcall benchmark deposit: Apache-2.0; StepEval-Audio-Paralinguistic benchmark deposit: Unclear | — |
 | [VocalNet](https://github.com/SJTU-OmniAgent/VocalNet) | Apache-2.0 | Apache-2.0 | Apache-2.0 | — |
 | [LLaSO](https://github.com/EIT-NLP/LLaSO) | Apache-2.0 | Apache-2.0 | CC-BY-NC-4.0 † | — |
-| [Freeze-Omni](https://github.com/VITA-MLLM/Freeze-Omni) | Unclear | Apache-2.0 card label subject to publisher Acceptable Use Policy † | Unclear | — |
-| [MooER](https://github.com/MooreThreads/MooER) | MIT | mtspeech MooER-MTL-5K and MooER-MTL-80K exact publisher model cards: MIT; ModelScope MooER-omni-v1, MooER-S2ST-v1 and 5K-1.5B variants: Unclear | Unclear | — |
+| [Freeze-Omni](https://github.com/VITA-MLLM/Freeze-Omni) | Tencent Freeze-Omni License: academic, research and education use only; no commercial or production use † | Tencent Freeze-Omni License: academic, research and education use only; no commercial or production use † | Unclear | — |
+| [MooER](https://github.com/MooreThreads/MooER) | MIT | mtspeech MooER-MTL-5K and MooER-MTL-80K exact publisher model cards: MIT; ModelScope MooER-omni-v1, MooER-S2ST-v1 and 5K-1.5B variants: Apache-2.0 (MooER-omni-v1, MooER-S2ST-v1); MIT (MooER-MTL-5K-1.5B) | Unclear | — |
 | [ESPnet-SpeechLM](https://github.com/espnet/espnet/tree/master/egs2/TEMPLATE/speechlm1) | Apache-2.0 | espnet/speechlm_tts_ls_giga_mlsen_amuse_speech_multiscale deposit: CC-BY-4.0; ESPnet Bagpiper base checkpoint: Unclear | Unclear | — |
 | [TADA](https://github.com/humeai/tada) | MIT | TADA-1B and TADA-3B-ML model deposits: Llama 3.2 Community License Agreement †; TADA codec checkpoint: MIT | Unclear | User must request access and accept the corresponding base model terms † |
 | [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
