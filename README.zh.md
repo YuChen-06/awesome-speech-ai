@@ -99,7 +99,7 @@
 - [AuK](https://github.com/Tencent-Hunyuan/AuK) - 统一的 1.5B 语音生成与编辑模型，支持零样本合成、指令编辑、语音增强和音源分离，并发布 4 步蒸馏的 AuK-Flash 变体。
 - [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) - 超紧凑零样本声音克隆 TTS，采用 886M 参数、每 token 激活 100M 的潜在 MoE 主干，配合 15 Hz 帧率、44.1 kHz 的 ZAC-1 音频编解码器，支持 43 种语言，面向手机、笔记本和浏览器实时推理。代码采用 MIT，权重采用 Apache-2.0。
 - [Ming-3.0-TTS](https://github.com/inclusionAI/Ming-3.0-tts) - 开源多语言 TTS，支持自由形式的副语言控制；提供 0.5B 稠密模型和基于 Ling V3 的 MoE 模型。
-- [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) - 完全开放的英文 TTS 模型系列（0.3B 与 1B），基于 510.1K 小时筛选语音训练，同时发布训练池和评测数据。
+- [Raon-OpenTTS](https://github.com/krafton-ai/Raon-OpenTTS) - 英文 TTS 模型系列（0.3B 与 1B），基于 510.1K 小时筛选语音训练，同时发布训练池和评测数据；权重采用 CC-BY-NC-4.0，数据各组件许可不一。
 
 ### TTS > 零样本/少样本
 
@@ -488,7 +488,7 @@
 - [Spleeter](https://github.com/deezer/spleeter) - 经典源分离工具（2/4/5 stems；依赖偏旧，作为可选项）。
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - 多模型 stem 分离 CLI/库（UVR 模型生态聚合，便于工程集成）。
 - [Music Source Separation Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - 音乐源分离通用训练代码，可切换 MDX23C、Demucs4HT、BS-RoFormer、Mel-Band RoFormer 等架构，并维护预训练检查点清单。
-- [AudioSep](https://github.com/Audio-AGI/AudioSep) - 基于语言查询的音源分离模型，通过自然语言描述和联合音频-文本嵌入从混合音频中分离任意声音事件。仓库代码为 MIT；自托管检查点未注明独立许可。
+- [AudioSep](https://github.com/Audio-AGI/AudioSep) - 基于语言查询的音源分离模型，通过自然语言描述和联合音频-文本嵌入从混合音频中分离任意声音事件。仓库代码及托管检查点的项目自有 Hugging Face Space 均为 MIT 许可。
 
 ### 音频增强 > 语音增强/超分
 

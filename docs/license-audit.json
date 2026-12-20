@@ -6539,7 +6539,7 @@
     },
     {
       "url": "https://github.com/index-tts/index-tts",
-      "checkedOn": "2026-12-19",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -6583,14 +6583,14 @@
         },
         {
           "kind": "weights",
-          "status": "unclear",
-          "scope": "Earlier IndexTTS checkpoint deposits",
-          "terms": null,
+          "status": "declared",
+          "scope": "Official Index-TTS and IndexTTS-1.5 Hugging Face deposits",
+          "terms": "Apache-2.0",
           "sources": [
-            "https://huggingface.co/IndexTeam/IndexTTS-2/raw/main/README.md",
-            "https://github.com/index-tts/index-tts/blob/main/LICENSE"
+            "https://huggingface.co/IndexTeam/Index-TTS/raw/main/README.md",
+            "https://huggingface.co/IndexTeam/IndexTTS-1.5/raw/main/README.md"
           ],
-          "note": "The agreement and card do not clearly cover every earlier version."
+          "note": "Both official model cards declare Apache-2.0 for these earlier deposits; IndexTTS-2 and IndexTTS-2.5 use separate Bilibili model agreement terms recorded above."
         }
       ]
     },
@@ -8766,7 +8766,7 @@
     },
     {
       "url": "https://github.com/neuphonic/neutts",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -9062,7 +9062,7 @@
     },
     {
       "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -11209,7 +11209,7 @@
     },
     {
       "url": "https://github.com/ddlBoJack/emotion2vec",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -18871,7 +18871,7 @@
     },
     {
       "url": "https://github.com/TEN-framework/ten-turn-detection",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -19319,16 +19319,18 @@
     },
     {
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "checkedOn": "2026-12-09",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
-          "status": "unclear",
+          "status": "declared",
           "scope": "Custom model files in the model repository",
-          "terms": null,
+          "terms": "Apache-2.0",
           "sources": [
-            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-          ]
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md",
+            "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main"
+          ],
+          "note": "Model card states the model is governed by Apache-2.0. The repository contains no standalone Python source; its template, configuration and test fixtures are part of the model release."
         },
         {
           "kind": "weights",
@@ -21253,7 +21255,7 @@
     },
     {
       "url": "https://github.com/OpenMOSS/MOSS-Audio",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -23567,7 +23569,7 @@
     },
     {
       "url": "https://github.com/pnnbao97/VieNeu-TTS",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -26299,7 +26301,7 @@
     },
     {
       "url": "https://github.com/Audio-AGI/AudioSep",
-      "checkedOn": "2026-12-19",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -26313,14 +26315,14 @@
         },
         {
           "kind": "weights",
-          "status": "unclear",
+          "status": "declared",
           "scope": "Official AudioSep checkpoint in the project Hugging Face Space",
-          "terms": null,
+          "terms": "MIT",
           "sources": [
-            "https://huggingface.co/spaces/Audio-AGI/AudioSep/tree/main/checkpoint",
-            "https://github.com/Audio-AGI/AudioSep"
+            "https://huggingface.co/spaces/Audio-AGI/AudioSep/blob/main/LICENSE",
+            "https://huggingface.co/spaces/Audio-AGI/AudioSep/tree/main/checkpoint"
           ],
-          "note": "No separate licence is attached to the checkpoint; the Space app licence does not clearly establish weight terms. Third-party nielsr/audiosep-demo is not this release."
+          "note": "The official checkpoint is distributed inside the project-owned Hugging Face Space repository, whose root LICENSE is MIT; no separate checkpoint restriction is posted. Third-party demo Spaces are not covered."
         },
         {
           "kind": "data",
@@ -26862,7 +26864,7 @@
     },
     {
       "url": "https://github.com/krafton-ai/Raon-OpenTTS",
-      "checkedOn": "2026-12-19",
+      "checkedOn": "2026-12-20",
       "artifacts": [
         {
           "kind": "code",
@@ -26886,14 +26888,14 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "Raon-OpenTTS-Pool training data pool",
-          "terms": null,
+          "terms": "Mixed per-dataset licenses (CC-BY-4.0, CC-BY-NC-4.0, CC0, public domain, and Kensho User Agreement)",
           "sources": [
             "https://huggingface.co/datasets/KRAFTON/Raon-OpenTTS-Pool/blob/main/README.md",
             "https://huggingface.co/api/datasets/KRAFTON/Raon-OpenTTS-Pool"
           ],
-          "note": "HF metadata reports license other / mixed-per-dataset, while the card lists component terms including CC BY, CC BY-NC, CC BY-NC-ND, CC0/public-domain and UA sources; no uniform pool license is inferred."
+          "note": "The hosted pool mixes components with distinct terms: Emilia-YODAS2 is CC-BY-NC-4.0 and SPGISpeech2-Cut carries the Kensho User Agreement; the remaining included components are CC-BY-4.0, CC0, or public domain. Non-redistributable GigaSpeech and SPGISpeech are not included in the deposit."
         },
         {
           "kind": "data",
