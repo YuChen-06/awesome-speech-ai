@@ -2250,7 +2250,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/canary-1b-v2",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -2270,10 +2270,14 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Training datasets and terms not reviewed",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md",
+            "https://huggingface.co/datasets/nvidia/Granary/blob/0fe23a860e3570b111e79a05ebeefc53822161e2/README.md"
+          ],
+          "note": "The card identifies Granary and in-house NeMo ASR Set 3.0 data (including YTC, MOSEL, and YODAS). Granary declares CC-BY-4.0, but complete combined and in-house data terms are not publicly established."
         }
       ]
     },
@@ -2337,7 +2341,7 @@
     },
     {
       "url": "https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -2357,10 +2361,15 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "restricted",
           "scope": "Training datasets and terms not reviewed",
-          "terms": null,
-          "sources": []
+          "terms": "Mixed training-data terms including LDC-licensed Switchboard and TIMIT corpora",
+          "sources": [
+            "https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus/blob/e69efe37f97b6283c61f5a8dadda2b3eb67765d6/README.md",
+            "https://catalog.ldc.upenn.edu/LDC97S62",
+            "https://catalog.ldc.upenn.edu/LDC93S1"
+          ],
+          "note": "The card describes the 4.1-2B training mixture plus SAA from Multilingual LibriSpeech and timestamp data from LibriSpeech, MLS, Common Voice, VoxPopuli, AMI-IHM, Switchboard, TIMIT, and YODAS. LDC Switchboard/TIMIT terms and other per-corpus terms apply."
         }
       ]
     },
@@ -3515,7 +3524,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -3541,16 +3550,20 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Other training and evaluation data terms",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md",
+            "https://huggingface.co/datasets/nvidia/Granary/blob/0fe23a860e3570b111e79a05ebeefc53822161e2/README.md"
+          ],
+          "note": "The card lists Granary and in-house NeMo ASR Set 3.0 data (including YTC, MOSEL, and YODAS). Granary declares CC-BY-4.0, but complete combined and in-house data terms are not publicly established."
         }
       ]
     },
     {
       "url": "https://huggingface.co/espnet/owsm_ctc_v4_1B",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -3576,10 +3589,14 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Other training and evaluation data terms",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/espnet/owsm_ctc_v4_1B/blob/6075bf3d42e6037d1ef7abd7c5558ade886e6eaa/README.md",
+            "https://huggingface.co/datasets/espnet/yodas_owsmv4/blob/3bc62fd77f22f5bc2f116c6c21bcb12d5b85ab07/README.md"
+          ],
+          "note": "The card describes 320k hours of public audio and links the curated OWSM v4 dataset card, which declares CC-BY-3.0; underlying source corpora retain separate terms, so a complete training-data license is not established."
         }
       ]
     },
@@ -5383,7 +5400,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -5405,10 +5422,15 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "restricted",
           "scope": "Separate training and evaluation data not audited",
-          "terms": null,
-          "sources": []
+          "terms": "Mixed training-data terms including LDC-licensed Fisher, NIST SRE, and DIHARD corpora",
+          "sources": [
+            "https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2/blob/84edd514b8ef68004c10086918cd62f2148cbd59/README.md",
+            "https://catalog.ldc.upenn.edu/LDC2004T19",
+            "https://catalog.ldc.upenn.edu/LDC97S62"
+          ],
+          "note": "The card lists Fisher English, AMI, VoxConverse, ICSI, AISHELL-4, DIHARD, NIST SRE, DiPCo, AliMeeting, and LibriSpeech. The mix includes LDC-licensed corpora and is not governed by one dataset license."
         }
       ]
     },
@@ -6451,7 +6473,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/magpie_tts_multilingual_357m",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -6473,10 +6495,14 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "restricted",
           "scope": "Training corpora and independent dataset terms not reviewed",
-          "terms": null,
-          "sources": []
+          "terms": "Mixed dataset terms: CC-BY-4.0, CC0-1.0, CC-BY-SA-3.0 plus internal and DataOceanAI corpora",
+          "sources": [
+            "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/blob/446bff55e1fe3d3aa29c771574e7d2b0fa322990/README.md",
+            "https://huggingface.co/datasets/MBZUAI/ClArTTS/blob/2f6e820abba8b5168b346c43479a324d8d37e35a/README.md"
+          ],
+          "note": "The card lists DataOceanAI and internal data alongside ClArTTS, Arabic Speech Corpus, Emilia-YODAS, GLOBE_V2, HiFiTTS-2, Kathbath, Japanese Anime Speech, Emilia, Portuguese character data, InfoRe1, and other corpora whose metadata varies by source; no single dataset license applies."
         }
       ]
     },
@@ -7314,7 +7340,7 @@
     },
     {
       "url": "https://huggingface.co/cloud0day3/antalia-mini",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -7342,9 +7368,9 @@
           "scope": "Antalia-2 Mini training data",
           "terms": null,
           "sources": [
-            "https://huggingface.co/cloud0day3/antalia-mini#license"
+            "https://huggingface.co/cloud0day3/antalia-mini/blob/83e793c5d487c9f3e9ffc911786090acb536ec9a/README.md"
           ],
-          "note": "Publisher says training data is not public and does not state a redistribution license for it here."
+          "note": "The card states the voice is synthetic and the training data contains no real speakers, but also says training code and data are not public; no dataset license or terms are established."
         }
       ]
     },
@@ -10989,7 +11015,7 @@
     },
     {
       "url": "https://github.com/modelscope/ClearerVoice-Studio",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -11004,14 +11030,18 @@
         },
         {
           "kind": "weights",
-          "status": "unclear",
+          "status": "declared",
           "scope": "ClearerVoice-Studio separately hosted releases, including MossFormer2_SE_48K",
-          "terms": null,
+          "terms": "Apache-2.0",
           "sources": [
-            "https://github.com/modelscope/ClearerVoice-Studio/blob/main/README.md",
-            "https://huggingface.co/alibabasglab/MossFormer2_SE_48K"
+            "https://huggingface.co/alibabasglab/MossFormer2_SE_48K/blob/eff8c97925c8bec812af707814b3e5d777fd4503/README.md",
+            "https://huggingface.co/alibabasglab/MossFormerGAN_SE_16K/blob/dcb1b20e1e44d435090072ab9b223c792ea1f624/README.md",
+            "https://huggingface.co/alibabasglab/AV_MossFormer2_TSE_16K/blob/f168d2502161cf7ef5d55872d5f01f89e88e4c2e/README.md",
+            "https://huggingface.co/alibabasglab/FRCRN_SE_16K/blob/3766e6a64b0d8cb58f08d913d617bf129f11ed53/README.md",
+            "https://huggingface.co/alibabasglab/MossFormer2_SR_48K/blob/39eb1f25ea84f5e0315ade9ac0070fff216fc690/README.md",
+            "https://github.com/modelscope/ClearerVoice-Studio/blob/6b3774dc79c46ae8bed2a4fa5f706f0ac8c75c61/README.md"
           ],
-          "note": "The checked model listing describes the release and training sources, but a distinct weight grant was not verified."
+          "note": "Official model cards for MossFormer2_SE_48K, MossFormerGAN_SE_16K, AV_MossFormer2_TSE_16K, FRCRN_SE_16K, and MossFormer2_SR_48K declare Apache-2.0. The repository license does not itself cover separately hosted checkpoints."
         },
         {
           "kind": "data",
@@ -16456,7 +16486,7 @@
     },
     {
       "url": "https://huggingface.co/ly-corporation/PASQA",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -16486,10 +16516,10 @@
           "scope": "Synthetic Japanese pitch-accent training data described in the paper",
           "terms": null,
           "sources": [
-            "https://research.lycorp.co.jp/en/publications/2810",
+            "https://huggingface.co/ly-corporation/PASQA/blob/7fe0bfc7dff16991599043bcafb886c7d597419a/README.md",
             "https://github.com/lycorp-jp/PASQA/blob/main/README.md"
           ],
-          "note": "Sources describe construction, but do not establish a separately released dataset or its reuse grant."
+          "note": "The card limits the Apache-2.0 grant to model parameters and marks the code CC0; the synthetic Japanese pitch-accent training data has no stated license or release terms."
         }
       ]
     },
@@ -17452,7 +17482,7 @@
     },
     {
       "url": "https://huggingface.co/openbmb/MiniCPM-o-4_5",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -17482,10 +17512,10 @@
           "scope": "MiniCPM-o 4.5 complete training corpus",
           "terms": null,
           "sources": [
-            "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md",
+            "https://huggingface.co/openbmb/MiniCPM-o-4_5/blob/fb09628e98b1f55d8d5b863e0eccfcdd11bff499/README.md",
             "https://huggingface.co/papers/2604.27393"
           ],
-          "note": "Release materials document the model but did not establish a blanket source-data grant."
+          "note": "The model card declares Apache-2.0 for the repository/model, but does not establish terms for the complete training corpus or datasets."
         }
       ]
     },
@@ -17758,18 +17788,18 @@
     },
     {
       "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "LFM3-Audio-2B implementation and external inference runtimes",
-          "terms": null,
+          "terms": "LFM Open License v1.0 (Section 5 commercial-use revenue threshold)",
           "sources": [
-            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/tree/main",
-            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/blob/main/README.md"
+            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/blob/58b8831d765fdb2e68e67595b0ff638616c7f8ce/README.md",
+            "https://huggingface.co/LiquidAI/LFM3-Audio-2B/blob/58b8831d765fdb2e68e67595b0ff638616c7f8ce/LICENSE"
           ],
-          "note": "The checkpoint deposit names supported runtimes; the model license is not a blanket license for their source code. A separately scoped grant for the complete model implementation was not verified."
+          "note": "The model card links the repository LICENSE; the LFM Open License v1.0 defines the licensed Source/Object/Work/software and includes a commercial-use condition in Section 5."
         },
         {
           "kind": "weights",
@@ -20648,7 +20678,7 @@
     },
     {
       "url": "https://github.com/facebookresearch/AudioDec",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -20666,9 +20696,10 @@
           "scope": "Pretrained v0.2 codec models",
           "terms": null,
           "sources": [
-            "https://github.com/facebookresearch/AudioDec/releases/tag/pretrain_models_v02"
+            "https://github.com/facebookresearch/AudioDec/releases/tag/pretrain_models_v02",
+            "https://github.com/facebookresearch/AudioDec/blob/e451e62580a66fe74426db51d92a6d0d468b70b3/README.md"
           ],
-          "note": "Checkpoints ship through the repo release; no separate checkpoint licence text was found."
+          "note": "The README states a project-wide CC-BY-NC 4.0 license and links the pretrained exp.zip release, but there is no separate license statement covering the release weights; scope remains unresolved rather than inheriting the repository license."
         },
         {
           "kind": "data",
@@ -21680,7 +21711,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/speakerverification_en_titanet_large",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -21704,19 +21735,21 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "Training datasets listed on the model card",
           "sources": [
-            "https://huggingface.co/nvidia/speakerverification_en_titanet_large"
+            "https://huggingface.co/nvidia/speakerverification_en_titanet_large/blob/0dc382f40121a5fbd34db10a2bb04d826c2be6a8/README.md",
+            "https://catalog.ldc.upenn.edu/LDC2004T19",
+            "https://catalog.ldc.upenn.edu/LDC97S62"
           ],
-          "note": "Dataset terms were not audited.",
-          "terms": null
+          "note": "The card lists VoxCeleb-1/2, Fisher, Switchboard, LibriSpeech, and SRE data. The mix includes LDC-licensed corpora and is not governed by a single dataset license.",
+          "terms": "Mixed training-data terms including LDC-licensed Fisher, Switchboard, and NIST SRE corpora"
         }
       ]
     },
     {
       "url": "https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -21743,9 +21776,11 @@
           "status": "unclear",
           "scope": "VoxCeleb (listed on model card)",
           "sources": [
-            "https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM"
+            "https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/blob/837717ddb9ff5507820346191109dc79c958d614/README.md",
+            "https://www.robots.ox.ac.uk/~vgg/data/voxceleb/",
+            "https://www.robots.ox.ac.uk/~vgg/terms/url-lists-privacy-notice.html"
           ],
-          "note": "VoxCeleb dataset terms are separate and were not audited.",
+          "note": "The model card names VoxCeleb for training and declares CC-BY-4.0 for the wrapper/weights, but the official VoxCeleb page and privacy notice do not provide a clear dataset license grant.",
           "terms": null
         }
       ]
@@ -22161,7 +22196,7 @@
     },
     {
       "url": "https://huggingface.co/MediaTek-Research/Breeze-ASR-26",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "weights",
@@ -22186,9 +22221,9 @@
           "status": "unclear",
           "scope": "Taigi-synthetic-speech (~10,000 hours synthetic speech)",
           "sources": [
-            "https://huggingface.co/MediaTek-Research/Breeze-ASR-26"
+            "https://huggingface.co/MediaTek-Research/Breeze-ASR-26/blob/7b992682e7f5ceedd0a41ebec240f01ba469d19e/README.md"
           ],
-          "note": "Training set is described on the card but dataset terms were not stated.",
+          "note": "The card says the model was trained on the synthetic Taigi-synthetic-speech corpus (about 10,000 hours) and declares Apache-2.0 for the model, but it does not state dataset release terms or a dataset license.",
           "terms": null
         }
       ]
@@ -22228,7 +22263,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/canary-1b-flash",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -22252,13 +22287,15 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "Training datasets listed on the model card (LibriSpeech, VoxPopuli, Europarl, Common Voice, etc.)",
           "sources": [
-            "https://huggingface.co/nvidia/canary-1b-flash"
+            "https://huggingface.co/nvidia/canary-1b-flash/blob/2b6e4d2dacb11cc1b1724de31bb48fe68c26c12e/README.md",
+            "https://catalog.ldc.upenn.edu/LDC2004T19",
+            "https://catalog.ldc.upenn.edu/LDC97S62"
           ],
-          "note": "Dataset terms vary and were not audited.",
-          "terms": null
+          "note": "The card lists Fisher, Switchboard-1, WSJ-0/1, National Singapore Corpus, LibriSpeech, VCTK, VoxPopuli, Europarl, MLS, Common Voice 8.0, and People's Speech. LDC corpora and other sources retain their own terms; no single dataset license applies.",
+          "terms": "Mixed training-data terms including LDC-licensed Fisher, Switchboard, and WSJ corpora"
         }
       ]
     },
@@ -22296,7 +22333,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/canary-qwen-2.5b",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -22319,13 +22356,15 @@
         },
         {
           "kind": "data",
-          "status": "unclear",
+          "status": "restricted",
           "scope": "Training corpora listed on the model card",
-          "terms": null,
+          "terms": "Mixed training-data terms including LDC-licensed Fisher, Switchboard, and WSJ corpora",
           "sources": [
-            "https://huggingface.co/nvidia/canary-qwen-2.5b"
+            "https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md",
+            "https://catalog.ldc.upenn.edu/LDC2004T19",
+            "https://catalog.ldc.upenn.edu/LDC97S62"
           ],
-          "note": "The card lists many public and proprietary corpora; their terms were not audited here."
+          "note": "The card lists Granary, YTC, YODAS2, LibriLight, LibriSpeech, Fisher, Switchboard-1, WSJ-0/1, National Singapore Corpus, VCTK, VoxPopuli, Europarl, MLS, FLEURS, Common Voice 8.0, and People's Speech. Mixed LDC and other corpus terms apply."
         }
       ]
     },
@@ -22807,7 +22846,7 @@
     },
     {
       "url": "https://huggingface.co/facebook/hubert-large-ls960-ft",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -22828,16 +22867,21 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Training data",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/facebook/hubert-large-ls960-ft/blob/ece5fabbf034c1073acae96d5401b25be96709d8/README.md",
+            "https://www.openslr.org/12",
+            "https://huggingface.co/datasets/librispeech_asr/blob/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/README.md"
+          ],
+          "note": "The card lists Libri-Light and LibriSpeech; LibriSpeech is CC-BY-4.0, but the card and Libri-Light README do not establish terms for the Libri-Light data. The combined training-data scope remains unresolved."
         }
       ]
     },
     {
       "url": "https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -22858,16 +22902,21 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Training data",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self/blob/54074b1c16f4de6a5ad59affb4caa8f2ea03a119/README.md",
+            "https://www.openslr.org/12",
+            "https://huggingface.co/datasets/librispeech_asr/blob/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/README.md"
+          ],
+          "note": "The model card names LibriSpeech but does not document a complete pre-training/self-training corpus or license inventory for the large LV-60 self-trained checkpoint; terms remain unresolved."
         }
       ]
     },
     {
       "url": "https://huggingface.co/facebook/wav2vec2-xls-r-300m",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -22888,10 +22937,15 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "Training data",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/facebook/wav2vec2-xls-r-300m/blob/1a640f32ac3e39899438a2931f9924c02f080a54/README.md",
+            "https://huggingface.co/datasets/common_voice/blob/d7d92416b66edcdcf6cb180386bf762b5ab06e7f/README.md",
+            "https://huggingface.co/datasets/multilingual_librispeech/blob/a968c83fed18f6a3ec1aa6f11752f0536bf959fa/README.md"
+          ],
+          "note": "The card names Common Voice and Multilingual LibriSpeech; their dataset cards declare CC0-1.0 and CC-BY-4.0 respectively, but the full 436k-hour mixture and per-corpus terms are not documented on the model card."
         }
       ]
     },
@@ -23816,7 +23870,7 @@
     },
     {
       "url": "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -23838,16 +23892,21 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "VoxCeleb training data terms not audited",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/blob/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/README.md",
+            "https://www.robots.ox.ac.uk/~vgg/data/voxceleb/",
+            "https://www.robots.ox.ac.uk/~vgg/terms/url-lists-privacy-notice.html"
+          ],
+          "note": "The card lists VoxCeleb as training data. The official VoxCeleb page and privacy notice do not provide a clear dataset license grant; dataset terms remain unresolved."
         }
       ]
     },
     {
       "url": "https://huggingface.co/speechbrain/spkrec-xvect-voxceleb",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -23869,10 +23928,15 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "unclear",
           "scope": "VoxCeleb training data terms not audited",
           "terms": null,
-          "sources": []
+          "sources": [
+            "https://huggingface.co/speechbrain/spkrec-xvect-voxceleb/blob/56895a2df401be4150a159f3a1c653f00051d477/README.md",
+            "https://www.robots.ox.ac.uk/~vgg/data/voxceleb/",
+            "https://www.robots.ox.ac.uk/~vgg/terms/url-lists-privacy-notice.html"
+          ],
+          "note": "The card lists VoxCeleb as training data. The official VoxCeleb page and privacy notice do not provide a clear dataset license grant; dataset terms remain unresolved."
         }
       ]
     },
@@ -23909,7 +23973,7 @@
     },
     {
       "url": "https://huggingface.co/nvidia/diar_sortformer_4spk-v1",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -23931,10 +23995,15 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "restricted",
           "scope": "Fisher, NIST SRE, LibriSpeech and AMI training data not audited",
-          "terms": null,
-          "sources": []
+          "terms": "Mixed training-data terms including LDC-licensed Fisher, NIST SRE, and DIHARD corpora",
+          "sources": [
+            "https://huggingface.co/nvidia/diar_sortformer_4spk-v1/blob/2617bffbd820aa29d8f1fb6ab6f9ed7f0adbc996/README.md",
+            "https://catalog.ldc.upenn.edu/LDC2004T19",
+            "https://catalog.ldc.upenn.edu/LDC97S62"
+          ],
+          "note": "The card lists Fisher English, NIST SRE, DIHARD, LibriSpeech, AMI, VoxConverse, ICSI, AISHELL-4, and simulated data. The mix includes LDC-licensed corpora and is not governed by one dataset license."
         }
       ]
     },
@@ -26087,7 +26156,7 @@
     },
     {
       "url": "https://huggingface.co/microsoft/speecht5_tts",
-      "checkedOn": "2026-12-13",
+      "checkedOn": "2026-12-21",
       "artifacts": [
         {
           "kind": "code",
@@ -26109,10 +26178,14 @@
         },
         {
           "kind": "data",
-          "status": "not-reviewed",
+          "status": "declared",
           "scope": "Training data",
-          "terms": null,
-          "sources": []
+          "terms": "LibriTTS (CC-BY-4.0)",
+          "sources": [
+            "https://huggingface.co/microsoft/speecht5_tts/blob/30fcde30f19b87502b8435427b5f5068e401d5f6/README.md",
+            "https://www.openslr.org/60"
+          ],
+          "note": "The card identifies LibriTTS as the TTS fine-tuning corpus and OpenSLR 60 license page declares CC-BY-4.0 for LibriTTS; this does not cover unrelated pre-training data."
         }
       ]
     },

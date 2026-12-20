@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **862 entries**, with **1769** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **862 entries**, with **1782** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -19,13 +19,13 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [SlamKit](https://github.com/slp-rl/slamkit) | MIT | Not reviewed | Not reviewed | — |
 | [S3PRL](https://github.com/s3prl/s3prl) | Apache-2.0 | s3prl/mr_hubert publisher checkpoint deposit: CC-BY-NC-4.0 †; Other s3prl Hugging Face checkpoints: Unclear; s3prl/MS-HuBERT publisher checkpoint: Apache-2.0 | Not reviewed | — |
 | [WavLM (in UniLM)](https://github.com/microsoft/unilm/tree/master/wavlm) | MIT | CC-BY-SA-3.0 | Not reviewed | — |
-| [HuBERT (HF checkpoints)](https://huggingface.co/facebook/hubert-large-ls960-ft) | Not reviewed | Apache-2.0 | Not reviewed | — |
-| [wav2vec 2.0 (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self) | Not reviewed | Apache-2.0 | Not reviewed | — |
-| [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) | Not reviewed | Apache-2.0 | Not reviewed | — |
+| [HuBERT (HF checkpoints)](https://huggingface.co/facebook/hubert-large-ls960-ft) | Not reviewed | Apache-2.0 | Unclear | — |
+| [wav2vec 2.0 (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self) | Not reviewed | Apache-2.0 | Unclear | — |
+| [XLS-R (HF checkpoints)](https://huggingface.co/facebook/wav2vec2-xls-r-300m) | Not reviewed | Apache-2.0 | Unclear | — |
 | [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) | Not reviewed | MIT | Not reviewed | — |
 | [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) | Not reviewed | Apache-2.0 | Not reviewed | Accept model conditions and share contact information † |
-| [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) | Not reviewed | MIT | Not reviewed | — |
+| [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) | Not reviewed | MIT | LibriTTS (CC-BY-4.0) | — |
 | [AudioSphere](https://github.com/labhamlet/AudioSphere) | CC-BY-4.0 | MIT | Unclear | — |
 | [WavJEPA](https://github.com/labhamlet/wavjepa) | BSD-3-Clause | MIT (Hugging Face model cards) | CC-BY-4.0 (AudioSet dataset card); source clips remain subject to YouTube platform terms | — |
 | [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) | MIT | MIT | Not reviewed | — |
@@ -57,7 +57,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Libra-TTS](https://github.com/ekambrar100/Libra-TTS) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Scylla's Band v4](https://github.com/lowkeytea/scyllasband) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [tiny-voca](https://github.com/n4ze3m/tiny-voca) | Apache-2.0 | Apache-2.0 | CC-BY-4.0 | — |
-| [MagpieTTS Multilingual 357M](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) | Not reviewed | NVIDIA Open Model License Agreement | Not reviewed | — |
+| [MagpieTTS Multilingual 357M](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) | Not reviewed | NVIDIA Open Model License Agreement | Mixed dataset terms: CC-BY-4.0, CC0-1.0, CC-BY-SA-3.0 plus internal and DataOceanAI corpora † | — |
 | [FireRedTTS3](https://github.com/FireRedTeam/FireRedTTS3) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [dots.tts](https://github.com/studio-dots-ai/dots.tts) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [ChatTTS](https://github.com/2noise/ChatTTS) | AGPL-3.0 † | CC-BY-NC-4.0 † | Unclear | — |
@@ -171,7 +171,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [pypinyin](https://github.com/mozillazg/python-pinyin) | MIT | Not reviewed | pinyin-data single-character dictionary: MIT; phrase-pinyin-data multi-character dictionary: MIT; Original character-source references (Unihan, dictionaries, CC-CEDICT): Unclear | — |
 | [MisakiSwift](https://github.com/mlalma/MisakiSwift) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Whisper](https://github.com/openai/whisper) | MIT | MIT | Not reviewed | — |
-| [Canary-1B-v2](https://huggingface.co/nvidia/canary-1b-v2) | Not reviewed | CC-BY-4.0 | Not reviewed | — |
+| [Canary-1B-v2](https://huggingface.co/nvidia/canary-1b-v2) | Not reviewed | CC-BY-4.0 | Unclear | — |
 | [SenseVoice](https://github.com/QwenAudio/SenseVoice) | MIT | FunASR Model Open Source License Agreement v1.1 † | Not reviewed | — |
 | [Kaldi](https://github.com/kaldi-asr/kaldi) | Apache-2.0 | Unclear | Not reviewed | — |
 | [WeNet](https://github.com/wenet-e2e/wenet) | Apache-2.0 | Unclear | Not reviewed | — |
@@ -182,8 +182,8 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [FireRedASR](https://github.com/FireRedTeam/FireRedASR) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Distil-Whisper](https://github.com/huggingface/distil-whisper) | MIT | MIT | Not reviewed | — |
 | [Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b) | Not reviewed | CC-BY-NC-4.0 † | Not reviewed | Publisher's app-specific local workplace dictation allowances † |
-| [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) | Not reviewed | Apache-2.0 | Not reviewed | — |
-| [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) | Apache-2.0 | CC-BY-4.0 | Unclear | — |
+| [Granite Speech 4.1 2B Plus](https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus) | Not reviewed | Apache-2.0 | Mixed training-data terms including LDC-licensed Switchboard and TIMIT corpora † | — |
+| [Canary-Qwen-2.5B](https://huggingface.co/nvidia/canary-qwen-2.5b) | Apache-2.0 | CC-BY-4.0 | Mixed training-data terms including LDC-licensed Fisher, Switchboard, and WSJ corpora † | — |
 | [MMS-1B-all](https://huggingface.co/facebook/mms-1b-all) | Apache-2.0 | CC-BY-NC-4.0 † | Not reviewed | — |
 | [Granite Speech 5.0](https://huggingface.co/ibm-granite/granite-speech-5.0-2b) | Unclear | granite-speech-5.0-2b and granite-speech-5.0-470m-turboctc main checkpoints: Apache-2.0; granite-speech-5.0-470m-turboctc-nc research variant: CC-BY-NC-SA-4.0 † | Not reviewed | — |
 | [MiMo-V2.5-ASR](https://github.com/XiaomiMiMo/MiMo-V2.5-ASR) | MIT | MIT | Not reviewed | — |
@@ -238,9 +238,9 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Cactus](https://github.com/cactus-compute/cactus) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Whisper-small Cantonese W500](https://huggingface.co/cantonese-asr-lab/whisper-small-cantonese-w500-adaptive) | Not reviewed | Apache-2.0 | Not reviewed | Hugging Face login and publisher conditions † |
 | [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) | Apache-2.0 | Apache-2.0 | CC-BY-4.0 | — |
-| [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
+| [Parakeet-TDT-0.6B-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | Apache-2.0 | CC-BY-4.0 | Unclear | — |
 | [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) | Apache-2.0 | Qwen3-ASR-0.6B checkpoint: Apache-2.0; Qwen3-ASR-1.7B checkpoint: Apache-2.0 | Not reviewed | — |
-| [OWSM-CTC v4](https://huggingface.co/espnet/owsm_ctc_v4_1B) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
+| [OWSM-CTC v4](https://huggingface.co/espnet/owsm_ctc_v4_1B) | Apache-2.0 | CC-BY-4.0 | Unclear | — |
 | [SeamlessM4T](https://github.com/facebookresearch/seamless_communication) | MIT | CC-BY-NC-4.0 † | Not reviewed | — |
 | [sherpa-onnx omnilingual ASR](https://huggingface.co/csukuangfj2/sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-v2-2026-02-05) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Dolphin](https://github.com/DataoceanAI/Dolphin) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -293,7 +293,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [3D-Speaker / CAM++](https://github.com/modelscope/3D-Speaker) | Apache-2.0 | Apache-2.0 | 3D-Speaker metadata (trial lists, utterance information): CC-BY-SA-4.0; 3D-Speaker train/test audio archives and transcriptions: Unclear | Direct OSS URLs on the project page; no registration, request or approval stated |
 | [DiariZen](https://github.com/BUTSpeechFIT/DiariZen) | MIT | CC-BY-NC-4.0 † | Not reviewed | — |
 | [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | BSD-2-Clause | Not reviewed | Not reviewed | — |
-| [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) | Not reviewed | CC-BY-4.0 | Not reviewed | — |
+| [Streaming Sortformer](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2) | Not reviewed | CC-BY-4.0 | Mixed training-data terms including LDC-licensed Fisher, NIST SRE, and DIHARD corpora † | — |
 | [pyannote community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) | Not reviewed | CC-BY-4.0 | Not reviewed | Hugging Face gated access conditions † |
 | [Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) | Not reviewed | OpenMDW-1.1 | Not reviewed | — |
 | [WhisperDRZ](https://github.com/fluxions-ai/whisperdrz) | MIT | MIT | Not reviewed | — |
@@ -302,18 +302,18 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [VBx](https://github.com/BUTSpeechFIT/VBx) | Apache-2.0 | Unclear | Not reviewed | — |
 | [Sommelier](https://github.com/naver-ai/sommelier) | MIT | Not reviewed | Not reviewed | — |
 | [aTrain](https://github.com/aTrainTranscription/aTrain) | AGPL-3.0 † | faster-whisper MIT; pyannote models require accepting Hugging Face access conditions † | Not reviewed | — |
-| [Sortformer 4spk v1 (offline)](https://huggingface.co/nvidia/diar_sortformer_4spk-v1) | Apache-2.0 | CC-BY-NC-4.0 † | Not reviewed | — |
+| [Sortformer 4spk v1 (offline)](https://huggingface.co/nvidia/diar_sortformer_4spk-v1) | Apache-2.0 | CC-BY-NC-4.0 † | Mixed training-data terms including LDC-licensed Fisher, NIST SRE, and DIHARD corpora † | — |
 | [pyannote/segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) | MIT | MIT | Not reviewed | — |
 | [senko](https://github.com/narcotic-sh/senko) | MIT | Apache-2.0 AND MIT | Not reviewed | — |
 | [FASTDIAR](https://github.com/microsoft/fastdiar) | MIT | MIT | Not reviewed | — |
 | [speakrs](https://github.com/avencera/speakrs) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
 | [WeSpeaker](https://github.com/wenet-e2e/wespeaker) | Apache-2.0 | CC-BY-4.0 | Not reviewed | — |
 | [Resemblyzer](https://github.com/resemble-ai/Resemblyzer) | Apache-2.0 | Unclear | Not reviewed | — |
-| [TitaNet-Large (NeMo)](https://huggingface.co/nvidia/speakerverification_en_titanet_large) | Apache-2.0 | CC-BY-4.0 | Unclear | — |
+| [TitaNet-Large (NeMo)](https://huggingface.co/nvidia/speakerverification_en_titanet_large) | Apache-2.0 | CC-BY-4.0 | Mixed training-data terms including LDC-licensed Fisher, Switchboard, and NIST SRE corpora † | — |
 | [WeSpeaker ResNet34 (pyannote)](https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM) | MIT | CC-BY-4.0 | Unclear | — |
 | [ReDimNet2](https://github.com/PalabraAI/redimnet2) | MIT | Unclear | Unclear | — |
-| [ECAPA-TDNN VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [x-vector VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-xvect-voxceleb) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
+| [ECAPA-TDNN VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) | Apache-2.0 | Apache-2.0 | Unclear | — |
+| [x-vector VoxCeleb (SpeechBrain)](https://huggingface.co/speechbrain/spkrec-xvect-voxceleb) | Apache-2.0 | Apache-2.0 | Unclear | — |
 | [pyannote/embedding](https://huggingface.co/pyannote/embedding) | MIT | MIT | Not reviewed | — |
 | [BUT Speech SSL Speaker Verification](https://github.com/BUTSpeechFIT/wespeaker_ssl_public) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [CAM++ Vietnamese Speaker Embeddings](https://github.com/hoannh2004/campplus-vi-spk) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
@@ -343,7 +343,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [pyvideotrans](https://github.com/jianchang512/pyvideotrans) | GNU GPL v3 † | Not reviewed | Not reviewed | Provider-specific registration, authorization, and fees where applicable † |
 | [Babelfish-SimulST](https://github.com/timekettle/Babelfish-SimulST) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) | Apache-2.0 | CC-BY-4.0 | Unclear | — |
+| [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) | Apache-2.0 | CC-BY-4.0 | Mixed training-data terms including LDC-licensed Fisher, Switchboard, and WSJ corpora † | — |
 | [whisper_streaming](https://github.com/ufal/whisper_streaming) | MIT | Not reviewed | Not reviewed | — |
 | [Sokuji](https://github.com/kizuna-ai-lab/sokuji) | AGPL-3.0 † | Not reviewed | Not reviewed | — |
 | [DuraS2ST](https://github.com/Mia11939/DuraS2ST) | Apache-2.0 | Apache-2.0 | CC-BY-NC-4.0 † | — |
@@ -454,7 +454,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [deepvqe-ggml](https://github.com/richiejp/deepvqe-ggml) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [decibri-aec](https://github.com/decibri/decibri-aec) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [Auto-DSP Echo Cancellation](https://github.com/mahdieslaminet/echo_cancellation) | MIT | Not reviewed | Not reviewed | — |
-| [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) | Apache-2.0 | Unclear | Unclear | — |
+| [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) | Apache-2.0 | Apache-2.0 | Unclear | — |
 | [StoRM](https://github.com/sp-uhh/storm) | MIT | Unclear | Not reviewed | — |
 | [SGMSE](https://github.com/sp-uhh/sgmse) | MIT | Unclear | Not reviewed | — |
 | [Uformer](https://github.com/felixfuyihui/Uformer) | Unclear | Not reviewed | Not reviewed | — |
@@ -785,7 +785,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Mini-Omni](https://github.com/gpt-omni/mini-omni) | MIT | MIT | gpt-omni/VoiceAssistant-400K exact deposit: Apache-2.0; Complete Mini-Omni training and alignment mixture: Unclear | — |
 | [LLaMA-Omni2](https://github.com/ictnlp/LLaMA-Omni2) | Apache-2.0 | Academic research only; noncommercial publisher terms † | CC-BY-NC-4.0; publisher states academic research only † | — |
 | [VITA-Audio](https://github.com/VITA-MLLM/VITA-Audio) | VITA1.5 first-party section reproduced in VITA-Audio repository: Custom VITA1.5 terms: academic, research or education; no commercial or production use †; Named Apache-2.0 components in VITA-Audio root notices: Apache-2.0 | Apache-2.0 card label subject to publisher Acceptable Use Policy † | Unclear | — |
-| [LFM3-Audio-2B](https://huggingface.co/LiquidAI/LFM3-Audio-2B) | Unclear | LFM Open License v1.0 (Section 5 commercial-use revenue threshold) † | Unclear | — |
+| [LFM3-Audio-2B](https://huggingface.co/LiquidAI/LFM3-Audio-2B) | LFM Open License v1.0 (Section 5 commercial-use revenue threshold) † | LFM Open License v1.0 (Section 5 commercial-use revenue threshold) † | Unclear | — |
 | [Westlake-Omni](https://github.com/xinchen-ai/Westlake-Omni) | CC-BY-NC-SA-4.0 † | Apache-2.0 for LLM weights; CC-BY-NC-SA-4.0 for VQGAN weights † | Not reviewed | — |
 | [Phi-4-multimodal-instruct](https://huggingface.co/microsoft/Phi-4-multimodal-instruct) | Not reviewed | MIT | Not reviewed | — |
 | [MERaLiON-3-10B](https://huggingface.co/MERaLiON/MERaLiON-3-10B) | Not reviewed | MERaLiON-3 Public Licence † | Not reviewed | — |
