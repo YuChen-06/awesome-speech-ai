@@ -29731,6 +29731,667 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/QwenAudio/Fun-ASR",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/QwenAudio/Fun-ASR/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official Fun-ASR-Nano-2512 and Fun-ASR-MLT-Nano-2512 checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512",
+            "https://huggingface.co/FunAudioLLM/Fun-ASR-MLT-Nano-2512",
+            "https://github.com/QwenAudio/Fun-ASR/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Official Qwen-Audio-Jev checkpoints (Jev and Jev-Tiny)",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+            "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+            "https://github.com/QwenAudio/Qwen-Audio-Jev"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/alibaba/unified-audio",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/alibaba/unified-audio/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "QuarkAudio and UniSE model weights distributed via Hugging Face",
+          "terms": null,
+          "sources": [
+            "https://github.com/alibaba/unified-audio",
+            "https://huggingface.co/QuarkAudio"
+          ],
+          "note": "Repository states Apache-2.0 for the project, but no explicit license is shown on the cited Hugging Face organization/model surfaces; do not extend the code license to weights."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/AutoArk/GPA",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/AutoArk/GPA/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Official GPA and GPA-v1.5 Hugging Face checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/AutoArk-AI/GPA",
+            "https://huggingface.co/AutoArk-AI/GPA-v1.5",
+            "https://github.com/AutoArk/GPA"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/xzf-thu/VoiceMem",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/xzf-thu/VoiceMem/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Released VoiceMem fine-tuned model families and default model environment",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/zhifeixie/VoiceMem_MF_Qwen3_6_35B_A3B_Qlora",
+            "https://huggingface.co/zhifeixie/VoiceMem_Default_Models_Env",
+            "https://github.com/xzf-thu/VoiceMem"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Fovty/HushMic",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "MIT OR Apache-2.0",
+          "sources": [
+            "https://github.com/Fovty/HushMic/blob/main/LICENSE-MIT",
+            "https://github.com/Fovty/HushMic/blob/main/LICENSE-APACHE",
+            "https://github.com/Fovty/HushMic"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Project-specific model weights; the project uses the separate Ceva DPDFNet model",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Demo audio and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/soniqo/speech-android",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/soniqo/speech-android/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Referenced ONNX model artifacts on Hugging Face",
+          "terms": "CC-BY-4.0 (Parakeet models); MIT (ReDimNet2, Silero VAD, DeepFilterNet3)",
+          "sources": [
+            "https://huggingface.co/soniqo/Parakeet-EOU-120M-ONNX-INT8",
+            "https://huggingface.co/soniqo/Parakeet-TDT-v3-ONNX",
+            "https://huggingface.co/soniqo/ReDimNet2-B6-ONNX-FP32",
+            "https://huggingface.co/soniqo/Silero-VAD-v5-ONNX",
+            "https://huggingface.co/soniqo/DeepFilterNet3-ONNX"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/TigreGotico/phoonnx",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/TigreGotico/phoonnx/blob/dev/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No project-specific model weights; external ONNX voice packages are loaded separately",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Voice package and dataset terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mlalma/MisakiSwift",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/mlalma/MisakiSwift/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No bundled neural TTS weights; library provides grapheme-to-phoneme conversion",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Lexicon and dictionary data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/alexkroman/tiny-audio",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/alexkroman/tiny-audio/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Released tiny-audio model weights",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/mazesmazes/tiny-audio",
+            "https://github.com/alexkroman/tiny-audio"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/yaya-sy/specspeech",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Cataloged project's source code",
+          "terms": "AGPL-3.0",
+          "sources": [
+            "https://github.com/yaya-sy/specspeech/blob/main/LICENSE"
+          ],
+          "note": "AGPL-3.0 is strong copyleft; review obligations before use or distribution."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No project-specific model weights; runs external draft and verifier models",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fluxions-ai/vui",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/fluxions-ai/vui/blob/main/LICENSE",
+            "https://github.com/fluxions-ai/vui"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Released Vui Nano model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/fluxions/vui",
+            "https://github.com/fluxions-ai/vui"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/yasoukyoku/UtaiSynthesizer",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Cataloged project's source code",
+          "terms": "AGPL-3.0",
+          "sources": [
+            "https://github.com/yasoukyoku/UtaiSynthesizer/blob/main/LICENSE"
+          ],
+          "note": "AGPL-3.0 is strong copyleft; review obligations before use or distribution."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No bundled pretrained SVC voice models; external voice models and dependencies vary",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and voice data terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cactus-compute/cactus",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Cataloged project's source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/cactus-compute/cactus/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Cactus Whistle speech model weights",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Cactus-Compute/whistle",
+            "https://github.com/cactus-compute/cactus"
+          ],
+          "note": "Other model weights fetched by Cactus may have separate terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and terms not reviewed",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code and processing scripts",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Open Yap 1K public Hugging Face sample (8.92 hours, 16 conversations)",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
+            "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k/blob/main/LICENSE.txt"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Full 1,000-hour Open Yap 1K corpus",
+          "terms": "Open Yap 1K Data Use Agreement and request-based access",
+          "sources": [
+            "https://theagenticdatacompany.com/open-yap-1k",
+            "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k"
+          ],
+          "note": "The public HF sample is CC-BY-4.0; the full corpus is obtained separately on request under the data use agreement."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/disco-eth/WorldSpeech",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "WorldSpeech multilingual ASR corpus",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/disco-eth/WorldSpeech",
+            "https://huggingface.co/api/datasets/disco-eth/WorldSpeech"
+          ],
+          "note": "Non-commercial license; component source recordings come from mixed public and institutional sources, so verify per-source terms before redistribution."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code and processing scripts",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/speechcolab/gigaspeech3",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "GigaSpeech 3 Arabic speech corpus",
+          "terms": "GigaSpeech 3 Research-Only License",
+          "sources": [
+            "https://huggingface.co/datasets/speechcolab/gigaspeech3",
+            "https://huggingface.co/datasets/speechcolab/gigaspeech3/blob/main/README.md#terms-of-use",
+            "https://huggingface.co/api/datasets/speechcolab/gigaspeech3"
+          ],
+          "note": "Research-only terms; read the full terms of use before any use or redistribution."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code and processing scripts",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Basis Global Emotions dataset",
+          "terms": "Basis Data License 1.0",
+          "sources": [
+            "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+            "https://huggingface.co/api/datasets/basis-ai/basis-global-emotions"
+          ],
+          "note": "Gated manual approval; read the Basis Data License 1.0 before use or redistribution."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Basis Global Emotions Hugging Face deposit",
+          "terms": "Manual approval gate",
+          "sources": [
+            "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+            "https://huggingface.co/api/datasets/basis-ai/basis-global-emotions"
+          ],
+          "note": "Hugging Face API reports gated=manual and requests are reviewed by a person."
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code and processing scripts",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/mseb_svq",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MSEB Simple Voice Questions and associated evaluation data",
+          "terms": "CC-BY-4.0; Wikipedia document-retrieval indexes CC-BY-SA-3.0",
+          "sources": [
+            "https://huggingface.co/datasets/google/mseb_svq",
+            "https://huggingface.co/api/datasets/google/mseb_svq",
+            "https://huggingface.co/datasets/google/mseb_svq/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code and processing scripts",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model or voice weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/ajd12342/paraspeechcaps",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "ParaSpeechCaps speech style annotations (annotations only; no source audio)",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ajd12342/paraspeechcaps",
+            "https://huggingface.co/api/datasets/ajd12342/paraspeechcaps",
+            "https://huggingface.co/datasets/ajd12342/paraspeechcaps/blob/main/README.md"
+          ],
+          "note": "Non-commercial share-alike license; dataset card states that captions and metadata are released without source audio files."
+        },
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Reference repository code linked from the dataset release",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ajd12342/paraspeechcaps/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Associated ParaSpeechCaps fine-tuned Parler-TTS model",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/ajd12342/parler-tts-mini-v1-paraspeechcaps",
+            "https://huggingface.co/api/models/ajd12342/parler-tts-mini-v1-paraspeechcaps"
+          ]
+        }
+      ]
     }
   ]
 }
