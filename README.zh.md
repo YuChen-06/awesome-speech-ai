@@ -54,6 +54,8 @@
 - [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - 在 Hugging Face 发布的日语 HuBERT base 语音表征模型，权重为 Apache-2.0，需要接受访问条件。
 - [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - 微软在 Hugging Face 发布的 SpeechT5 TTS、ASR 与声音转换检查点（MIT）；原训练代码仓库已归档。
 - [AudioSphere](https://github.com/labhamlet/AudioSphere) - 用于空间音频表征学习的自监督多通道掩码自编码器，提供 Hugging Face 官方权重及 NeurIPS 2026 论文。
+- [WavJEPA](https://github.com/labhamlet/wavjepa) - 面向原始波形的自监督语音与音频表征学习框架，采用联合预测嵌入并发布 base 与 NAT 检查点。
+- [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) - 面向音频表征学习的联合嵌入预测架构，提供训练代码与预训练检查点。
 
 ## 文本转语音 TTS
 
@@ -119,6 +121,7 @@
 - [VoxMel](https://github.com/VoxDance-Lab/VoxMel) - 无分词器的连续自回归零样本 TTS，通过可逆 Haar 变换分解梅尔频谱，发布 0.3B 和 0.6B 权重。
 - [BlueMagpie-TTS](https://github.com/OpenFormosa/BlueMagpie-TTS) - 基于 VoxCPM 的开放台湾华语 TTS 系统，支持零样本音色克隆、流式合成与 MLX 推理；代码和权重采用 Apache-2.0，但随附说话人向量仅限非商业研究。
 - [VoiceTuT-TTS](https://github.com/MohammedAly22/VoiceTuT-TTS) - 基于 OmniVoice 微调的埃及阿拉伯语及阿拉伯语-英语语码转换 TTS 模型，内置 19 个音色并支持参考音频音色克隆（Apache-2.0）。
+- [Habibi-TTS](https://github.com/SWivid/Habibi-TTS) - 覆盖现代标准阿拉伯语与 11 种方言变体的零样本阿拉伯语 TTS，提供开放训练/评测配方与已发布检查点。
 
 ### TTS > 扩散/流匹配方法
 
@@ -127,6 +130,8 @@
 - [Grad-TTS](https://github.com/WelkinYang/GradTTS) - 扩散式 TTS（Grad-TTS）PyTorch 实现.
 - [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) - Interspeech 2025 官方 TTS 实现，采用改进的一致性 flow matching，以更少步数实现快速高保真合成。
 - [F5R-TTS](https://github.com/FrontierLabs/F5R-TTS) - 将 Group Relative Policy Optimization (GRPO) 应用于 flow-matching TTS 的训练与推理代码（MIT；未发布预训练 TTS checkpoint）。
+- [FreyaTTS](https://github.com/freyavoiceai/FreyaTTS) - 面向土耳其语语音合成的紧凑型 183M 参数无分词器流匹配 Transformer，提供 Apache-2.0 检查点。
+- [GibbsTTS](https://github.com/ydqmkkx/GibbsTTS) - 基于度量诱导离散流匹配的零样本 TTS；包含 0.4B 英/中文检查点、日语 LoRA 与推理代码。
 
 ### TTS > 声码器
 
@@ -456,6 +461,7 @@
 - [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) - 面向说话人匿名化的实时流式声音转换，以参考语音为条件，公开训练代码与检查点。
 - [kNN-VC](https://github.com/bshall/knn-vc) - 无需训练的任意到任意声音转换：将 WavLM 特征匹配到目标说话人帧，再用 HiFi-GAN 重合成；GitHub Releases 提供三个检查点（代码 MIT）。
 - [FreeVC](https://github.com/OlaWod/FreeVC) - 无需文本的单样本声音转换：使用 WavLM 内容特征与 VITS 风格解码器，提供训练代码与单独托管的预训练检查点（代码 MIT）。
+- [EZ-VC](https://github.com/EZ-VC/EZ-VC) - 无文本零样本 any-to-any 语音转换，采用蒸馏扩散推理；预训练权重采用 CC-BY-NC-4.0。
 
 ### Voice Cloning > 少样本微调
 
@@ -463,6 +469,7 @@
 - [MetaVoice-1B](https://github.com/metavoiceio/metavoice-src) - 支持少样本微调与分钟级适配的语音克隆模型，并覆盖零样本克隆与跨语言克隆工作流。
 - [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) - 多语言小型语音生成模型，支持语音克隆、finetuning、低延迟 CPU 友好推理与长文本分块 voice cloning。
 - [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) - 无 tokenizer 多语言 TTS，支持可控语音克隆、SFT/LoRA 微调，以及 5-10 分钟音频级说话人适配。
+- [Applio](https://github.com/IAHispano/Applio) - 语音转换工具包，包含训练/推理流程、交互界面与插件生态。
 
 ### Voice Cloning > 跨语言
 
@@ -483,6 +490,8 @@
 - [RIFT-SVC](https://github.com/Pur1zumu/RIFT-SVC) - 基于 rectified flow 的歌声转换实现，发布预训练 checkpoint（代码与权重 CC BY-NC-SA 4.0，非商用）。
 - [kNN-SVC](https://github.com/SmoothKen/knn-svc) - 结合加法合成与拼接平滑优化的零样本歌声转换，ICASSP 2025 官方实现（代码 MIT；Release checkpoint 未单独声明许可）。
 - [LeapSVC](https://github.com/ayutaz/LeapSVC) - 基于 LeapSinger 谐波激励与 rectified-flow 建模的歌声转换，提供训练/推理流程及第三方声明（代码 MIT；第三方声码器资产另有限制）。
+- [FreeSVC](https://github.com/freds0/free-svc) - 基于增强 VITS 主干、SPIN 内容表征与 ECAPA2 说话人嵌入的零样本多语言歌声转换。
+- [Diff-SVC](https://github.com/prophesier/diff-svc) - 早期基于扩散模型的歌声转换实现，包含预处理、训练与推理脚本；目前不再活跃维护。
 
 ## 音频增强
 
@@ -503,6 +512,7 @@
 - [pb_bss](https://github.com/fgnt/pb_bss) - 面向多通道录音的 EM 盲源分离工具箱，可将 Deep Clustering 与概率空间混合模型结合（Interspeech 2017）；以 pb-bss 发布于 PyPI（MIT）。
 - [UL-UNAS](https://github.com/Xiaobin-Rong/UL-UNAS) - IEEE TASLP 官方实现：用网络结构搜索得到的超轻量 U-Net 语音增强模型，附带已发布检查点（2026-02-01）与 ONNX 流式推理代码（2026-02-13）。
 - [SEMamba](https://github.com/RoyChao19477/SEMamba) - IEEE SLT 2024 的 Mamba 语音增强模型，仓库内提供在 VCTK-DEMAND 与 DNS-2020 上训练的 ckpts/vd.pth 检查点及训练/评测脚本（MIT）。
+- [AlKove](https://github.com/alkove-ai/alkove) - 端侧声音隔离、唤醒词检测、VAD 与声纹工具包，提供 Rust 核心及 Python、JavaScript、Android、iOS 绑定。
 
 ### 音频增强 > 音乐源分离
 
@@ -534,6 +544,10 @@
 - [HarmoChrono](https://github.com/vovanphuc/HarmoChrono) - 面向浏览器与 Python 的音频处理工具箱，支持语音清理、人声与伴奏分离及对话目标说话人保留，并提供 Chrome 扩展、WebGPU/WebAssembly 演示和 LiveKit 集成。
 - [PASE](https://github.com/cisco-open/pase) - PASE 与 StuPASE 生成式语音增强的官方研究代码，结合 WavLM 语音学特征与双流声码器以降低生成幻觉。
 - [IIANet](https://github.com/JusperLee/IIANet) - ICML 2024 提出的音视频语音分离模态内与模态间注意力网络官方实现（Apache-2.0 代码）。
+- [DAVE](https://github.com/TaurenMountain/DAVE) - 面向真实场景语音分离的解耦音视频语音增强框架，提供模型代码、检查点与 DAVE-Corpus。
+- [Stream.FM](https://github.com/sp-uhh/streamfm) - 基于流匹配的实时流式语音恢复与梅尔声码器实现；代码对应 Stream.FM 与 MelFlow 两项工作。
+- [VoiceRestore](https://github.com/skirdey/voicerestore) - 基于流匹配的语音恢复模型，用于退化录音的降噪与修复，提供 301M 参数 Transformer 检查点。
+- [SpeechLens](https://github.com/faraday/SpeechLens) - 面向 macOS 的端侧语音增强工具，提供 MLX 前端与 CLI；源码采用 Apache-2.0，默认转换的 RE-USE 权重仅限非商业用途。
 
 ### 音频增强 > 评测指标与基准
 
@@ -549,6 +563,8 @@
 - [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) - VoiceMOS Challenge 的增强语音质量评估基线，可预测单段语音 MOS 及两段语音的比较评分 CMOS。
 - [P.808 Toolkit](https://github.com/microsoft/P.808) - 用于按 ITU-T P.808 开展众包语音质量听测的工具包，支持 ACR、DCR 和 CCR 流程。
 - [VERSA](https://github.com/wavlab-speech/versa) - 可配置的语音与音频评测工具，支持无参考、有参考及语料库级评测。
+- [Meta Audiobox Aesthetics](https://github.com/facebookresearch/audiobox-aesthetics) - 统一的音频质量自动评估框架，提供语音、音乐与声音美学模型及评测代码。
+- [UTMOSv2](https://github.com/sarulab-speech/UTMOSv2) - VoiceMOS Challenge 2024 T05 的语音自然度 MOS 预测系统，提供预训练模型与推理代码。
 
 ### 音频增强 > AEC 回声消除
 
@@ -619,6 +635,7 @@
 - [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer) - CosyVoice 监督语义语音分词器（S3Tokenizer）的独立纯 PyTorch 重实现，提供由 CosyVoice-300M ONNX 权重转换的 25 Hz 与 50 Hz 两个版本，README 称相比原始离线提取脚本约有 790 倍推理加速（Apache-2.0）。
 - [OmniCodec](https://github.com/ASLP-lab/OmniCodec) - 低帧率通用音频编解码器，通过语义–声学解耦建模，提供训练代码、推理脚本和已发布检查点。
 - [Unified Audio（QuarkAudio / UniSE）](https://github.com/alibaba/unified-audio) - 无提示词、仅解码器自回归的 QuarkAudio 与 UniSE 研究仓库，覆盖语音增强、分离、目标说话人提取、编辑、语音转换及神经音频编解码组件。
+- [MOSS-Audio-Tokenizer](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - 面向音频基础模型的开放离散音频分词器，提供多种规模权重与 ONNX 变体。
 
 ### 音频工程 > I/O 与格式处理
 
@@ -645,6 +662,7 @@
 - [Cathar](https://github.com/vbasky/cathar) - 用于音频修复的 Rust 命令行工具与库，支持降噪、消除电源嗡声和响度归一化。
 - [Rubber Band Library](https://github.com/breakfastquay/rubberband) - 可独立调节音频速度与音高的 C++ 库和命令行工具。
 - [DisVoice](https://github.com/jcvasquezc/DisVoice) - MIT Python 工具包，可提取声门、发声、构音、韵律、音系及表征学习语音特征，用于临床与副语言分析。
+- [SwiftF0](https://github.com/lars76/swift-f0) - 轻量级 14,386 参数神经基频检测器，面向单声部音频，提供 ONNX Runtime、Python 与 C 接口。
 
 ### 音频工程 > 歌声合成与制作（SVS/Vocal Synth）
 
@@ -670,6 +688,7 @@
 - [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) - 实现 ITU-R BS.1770-4 综合响度测量和响度归一化的 Python 工具，可用于音频质检。
 - [ELAN](https://archive.mpi.nl/tla/elan) - 桌面音视频标注工具，支持多层时间对齐的转写和分析。
 - [Audino](https://github.com/midas-research/audino) - 浏览器端音频标注工具，v2.0 重写版加入转写与标签项目，覆盖 VAD、说话人分离、说话人识别和情感等任务（LICENSE 为 CC BY-NC 4.0，README 徽章写作 MIT）。
+- [whombat](https://github.com/mbsantiago/whombat) - 基于 Web 的音频标注与数据集管理工具，用于审阅、标注和探索生物声学及音频数据集。
 
 ### 音频工程 > 数据增强
 
@@ -679,6 +698,7 @@
 - [TorchRIR](https://github.com/taishi-n/torchrir) - 基于 PyTorch 的房间脉冲响应仿真工具，支持静态场景、移动声源或移动麦克风（两者不同时移动）。
 - [wav2aug](https://github.com/gfdb/wav2aug) - 任务无关的语音数据增强库，提供可组合策略与训练集成（代码 Apache-2.0；外部增强语料保留自身条款）。
 - [Semantic Audio Filtering](https://github.com/my-north-ai/semantic_audio_filtering) - 利用 LLM 语义过滤与增强 ASR 训练音频的管线，并在 Hugging Face 发布微调 Whisper 模型（代码与权重 Apache-2.0）。
+- [audiotools](https://github.com/descriptinc/audiotools) - Python 音频处理工具包，提供 AudioSignal 抽象、变换、数据增强、批处理与数据集工具。
 
 ### 音频工程 > 降噪插件
 
@@ -688,6 +708,7 @@
 - [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) - RNNoise fork，符号不冲突，CMake 支持。
 - [DeepFilterAU](https://github.com/junyudev/DeepFilterAU) - 将 DeepFilterNet3 语音增强接入宿主音频应用的 macOS Audio Unit v2 插件（插件代码 Apache-2.0；上游权重 Apache-2.0 OR MIT）。
 - [HushMic](https://github.com/Fovty/HushMic) - Linux 实时麦克风降噪前端，基于 PipeWire 滤镜链与 DPDFNet LADSPA 插件，提供虚拟麦克风、看门狗恢复以及浏览器端录音清理。
+- [PodcastPlugins](https://github.com/trummerschlunk/PodcastPlugins) - 开源 CLAP、VST、VST3、LV2 与 AU 语音增强插件套件，提供分轨与母带播客处理功能。
 
 ### 音频工程 > 实时音频处理
 
@@ -699,6 +720,7 @@
 - [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) - 用于实时音频处理图的 Rust DSP 库，支持音频效果、动态处理和 WebAssembly。
 - [Codec 2](https://github.com/drowe67/codec2) - LGPL-2.1 的开源语音编解码器，面向 700-3200 bit/s 的通信质量语音，仍在积极开发并用于 FreeDV 短波无线系统。
 - [CamillaDSP](https://github.com/HEnquist/camilladsp) - Rust 实时 DSP 引擎，按固定块长处理音频，通过 YAML 配置的 IIR/FIR 滤波器流水线运行，可用于麦克风路径 EQ 与房间校正；GPL-3.0 / MPL-2.0 双许可。
+- [fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet) - 可直接替换上游模型的 CPU 优化 DPDFNet 语音降噪运行时，支持离线 ONNX 图优化、分块流式处理与 INT8 权重。
 
 ### 音频工程 > 水印与防伪检测
 
@@ -905,6 +927,7 @@
 - [tts-bench](https://github.com/5uck1ess/tts-bench) - 本地 TTS 基准，在 CPU、CUDA 与 Apple Silicon 上评测 109 个模型的首包时间、实时因子、内存、WER、相似度与听感偏好（代码 MIT；各 TTS 模型许可独立）。
 - [HiKE](https://github.com/ThetaOne-AI/HiKE) - 韩语-英语语码转换 ASR 基准，包含 1,121 条测试语音及短语级与句子级分层评测指标（Apache-2.0）。
 - [MSEB Simple Voice Questions（MSEB SVQ）](https://huggingface.co/datasets/google/mseb_svq) - Massive Sound Embedding Benchmark 的短音频问题评测集，覆盖 26 个地区、17 种语言及多种声学条件，用于音频问答、检索、分类与聚类等任务。
+- [AU-Harness](https://github.com/ServiceNow/AU-Harness) - 面向音频大语言模型的开源评测工具包，支持跨任务与推理后端的统一高效评测。
 
 ## 语音大模型与实时系统
 
@@ -1068,6 +1091,8 @@
 - **Massive Sound Embedding Benchmark (MSEB)** (2026), Heigold et al. [pdf](https://arxiv.org/abs/2602.07143) - 提出覆盖转写、分类、检索、推理、分割、聚类、重排和重建等任务的音频嵌入评测基准。
 
 </details>
+- **WavJEPA: Semantic learning unlocks robust audio foundation models for raw waveforms** (2025), Goksenin Yuksel et al. [pdf](https://arxiv.org/abs/2509.23238) [code](https://github.com/labhamlet/wavjepa) - 直接从原始波形学习鲁棒语音与音频表征的联合预测嵌入框架。
+- **MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models** (2026), Yitian Gong et al. [pdf](https://arxiv.org/abs/2602.10934) [code](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - 面向音频基础模型的离散音频分词器与模型系列，用于原生音频处理与生成。
 
 ### Papers > TTS
 
@@ -1146,6 +1171,10 @@
 - **Principled Coarse-Grained Acceptance for Speculative Decoding in Speech** (2025), Yanuka et al. [pdf](https://arxiv.org/abs/2511.13732) - 提出 Principled Coarse-Graining，通过声学相似组验证推测 token 以提升语音 LLM 的接受率；ICASSP 2026。
 
 </details>
+- **Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis** (2026), Yushen Chen et al. [pdf](https://arxiv.org/abs/2601.13802) [code](https://github.com/SWivid/Habibi-TTS) - 开放的统一方言阿拉伯语 TTS 基础工作，覆盖现代标准阿拉伯语与 11 种方言，并提供数据构建与多方言评测基准。
+- **FreyaTTS: A Compact Tokenizer-Free Flow-Matching Transformer for Turkish-First Speech Synthesis** (2026), Ahmet Erdem Pamuk et al. [pdf](https://arxiv.org/abs/2607.09530) [code](https://github.com/freyavoiceai/FreyaTTS) - 面向土耳其语优先会话合成的紧凑型 183.2M 参数无分词器流匹配 Diffusion Transformer。
+- **Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech** (2026), Dong Yang et al. [pdf](https://arxiv.org/abs/2605.09386) [code](https://github.com/ydqmkkx/GibbsTTS) - 面向度量诱导离散流匹配的动力学最优调度与矩修正方法，并应用于零样本 TTS。
+- **DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching** (2025), Ngoc-Son Nguyen et al. [pdf](https://arxiv.org/abs/2509.09631) - 基于离散流匹配的紧凑低延迟零样本 TTS。
 
 ### Papers > ASR
 
@@ -1301,6 +1330,7 @@
 - **VibE-SVC: Vibrato Extraction with High-frequency F0 Contour for Singing Voice Conversion** (2025), Choi 等 [pdf](https://arxiv.org/abs/2505.20794) - 从高频 F0 轮廓提取颤音以实现富有表现力的歌声转换（Interspeech 2025）。
 
 </details>
+- **FreeSVC: Towards Zero-shot Multilingual Singing Voice Conversion** (2025), Alef Iury Siqueira Ferreira et al. [pdf](https://arxiv.org/abs/2501.05586) [code](https://github.com/freds0/free-svc) - 采用 SPIN 内容表征、ECAPA2 说话人嵌入与可训练语言嵌入的零样本多语言歌声转换。
 
 ### Papers > 音频增强
 
@@ -1343,6 +1373,12 @@
 - **A Hybrid Discriminative and Generative System for Universal Speech Enhancement** (2026), Liu et al. [pdf](https://arxiv.org/abs/2601.19113) - 结合判别式信号保真与生成式重建，面向多种失真条件实现通用语音增强；ICASSP 2026。
 
 </details>
+- **DAVE: A Decoupled Audio-Visual Enhancement Framework for Real-World Speech Separation** (2026), Wei Zhou et al. [pdf](https://arxiv.org/abs/2608.09288) [code](https://github.com/TaurenMountain/DAVE) - 将增强与视觉条件解耦的音视频语音增强框架，面向真实场景语音分离。
+- **Real-Time Streamable Generative Speech Restoration with Flow Matching** (2025), Simon Welker et al. [pdf](https://arxiv.org/abs/2512.19442) [code](https://github.com/sp-uhh/streamfm) - 实时可流式运行的流匹配生成式语音恢复模型。
+- **Real-Time Streaming Mel Vocoding with Generative Flow Matching** (2025), Simon Welker et al. [pdf](https://arxiv.org/abs/2509.15085) [code](https://github.com/sp-uhh/streamfm) - 面向梅尔频谱低延迟波形合成的流式生成式流匹配声码器。
+- **Meta Audiobox Aesthetics: Unified Automatic Quality Assessment for Speech, Music, and Sound** (2025), Andros Tjandra et al. [pdf](https://arxiv.org/abs/2502.05139) [code](https://github.com/facebookresearch/audiobox-aesthetics) - 面向语音、音乐与通用声音美学评估的统一自动质量评估模型与基准。
+- **The T05 System for The VoiceMOS Challenge 2024: Transfer Learning from Deep Image Classifier to Naturalness MOS Prediction of High-Quality Synthetic Speech** (2024), Kaito Baba et al. [pdf](https://arxiv.org/abs/2409.09305) [code](https://github.com/sarulab-speech/UTMOSv2) - VoiceMOS Challenge 2024 T05 系统，采用深度图像分类器迁移学习预测高质量合成语音的自然度 MOS。
+- **MAPSS: Manifold-based Assessment of Perceptual Source Separation** (2025), Amir Ivry et al. [pdf](https://arxiv.org/abs/2509.09212) - 面向音频源分离客观评估的流形感知分离度与匹配度指标。
 
 ### Papers > 语音大模型
 
@@ -1438,6 +1474,9 @@
 - **VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction** (2026), Xie et al. [pdf](https://arxiv.org/abs/2608.26005) [code](https://github.com/xzf-thu/VoiceMem) - 提出流式双脑记忆架构，包含信息型与情感型记忆组件，用于实时对话交互。
 
 </details>
+- **AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AUdio-LLMs** (2025), Hoang Nguyen et al. [pdf](https://arxiv.org/abs/2509.08031) [code](https://github.com/ServiceNow/AU-Harness) - 面向音频大语言模型的开源评测工具包，支持跨任务与推理后端的统一高效评测。
+- **AudioTrust: Benchmarking the Multifaceted Trustworthiness of Audio Large Language Models** (2025), Kai Li et al. [pdf](https://arxiv.org/abs/2505.16211) - 评测音频大语言模型多方面可信度的基准，覆盖安全性与可靠性等维度。
+- **SoundMind: RL-Incentivized Logic Reasoning for Audio-Language Models** (2025), Xingjian Diao et al. [pdf](https://arxiv.org/abs/2506.12935) - 面向音频-语言模型的强化学习激励逻辑推理基准与训练框架。
 
 ### Papers > 水印与防伪
 
