@@ -30392,6 +30392,848 @@
           ]
         }
       ]
+    },
+    {
+      "url": "https://github.com/labhamlet/wavjepa",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "BSD-3-Clause",
+          "sources": [
+            "https://github.com/labhamlet/wavjepa/blob/master/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "d08b6602062c929e9d7d1fb5ce8736618ba88f6f"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "WavJEPA base and NAT checkpoints",
+          "terms": "MIT (Hugging Face model cards)",
+          "sources": [
+            "https://huggingface.co/labhamlet/wavjepa-base",
+            "https://huggingface.co/labhamlet/wavjepa-nat-base"
+          ],
+          "note": "Card-level MIT license; checkpoints are separate from the BSD-3-Clause repository code."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "AudioSet pretraining data",
+          "terms": "CC-BY-4.0 (AudioSet dataset card); source clips remain subject to YouTube platform terms",
+          "sources": [
+            "https://huggingface.co/datasets/agkphysics/AudioSet",
+            "https://huggingface.co/labhamlet/wavjepa-base"
+          ],
+          "note": "Model card tags AudioSet; AudioSet audio is assembled from YouTube sources and annotation/card licensing does not override platform terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/LudovicTuncay/Audio-JEPA",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/LudovicTuncay/Audio-JEPA/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "804e68e98b62a0fa8970bca28183f3dbbeaf2238"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Audio-JEPA pretrained checkpoint",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ltuncay/Audio-JEPA"
+          ],
+          "note": "Hugging Face model card states MIT."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/SWivid/Habibi-TTS",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code and recipes",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/SWivid/Habibi-TTS/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "6df14a55dc7fa8f41bbd9b30284f12d488195ecf"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Unified, SAU and UAE checkpoints; remaining specialized models use Apache-2.0",
+          "terms": "CC-BY-NC-SA-4.0 for Unified, SAU and UAE models; Apache-2.0 for ALG, EGY, IRQ, MAR and MSA specialized models",
+          "sources": [
+            "https://github.com/SWivid/Habibi-TTS/blob/main/README.md",
+            "https://huggingface.co/SWivid/Habibi-TTS"
+          ],
+          "note": "Mixed per-checkpoint terms; SADA and Mixat dataset restrictions limit the Unified, SAU and UAE models."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Habibi evaluation dataset and SADA/Mixat training sources",
+          "terms": "Apache-2.0 for the Habibi dataset card; SADA and Mixat sources carry separate restrictions",
+          "sources": [
+            "https://huggingface.co/datasets/SWivid/Habibi",
+            "https://huggingface.co/datasets/sqrk/mixat-tri"
+          ],
+          "note": "README ties the CC-BY-NC-SA-4.0 checkpoints to SADA and Mixat restrictions; do not infer dataset terms from the MIT code license."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/freyavoiceai/FreyaTTS",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/freyavoiceai/FreyaTTS/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "8800019e66f8591c1915229333b5b074763b413f"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "FreyaTTS checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/freyavoice/freya-tts",
+            "https://github.com/freyavoiceai/FreyaTTS/blob/main/README.md"
+          ],
+          "note": "README states weights and code are Apache-2.0; model card also states Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Freya-TR-Eval evaluation dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/freyavoice/freya-tr-eval"
+          ],
+          "note": "Evaluation set card license; separate from training data."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ydqmkkx/GibbsTTS",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ydqmkkx/GibbsTTS/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "4e83dafcfc8f9bc11dd6381f04b84dd26dca0597"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "GibbsTTS 0.4B checkpoint and Japanese LoRA",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ydqmkkx/GibbsTTS",
+            "https://github.com/ydqmkkx/GibbsTTS/blob/main/README.md"
+          ],
+          "note": "Repository and model card state MIT for released GibbsTTS checkpoints."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Amphion MaskGCT acoustic codec weights required by the pipeline",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/amphion/MaskGCT"
+          ],
+          "note": "Separate third-party codec weights; review before commercial deployment."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Emilia EN/ZH/JA and YODAS-JA training data",
+          "terms": "CC-BY-4.0 (Emilia and YODAS dataset cards)",
+          "sources": [
+            "https://huggingface.co/datasets/amphion/Emilia-Dataset",
+            "https://huggingface.co/datasets/espnet/yodas"
+          ],
+          "note": "README identifies training sources; individual subsets may carry additional terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/freds0/free-svc",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/freds0/free-svc/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "c7202d4281303c431d24ad9a0e3a24a0b37517f3"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "FreeSVC pretrained checkpoint",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://huggingface.co/alefiury/free-svc",
+            "https://github.com/freds0/free-svc/blob/main/README.md"
+          ],
+          "note": "Model card and model link use CC-BY-NC-SA-4.0; separate from MIT code."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/prophesier/diff-svc",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Repository source code and derivatives",
+          "terms": "AGPL-3.0",
+          "sources": [
+            "https://github.com/prophesier/diff-svc/blob/main/LICENSE.md"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Community checkpoints distributed through a QQ channel",
+          "terms": null,
+          "sources": [
+            "https://github.com/prophesier/diff-svc/blob/main/README.md"
+          ],
+          "note": "README directs users to a QQ channel for checkpoints without a separate license statement; AGPL-3.0 does not establish weight terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Singing voice training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/IAHispano/Applio",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/IAHispano/Applio/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "59fa039a9af28dd6ffbbf9b167d8972815d278bd"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Repository code and bundled model weights",
+          "terms": "MIT (per README; user-supplied pretrained voice models retain their own terms)",
+          "sources": [
+            "https://github.com/IAHispano/Applio/blob/main/README.md",
+            "https://github.com/IAHispano/Applio/blob/main/LICENSE"
+          ],
+          "note": "README states source code and model weights in this repository are MIT; third-party voice models and datasets must be checked separately."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User-supplied training and inference audio",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/EZ-VC/EZ-VC",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/EZ-VC/EZ-VC/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "7b4fd6468badf403ae8eb68a5ec0fee3b1a9a96e"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "SPRINGLab/EZ-VC pretrained models",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/SPRINGLab/EZ-VC",
+            "https://github.com/EZ-VC/EZ-VC/blob/main/README.md"
+          ],
+          "note": "README separates MIT code from CC-BY-NC pretrained weights."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face model download gate",
+          "terms": "Hugging Face auto-approved access gate",
+          "sources": [
+            "https://huggingface.co/SPRINGLab/EZ-VC"
+          ],
+          "note": "Gated access does not broaden CC-BY-NC-4.0 terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/TaurenMountain/DAVE",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/TaurenMountain/DAVE/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "DAVE model checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/TaurenMountain/DAVE",
+            "https://github.com/TaurenMountain/DAVE/blob/main/README.md"
+          ],
+          "note": "Hugging Face model card states Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "DAVE-Corpus dataset",
+          "terms": "CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/TaurenMountain/DAVE-Corpus"
+          ],
+          "note": "Dataset terms are separate from code and model weights."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sp-uhh/streamfm",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Repository source code and derivatives",
+          "terms": "AGPL-3.0",
+          "sources": [
+            "https://github.com/sp-uhh/streamfm/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Stream.FM and MelFlow checkpoints linked from README",
+          "terms": null,
+          "sources": [
+            "https://github.com/sp-uhh/streamfm/blob/main/README.md"
+          ],
+          "note": "README links checkpoints via Google Drive without separate terms; AGPL-3.0 repository code license does not automatically cover weights."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/skirdey/voicerestore",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/skirdey/voicerestore/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "cb908c072d8d2caef6cc27b8aecfc69349b4a3b2"
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Official VoiceRestore v1.1 checkpoint linked from README",
+          "terms": null,
+          "sources": [
+            "https://github.com/skirdey/voicerestore/blob/main/README.md",
+            "https://huggingface.co/jadechoghari/VoiceRestore"
+          ],
+          "note": "Official checkpoint is distributed via Google Drive without separate terms; jadechoghari/VoiceRestore is a third-party Transformers conversion under MIT, not an official weight release."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/faraday/SpeechLens",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "macOS app, MLX frontend, CLI and source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/faraday/SpeechLens/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Default converted RE-USE MLX weights and optional user-supplied model weights",
+          "terms": "NVIDIA One-Way Noncommercial License (NSCLv1) for faraday/re-use-mlx converted RE-USE weights; optional user-supplied weights follow their own licenses",
+          "sources": [
+            "https://github.com/faraday/SpeechLens/blob/main/docs/model-artifacts.md#licensing",
+            "https://huggingface.co/faraday/re-use-mlx"
+          ],
+          "note": "Source code Apache-2.0; default converted weights are licensed for non-commercial research and educational use only."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Third-party datasets and real audio fixtures",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/alkove-ai/alkove",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/alkove-ai/alkove/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "AlKove model weights",
+          "terms": "Apache-2.0 (README states code and weights are Apache-2.0)",
+          "sources": [
+            "https://github.com/alkove-ai/alkove/blob/main/README.md",
+            "https://github.com/alkove-ai/alkove/blob/main/LICENSE"
+          ],
+          "note": "README explicitly covers weights; user-supplied voiceprints and audio follow separate terms."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No datasets bundled",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/OpenMOSS/MOSS-Audio-Tokenizer",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/OpenMOSS/MOSS-Audio-Tokenizer/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "daab1b66061f9d9bbe133f65994a4c18e451e0cc"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "MOSS-Audio-Tokenizer model family checkpoints (base, Nano, ONNX, v2)",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer",
+            "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-v2"
+          ],
+          "note": "Hugging Face model cards state Apache-2.0; check each variant card."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/descriptinc/audiotools",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/descriptinc/audiotools/blob/master/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "a46f44bdae7b779841804e9b2a5dcbd3710a7938"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained model weights are released in the cataloged repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User-supplied audio datasets processed by the toolkit",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/trummerschlunk/PodcastPlugins",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Plugin source code and binaries built from it",
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/trummerschlunk/PodcastPlugins/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are distributed (DSP plugin bundle)",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "No datasets are bundled",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mbsantiago/whombat",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Web application source code",
+          "terms": "GPL-3.0",
+          "sources": [
+            "https://github.com/mbsantiago/whombat/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No pretrained model weights are released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "User-uploaded audio annotation projects and datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/audiobox-aesthetics",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code and evaluation code",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/facebookresearch/audiobox-aesthetics/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "facebook/audiobox-aesthetics model checkpoints",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/facebook/audiobox-aesthetics",
+            "https://github.com/facebookresearch/audiobox-aesthetics/blob/main/README.md"
+          ],
+          "note": "Hugging Face model card states CC-BY-4.0."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and evaluation collections",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sarulab-speech/UTMOSv2",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/sarulab-speech/UTMOSv2/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "f48877016e1eb21a63ca24bbbf64aa91fa042bb2"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "sarulab-speech/UTMOSv2 checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/sarulab-speech/UTMOSv2",
+            "https://github.com/sarulab-speech/UTMOSv2/blob/main/README.md"
+          ],
+          "note": "Hugging Face model card states MIT."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation datasets (VoiceMOS Challenge data)",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ServiceNow/AU-Harness",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Evaluation toolkit source code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ServiceNow/AU-Harness/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "48bb71e0171f4deaf87197ff58ff5eec92591ddc"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are distributed; harness evaluates external models",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Task datasets referenced or downloaded by the harness",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/lars76/swift-f0",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/lars76/swift-f0/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "7a6d12554a3065d1e19b75fa677718b8579388ac"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "model.onnx weights across released versions",
+          "terms": "MIT (README explicitly licenses model.onnx weights under MIT)",
+          "sources": [
+            "https://github.com/lars76/swift-f0/blob/main/README.md",
+            "https://github.com/lars76/swift-f0/blob/main/LICENSE"
+          ],
+          "note": "README clarifies commercial use and format conversion are permitted; no separate weight license exists."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and evaluation recordings",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Repository source code, optimization scripts and modifications",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/suyash-singh101/fast-dpdfnet/blob/main/LICENSE"
+          ],
+          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
+          "sourceBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Upstream Ceva-IP/DPDFNet checkpoints and exported optimized ONNX variants",
+          "terms": "Apache-2.0 (upstream Ceva-IP/DPDFNet model cards and repository)",
+          "sources": [
+            "https://huggingface.co/Ceva-IP/DPDFNet",
+            "https://github.com/suyash-singh101/fast-dpdfnet/blob/main/MODIFICATIONS.md",
+            "https://github.com/suyash-singh101/fast-dpdfnet/blob/main/README.md"
+          ],
+          "note": "Optimized ONNX files are exported from upstream DPDFNet weights; see MODIFICATIONS.md for changes and attribution."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Ceva-IP/DPDFNet evaluation set",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/Ceva-IP/DPDFNet_EvalSet"
+          ],
+          "note": "Upstream evaluation set card license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "DPDFNet training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }

@@ -54,6 +54,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - Japanese HuBERT base speech-representation model distributed on Hugging Face with Apache-2.0 weights and gated access.
 - [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - Official SpeechT5 TTS, ASR, and voice-conversion checkpoints on Hugging Face (MIT); the original training code repository is archived.
 - [AudioSphere](https://github.com/labhamlet/AudioSphere) - Self-supervised multi-channel masked autoencoder for spatial audio representation learning, with official checkpoints on Hugging Face (NeurIPS 2026).
+- [WavJEPA](https://github.com/labhamlet/wavjepa) - Joint predictive embedding framework for self-supervised speech and audio representation learning from raw waveforms; releases base and NAT checkpoints.
+- [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) - Joint-embedding predictive architecture for audio representation learning, with training code and a released checkpoint.
 
 ## Text-to-Speech (TTS)
 
@@ -119,6 +121,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [VoxMel](https://github.com/VoxDance-Lab/VoxMel) - Tokenizer-free continuous autoregressive zero-shot TTS that factorizes mel-spectrograms with an invertible Haar transform; 0.3B and 0.6B weights released.
 - [BlueMagpie-TTS](https://github.com/OpenFormosa/BlueMagpie-TTS) - Open Taiwanese Mandarin TTS system with zero-shot voice cloning, streaming synthesis and MLX inference; code and weights are Apache-2.0 except bundled speaker vectors restricted to non-commercial research.
 - [VoiceTuT-TTS](https://github.com/MohammedAly22/VoiceTuT-TTS) - Egyptian Arabic and Arabic-English code-switched TTS model fine-tuned from OmniVoice, with 19 built-in voices and reference-audio voice cloning (Apache-2.0).
+- [Habibi-TTS](https://github.com/SWivid/Habibi-TTS) - Zero-shot Arabic TTS covering MSA and 11 dialect varieties, with open training/evaluation recipes and released checkpoints.
 
 ### TTS > Diffusion / Flow Matching Methods
 
@@ -127,6 +130,8 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Grad-TTS](https://github.com/WelkinYang/GradTTS) - PyTorch implementation of Grad-TTS (diffusion probabilistic model for TTS).
 - [RapFlow-TTS](https://github.com/naver-ai/RapFlow-TTS) - Official Interspeech 2025 TTS implementation using improved consistency flow matching for rapid high-fidelity synthesis with fewer steps.
 - [F5R-TTS](https://github.com/FrontierLabs/F5R-TTS) - Flow-matching TTS training and inference code applying Group Relative Policy Optimization (GRPO) to improve synthesis quality (MIT; no pretrained TTS checkpoint released).
+- [FreyaTTS](https://github.com/freyavoiceai/FreyaTTS) - Compact 183M-parameter tokenizer-free flow-matching Transformer for Turkish speech synthesis, with an Apache-2.0 checkpoint.
+- [GibbsTTS](https://github.com/ydqmkkx/GibbsTTS) - Zero-shot TTS based on metric-induced discrete flow matching; includes a 0.4B English/Chinese checkpoint, Japanese LoRA and inference code.
 
 ### TTS > Vocoders
 
@@ -455,6 +460,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [StreamVoiceAnon](https://github.com/Plachtaa/StreamVoiceAnon) - Real-time streaming voice conversion for speaker anonymization, conditioned on a reference utterance, with released training code and checkpoints.
 - [kNN-VC](https://github.com/bshall/knn-vc) - Training-free any-to-any voice conversion that matches WavLM features to target-speaker frames and resynthesizes with HiFi-GAN; three checkpoints are published in GitHub releases (MIT code).
 - [FreeVC](https://github.com/OlaWod/FreeVC) - Text-free one-shot voice conversion using WavLM content features and a VITS-style decoder, with training code and separately hosted pretrained checkpoints (MIT code).
+- [EZ-VC](https://github.com/EZ-VC/EZ-VC) - Textless zero-shot any-to-any voice conversion with distilled diffusion inference; pretrained weights are CC-BY-NC-4.0.
 
 ### Voice Cloning > Few-Shot Fine-tuning
 
@@ -462,6 +468,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [MetaVoice-1B](https://github.com/metavoiceio/metavoice-src) - Voice cloning model with few-shot finetuning support, minute-scale adaptation, zero-shot cloning, and cross-lingual cloning workflows.
 - [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) - Multilingual tiny speech generation model with voice cloning, finetuning support, low-latency CPU-friendly inference, and automatic chunked long-text cloning.
 - [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) - Tokenizer-free multilingual TTS with controllable voice cloning, SFT/LoRA finetuning, and speaker adaptation from 5-10 minutes of audio.
+- [Applio](https://github.com/IAHispano/Applio) - Voice conversion toolkit with training/inference workflows, interactive interface and plugin ecosystem.
 
 ### Voice Cloning > Cross-Lingual
 
@@ -482,6 +489,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [RIFT-SVC](https://github.com/Pur1zumu/RIFT-SVC) - Rectified-flow singing voice conversion implementation with released pretrained checkpoints (code and weights: CC BY-NC-SA 4.0, non-commercial).
 - [kNN-SVC](https://github.com/SmoothKen/knn-svc) - Zero-shot singing voice conversion using additive synthesis and concatenation smoothness optimization; official ICASSP 2025 implementation (MIT code; release checkpoints not separately licensed).
 - [LeapSVC](https://github.com/ayutaz/LeapSVC) - Singing voice conversion built on LeapSinger harmonic excitation and rectified-flow modeling, with training/inference pipelines and third-party notices (MIT code; third-party vocoder assets have separate terms).
+- [FreeSVC](https://github.com/freds0/free-svc) - Zero-shot multilingual singing voice conversion with an enhanced VITS backbone, SPIN content representation and ECAPA2 speaker embeddings.
+- [Diff-SVC](https://github.com/prophesier/diff-svc) - Early diffusion-based singing voice conversion implementation with preprocessing, training and inference scripts; no longer actively maintained.
 
 ## Audio Enhancement
 
@@ -502,6 +511,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [pb_bss](https://github.com/fgnt/pb_bss) - EM-based blind source separation toolkit for multi-channel recordings that also integrates Deep Clustering with a probabilistic spatial mixture model (Interspeech 2017) and installs from PyPI as pb-bss (MIT).
 - [UL-UNAS](https://github.com/Xiaobin-Rong/UL-UNAS) - Official IEEE TASLP implementation of architecture-search-derived ultra-lightweight U-Net speech enhancement, with a released checkpoint (2026-02-01) and ONNX streaming inference code (2026-02-13).
 - [SEMamba](https://github.com/RoyChao19477/SEMamba) - Mamba-based speech enhancement from IEEE SLT 2024 that ships the ckpts/vd.pth checkpoint trained on VCTK-DEMAND plus DNS-2020, together with training and evaluation recipes (MIT).
+- [AlKove](https://github.com/alkove-ai/alkove) - On-device voice isolation, wake-word detection, VAD and voiceprint toolkit with Rust core bindings for Python, JavaScript, Android and iOS.
 
 ### Audio Enhancement > Music Source Separation
 
@@ -533,6 +543,10 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [HarmoChrono](https://github.com/vovanphuc/HarmoChrono) - Browser and Python audio toolkit for speech cleanup, vocal/music separation, and single-speaker extraction, with a Chrome extension, WebGPU/WebAssembly demos, and LiveKit integration.
 - [PASE](https://github.com/cisco-open/pase) - Official research code for PASE and StuPASE generative speech enhancement, combining WavLM phonological features with a dual-stream vocoder for low-hallucination enhancement.
 - [IIANet](https://github.com/JusperLee/IIANet) - Official ICML 2024 implementation of an intra- and inter-modality attention network for audio-visual speech separation (Apache-2.0 code).
+- [DAVE](https://github.com/TaurenMountain/DAVE) - Decoupled audio-visual speech enhancement framework for real-world speech separation, with model code, checkpoints and DAVE-Corpus.
+- [Stream.FM](https://github.com/sp-uhh/streamfm) - Real-time streamable generative speech restoration and mel vocoding using flow matching; code accompanies Stream.FM and MelFlow.
+- [VoiceRestore](https://github.com/skirdey/voicerestore) - Flow-matching speech restoration model for denoising and restoration of degraded recordings, with a 301M-parameter Transformer checkpoint.
+- [SpeechLens](https://github.com/faraday/SpeechLens) - On-device macOS speech enhancement tool with an MLX frontend and CLI; source is Apache-2.0 while the default converted RE-USE weights are non-commercial.
 
 ### Audio Enhancement > Metrics & Benchmarks
 
@@ -548,6 +562,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [UrgentMOS](https://github.com/vvwangvv/URGENT-MOS) - VoiceMOS Challenge baseline for single-recording MOS and pairwise comparative MOS of enhanced speech.
 - [P.808 Toolkit](https://github.com/microsoft/P.808) - Toolkit for crowdsourced speech-quality listening tests using ITU-T P.808, with ACR, DCR, and CCR workflows.
 - [VERSA](https://github.com/wavlab-speech/versa) - Configurable evaluation toolkit for speech and audio with reference-free, reference-based, and corpus-level scoring.
+- [Meta Audiobox Aesthetics](https://github.com/facebookresearch/audiobox-aesthetics) - Unified automatic audio quality assessment framework with speech, music and sound aesthetics models and evaluation code.
+- [UTMOSv2](https://github.com/sarulab-speech/UTMOSv2) - Naturalness MOS prediction system from VoiceMOS Challenge 2024 T05, providing pretrained models and inference code.
 
 ### Audio Enhancement > AEC (Echo Cancellation)
 
@@ -618,6 +634,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer) - Standalone pure-PyTorch reimplementation of CosyVoice's supervised semantic speech tokenizer (S3Tokenizer), providing 25 Hz and 50 Hz variants converted from the CosyVoice-300M ONNX deposits and reporting a ~790x inference speedup over the original offline extraction script (Apache-2.0).
 - [OmniCodec](https://github.com/ASLP-lab/OmniCodec) - Low-frame-rate universal audio codec with semantic–acoustic disentanglement, including training code, inference scripts, and released checkpoints.
 - [Unified Audio (QuarkAudio / UniSE)](https://github.com/alibaba/unified-audio) - Research repository for the prompt-free, decoder-only autoregressive QuarkAudio and UniSE family covering speech enhancement, separation, target speaker extraction, editing, voice conversion, and neural audio codec components.
+- [MOSS-Audio-Tokenizer](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - Open discrete audio tokenizer for audio foundation models, with model weights in multiple sizes and ONNX variants.
 
 ### Audio Engineering > I/O & Format Processing
 
@@ -644,6 +661,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Cathar](https://github.com/vbasky/cathar) - Rust CLI and library for audio restoration, including denoising, hum removal, and loudness normalization.
 - [Rubber Band Library](https://github.com/breakfastquay/rubberband) - C++ library and command-line tool for independently changing audio tempo and pitch.
 - [DisVoice](https://github.com/jcvasquezc/DisVoice) - MIT Python toolkit for extracting glottal, phonation, articulation, prosody, phonological and representation-learning speech features for clinical and paralinguistic analysis.
+- [SwiftF0](https://github.com/lars76/swift-f0) - Lightweight 14,386-parameter neural pitch detector for monophonic audio with ONNX Runtime, Python and C interfaces.
 
 ### Audio Engineering > Singing Voice Synthesis (SVS/Vocal Synth)
 
@@ -669,6 +687,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) - Python implementation of ITU-R BS.1770-4 integrated loudness measurement and loudness normalization for audio quality control.
 - [ELAN](https://archive.mpi.nl/tla/elan) - Desktop annotation tool with multiple time-aligned tiers for transcribing and analyzing audio or video recordings.
 - [Audino](https://github.com/midas-research/audino) - Browser-based audio annotation tool whose v2.0 rewrite adds transcription and label projects for VAD, diarization, speaker identification and emotion tasks (LICENSE: CC BY-NC 4.0; README badge says MIT).
+- [whombat](https://github.com/mbsantiago/whombat) - Web-based audio annotation and dataset management tool for reviewing, labeling and exploring bioacoustic and audio collections.
 
 ### Audio Engineering > Data Augmentation
 
@@ -678,6 +697,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [TorchRIR](https://github.com/taishi-n/torchrir) - PyTorch room impulse response simulator for fixed scenes, moving sources, or moving microphones.
 - [wav2aug](https://github.com/gfdb/wav2aug) - Task-agnostic speech data augmentation library with composable policies and training integrations (Apache-2.0 code; external augmentation corpora retain their own terms).
 - [Semantic Audio Filtering](https://github.com/my-north-ai/semantic_audio_filtering) - LLM-guided semantic audio filtering and augmentation pipeline for ASR training data, with fine-tuned Whisper models released on Hugging Face (code and weights: Apache-2.0).
+- [audiotools](https://github.com/descriptinc/audiotools) - Python audio processing toolkit with an AudioSignal abstraction, transforms, augmentations, batching and dataset utilities.
 
 ### Audio Engineering > Noise Suppression Plugins
 
@@ -687,6 +707,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [ReNameNoise](https://github.com/mumble-voip/ReNameNoise) - RNNoise fork with non-conflicting symbols and CMake support.
 - [DeepFilterAU](https://github.com/junyudev/DeepFilterAU) - macOS Audio Unit v2 plugin exposing DeepFilterNet3 speech enhancement to host audio applications (plugin code: Apache-2.0; upstream weights: Apache-2.0 OR MIT).
 - [HushMic](https://github.com/Fovty/HushMic) - Linux real-time microphone noise-suppression frontend using a PipeWire filter chain and the DPDFNet LADSPA plugin, with a virtual microphone, watchdog recovery, and browser-based file cleaning.
+- [PodcastPlugins](https://github.com/trummerschlunk/PodcastPlugins) - Open-source CLAP, VST, VST3, LV2 and AU speech-enhancement plugin bundle with per-track and master podcast processing.
 
 ### Audio Engineering > Real-time Audio Processing
 
@@ -698,6 +719,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [tpt-dsp](https://github.com/tpt-solutions/tpt-dsp) - Rust DSP library for real-time audio graphs, with effects, dynamics, and WebAssembly support.
 - [Codec 2](https://github.com/drowe67/codec2) - LGPL-2.1 open-source speech codec for communications-quality voice between 700 and 3200 bit/s, still actively developed and deployed in the FreeDV HF radio system.
 - [CamillaDSP](https://github.com/HEnquist/camilladsp) - Rust real-time DSP engine that processes audio in fixed-size chunks through a YAML-configured IIR/FIR filter pipeline, usable for microphone-path EQ and room correction; dual-licensed GPL-3.0 / MPL-2.0.
+- [fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet) - CPU-optimized drop-in DPDFNet speech denoising runtime with offline ONNX graph optimizations, chunked streaming and INT8 weights.
 
 ### Audio Engineering > Watermarking & Anti-Spoofing
 
@@ -904,6 +926,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [tts-bench](https://github.com/5uck1ess/tts-bench) - Local TTS benchmark measuring time to first audio, real-time factor, memory, WER, similarity and listener preference across 109 models on CPU, CUDA and Apple Silicon (MIT code; each TTS model has separate terms).
 - [HiKE](https://github.com/ThetaOne-AI/HiKE) - Korean-English code-switching ASR benchmark with 1,121 test utterances and hierarchical phrase- and sentence-level evaluation metrics (Apache-2.0).
 - [MSEB Simple Voice Questions (MSEB SVQ)](https://huggingface.co/datasets/google/mseb_svq) - Evaluation set of short audio questions across 26 locales, 17 languages, and multiple acoustic conditions for the Massive Sound Embedding Benchmark, covering audio QA, retrieval, classification, and clustering tasks.
+- [AU-Harness](https://github.com/ServiceNow/AU-Harness) - Open-source toolkit for efficient, unified evaluation of audio LLMs across tasks and inference backends.
 
 ## Speech LLM & Real-time Systems
 
@@ -1067,6 +1090,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Massive Sound Embedding Benchmark (MSEB)** (2026), Heigold et al. [pdf](https://arxiv.org/abs/2602.07143) - Introduces a benchmark spanning transcription, classification, retrieval, reasoning, segmentation, clustering, reranking, and reconstruction to evaluate audio embeddings.
 
 </details>
+- **WavJEPA: Semantic learning unlocks robust audio foundation models for raw waveforms** (2025), Goksenin Yuksel et al. [pdf](https://arxiv.org/abs/2509.23238) [code](https://github.com/labhamlet/wavjepa) - Joint predictive embedding framework for learning robust speech and audio representations directly from raw waveforms.
+- **MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models** (2026), Yitian Gong et al. [pdf](https://arxiv.org/abs/2602.10934) [code](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - Discrete audio tokenizer and model family for native audio processing and generation in audio foundation models.
 
 ### Papers > TTS
 
@@ -1145,6 +1170,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Principled Coarse-Grained Acceptance for Speculative Decoding in Speech** (2025), Yanuka et al. [pdf](https://arxiv.org/abs/2511.13732) - Introduces Principled Coarse-Graining, verifying speculative tokens via acoustic similarity groups to improve acceptance rates for speech LLMs; ICASSP 2026.
 
 </details>
+- **Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis** (2026), Yushen Chen et al. [pdf](https://arxiv.org/abs/2601.13802) [code](https://github.com/SWivid/Habibi-TTS) - Open unified-dialectal Arabic TTS foundation covering MSA and 11 dialects with data curation and a multi-dialect benchmark.
+- **FreyaTTS: A Compact Tokenizer-Free Flow-Matching Transformer for Turkish-First Speech Synthesis** (2026), Ahmet Erdem Pamuk et al. [pdf](https://arxiv.org/abs/2607.09530) [code](https://github.com/freyavoiceai/FreyaTTS) - Compact 183.2M-parameter tokenizer-free flow-matching Diffusion Transformer for Turkish-first conversational TTS.
+- **Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech** (2026), Dong Yang et al. [pdf](https://arxiv.org/abs/2605.09386) [code](https://github.com/ydqmkkx/GibbsTTS) - Kinetic-optimal scheduling and moment correction for metric-induced discrete flow matching, applied to zero-shot TTS.
+- **DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching** (2025), Ngoc-Son Nguyen et al. [pdf](https://arxiv.org/abs/2509.09631) - Compact low-latency zero-shot TTS built on discrete flow matching.
 
 ### Papers > ASR
 
@@ -1299,6 +1328,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **VibE-SVC: Vibrato Extraction with High-frequency F0 Contour for Singing Voice Conversion** (2025), Choi et al. [pdf](https://arxiv.org/abs/2505.20794) - Vibrato extraction from high-frequency F0 contours for expressive singing voice conversion (Interspeech 2025).
 
 </details>
+- **FreeSVC: Towards Zero-shot Multilingual Singing Voice Conversion** (2025), Alef Iury Siqueira Ferreira et al. [pdf](https://arxiv.org/abs/2501.05586) [code](https://github.com/freds0/free-svc) - Zero-shot multilingual singing voice conversion with SPIN content representations, ECAPA2 speaker embeddings and trainable language embeddings.
 
 ### Papers > Audio Enhancement
 
@@ -1341,6 +1371,12 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **A Hybrid Discriminative and Generative System for Universal Speech Enhancement** (2026), Liu et al. [pdf](https://arxiv.org/abs/2601.19113) - Combines discriminative signal fidelity with generative reconstruction for universal speech enhancement across diverse distortions; ICASSP 2026.
 
 </details>
+- **DAVE: A Decoupled Audio-Visual Enhancement Framework for Real-World Speech Separation** (2026), Wei Zhou et al. [pdf](https://arxiv.org/abs/2608.09288) [code](https://github.com/TaurenMountain/DAVE) - Decoupled audio-visual enhancement framework that separates enhancement and visual conditioning for real-world speech separation.
+- **Real-Time Streamable Generative Speech Restoration with Flow Matching** (2025), Simon Welker et al. [pdf](https://arxiv.org/abs/2512.19442) [code](https://github.com/sp-uhh/streamfm) - Real-time streamable flow-matching generative speech restoration model.
+- **Real-Time Streaming Mel Vocoding with Generative Flow Matching** (2025), Simon Welker et al. [pdf](https://arxiv.org/abs/2509.15085) [code](https://github.com/sp-uhh/streamfm) - Streaming generative flow-matching mel vocoder for low-latency waveform synthesis from mel spectrograms.
+- **Meta Audiobox Aesthetics: Unified Automatic Quality Assessment for Speech, Music, and Sound** (2025), Andros Tjandra et al. [pdf](https://arxiv.org/abs/2502.05139) [code](https://github.com/facebookresearch/audiobox-aesthetics) - Unified automatic quality assessment models and benchmark for speech, music and general sound aesthetics.
+- **The T05 System for The VoiceMOS Challenge 2024: Transfer Learning from Deep Image Classifier to Naturalness MOS Prediction of High-Quality Synthetic Speech** (2024), Kaito Baba et al. [pdf](https://arxiv.org/abs/2409.09305) [code](https://github.com/sarulab-speech/UTMOSv2) - VoiceMOS Challenge 2024 T05 system for naturalness MOS prediction of high-quality synthetic speech using transfer learning from deep image classifiers.
+- **MAPSS: Manifold-based Assessment of Perceptual Source Separation** (2025), Amir Ivry et al. [pdf](https://arxiv.org/abs/2509.09212) - Manifold-based perceptual separation and match metrics for objective evaluation of audio source separation.
 
 ### Papers > Speech LLM
 
@@ -1436,6 +1472,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction** (2026), Xie et al. [pdf](https://arxiv.org/abs/2608.26005) [code](https://github.com/xzf-thu/VoiceMem) - Introduces a streaming dual-brain memory architecture with informational and emotional memory components for real-time conversational interaction.
 
 </details>
+- **AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AUdio-LLMs** (2025), Hoang Nguyen et al. [pdf](https://arxiv.org/abs/2509.08031) [code](https://github.com/ServiceNow/AU-Harness) - Open-source toolkit for efficient, unified evaluation of audio LLMs across tasks and inference backends.
+- **AudioTrust: Benchmarking the Multifaceted Trustworthiness of Audio Large Language Models** (2025), Kai Li et al. [pdf](https://arxiv.org/abs/2505.16211) - Benchmark evaluating the multifaceted trustworthiness of audio large language models across safety and reliability dimensions.
+- **SoundMind: RL-Incentivized Logic Reasoning for Audio-Language Models** (2025), Xingjian Diao et al. [pdf](https://arxiv.org/abs/2506.12935) - RL-incentivized logic reasoning benchmark and training framework for audio-language models.
 
 ### Papers > Watermarking & Anti-Spoofing
 
