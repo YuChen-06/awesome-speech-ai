@@ -53,6 +53,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - data2vec audio model fine-tuned on LibriSpeech 960 h for English ASR, using self-supervised representations of masked latent targets.
 - [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - Japanese HuBERT base speech-representation model distributed on Hugging Face with Apache-2.0 weights and gated access.
 - [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - Official SpeechT5 TTS, ASR, and voice-conversion checkpoints on Hugging Face (MIT); the original training code repository is archived.
+- [AudioSphere](https://github.com/labhamlet/AudioSphere) - Self-supervised multi-channel masked autoencoder for spatial audio representation learning, with official checkpoints on Hugging Face (NeurIPS 2026).
 
 ## Text-to-Speech (TTS)
 
@@ -356,6 +357,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [pyannote/segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) - MIT-licensed pyannote segmentation checkpoint whose task tags cover speaker segmentation, speaker-change and overlapped-speech detection, and resegmentation; download is gated.
 - [senko](https://github.com/narcotic-sh/senko) - MIT-licensed diarization pipeline that bundles CAM++ speaker embeddings and pyannote segmentation 3.0, reporting 13.5% DER on VoxConverse (PyPI 0.2.2).
 - [FASTDIAR](https://github.com/microsoft/fastdiar) - Microsoft's streaming diarizer with confidence-gated online clustering at a fixed 960 ms delay; release v0.1.0 ships 2.4M, 4.6M and 10.4M-parameter checkpoints (MIT).
+- [speakrs](https://github.com/avencera/speakrs) - Rust speaker diarization library with CLI and Python bindings, RTTM output, ONNX speaker models, and CPU, CUDA, and CoreML backends.
 
 ### ASR > Speaker Verification / Recognition
 
@@ -380,6 +382,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) - Self-hosted WebSocket server for streaming transcription with optional speaker diarization and translation.
 - [Wyoming Faster Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper) - Wyoming-protocol server that exposes faster-whisper speech-to-text to Home Assistant and other Wyoming clients; v3.12.0 released 2026-12-08 (MIT).
 - [punct_cap_seg_47_language](https://huggingface.co/1-800-BAD-CODE/punct_cap_seg_47_language) - ONNX model for punctuation restoration, truecasing and sentence-boundary detection across 47 languages, with a punctuators inference package (Apache-2.0).
+- [Qwen3-ASR Rust](https://github.com/second-state/qwen3_asr_rs) - Rust runtime for Qwen3-ASR models with a CLI and OpenAI-compatible HTTP server, running 0.6B and 1.7B checkpoints locally from safetensors weights.
 
 ### ASR > Forced Alignment
 
@@ -393,6 +396,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) - Phoneme-level pronunciation assessment that returns overall, accuracy, fluency and prosody scores plus mispronounced-word feedback on CPU, with optional espeak-ng and Piper components (AGPL-3.0-or-later; releases 0.1–0.4 remain MIT).
 - [nyra forced aligner](https://github.com/nyrahealth/nyra-forced-aligner) - Multilingual forced aligner for 16 languages that timestamps words and vocal events such as fillers, laughter, breaths and coughs; supports longform audio, optional denoising and pip installation (MIT code; non-commercial model and output license).
 - [Bournemouth Forced Aligner (BFA)](https://github.com/speech-industry/bournemouth-forced-aligner) - Multilingual neural forced aligner for 82 languages that outputs phoneme and word boundaries as Praat TextGrids or JSON, with neural G2P and built-in VAD for breaths, noise and pauses (GPL-3.0 code; AGPL-3.0 model cards).
+- [FuseAlign multilingual](https://github.com/Zyphra/fusealign-multilingual) - Multilingual word-level forced aligner with PyTorch and ggml runtimes, a 1 ms output grid, a presence head, and v2 CJK fine-tuned checkpoints.
 
 ### ASR > Speech Translation
 
@@ -403,6 +407,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Canary-1B-Flash](https://huggingface.co/nvidia/canary-1b-flash) - NVIDIA NeMo FastConformer ASR and speech-translation model for English, German, Spanish and French, with FLEURS En-De translation results on its model card (CC BY 4.0 weights).
 - [whisper_streaming](https://github.com/ufal/whisper_streaming) - Real-time Whisper pipeline using LocalAgreement policy for streaming transcription and speech translation from microphone or files, with a demo server and CLI.
 - [Sokuji](https://github.com/kizuna-ai-lab/sokuji) - AGPL-3.0 two-way speech translation app for desktop and Chrome/Edge that can run ASR, translation and TTS fully on-device through WebAssembly and WebGPU (v0.56.0, 2026-12-12).
+- [DuraS2ST](https://github.com/Mia11939/DuraS2ST) - End-to-end speech-to-speech translation framework with training code and Hugging Face checkpoints, released alongside the CC-BY-NC-4.0 DuraSet-440K corpus.
 
 ### ASR > Training / Recipes
 
@@ -497,6 +502,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Declipping toolbox (Rajmic et al.)](https://github.com/rajmic/declipping2020_codes) - MATLAB toolbox published with the 2021 audio-declipping survey (arXiv:2007.07663) that bundles implementations and example audio for many declipping algorithms, plus a crossfading variant and the analysis social-sparsity declipper (GPL-3.0).
 - [TIGER](https://github.com/JusperLee/TIGER) - Time-frequency interleaved speech separation network with sub-1M-parameter variants, released with MIT code, Apache-2.0 checkpoints, and the Apache-2.0 EchoSet reverberant two-speaker corpus (2026-04-20).
 - [LavaSR](https://github.com/ysharma3501/LavaSR) - Lightweight Vocos-based speech enhancement and bandwidth-extension model for low-quality audio, accepting inputs from 8 kHz to 48 kHz.
+- [VoxLock](https://github.com/arbazsiddiqui/voxlock) - Voice isolation model that extracts the caller's voice from noisy or overlapping speech, with streaming and offline inference and ONNX exports.
+- [HarmoChrono](https://github.com/vovanphuc/HarmoChrono) - Browser and Python audio toolkit for speech cleanup, vocal/music separation, and single-speaker extraction, with a Chrome extension, WebGPU/WebAssembly demos, and LiveKit integration.
+- [PASE](https://github.com/cisco-open/pase) - Official research code for PASE and StuPASE generative speech enhancement, combining WavLM phonological features with a dual-stream vocoder for low-hallucination enhancement.
 
 ### Audio Enhancement > Metrics & Benchmarks
 
@@ -532,6 +540,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Neural-Speech-Dereverberation](https://github.com/DiegoLeon96/Neural-Speech-Dereverberation) - Speech dereverberation model collection.
 - [NARA-WPE](https://github.com/fgnt/nara_wpe) - Weighted prediction error implementations for online and offline speech dereverberation.
 - [NBSS / SpatialNet](https://github.com/Audio-WestlakeU/NBSS) - Official NBC/NBC2 and SpatialNet implementations for multichannel joint speech separation, denoising and dereverberation, including SMS-WSJ-Plus RIR simulation and training scripts.
+- [VINP](https://github.com/Audio-WestlakeU/VINP) - Official PyTorch implementation of variational Bayesian speech dereverberation and blind room impulse response identification, with TCNSAS and oSpatialNet checkpoints included.
 
 ## Speech Emotion Recognition
 
@@ -547,6 +556,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [ESD (Emotional Speech Dataset)](https://github.com/HLTSingapore/Emotional-Speech-Data) - Emotional Speech Dataset with 350 parallel utterances from 10 Mandarin and 10 English speakers across five emotions, released for emotional voice conversion and TTS; access requires a signed research licence.
 - [nkululeko](https://github.com/felixbur/nkululeko) - Experiment framework for speaker-characteristics tasks such as emotion recognition, wrapping feature extraction, model training and report generation (including confusion matrices for corpora like emoDB) behind a high-level interface, with a JOSS paper and hosted docs (MIT).
 - [EmoDB (audEERING)](https://audeering.github.io/datasets/datasets/emodb.html) - audEERING's packaged Berlin Emotional Speech Database v2.0.0: German emotional speech from 10 actors across seven emotions, released with CC0-1.0 metadata (the original database release is distinct).
+- [EMO-SUPERB](https://github.com/ag027592/EMO-SUPERB) - Reproducible speech emotion recognition benchmark with standardized, leakage-free splits over six datasets and an evaluation of 15 self-supervised speech models.
 
 ## Audio Engineering Tools
 
@@ -742,6 +752,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [TAGARELA](https://huggingface.co/datasets/freds0/TAGARELA) - Portuguese podcast speech dataset with 8,972 hours of Brazilian and European Portuguese audio, including an ASR subset and a clean TTS subset.
 - [AffectSpeech](https://github.com/jeremychee4/AffectSpeech) - English emotional speech dataset with 253,799 utterances and 1.52 million fine-grained textual descriptions for speech emotion captioning and emotional TTS.
 - [OMPAL Corpus](https://github.com/phantomhsieh/OMPAL-corpus) - Mandarin pronunciation-assessment corpus of 1,850 utterances from 49 speakers (82 native and 1,768 French-L1 learner recordings), with expert word-level accuracy, fluency and prosody annotations (CC BY 4.0).
+- [Granary-v2](https://huggingface.co/datasets/nvidia/Granary-v2) - Manifest-only speech dataset with labels for 419,974 hours across 48 languages and 16 source corpora, providing normalized transcripts, ITN, captions, code-switched text, speech-QA, and translation targets.
+- [CVSS-X](https://huggingface.co/datasets/lgris/CVSS-X) - Multilingual synthetic speech-to-speech translation dataset spanning 28 languages and more than 16,000 hours, released for non-commercial research under CC-BY-NC-4.0.
+- [EmoTa](https://huggingface.co/datasets/aaivu-labs/EmoTa) - Tamil emotional speech corpus with 936 utterances from 22 speakers and 9 emotion and 19 semantic labels, available through gated access under an academic/commercial license.
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -929,6 +942,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [rvoip](https://github.com/eisenzopf/rvoip) - Rust library for communications and voice-AI applications that combines SIP, RTP, WebRTC, QUIC/WebTransport and WebSocket media in one call model, without a separately installed SIP proxy or media server (MIT).
 - [SIP-to-AI](https://github.com/aicc2025/sip-to-ai) - Pure-Python SIP/RTP bridge that streams G.711 telephony audio from FreeSWITCH, OpenSIPS or Asterisk to realtime speech-to-speech models including OpenAI Realtime, Deepgram Voice Agent, Gemini Live and xAI Grok Voice (Apache-2.0).
 - [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) - FreeSWITCH module that streams call audio to external WebSocket servers, with an open-source Community Edition and a separate commercial release adding full-duplex features such as barge-in (AGPL-3.0-only with FreeSWITCH linking exception).
+- [speech-swift](https://github.com/soniqo/speech-swift) - Swift and MLX Swift on-device audio toolkit for Apple Silicon, covering ASR, forced alignment, TTS, speech translation, speech-to-speech, enhancement and separation, VAD, and diarization.
 
 ### Speech LLM > Turn-taking & Ecosystem Components
 
@@ -984,6 +998,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - Combines contrastive learning with masked language modeling to pre-train speech representations for ASR.
 - **wav2vec: Unsupervised Pre-training for Speech Recognition** (2019), Schneider et al. [pdf](https://arxiv.org/abs/1904.05862) - First wav2vec paper, which learns speech representations by contrastive prediction of future audio samples and then fine-tunes them for ASR, establishing the self-supervised line that later became wav2vec 2.0.
 - **MS-HuBERT: Mitigating Pre-training and Inference Mismatch in Masked Language Modelling methods for learning Speech Representations** (2024), Yadav et al. [pdf](https://arxiv.org/abs/2406.05661) [code](https://huggingface.co/s3prl/MS-HuBERT) - Addresses the mismatch between masked pre-training and inference in HuBERT-style speech models and releases a checkpoint through S3PRL.
+- **Slamming: Training a Speech Language Model on One GPU in a Day** (2025), Maimon et al. [pdf](https://arxiv.org/abs/2502.15814) - Recipe for training a speech language model on a single academic GPU in 24 hours, covering initialization, architecture, synthetic data, and preference optimization (ACL 2025 Findings).
+- **AudioSphere: Towards Self-Supervised Spatial Audio Representation Models** (2026), Yuksel et al. [pdf](https://arxiv.org/abs/2611.09275) - Self-supervised multi-channel masked autoencoder for spatial audio representation learning, evaluated on spatial localization and downstream audio benchmarks (NeurIPS 2026).
 
 </details>
 
@@ -1142,6 +1158,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Noise-Robust Forced Alignment for Spontaneous Speech** (2026), Wagner and Zusag [pdf](https://arxiv.org/abs/2610.22583) [code](https://github.com/nyrahealth/nyra-forced-aligner) - Revisits GMM-HMM forced alignment with upsampled WavLM features and explicit phone units for fillers, laughter and disfluencies in spontaneous speech.
 - **SHAMS: An Audio-Grounded Pronunciation Benchmark for Levantine Arabic** (2026), Sapirstein et al. [pdf](https://arxiv.org/abs/2610.01427) [project](https://shams-nlp.github.io/) - Benchmark of 1,300 Levantine Arabic utterances balanced across five varieties for audio-grounded pronunciation assessment; accepted to ArabicNLP 2026 (arXiv comment).
 - **OMPAL: Bridging Speech and Learning with an Open-Source Mandarin Pronunciation Assessment Corpus for Global Learners** (2025), Hsieh et al. [pdf](https://www.isca-archive.org/interspeech_2025/hsieh25b_interspeech.html) - ISCA Archive paper introducing the OMPAL Mandarin pronunciation-assessment corpus for native speakers and French-L1 learners.
+- **FuseAlign: Forced Alignment in the Wild** (2026), Vaidya et al. [pdf](https://arxiv.org/abs/2609.33650) - Multilingual word-level forced aligner with a 1 ms output grid and a presence head, evaluated on TIMIT, Buckeye, AMI, and multilingual benchmarks (preprint under review).
+- **Nemotron 3 Diarization: Advancing the Accuracy-Efficiency Frontier in Streaming Speaker Diarization** (2026), Medennikov et al. [pdf](https://arxiv.org/abs/2611.12246) - Streaming Sortformer extension that scales speaker tracking to eight speakers with configurable latency and improved accuracy-compute trade-offs (preprint submitted to ICASSP 2027).
+- **Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization** (2026), Jung et al. [pdf](https://arxiv.org/abs/2611.37193) - Identifies hierarchical permutation inconsistency in self-conditioned end-to-end diarization and proposes Group-Wise PIT and continuous inference variants to stabilize speaker tracking (Interspeech 2026).
 
 </details>
 
@@ -1170,6 +1189,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **SimulEval: An Evaluation Toolkit for Simultaneous Translation** (2020), Ma et al. [pdf](https://arxiv.org/abs/2007.16193) [code](https://github.com/facebookresearch/SimulEval) - Evaluation toolkit that standardizes simultaneous text and speech translation scoring with latency metrics such as average lagging, consecutive average lagging, and average proportion, using simulated streaming agents.
 - **Simulstream: Open-Source Toolkit for Evaluation and Demonstration of Streaming Speech-to-Text Translation Systems** (2026), Gaido et al. [pdf](https://arxiv.org/abs/2512.17648) [code](https://github.com/hlt-mt/simulstream) - Open-source framework for streaming speech translation that scores long-form audio with incremental or re-translation decoding, logs quality and latency, and ships a live browser demo.
 - **Ouvia: A User-centered Framework for Measuring Usability of Speech Translation in Real-World Communication Scenarios** (2026), Attanasio et al. [pdf](https://aclanthology.org/2026.emnlp-main.2667.pdf) [code](https://github.com/g8a9/ouvia) - User-centered evaluation framework for real-world speech translation usability, built on more than 1,750 English-to-Portuguese healthcare and everyday interactions across four speech translation systems; published at EMNLP 2026 (Main).
+- **S2SCORE: A Textless Unified Evaluation Metric for Speech-to-Speech Translation Systems** (2026), Arya et al. [pdf](https://arxiv.org/abs/2611.29557) - Text-free multi-task evaluation metric that jointly assesses semantic adequacy, speaker similarity, and acoustic naturalness in a human-calibrated framework (SLT 2026).
 
 
 </details>
@@ -1226,6 +1246,9 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **UniPASE: A Generative Model for Universal Speech Enhancement with High Fidelity and Low Hallucinations** (2026), Rong et al. [pdf](https://arxiv.org/abs/2604.14606) [code](https://github.com/xiaobin-rong/unipase) - Extends low-hallucination PASE to universal speech enhancement across sampling rates using DeWavLM-Omni phonetic representations, an acoustic adapter, a 16 kHz neural vocoder and a 48 kHz PostNet; IEEE TASLP 2026.
 - **OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement** (2026), Hu et al. [pdf](https://arxiv.org/abs/2603.20638) [code](https://github.com/ASLP-lab/OmniCodec) - Disentangles semantic and acoustic information for low-frame-rate universal audio coding and reconstruction.
 - **Fast and Flexible Audio Bandwidth Extension via Vocos** (2026), Sharma [pdf](https://arxiv.org/abs/2603.07285) [code](https://github.com/ysharma3501/LavaSR) - Presents a Vocos-based bandwidth-extension model that reconstructs high-frequency speech content from low-sample-rate audio.
+- **DPDFNet: Boosting DeepFilterNet2 via Dual-Path RNN** (2025), Rika et al. [pdf](https://arxiv.org/abs/2512.16420) - Causal single-channel speech enhancement that extends DeepFilterNet2 with dual-path RNN blocks, an anti-over-attenuation loss, and always-on fine-tuning (Speech Communication).
+- **LMPAN: A Lightweight Multi-Path Alignment Network for Joint Full-Duplex Acoustic Echo Cancellation and Noise Suppression** (2026), Liu et al. [pdf](https://arxiv.org/abs/2607.02062) - Lightweight on-device network for joint acoustic echo cancellation and noise suppression, aligning reference, linear-AEC, and microphone signals through attention fusion (Interspeech 2026).
+- **E2E-AEC: Implementing an end-to-end neural network learning approach for acoustic echo cancellation** (2026), Jiang et al. [pdf](https://arxiv.org/abs/2601.16774) - End-to-end streaming neural acoustic echo cancellation without a separate linear AEC or time-delay estimation stage, using progressive learning and initialization from a pretrained linear-AEC model (ICASSP 2026).
 
 
 </details>
@@ -1312,6 +1335,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Towards Fine-Grained Multi-Dimensional Speech Understanding: Data Pipeline, Benchmark, and Model** (2026), Li et al. [pdf](https://arxiv.org/abs/2605.12036) [code](https://github.com/ASLP-lab/FMSU-Bench) - Introduces a multi-dimensional speech annotation pipeline, the FMSU-Bench benchmark and the FM-Speech model built on Qwen3-Omni.
 - **Kezek: Splitting Mono Two-Person Conversations into Per-Speaker Tracks for Full-Duplex Dialogue Data** (2026), Karl and Karl [pdf](https://arxiv.org/abs/2611.16933) [code](https://github.com/Manifestro/kezek) - Splits a mono recording of two speakers into per-speaker tracks while preserving timing, overlaps and short backchannels for full-duplex dialogue data.
 - **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** (2026), Choi et al. [pdf](https://arxiv.org/abs/2612.29415) [code](https://github.com/jungwon-choi/DuplexKV) - Analyzes KV-cache growth and studies content- and role-aware eviction to reduce memory growth during continuous two-sided audio; accepted to ICLR 2027 (arXiv comment).
+- **EMO-SUPERB: An In-depth Look at Speech Emotion Recognition** (2024), Wu et al. [pdf](https://arxiv.org/abs/2402.13018) - Reproducible speech emotion recognition benchmark covering six datasets and 15 self-supervised speech models with standardized, leakage-free evaluation splits (IEEE SLT 2024).
+- **DualSpeechLM: Towards Unified Speech Understanding and Generation via Dual Speech Token Modeling with Large Language Models** (2025), Wang et al. [pdf](https://arxiv.org/abs/2508.08961) - Unified speech understanding and generation model built on a text LLM with dual speech token modeling (AAAI 2026).
 
 </details>
 

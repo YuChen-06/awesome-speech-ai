@@ -27895,6 +27895,483 @@
           "note": "No dataset released."
         }
       ]
+    },
+    {
+      "url": "https://github.com/labhamlet/AudioSphere",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "AudioSphere repository code",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://github.com/labhamlet/AudioSphere/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "AudioSphere Hugging Face checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/labhamlet/AudioSphere"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Spatial audio training and evaluation corpora",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/labhamlet/AudioSphere"
+          ],
+          "note": "Model card describes spatial audio datasets without setting separate terms for the source audio."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/avencera/speakrs",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "speakrs repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/avencera/speakrs/blob/master/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Downloaded speaker diarization model bundle",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/avencera/speakrs-models",
+            "https://github.com/avencera/speakrs/blob/master/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Speaker diarization training and evaluation corpora",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/second-state/qwen3_asr_rs",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "qwen3_asr_rs repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/second-state/qwen3_asr_rs/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Qwen3-ASR 0.6B and 1.7B checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Qwen/Qwen3-ASR-0.6B",
+            "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Qwen3-ASR training corpora",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Zyphra/fusealign-multilingual",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "fusealign-multilingual repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Zyphra/fusealign-multilingual/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Zulu and FuseAlign v2 checkpoints",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Zyphra/fusealign",
+            "https://huggingface.co/Zyphra/zyphra-fusealign-v2"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "IFA Spoken Language Corpus v1.0 training data",
+          "terms": "GPL (IFA Spoken Language Corpus v1.0)",
+          "sources": [
+            "https://github.com/Zyphra/fusealign-multilingual/blob/main/README.md"
+          ],
+          "note": "README states v2 was fine-tuned on IFA v1.0 under GPL; the corpus audio, labels, and text are not redistributed."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Mia11939/DuraS2ST",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "DuraS2ST repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/Mia11939/DuraS2ST/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "DuraS2ST-Think-RL checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/Mia11939/DuraS2ST-Think-RL"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "DuraSet-440K accompanying corpus",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/Mia11939/DuraSet-440K"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/arbazsiddiqui/voxlock",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoxLock repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/arbazsiddiqui/voxlock/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "VoxLock pretrained model checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/arbazsiddiqui/voxlock",
+            "https://github.com/arbazsiddiqui/voxlock/blob/main/README.md"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Target-speaker training and evaluation data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/vovanphuc/HarmoChrono",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "HarmoChrono repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/vovanphuc/HarmoChrono/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "HarmoChrono research model weights",
+          "terms": "CC-BY-NC-SA-4.0",
+          "sources": [
+            "https://github.com/vovanphuc/HarmoChrono/blob/main/WEIGHTS_LICENSE.md",
+            "https://huggingface.co/VoVanPhuc/HarmoChrono"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Model training and evaluation audio",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cisco-open/pase",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "PASE research repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/cisco-open/pase/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Pretrained model checkpoints",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training and evaluation speech data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Audio-WestlakeU/VINP",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VINP v2 branch repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Audio-WestlakeU/VINP/blob/v2/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "TCNSAS and oSpatialNet checkpoints in repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Audio-WestlakeU/VINP/tree/v2/ckpt"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "RIR simulation and speech evaluation corpora",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ag027592/EMO-SUPERB",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "EMO-SUPERB benchmark code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ag027592/EMO-SUPERB/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Benchmark trained-model archive",
+          "terms": null,
+          "sources": [
+            "https://github.com/ag027592/EMO-SUPERB/blob/main/README.md"
+          ],
+          "note": "README links a trained-model archive without a separate license statement."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Standardized splits and benchmark metadata in repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/ag027592/EMO-SUPERB/blob/main/LICENSE",
+            "https://github.com/ag027592/EMO-SUPERB/blob/main/README.md"
+          ],
+          "note": "Six upstream emotion corpora retain their own terms and audio is not redistributed."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Six upstream emotion speech corpora",
+          "terms": "Separate dataset EULAs and request/application procedures; audio not redistributed",
+          "sources": [
+            "https://github.com/ag027592/EMO-SUPERB/blob/main/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/nvidia/Granary-v2",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Dataset construction code outside the manifest repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model checkpoints (dataset release only)",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Granary-v2 manifest dataset",
+          "terms": "OpenMDW-1.1; people_speech subset under CC-BY-SA-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/nvidia/Granary-v2",
+            "https://huggingface.co/datasets/nvidia/Granary-v2/blob/main/LICENSE",
+            "https://huggingface.co/datasets/nvidia/Granary-v2/blob/main/LICENSES/CC-BY-SA-4.0.txt"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Source speech audio referenced by manifests",
+          "terms": "Source audio not included; obtain separately from source distributors under upstream terms",
+          "sources": [
+            "https://huggingface.co/datasets/nvidia/Granary-v2"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/lgris/CVSS-X",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Dataset generation pipeline code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights (dataset release only)",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "CVSS-X synthetic speech translation dataset",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/lgris/CVSS-X"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/aaivu-labs/EmoTa",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "EmoTa dataset loader repository",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights (dataset release only)",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "EmoTa Tamil emotional speech corpus",
+          "terms": "EmoTa Academic-Commercial License v1.0 (academic use CC-BY-NC-4.0; separate commercial license)",
+          "sources": [
+            "https://huggingface.co/datasets/aaivu-labs/EmoTa",
+            "https://github.com/aaivu/EmoTa/blob/main/LICENSE.txt"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "EmoTa Hugging Face gated download",
+          "terms": "Automatic Hugging Face gating requiring acceptance of EmoTa EACL terms",
+          "sources": [
+            "https://huggingface.co/datasets/aaivu-labs/EmoTa",
+            "https://github.com/aaivu/EmoTa/blob/main/LICENSE.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/soniqo/speech-swift",
+      "checkedOn": "2026-12-20",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "speech-swift repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/soniqo/speech-swift/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "unclear",
+          "scope": "Downloaded Apple Silicon model bundles",
+          "terms": null,
+          "sources": [
+            "https://github.com/soniqo/speech-swift/blob/main/README.md",
+            "https://huggingface.co/aufklarer"
+          ],
+          "note": "Model bundles downloaded at runtime carry mixed per-model terms, including non-commercial and research licenses."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data for downloaded checkpoints",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
