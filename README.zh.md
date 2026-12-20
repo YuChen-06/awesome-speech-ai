@@ -116,6 +116,8 @@
 - [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) - 越南语端侧 TTS，支持即时声音克隆、48 kHz 输出与 25 个预设音色；v3 Turbo 是最新开源版本（权重 Apache-2.0），v4 仅提供 API。
 - [Confucius4-TTS](https://github.com/netease-youdao/Confucius4-TTS) - 基于 LLM 的多语言零样本 TTS，使用可学习说话人编码器，支持 14 种语言的免转写跨语言声音克隆。
 - [VoxMel](https://github.com/VoxDance-Lab/VoxMel) - 无分词器的连续自回归零样本 TTS，通过可逆 Haar 变换分解梅尔频谱，发布 0.3B 和 0.6B 权重。
+- [BlueMagpie-TTS](https://github.com/OpenFormosa/BlueMagpie-TTS) - 基于 VoxCPM 的开放台湾华语 TTS 系统，支持零样本音色克隆、流式合成与 MLX 推理；代码和权重采用 Apache-2.0，但随附说话人向量仅限非商业研究。
+- [VoiceTuT-TTS](https://github.com/MohammedAly22/VoiceTuT-TTS) - 基于 OmniVoice 微调的埃及阿拉伯语及阿拉伯语-英语语码转换 TTS 模型，内置 19 个音色并支持参考音频音色克隆（Apache-2.0）。
 
 ### TTS > 扩散/流匹配方法
 
@@ -157,6 +159,7 @@
 - [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) - Breeze TTS 2 的 C++/ggml 运行时，支持 GGUF 权重、Vulkan 或 CPU 推理、音色设计与克隆及流式 HTTP/WebSocket 服务。
 - [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) - Kokoro-82M 的 ONNX Runtime 实现，在 GitHub Release 发布约 300 MB 的 fp32 模型与约 80 MB 的量化模型，提供 pip 包，CPU 上接近实时。
 - [LinnetTTS](https://github.com/VoxRT/LinnetTTS) - 轻量级端侧流式 TTS 运行时，包含 4100 万参数英语模型 linnet-en-35m、fp16 权重、两个内置合成音色、24 kHz 输出，并从首个 80 ms 步进开始流式生成。采用 25 Hz 连续潜变量编解码器上的因果 flow LM 与 Vocos 风格解码器，提供 Rust 运行时及 Python/Android/iOS 绑定。代码、权重、分词器和内置音色采用 Apache-2.0；用于从新录音克隆自定义音色的编码器未公开。
+- [piper-plus](https://github.com/ayutaz/piper-plus) - Piper 的 MIT 分支，扩展至六种语言 TTS、流式合成与 ONNX 推理，覆盖 Python、C++、Rust、Go、WebAssembly 及 npm，可在 CPU 上运行。
 
 ### TTS > 服务端与部署
 
@@ -279,6 +282,7 @@
 - [tinyasr](https://github.com/dkaraush/tinyasr) - Rust 运行时与一组 INT4 量化 Zipformer 流式 ASR 模型，覆盖 75 种语言及文字变体，支持流式与二遍解码以及 WebAssembly。代码和模型文件采用 GPL-3.0-or-later；INT4 权重于 2026 年 12 月发布于 Hugging Face。
 - [VibeASR.cpp](https://github.com/microsoft/VibeASR.cpp) - VibeVoice-ASR-BitNet 的官方 C++/ggml 推理运行时，采用 I8_S VAE 与 I2_S LM 量化实现多语言 CPU 识别。
 - [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - C/C++ 语音转写推理库，通过 ggml 运行多种 GGUF 模型系列，支持 Metal、Vulkan、CUDA 和 CPU 后端以及流式与批量模式。
+- [Chaplin](https://github.com/amanvirparhar/chaplin) - 本地实时视觉语音识别工具，通过外部 Auto-AVSR LRS3 模型读取唇语并输出识别文本（MIT 代码）。
 
 ### ASR > 多语言
 
@@ -312,6 +316,8 @@
 - [gipformer](https://github.com/ggroup-ai-lab/gipformer) - 68M 参数的 Zipformer-RNNT 越南语 ASR 系列（gipformer 与 gipformer1.5），面向电话场景与端侧使用，权重以 MIT 发布在 Hugging Face（2026-09-17）。
 - [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - 日语 FastConformer-TDT 识别器，作者报告在五个日语测试集上加权严格 CER 为 6.12%、RTFx 为 3,236，推理代码与权重均为 Apache-2.0（2026-10-30）。
 - [Audar-ASR-V1](https://github.com/AudarAI/Audar-ASR-V1) - 阿拉伯语优先的生成式 ASR 系列，包含 0.78B 实时/端侧 Flash 与 2.35B Turbo 模型，覆盖现代标准阿拉伯语、主要方言、阿英混说及英语，支持 Transformers、GGUF/llama.cpp 与 vLLM（代码 Apache-2.0；模型许可独立）。
+- [QwenCleo-ASR](https://github.com/MohammedAly22/QwenCleo-ASR) - 基于 Qwen3-ASR 构建的埃及阿拉伯语与阿拉伯语-英语语码转换 ASR 模型，Hugging Face 权重采用 Apache-2.0。
+- [Ethio-ASR Multilingual 600M](https://huggingface.co/badrex/Ethio-ASR-multilingual-600M) - 基于 w2v-BERT 2.0 的语音模型，面向阿姆哈拉语、提格里尼亚语、奥罗莫语、锡达莫语与沃莱塔语的联合 ASR 和语种识别（CC-BY-4.0）。
 
 ### ASR > VAD 与语音活动检测
 
@@ -418,6 +424,7 @@
 - [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) - 可扩展的语音训练数据处理工具，支持转写、筛选及生成训练数据清单。
 - [pyctcdecode](https://github.com/kensho-technologies/pyctcdecode) - 支持接入 KenLM 和热词加权的 Python CTC 束搜索解码器。
 - [kaldifst](https://github.com/k2-fsa/kaldifst) - OpenFST 与 Kaldi FST 扩展的 Python 绑定，用于构建解码图并读写 Kaldi ark/scp 文件。
+- [auto_avsr](https://github.com/mpc001/auto_avsr) - 伴随 Auto-AVSR 研究的 Apache-2.0 音视频语音识别代码库，提供 LRS3、LRS2 与 VoxCeleb2 相关训练配方和链接的模型检查点。
 
 ## 声音克隆 Voice Cloning
 
@@ -506,6 +513,7 @@
 - [VoxLock](https://github.com/arbazsiddiqui/voxlock) - 语音分离模型，可从嘈杂或多人重叠语音中提取主叫说话人语音，支持流式与离线推理并提供 ONNX 导出。
 - [HarmoChrono](https://github.com/vovanphuc/HarmoChrono) - 面向浏览器与 Python 的音频处理工具箱，支持语音清理、人声与伴奏分离及对话目标说话人保留，并提供 Chrome 扩展、WebGPU/WebAssembly 演示和 LiveKit 集成。
 - [PASE](https://github.com/cisco-open/pase) - PASE 与 StuPASE 生成式语音增强的官方研究代码，结合 WavLM 语音学特征与双流声码器以降低生成幻觉。
+- [IIANet](https://github.com/JusperLee/IIANet) - ICML 2024 提出的音视频语音分离模态内与模态间注意力网络官方实现（Apache-2.0 代码）。
 
 ### 音频增强 > 评测指标与基准
 
@@ -607,6 +615,7 @@
 - [Rubato](https://github.com/HEnquist/rubato) - 支持可调比例异步 sinc 重采样与同步 FFT 重采样的 Rust 音频库。
 - [Cathar](https://github.com/vbasky/cathar) - 用于音频修复的 Rust 命令行工具与库，支持降噪、消除电源嗡声和响度归一化。
 - [Rubber Band Library](https://github.com/breakfastquay/rubberband) - 可独立调节音频速度与音高的 C++ 库和命令行工具。
+- [DisVoice](https://github.com/jcvasquezc/DisVoice) - MIT Python 工具包，可提取声门、发声、构音、韵律、音系及表征学习语音特征，用于临床与副语言分析。
 
 ### 音频工程 > 歌声合成与制作（SVS/Vocal Synth）
 
@@ -675,6 +684,9 @@
 - [PartialSpoof](https://github.com/nii-yamagishilab/PartialSpoof) - 部分伪造语音数据库（Zenodo，CC BY 4.0）与 BSD-3-Clause 反欺骗基线配套，并加入 SegmentEER 与 RangeEER 用于片段级伪造定位。
 - [VeriSpoof](https://github.com/swagshaw/VeriSpoof) - 面向语音深度伪造取证的统一音频 LLM，不仅判断真伪，还识别生成系统并提供证据。
 - [FakeMark](https://github.com/nii-yamagishilab/fakemark) - 基于水印的深度伪造语音溯源框架，通过嵌入系统特定的声学痕迹并由 MMS-300M 协作分类器识别来源生成系统（代码 BSD-3-Clause；权重 CC BY 4.0）。
+- [SafeEar](https://github.com/LetterLiGo/SafeEar) - ACM CCS 2024 内容隐私保护音频深度伪造检测官方实现，利用神经音频编解码器在不暴露语音内容的情况下检测合成语音；采用带第三方材料排除条款的 CC-BY-4.0 自定义条款。
+- [DeepFense](https://github.com/Yaselley/deepfense-framework) - Apache-2.0 模块化音频深度伪造检测训练与评测框架，可配置前端与后端模型，并在 Hugging Face 发布预训练模型与数据集。
+- [SpAnE](https://github.com/carlosfranzreb/spane) - MIT 说话人匿名化评测框架，提供语音内容与说话人隐私指标，并集成 VoicePrivacy Challenge 工作流。
 
 ## 数据集与评测基准
 
@@ -756,6 +768,10 @@
 - [Granary-v2](https://huggingface.co/datasets/nvidia/Granary-v2) - 仅发布清单文件的语音数据集，覆盖 48 种语言、16 个来源语料的约 41.99 万小时标注数据，提供规范化转写、ITN、字幕、语码转换文本、语音问答与翻译等六类文本目标。
 - [CVSS-X](https://huggingface.co/datasets/lgris/CVSS-X) - 涵盖 28 种语言、总时长超过 16,000 小时的合成语音到语音翻译数据集，采用 CC-BY-NC-4.0 许可面向非商业研究发布。
 - [EmoTa](https://huggingface.co/datasets/aaivu-labs/EmoTa) - 泰米尔语情感语音语料库，包含 22 名说话人的 936 条语音及 9 类情感和 19 个语义标签，需接受学术/商业许可后通过 gated access 获取。
+- [KasaSpeech](https://huggingface.co/datasets/Kennethdot/Ghana_English-Twi_Code-switching_Speech) - 英语-契维语语码转换语音语料库，含 54,855 条人工转写录音（95.58 小时），适用于 ASR、TTS 与多语言语音研究（Apache-2.0）。
+- [Korean-Japanese Code-Switching Speech](https://huggingface.co/datasets/thetaone-ai/Korean-Japanese-Code-Switching-Speech) - 小型韩语-日语语码转换 ASR 评测集，包含 450 条语音及句子级转写（Apache-2.0）。
+- [Zambia Multilingual ASR Dataset](https://huggingface.co/datasets/buumba641/Zambia-MultiLingual-ASR-Dataset) - 来自 ZamVoice 项目的 Bemba、Nyanja 与 Tonga 社区共建语音语料库，结合基准录音与持续扩充的真实场景语音（CC-BY-4.0）。
+- [AV-Deepfake1M](https://github.com/ControlNet/AV-Deepfake1M) - ACM MM 2024 提出的大规模音视频深度伪造基准，包含超过 100 万段视频及时间定位标注；数据需签署 EULA 获取且限非商业用途。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -848,6 +864,7 @@
 - [FMSU-Bench](https://github.com/ASLP-lab/FMSU-Bench) - 细粒度多维语音理解的数据管线、评测基准与基于 Qwen3-Omni 的 FM-Speech 模型，代码、权重与数据集均已发布（Apache-2.0）。
 - [SoulX-Singer-Eval](https://github.com/Soul-AILab/SoulX-Singer-Eval) - 零样本歌声合成评测套件，覆盖美感质量、信号质量、发音、说话人相似度与旋律精度，提供 MOS 预测模型与 MCD 指标（代码 Apache-2.0；数据集 CC BY-NC 4.0）。
 - [tts-bench](https://github.com/5uck1ess/tts-bench) - 本地 TTS 基准，在 CPU、CUDA 与 Apple Silicon 上评测 109 个模型的首包时间、实时因子、内存、WER、相似度与听感偏好（代码 MIT；各 TTS 模型许可独立）。
+- [HiKE](https://github.com/ThetaOne-AI/HiKE) - 韩语-英语语码转换 ASR 基准，包含 1,121 条测试语音及短语级与句子级分层评测指标（Apache-2.0）。
 
 ## 语音大模型与实时系统
 
@@ -1072,6 +1089,7 @@
 - **YingMusic-Singer: Controllable Singing Voice Synthesis with Flexible Lyric Manipulation and Annotation-free Melody Guidance** (2026), Hao et al. [pdf](https://arxiv.org/abs/2603.24589) [code](https://github.com/ASLP-lab/YingMusic-Singer-Plus) - 基于扩散的歌声合成，在保留旋律的同时支持灵活歌词编辑与无需标注的旋律引导；INTERSPEECH 2026。
 - **SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis** (2026), Qian et al. [pdf](https://arxiv.org/abs/2602.07803) [code](https://github.com/Soul-AILab/SoulX-Singer) - 介绍 SoulX-Singer 开源歌声合成系统的技术报告，关注零样本泛化与可控生成。
 - **One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning** (2026), Han et al. [pdf](https://arxiv.org/abs/2612.10275) - 仅凭短语音参考录音即可进行零样本歌声克隆，无需乐谱、音符时值或帧级 F0 轮廓；据 arXiv 注释被 AAAI 2027 接收。
+- **Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations** (2026), Kothari et al. [pdf](https://www.isca-archive.org/interspeech_2026/kothari26_interspeech.pdf) - Interspeech 2026 研究，系统分析 BigVGAN 单元声码器在四种印度语言上的表现，考察聚类规模、条件设置与多说话人混合带来的影响。
 
 </details>
 
@@ -1163,6 +1181,12 @@
 - **FuseAlign: Forced Alignment in the Wild** (2026), Vaidya et al. [pdf](https://arxiv.org/abs/2609.33650) - 多语言词级强制对齐器，采用 1 ms 输出网格与 presence head，并在 TIMIT、Buckeye、AMI 及多语言基准上评估（预印本，审稿中）。
 - **Nemotron 3 Diarization: Advancing the Accuracy-Efficiency Frontier in Streaming Speaker Diarization** (2026), Medennikov et al. [pdf](https://arxiv.org/abs/2611.12246) - 流式 Sortformer 扩展，将说话人跟踪扩展到八人并支持可配置延迟，改善准确率与计算量的权衡（预印本，已投稿 ICASSP 2027）。
 - **Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization** (2026), Jung et al. [pdf](https://arxiv.org/abs/2611.37193) - 揭示自条件端到端说话人分离中的层级置换不一致问题，提出 Group-Wise PIT 与连续推理变体以稳定说话人跟踪（Interspeech 2026）。
+- **HiKE: Hierarchical Evaluation Framework for Korean-English Code-Switching Speech Recognition** (2026), Paik et al. [pdf](https://aclanthology.org/2026.findings-eacl.33.pdf) - EACL 2026 Findings 基准，提出面向自然韩英语码转换 ASR 的分层评测框架与指标。
+- **CS-FLEURS: A Massively Multilingual and Code-Switched Speech Dataset** (2025), Yan et al. [pdf](https://arxiv.org/abs/2509.14161) - Interspeech 2025 数据集，包含四个测试集，覆盖 52 种语言中的 113 个唯一语码转换语言对。
+- **Adapting Whisper for Parameter-efficient Code-Switching Speech Recognition via Soft Prompt Tuning** (2025), Yang et al. [pdf](https://arxiv.org/abs/2506.21576) - Interspeech 2025 研究，将软提示微调用于 Whisper 语码转换 ASR，在控制参数量的同时缓解灾难性遗忘。
+- **UniCoM: A Universal Code-Switching Speech Generator** (2025), Lee et al. [pdf](https://aclanthology.org/2025.findings-emnlp.715.pdf) - EMNLP 2025 Findings 论文，提出通用语码混合生成流程，在不改变句子语义的前提下生成语码转换语音样本，用于缓解 ASR 数据稀缺。
+- **On-device Streaming Discrete Speech Units** (2025), Choi et al. [pdf](https://arxiv.org/abs/2506.01845) - Interspeech 2025 工作，研究在设备端流式提取离散语音单元，避免对自监督语音表征进行整段处理。
+- **DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units** (2026), Poli et al. [pdf](https://www.isca-archive.org/interspeech_2026/poli26_interspeech.pdf) - Interspeech 2026 基准，评估从离散语音单元中无监督发现音素清单的能力，覆盖六个开发语言与六个测试语言。
 
 </details>
 
@@ -1251,6 +1275,7 @@
 - **DPDFNet: Boosting DeepFilterNet2 via Dual-Path RNN** (2025), Rika et al. [pdf](https://arxiv.org/abs/2512.16420) - 因果单通道语音增强模型，在 DeepFilterNet2 基础上加入双路径 RNN 模块、抗过度衰减损失与 always-on 微调（Speech Communication）。
 - **LMPAN: A Lightweight Multi-Path Alignment Network for Joint Full-Duplex Acoustic Echo Cancellation and Noise Suppression** (2026), Liu et al. [pdf](https://arxiv.org/abs/2607.02062) - 面向端侧的轻量网络，通过注意力融合对齐参考信号、线性 AEC 与麦克风信号，联合完成回声消除和噪声抑制（Interspeech 2026）。
 - **E2E-AEC: Implementing an end-to-end neural network learning approach for acoustic echo cancellation** (2026), Jiang et al. [pdf](https://arxiv.org/abs/2601.16774) - 无需独立线性 AEC 或时延估计阶段的端到端流式神经回声消除，采用渐进式学习并由预训练线性 AEC 模型初始化（ICASSP 2026）。
+- **IIANet: An Intra- and Inter-Modality Attention Network for Audio-Visual Speech Separation** (2024), Li et al. [pdf](https://arxiv.org/abs/2308.08143) [code](https://github.com/JusperLee/IIANet) - ICML 2024 提出模态内与模态间注意力网络，用于音视频语音分离。
 
 
 </details>
@@ -1364,6 +1389,12 @@
 - **Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors** (2026), Jung et al. [pdf](https://arxiv.org/abs/2611.37187) [code](https://github.com/Bongsujung/E2E-SD) - E2E-SD 将伪造日志任务重构为可变基数的时间集合预测，用动态吸引子同时定位伪造片段并判定伪造方法，免去后处理聚类。
 - **VeriSpoof: Beyond Real or Fake with One Audio LLM** (2026), Xiao and Dang [pdf](https://arxiv.org/abs/2611.04634) [code](https://github.com/swagshaw/VeriSpoof) - 使用单一音频 LLM 进行语音深度伪造取证，将检测从二分类真伪判断扩展到生成系统归因与证据生成。
 - **FakeMark: Deepfake Speech Attribution With Watermarked Artifacts** (2025), Ge et al. [pdf](https://arxiv.org/abs/2510.12042) [code](https://github.com/nii-yamagishilab/fakemark) - 注入与深度伪造系统痕迹相关联的水印，通过训练协作模型在失真条件下溯源生成系统。
+- **Legally validated evaluation framework for voice anonymization** (2025), Vauquier et al. [pdf](https://www.isca-archive.org/interspeech_2025/vauquier25_interspeech.pdf) - Interspeech 2025 框架，基于第 29 条数据保护工作组第 05/2014 号意见构建可链接性与单独识别指标，而非仅依赖等错误率来评测语音匿名化。
+- **First Steps Towards Voice Anonymization for Code-Switching Speech** (2025), Meyer et al. [pdf](https://arxiv.org/abs/2507.01765) - Interspeech 2025 研究，考察语码转换语音的说话人匿名化，扩展了以英语朗读语音为主的评测范围。
+- **EASY: Emotion-aware Speaker Anonymization via Factorized Distillation** (2025), Yao et al. [pdf](https://arxiv.org/abs/2505.15004) - Interspeech 2025 方法，通过因子化蒸馏在隐藏说话人身份的同时保留情感信息。
+- **DiffAnon: Diffusion-based Prosody Control for Voice Anonymization** (2026), Ülgen et al. [pdf](https://www.isca-archive.org/interspeech_2026/ulgen26b_interspeech.pdf) - Interspeech 2026 基于扩散的匿名化方法，利用无分类器引导在推理时控制韵律保持，以调节隐私与效用权衡。
+- **SafeEar: Content Privacy-Preserving Audio Deepfake Detection** (2024), Li et al. [pdf](https://arxiv.org/abs/2409.09272) [code](https://github.com/LetterLiGo/SafeEar) - ACM CCS 2024 方法，结合神经音频编解码器与内容隐私保护，在不解码或暴露语音内容的情况下检测音频深度伪造。
+- **AV-Deepfake1M++: A Large-Scale Audio-Visual Deepfake Benchmark with Real-World Perturbations** (2025), Cai et al. [pdf](https://arxiv.org/abs/2507.20579) [code](https://github.com/ControlNet/AV-Deepfake1M) - ACM MM 2025 论文，AV-Deepfake1M 的扩展版本，提供约 200 万段视频片段及多样化音视频操纵与真实场景扰动策略。
 
 </details>
 
