@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **880 entries**, with **1813** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **881 entries**, with **1815** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -157,6 +157,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Voice-Pro](https://github.com/abus-aikorea/voice-pro) | GPL-3.0 (repository LICENSE; the README metadata line still says LGPL) † | Unclear | Not reviewed | — |
 | [phoonnx](https://github.com/TigreGotico/phoonnx) | Apache-2.0 | Not reviewed | Not reviewed | — |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | AGPL-3.0 † | Not reviewed | Not reviewed | — |
+| [Fish MCP](https://github.com/AceDataCloud/FishMCP) | MIT | Not reviewed | Not reviewed | Account and application API key required for stdio clients. API usage is metered. † |
 | [eSpeak NG](https://github.com/espeak-ng/espeak-ng) | eSpeak NG Text-to-Speech source: GPL-3.0-or-later †; NetBSD-derived getopt_long implementation only: BSD-2-Clause | GPL-3.0 † | Not reviewed | — |
 | [phonemizer](https://github.com/bootphon/phonemizer) | GPL-3.0-or-later † | Not reviewed | Not reviewed | — |
 | [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing) | Apache-2.0 | Not reviewed | Not reviewed | — |

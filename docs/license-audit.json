@@ -31911,6 +31911,48 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/AceDataCloud/FishMCP",
+      "checkedOn": "2026-12-21",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Fish MCP server source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/AceDataCloud/FishMCP/blob/558fc3b16597867d6d1d9c73cbf265c724f8edde/LICENSE"
+          ],
+          "note": "Covers the Python MCP server code. Hosted synthesis service and voice assets have separate terms.",
+          "sourceBlob": "5100e6c95e52c9e805f4539996d4eebe82d2599e"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are included in the Fish MCP server package",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and recordings used for voice assets",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Ace Data Cloud hosted Fish synthesis and task API",
+          "terms": "Account and application API key required for stdio clients. API usage is metered.",
+          "sources": [
+            "https://platform.acedata.cloud/documents/fish-tts",
+            "https://github.com/AceDataCloud/FishMCP/blob/558fc3b16597867d6d1d9c73cbf265c724f8edde/README.md"
+          ],
+          "note": "Endpoint access and voice-use terms are separate from the MCP repository license."
+        }
+      ]
     }
   ]
 }

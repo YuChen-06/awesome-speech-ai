@@ -204,6 +204,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Voice-Pro](https://github.com/abus-aikorea/voice-pro) - Gradio WebUI for multilingual dubbing and translation that combines Whisper transcription, Demucs separation and TTS/cloning engines such as Edge-TTS, Kokoro, F5-TTS, CosyVoice and VoxCPM2.
 - [phoonnx](https://github.com/TigreGotico/phoonnx) - Python runtime for ONNX text-to-speech voices that loads voices from multiple ecosystems and includes tooling to build and train custom voice packages.
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - Local-first voice studio application for voice cloning, voice design, dubbing, dictation, transcription, and audiobook generation through downloadable model packs; repository code is AGPL-3.0 and third-party model terms remain separate.
+- [Fish MCP](https://github.com/AceDataCloud/FishMCP) - MIT-licensed Python MCP server that lists Fish voices, submits speech synthesis, and retrieves task results through a metered Ace Data Cloud API.
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 
