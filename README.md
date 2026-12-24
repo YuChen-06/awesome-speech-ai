@@ -1435,6 +1435,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - Human-recorded multi-turn emotional intelligence benchmark for audio language models.
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - Benchmark for tool use, latency, and turn-taking in full-duplex voice agents under real-world disfluency.
+- **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** (2026), Sungguk Cha [pdf](https://arxiv.org/abs/2612.30293) [code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) - Tests whether a full-duplex assistant needs another search given earlier results and whether the caller hears a correct answer before speaking again.
 - **DuplexCascade** (2026), [pdf](https://arxiv.org/html/2603.09180v1) - VAD-free cascaded full-duplex S2S dialogue with micro-turn optimization.
 - **Privacy-Preserving End-to-End Full-Duplex Speech Dialogue Models** (2026), [pdf](https://arxiv.org/html/2603.08179v1) - Privacy leakage analysis and streaming anonymization for full-duplex dialogue.
 - **Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction** (2026), Li et al. [pdf](https://arxiv.org/abs/2602.24080) - First Turing-style human-likeness evaluation for speech-to-speech systems with fine-grained diagnostic dimensions.

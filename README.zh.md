@@ -1437,6 +1437,7 @@
 
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - 基于真人多轮对话的音频语言模型情感智能评测基准。
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - 面向真实口吃与多步工具调用场景的全双工语音 Agent 基准。
+- **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** (2026), Sungguk Cha [pdf](https://arxiv.org/abs/2612.30293) [code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) - 根据已有检索结果判断全双工语音助手是否需要再次检索，并评估用户再次开口前能否听到正确答案。
 - **DuplexCascade** (2026), [pdf](https://arxiv.org/html/2603.09180v1) - VAD-free cascaded 全双工 S2S 对话（micro-turn 优化）。
 - **Privacy-Preserving End-to-End Full-Duplex Speech Dialogue Models** (2026), [pdf](https://arxiv.org/html/2603.08179v1) - 全双工对话隐私泄露分析与流式匿名化.
 - **Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction** (2026), Li et al. [pdf](https://arxiv.org/abs/2602.24080) - 首个面向语音到语音系统的人类相似性图灵测试，并提供细粒度诊断维度。
