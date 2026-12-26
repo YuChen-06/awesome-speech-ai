@@ -1,6 +1,6 @@
-name: Report a broken or outdated entry
-description: A link is dead, a repo moved or was archived, or a description is wrong.
-title: "[Fix] "
+name: Update, correct, or remove an entry
+description: Report a wrong description, category, license, version, link, or an entry that should be archived or removed.
+title: "[Update] "
 labels: ["bug"]
 body:
   - type: input
@@ -13,21 +13,40 @@ body:
   - type: dropdown
     id: problem
     attributes:
-      label: Problem
+      label: Change type
       options:
-        - Link is dead (404 / domain gone)
-        - Repository moved or renamed
-        - Repository archived or unmaintained
-        - Description or category is wrong
-        - English and Chinese README are out of sync
+        - Update or correct (description, category, link, version, authors, or license)
+        - Archive or remove (dead, archived, superseded, or no longer meets criteria)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area affected
+      options:
+        - Link or primary URL
+        - Description or category
+        - Version or publication status
+        - License, weights, data, or access terms
+        - English and Chinese README alignment
         - Other
     validations:
       required: true
   - type: input
     id: replacement
     attributes:
-      label: Suggested replacement URL (if any)
+      label: Suggested replacement URL, archive link, or corrected value (if any)
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Upstream evidence
+      description: Link the upstream release, paper, license page, or model/dataset card supporting the change.
+    validations:
+      required: true
   - type: textarea
     id: details
     attributes:
       label: Details
+    validations:
+      required: true
