@@ -12,7 +12,7 @@ permissions:
 jobs:
   check-links:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     permissions:
       contents: read
 
@@ -46,10 +46,10 @@ jobs:
             --cache
             --max-cache-age 2d
             --cache-exclude-status '429,500..'
-            --exclude-mail
-            --max-retries 3
-            --max-concurrency 4
-            --timeout 30
+            --max-retries 1
+            --retry-wait-time 1
+            --max-concurrency 12
+            --timeout 10
             --accept 200,204,301,302,403,429
             --exclude-path node_modules
             --exclude '^https?://(shields\.io|img\.shields\.io|arxiv\.org|doi\.org|scholar\.google\.com|ieeexplore\.ieee\.org|openreview\.net)'
@@ -81,4 +81,5 @@ jobs:
             lychee/out.md
             lychee/out.json
             lychee/ledger-sources.json
+            lychee/ledger-sources.md
           retention-days: 30
