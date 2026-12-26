@@ -1124,29 +1124,29 @@
 - **DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech** (2026), Moon et al. [pdf](https://arxiv.org/abs/2607.04140) [project](https://slpr-lab.github.io/DELTA-TTS) - 将自回归 TTS 适配为按置信度顺序解码的扩散语言模型；依赖与数据仍须分别遵守各自条款。
 - **TaDiCodec: Text-aware Diffusion Speech Tokenizer for Speech Language Modeling** (2025), Wang et al. [pdf](https://arxiv.org/abs/2508.16790) [code](https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer) - 面向语音语言建模的文本感知扩散语音 tokenizer；此处不作项目整体许可承诺。
 - **CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech** (2025), Wang et al. [pdf](https://arxiv.org/abs/2506.02863) [code](https://github.com/WangHelin1997/CapSpeech) - 面向风格描述 TTS 的基准与数据套件；仓库声明发布物采用 CC BY-NC 4.0。
-- **ParaStyleTTS** (2025), [pdf](https://arxiv.org/abs/2510.18308) [code](https://github.com/haoweilou/ParaStyleTTS) - 控制笑声、呼吸和说话方式等副语言信息的 TTS 风格方法。
-- **A-DMA: Accelerating Diffusion TTS via Dual-Modality Alignment** (2025), [pdf](https://arxiv.org/abs/2505.19595) [code](https://github.com/ZhikangNiu/A-DMA) - 通过双模态对齐加速扩散 TTS；代码为 MIT，模型与数据条款仍需单独确认。
+- **ParaStyleTTS** (2025), Lou et al. [pdf](https://arxiv.org/abs/2510.18308) [code](https://github.com/haoweilou/ParaStyleTTS) - 控制笑声、呼吸和说话方式等副语言信息的 TTS 风格方法。
+- **A-DMA: Accelerating Diffusion TTS via Dual-Modality Alignment** (2025), Choi et al. [pdf](https://arxiv.org/abs/2505.19595) [code](https://github.com/ZhikangNiu/A-DMA) - 通过双模态对齐加速扩散 TTS；代码为 MIT，模型与数据条款仍需单独确认。
 
 
 - **LEMAS** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.04233) - 150K 小时多语种音频套件，含词级时间戳，并给出零样本 TTS 与语音编辑生成模型基线。
 - **NV-Bench** (2026), Ni et al. [pdf](https://arxiv.org/abs/2603.15352) - 首个面向表达型 TTS 非言语发声合成的基准，提供配对真人参考音频与双维度可控性/逼真度指标。
 - **MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2604.17958) - 多语言 instruction-following TTS 基准，覆盖 10 种语言，并采用分层 taxonomy 与内容一致性、控制能力、感知质量的混合评测协议。
 - **CodecMOS-Accent** (2026), Huang et al. [pdf](https://arxiv.org/abs/2603.14328) - 面向神经 codec 重建与带口音 TTS 的 MOS 基准，覆盖 24 个系统、32 位说话人与 10 种英语口音。
-- **FlexiVoice** (2026), [pdf](https://arxiv.org/abs/2601.04656) - 支持自然语言指令与可选语音参考的零样本 TTS，实现风格、音色与内容的解耦控制。
-- **MOSS-TTSD** (2026), [pdf](https://arxiv.org/abs/2603.19739) - 面向长文本到口语对话生成的模型，支持富表现力多说话人对话 TTS 与零样本语音克隆。
+- **FlexiVoice** (2026), Chen et al. [pdf](https://arxiv.org/abs/2601.04656) - 支持自然语言指令与可选语音参考的零样本 TTS，实现风格、音色与内容的解耦控制。
+- **MOSS-TTSD** (2026), Zhang et al. [pdf](https://arxiv.org/abs/2603.19739) - 面向长文本到口语对话生成的模型，支持富表现力多说话人对话 TTS 与零样本语音克隆。
 - **TTSDS2** (2025), Minixhofer et al. [pdf](https://arxiv.org/abs/2506.19441) [code](https://github.com/ttsds/ttsds) - 多语种 TTS 评测与资源套件，含主观评分数据、持续刷新测试集与较强的人类判断相关性。
 - **InstructTTSEval** (2025), Huang et al. [pdf](https://arxiv.org/abs/2506.16381) [code](https://github.com/KexinHUANG19/InstructTTSEval) - 面向复杂自然语言风格指令跟随的 TTS 评测基准，提供中英子集与自动评审流程。
-- **IndexTTS2** (2025), [pdf](https://arxiv.org/abs/2506.21619) [code](https://github.com/index-tts/index-tts) - 工业级可控零样本 TTS，支持精确时长控制、音色/情感解耦与文本软指令。
+- **IndexTTS2** (2025), Zhou et al. [pdf](https://arxiv.org/abs/2506.21619) [code](https://github.com/index-tts/index-tts) - 工业级可控零样本 TTS，支持精确时长控制、音色/情感解耦与文本软指令。
 - **VoxpopuliTTS: a large-scale multilingual TTS corpus for zero-shot speech generation** (2025), Liu et al. [pdf](https://aclanthology.org/2025.coling-main.685.pdf) - 基于 VoxPopuli 精炼得到的 30K 小时多语种 TTS 语料，面向零样本语音生成及相关合成任务。
-- **Fast F5-TTS / EPSS** (2025), [pdf](https://arxiv.org/pdf/2505.19931) - 通过步数剪枝实现 Flow-Matching TTS 的无训练加速.
-- **DiTTo-TTS** (2025), Keon Lee et al., [pdf](https://proceedings.iclr.cc/paper_files/paper/2025/file/80e77d9ed2f74dcaf1a42cb1a2593559-Paper-Conference.pdf) - 基于 DiT 的 TTS，可扩展到大数据无需音素/时长依赖.
+- **Fast F5-TTS / EPSS** (2025), Zheng et al. [pdf](https://arxiv.org/pdf/2505.19931) - 通过步数剪枝实现 Flow-Matching TTS 的无训练加速.
+- **DiTTo-TTS** (2025), Keon Lee et al. [pdf](https://proceedings.iclr.cc/paper_files/paper/2025/file/80e77d9ed2f74dcaf1a42cb1a2593559-Paper-Conference.pdf) - 基于 DiT 的 TTS，可扩展到大数据无需音素/时长依赖.
 - **CosyVoice 2** (2024), Du et al. [pdf](https://arxiv.org/abs/2412.10117) [code](https://github.com/QwenAudio/CosyVoice) - 可扩展流式/非流式 LLM-TTS（低延迟）。
 - **VALL-E 2** (2024), Chen et al. [pdf](https://arxiv.org/abs/2406.05370) - Neural codec LM 零样本 TTS 达到“human parity”。
 - **ARDiT-TTS** (2024), Liu et al. [pdf](https://arxiv.org/html/2406.05551v1) - 自回归扩散 Transformer 的低延迟 TTS.
 - **Parler-TTS** (2024), Lyth et al. [pdf](https://arxiv.org/abs/2402.01912) [code](https://github.com/huggingface/parler-tts) - 自然语言提示控制的高保真 TTS.
 - **Latent Space of Diffusion TTS** (2024), Varshavsky-Hassid et al. [pdf](https://arxiv.org/abs/2402.12423) - 探索扩散 TTS 语义潜空间用于免训练音频编辑.
 - **VoiceCraft: Zero-Shot Speech Editing and Text-to-Speech in the Wild** (2024), Peng et al. [pdf](https://arxiv.org/abs/2403.16973) [code](https://github.com/jasonppy/VoiceCraft) - 基于 token infilling 的 neural codec language model，面向真实世界音频场景下的零样本语音编辑与零样本 TTS。
-- **Voicebox** (2023), Meta, [pdf](https://export.arxiv.org/pdf/2306.15687v1.pdf) - 基于 Flow-Matching 的文本引导多语言通用语音生成.
+- **Voicebox** (2023), Meta [pdf](https://export.arxiv.org/pdf/2306.15687v1.pdf) - 基于 Flow-Matching 的文本引导多语言通用语音生成.
 - **NaturalSpeech 2** (2023), Shen et al. [pdf](https://arxiv.org/abs/2304.09116) - 基于 latent diffusion 的零样本语音与歌声合成模型，强调说话人保真度、自然韵律与富表现力生成。
 - **Audio Diffusion Survey** (2023), Chenshuang Zhang et al. [pdf](https://arxiv.org/abs/2303.13336) - 音频扩散模型综述（TTS/增强）。
 - **StyleTTS 2** (2023), Li et al. [pdf](https://arxiv.org/abs/2306.07691) [code](https://github.com/yl4579/StyleTTS2) - 风格扩散+对抗训练的高质量TTS.
@@ -1183,9 +1183,9 @@
 - **SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis** (2026), Qian et al. [pdf](https://arxiv.org/abs/2602.07803) [code](https://github.com/Soul-AILab/SoulX-Singer) - 介绍 SoulX-Singer 开源歌声合成系统的技术报告，关注零样本泛化与可控生成。
 - **One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning** (2026), Han et al. [pdf](https://arxiv.org/abs/2612.10275) - 仅凭短语音参考录音即可进行零样本歌声克隆，无需乐谱、音符时值或帧级 F0 轮廓；据 arXiv 注释被 AAAI 2027 接收。
 - **Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations** (2026), Kothari et al. [pdf](https://www.isca-archive.org/interspeech_2026/kothari26_interspeech.pdf) - Interspeech 2026 研究，系统分析 BigVGAN 单元声码器在四种印度语言上的表现，考察聚类规模、条件设置与多说话人混合带来的影响。
-- **F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization** (2025), Sun 等 [pdf](https://arxiv.org/abs/2504.02407) [code](https://github.com/FrontierLabs/F5R-TTS) - 将 Group Relative Policy Optimization 应用于 flow-matching TTS 训练。
+- **F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization** (2025), Sun et al. [pdf](https://arxiv.org/abs/2504.02407) [code](https://github.com/FrontierLabs/F5R-TTS) - 将 Group Relative Policy Optimization 应用于 flow-matching TTS 训练。
 - **Irodori-TTS v5 Technical Report** (2026), Arata [pdf](https://arxiv.org/abs/2612.20156) [code](https://github.com/Aratako/Irodori-TTS) - 开放日语扩散 Transformer TTS 模型技术报告，支持音色设计与风格控制。
-- **Cross-Lingual F5-TTS 2: A Simplified Framework for Language-Agnostic Voice Cloning** (2026), Liu 等 [pdf](https://arxiv.org/abs/2609.15184) - 扩展 F5-TTS 的简化语言无关零样本声音克隆框架。
+- **Cross-Lingual F5-TTS 2: A Simplified Framework for Language-Agnostic Voice Cloning** (2026), Liu et al. [pdf](https://arxiv.org/abs/2609.15184) - 扩展 F5-TTS 的简化语言无关零样本声音克隆框架。
 - **Scaling Rich Style-Prompted Text-to-Speech Datasets** (2025), Diwan et al. [pdf](https://arxiv.org/abs/2503.04713) [code](https://github.com/ajd12342/paraspeechcaps) - 提出包含 59 个固有与情境风格标签的大规模数据集 ParaSpeechCaps，用于风格提示 TTS；EMNLP 2025。
 - **Accelerating Autoregressive Speech Synthesis Inference With Speech Speculative Decoding** (2025), Lin et al. [pdf](https://arxiv.org/abs/2505.15380) - 提出 Speech Speculative Decoding，使用轻量草稿模型加速自回归语音合成；INTERSPEECH 2025。
 - **Principled Coarse-Grained Acceptance for Speculative Decoding in Speech** (2025), Yanuka et al. [pdf](https://arxiv.org/abs/2511.13732) - 提出 Principled Coarse-Graining，通过声学相似组验证推测 token 以提升语音 LLM 的接受率；ICASSP 2026。
@@ -1294,8 +1294,8 @@
 - **UniCoM: A Universal Code-Switching Speech Generator** (2025), Lee et al. [pdf](https://aclanthology.org/2025.findings-emnlp.715.pdf) - EMNLP 2025 Findings 论文，提出通用语码混合生成流程，在不改变句子语义的前提下生成语码转换语音样本，用于缓解 ASR 数据稀缺。
 - **On-device Streaming Discrete Speech Units** (2025), Choi et al. [pdf](https://arxiv.org/abs/2506.01845) - Interspeech 2025 工作，研究在设备端流式提取离散语音单元，避免对自监督语音表征进行整段处理。
 - **DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units** (2026), Poli et al. [pdf](https://www.isca-archive.org/interspeech_2026/poli26_interspeech.pdf) - Interspeech 2026 基准，评估从离散语音单元中无监督发现音素清单的能力，覆盖六个开发语言与六个测试语言。
-- **Dual Data Scaling for Robust Two-Stage User-Defined Keyword Spotting** (2025), Ai 等 [pdf](https://arxiv.org/abs/2510.10740) [code](https://github.com/aizhiqi-work/MM-KWS) - 面向稳健自定义关键词检测的两阶段双数据扩展框架（ICASSP 2026）。
-- **MM-KWS: Multi-modal Prompts for Multilingual User-defined Keyword Spotting** (2024), Ai 等 [pdf](https://www.isca-archive.org/interspeech_2024/ai24_interspeech.html) [code](https://github.com/aizhiqi-work/MM-KWS) - 使用文本与语音多模态提示进行多语言自定义关键词检测（Interspeech 2024）。
+- **Dual Data Scaling for Robust Two-Stage User-Defined Keyword Spotting** (2025), Ai et al. [pdf](https://arxiv.org/abs/2510.10740) [code](https://github.com/aizhiqi-work/MM-KWS) - 面向稳健自定义关键词检测的两阶段双数据扩展框架（ICASSP 2026）。
+- **MM-KWS: Multi-modal Prompts for Multilingual User-defined Keyword Spotting** (2024), Ai et al. [pdf](https://www.isca-archive.org/interspeech_2024/ai24_interspeech.html) [code](https://github.com/aizhiqi-work/MM-KWS) - 使用文本与语音多模态提示进行多语言自定义关键词检测（Interspeech 2024）。
 - **WorldSpeech: A Multilingual Speech Corpus from Around the World** (2026), Asonitis et al. [pdf](https://arxiv.org/abs/2605.09167) - 提出覆盖 88 种语言、127 个语言区域变体、总量 65,072 小时的多语言 ASR 语料库。
 - **GigaSpeech 3: Scaling Multi-Dialect Arabic Speech Recognition with Weakly Labeled Data** (2026), Liu et al. [pdf](https://arxiv.org/abs/2611.02476) - 构建 39,000 小时弱标注阿拉伯语语料库，并针对五个方言组评估方言阿拉伯语 ASR。
 
@@ -1341,20 +1341,20 @@
 <summary>展开Voice Cloning论文</summary>
 
 - **X-VC: Zero-shot Streaming Voice Conversion in Codec Space** (2026), Zheng et al. [pdf](https://arxiv.org/abs/2604.12456) - 基于 codec space 的零样本流式语音转换方法，采用一步式转换，在同语种与跨语言场景下都强调说话人相似度与低时延推理。
-- **PFluxTTS** (2026), Vikentii Pankov et al., [pdf](https://arxiv.org/abs/2602.04160) - 面向稳健跨语言语音克隆的混合 Flow-Matching TTS，并支持推理时模型融合。
+- **PFluxTTS** (2026), Vikentii Pankov et al. [pdf](https://arxiv.org/abs/2602.04160) - 面向稳健跨语言语音克隆的混合 Flow-Matching TTS，并支持推理时模型融合。
 - **RVCBench: Benchmarking the Robustness of Voice Cloning Across Modern Audio Generation Models** (2026), Ruinan Jin et al. [pdf](https://arxiv.org/abs/2602.00443) [code](https://github.com/Nanboy-Ronan/RVCBench) - 面向现代语音克隆模型的鲁棒性评测基准，覆盖输入扰动、生成挑战、后处理、对抗扰动与跨语言场景。
 - **Mimic Blocker: Secure Zero-Shot Voice Conversion Against Unauthorized Voice Cloning** (2025), Yu et al. [pdf](https://www.isca-archive.org/interspeech_2025/yu25c_interspeech.pdf) [code](https://github.com/yugwangyeol/Mimic-Blocker) - 面向未授权语音克隆防护的零样本语音转换框架，在阻断声音滥用的同时尽量保留可懂度与转换可用性。
 - **EZ-VC: Easy Zero-shot Any-to-Any Voice Conversion** (2025), Joglekar et al. [pdf](https://aclanthology.org/2025.findings-emnlp.1077.pdf) [code](https://github.com/ez-vc/ez-vc) - 无文本零样本 any-to-any 语音转换方法，强调在未见语言与未见口音条件下仍保持较强说话人保真度。
 - **Cross-Lingual F5-TTS** (2025), Liu et al. [pdf](https://arxiv.org/abs/2509.14579) - 无需音频提示转录文本的跨语言语音克隆与语音合成方法。
-- **RT-VC: Real-Time Zero-Shot Voice Conversion with Speech Articulatory Coding** (2025), Yisi Liu et al., [pdf](https://aclanthology.org/2025.acl-demo.37.pdf) [code](https://github.com/Berkeley-Speech-Group/RT-VC) - 基于发音器官编码的实时零样本语音转换，强调低延迟合成。
+- **RT-VC: Real-Time Zero-Shot Voice Conversion with Speech Articulatory Coding** (2025), Yisi Liu et al. [pdf](https://aclanthology.org/2025.acl-demo.37.pdf) [code](https://github.com/Berkeley-Speech-Group/RT-VC) - 基于发音器官编码的实时零样本语音转换，强调低延迟合成。
 - **ClonEval** (2025), Iwona Christop et al. [pdf](https://arxiv.org/abs/2504.20581) [code](https://github.com/amu-cai/cloneval) - voice cloning 系统评测基准.
 - **OpenVoice** (2023), MyShell AI [pdf](https://arxiv.org/abs/2312.01479) [code](https://github.com/myshell-ai/OpenVoice) - 灵活风格控制的即时语音克隆.
 - **AUTOVC: Zero-Shot Voice Style Transfer with Only Autoencoder Loss** (2019), Qian et al. [pdf](https://arxiv.org/abs/1905.05879) [code](https://github.com/auspicious3000/autovc) - 基于自编码器的任意到任意声音转换：通过瓶颈层与预训练说话人编码器分离内容与音色，无需平行数据。
 - **StarGAN-VC: Non-parallel Many-to-Many Voice Conversion with Star Generative Adversarial Networks** (2018), Kameoka et al. [pdf](https://arxiv.org/abs/1806.02169) - 基于 StarGAN 的多对多声音转换：多个说话人对共享一个生成器，并以目标说话人属性为条件。
 - **Voice Conversion With Just Nearest Neighbors** (2023), Baas et al. [pdf](https://arxiv.org/abs/2305.18975) [code](https://github.com/bshall/knn-vc) - 无需训练的声音转换：用目标说话人的最近邻帧替换源语音的 WavLM 特征，再用 HiFi-GAN 声码器重合成。
 - **FreeVC: Towards High-Quality Text-Free One-Shot Voice Conversion** (2023), Li et al. [pdf](https://arxiv.org/abs/2210.15418) [code](https://github.com/OlaWod/FreeVC) - 无需文本标注的单样本声音转换，结合 WavLM 内容特征、VITS 解码器与数据增强策略。
-- **kNN-SVC: Robust Zero-Shot Singing Voice Conversion with Additive Synthesis and Concatenation Smoothness Optimization** (2025), Shao 等 [pdf](https://arxiv.org/abs/2504.05686) [code](https://github.com/SmoothKen/knn-svc) - 结合加法合成与拼接平滑优化的零样本歌声转换（ICASSP 2025）。
-- **VibE-SVC: Vibrato Extraction with High-frequency F0 Contour for Singing Voice Conversion** (2025), Choi 等 [pdf](https://arxiv.org/abs/2505.20794) - 从高频 F0 轮廓提取颤音以实现富有表现力的歌声转换（Interspeech 2025）。
+- **kNN-SVC: Robust Zero-Shot Singing Voice Conversion with Additive Synthesis and Concatenation Smoothness Optimization** (2025), Shao et al. [pdf](https://arxiv.org/abs/2504.05686) [code](https://github.com/SmoothKen/knn-svc) - 结合加法合成与拼接平滑优化的零样本歌声转换（ICASSP 2025）。
+- **VibE-SVC: Vibrato Extraction with High-frequency F0 Contour for Singing Voice Conversion** (2025), Choi et al. [pdf](https://arxiv.org/abs/2505.20794) - 从高频 F0 轮廓提取颤音以实现富有表现力的歌声转换（Interspeech 2025）。
 
 </details>
 - **FreeSVC: Towards Zero-shot Multilingual Singing Voice Conversion** (2025), Alef Iury Siqueira Ferreira et al. [pdf](https://arxiv.org/abs/2501.05586) [code](https://github.com/freds0/free-svc) - 采用 SPIN 内容表征、ECAPA2 说话人嵌入与可训练语言嵌入的零样本多语言歌声转换。
@@ -1395,9 +1395,9 @@
 - **E2E-AEC: Implementing an end-to-end neural network learning approach for acoustic echo cancellation** (2026), Jiang et al. [pdf](https://arxiv.org/abs/2601.16774) - 无需独立线性 AEC 或时延估计阶段的端到端流式神经回声消除，采用渐进式学习并由预训练线性 AEC 模型初始化（ICASSP 2026）。
 - **IIANet: An Intra- and Inter-Modality Attention Network for Audio-Visual Speech Separation** (2024), Li et al. [pdf](https://arxiv.org/abs/2308.08143) [code](https://github.com/JusperLee/IIANet) - ICML 2024 提出模态内与模态间注意力网络，用于音视频语音分离。
 
-- **DeFormer: Latent-Based Music Source Separation Beyond Four Stems** (2026), Tal 与 Adi [pdf](https://arxiv.org/abs/2612.27220) [code](https://github.com/facebookresearch/DeFormer) - 基于潜空间表示并扩展至四轨以上目标的音乐源分离。
-- **SubRoformer: Subband Time-Domain Representation for Music Source Separation** (2026), Wu 等 [pdf](https://arxiv.org/abs/2611.08130) [code](https://github.com/ArchiMickey/SubRoformer) - 面向音乐源分离的子带时域 Transformer 表示（投稿 IEEE/ACM TASLP）。
-- **Your U-Net Dereverberation Model is Secretly an RIR Encoder** (2026), Khanagha 与 Gerkmann [pdf](https://arxiv.org/abs/2606.09557) - 揭示 NCSN++ U-Net 去混响模型隐含可用于盲 RIR 估计的房间脉冲响应信息（Interspeech 2026）。
+- **DeFormer: Latent-Based Music Source Separation Beyond Four Stems** (2026), Tal and Adi [pdf](https://arxiv.org/abs/2612.27220) [code](https://github.com/facebookresearch/DeFormer) - 基于潜空间表示并扩展至四轨以上目标的音乐源分离。
+- **SubRoformer: Subband Time-Domain Representation for Music Source Separation** (2026), Wu et al. [pdf](https://arxiv.org/abs/2611.08130) [code](https://github.com/ArchiMickey/SubRoformer) - 面向音乐源分离的子带时域 Transformer 表示（投稿 IEEE/ACM TASLP）。
+- **Your U-Net Dereverberation Model is Secretly an RIR Encoder** (2026), Khanagha and Gerkmann [pdf](https://arxiv.org/abs/2606.09557) - 揭示 NCSN++ U-Net 去混响模型隐含可用于盲 RIR 估计的房间脉冲响应信息（Interspeech 2026）。
 - **A Hybrid Discriminative and Generative System for Universal Speech Enhancement** (2026), Liu et al. [pdf](https://arxiv.org/abs/2601.19113) - 结合判别式信号保真与生成式重建，面向多种失真条件实现通用语音增强；ICASSP 2026。
 
 </details>
@@ -1415,32 +1415,32 @@
 
 <summary>展开语音大模型论文</summary>
 
-- **SALM-Duplex** (2025) [pdf](https://arxiv.org/abs/2505.15670) - 覆盖连续输入、打断处理和 turn-taking 的全双工语音交互模型；由于未核验到独立官方代码仓库，此处只作为论文收录。
-- **MOSS-Speech** (2025) [pdf](https://arxiv.org/abs/2510.00499) [code](https://github.com/OpenMOSS/MOSS-Speech) - 不经纯文本中间层的端到端语音到语音模型；代码为 Apache-2.0，模型与数据条款分开记录。
-- **TASTE2** (2026) [pdf](https://arxiv.org/abs/2609.08956) - 支持打断感知流式生成的增量式全双工语音交互。
-- **NemotronLabs VoiceChat** (2026) [pdf](https://arxiv.org/abs/2609.21967) - 原生支持工具调用的全双工语音到语音对话；OpenMDW 与 NGC 条款不与论文许可混写。
-- **BayLing-Duplex** (2026) [pdf](https://arxiv.org/abs/2606.14528) - 由单一自回归模型决定何时听、说或停止的全双工对话；依赖项目仍遵守自身条款。
-- **LM-SPT** (2025) [pdf](https://arxiv.org/abs/2506.16738) - 面向 SpeechLM 的语义语音 tokenization；代码为 Apache-2.0，发布权重和 Emilia 数据为 CC BY-NC 4.0。
-- **StableToken** (2025) [pdf](https://arxiv.org/abs/2509.22220) - 抗噪语义语音 tokenizer，适用腾讯自定义条款，其中包含明确的欧盟使用限制。
-- **Realtime-Venus** (2026) [pdf](https://arxiv.org/abs/2609.13814) - 带异步委托和双循环调度的全双工运行时；代码与模型标为 Apache-2.0，第三方材料仍须分别遵守条款。
-- **Voice-Light** (2026) [pdf](https://arxiv.org/abs/2609.20995) - 级联式全双工语音 Agent，含因果 turn-taking、推测生成和工具调用；此处不作整体许可承诺。
-- **SteerDuplex** (2026) [pdf](https://arxiv.org/abs/2609.12623) - 可控全双工对话与 SteerBench；不把论文之外的 checkpoint 或训练代码当作已发布。
-- **StepAudio 3 Realtime** (2026) [pdf](https://arxiv.org/abs/2609.14005) - 实时语音推理与异步工具执行；此处不声明代码和模型许可。
-- **SoulX-Duplug** (2026) [pdf](https://arxiv.org/abs/2603.14877) [code](https://github.com/Soul-AILab/SoulX-Duplug) - 联合流式 ASR 与 semantic VAD 的流式状态预测；代码、权重、评测数据分开记录。
-- **HumDial-FDBench** (2026) [pdf](https://arxiv.org/abs/2604.21406) - 基于双通道人类录音的全双工基准，覆盖打断、重叠和 backchannel；不从论文推断底层录音授权。
-- **MultiTalk** (2026) [pdf](https://arxiv.org/abs/2609.36903) - 面向长时中英多方全双工对话，发布 MultiTalkBench 与合成数据；基准、数据、代码和权重分开记录。
-- **DuplexAct-Bench** (2026) [pdf](https://arxiv.org/abs/2609.39446) [project](https://alitaxky.icu/DuplexAct-Bench/) - 覆盖打断、让步、主动发起、主动静默和 backchannel 的双语基准；未核验许可证。
-- **Duplex-MPE** (2026) [pdf](https://arxiv.org/abs/2609.31948) [dataset](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - 三至四人对话中的选择性参与基准；链接数据集为 CC BY 4.0，不延伸到代码或模型。
-- **Enabling Streaming User Transcription in Full-Duplex S2S** (2026) [pdf](https://arxiv.org/abs/2609.15759) - 为全双工语音到语音系统增加并行 ASR head；此处不声明代码已发布。
-- **A frontend-backend architecture for tool calls in full-duplex speech models** (2026) [pdf](https://arxiv.org/abs/2609.19334) - 将工具调用委托给文本后端；仅作为论文参考。
-- **HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding** (2026) [pdf](https://arxiv.org/abs/2608.29120) [code](https://github.com/dwsmart32/HEAR) - 面向说话人归因推理的基准与 A2R 模型；代码为 MIT，HEAR/CASH-60K 为 CC BY-NC 4.0，源语料保留各自条款。
+- **SALM-Duplex** (2025), Hu et al. [pdf](https://arxiv.org/abs/2505.15670) - 覆盖连续输入、打断处理和 turn-taking 的全双工语音交互模型；由于未核验到独立官方代码仓库，此处只作为论文收录。
+- **MOSS-Speech** (2025), Zhao et al. [pdf](https://arxiv.org/abs/2510.00499) [code](https://github.com/OpenMOSS/MOSS-Speech) - 不经纯文本中间层的端到端语音到语音模型；代码为 Apache-2.0，模型与数据条款分开记录。
+- **TASTE2** (2026), Chen et al. [pdf](https://arxiv.org/abs/2609.08956) - 支持打断感知流式生成的增量式全双工语音交互。
+- **NemotronLabs VoiceChat** (2026), Balam et al. [pdf](https://arxiv.org/abs/2609.21967) - 原生支持工具调用的全双工语音到语音对话；OpenMDW 与 NGC 条款不与论文许可混写。
+- **BayLing-Duplex** (2026), Fang et al. [pdf](https://arxiv.org/abs/2606.14528) - 由单一自回归模型决定何时听、说或停止的全双工对话；依赖项目仍遵守自身条款。
+- **LM-SPT** (2025), Jo et al. [pdf](https://arxiv.org/abs/2506.16738) - 面向 SpeechLM 的语义语音 tokenization；代码为 Apache-2.0，发布权重和 Emilia 数据为 CC BY-NC 4.0。
+- **StableToken** (2025), Song et al. [pdf](https://arxiv.org/abs/2509.22220) - 抗噪语义语音 tokenizer，适用腾讯自定义条款，其中包含明确的欧盟使用限制。
+- **Realtime-Venus** (2026), Ant Group [pdf](https://arxiv.org/abs/2609.13814) - 带异步委托和双循环调度的全双工运行时；代码与模型标为 Apache-2.0，第三方材料仍须分别遵守条款。
+- **Voice-Light** (2026), Bertil Braun [pdf](https://arxiv.org/abs/2609.20995) - 级联式全双工语音 Agent，含因果 turn-taking、推测生成和工具调用；此处不作整体许可承诺。
+- **SteerDuplex** (2026), Tyagi et al. [pdf](https://arxiv.org/abs/2609.12623) - 可控全双工对话与 SteerBench；不把论文之外的 checkpoint 或训练代码当作已发布。
+- **StepAudio 3 Realtime** (2026), Lin et al. [pdf](https://arxiv.org/abs/2609.14005) - 实时语音推理与异步工具执行；此处不声明代码和模型许可。
+- **SoulX-Duplug** (2026), Yan et al. [pdf](https://arxiv.org/abs/2603.14877) [code](https://github.com/Soul-AILab/SoulX-Duplug) - 联合流式 ASR 与 semantic VAD 的流式状态预测；代码、权重、评测数据分开记录。
+- **HumDial-FDBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.21406) - 基于双通道人类录音的全双工基准，覆盖打断、重叠和 backchannel；不从论文推断底层录音授权。
+- **MultiTalk** (2026), Wang et al. [pdf](https://arxiv.org/abs/2609.36903) - 面向长时中英多方全双工对话，发布 MultiTalkBench 与合成数据；基准、数据、代码和权重分开记录。
+- **DuplexAct-Bench** (2026), Xing et al. [pdf](https://arxiv.org/abs/2609.39446) [project](https://alitaxky.icu/DuplexAct-Bench/) - 覆盖打断、让步、主动发起、主动静默和 backchannel 的双语基准；未核验许可证。
+- **Duplex-MPE** (2026), Ma et al. [pdf](https://arxiv.org/abs/2609.31948) [dataset](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) - 三至四人对话中的选择性参与基准；链接数据集为 CC BY 4.0，不延伸到代码或模型。
+- **Enabling Streaming User Transcription in Full-Duplex S2S** (2026), Hu et al. [pdf](https://arxiv.org/abs/2609.15759) - 为全双工语音到语音系统增加并行 ASR head；此处不声明代码已发布。
+- **A frontend-backend architecture for tool calls in full-duplex speech models** (2026), Hu et al. [pdf](https://arxiv.org/abs/2609.19334) - 将工具调用委托给文本后端；仅作为论文参考。
+- **HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding** (2026), Lee et al. [pdf](https://arxiv.org/abs/2608.29120) [code](https://github.com/dwsmart32/HEAR) - 面向说话人归因推理的基准与 A2R 模型；代码为 MIT，HEAR/CASH-60K 为 CC BY-NC 4.0，源语料保留各自条款。
 
 
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - 基于真人多轮对话的音频语言模型情感智能评测基准。
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - 面向真实口吃与多步工具调用场景的全双工语音 Agent 基准。
 - **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** (2026), Sungguk Cha [pdf](https://arxiv.org/abs/2612.30293) [code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) - 根据已有检索结果判断全双工语音助手是否需要再次检索，并评估用户再次开口前能否听到正确答案。
-- **DuplexCascade** (2026), [pdf](https://arxiv.org/html/2603.09180v1) - VAD-free cascaded 全双工 S2S 对话（micro-turn 优化）。
-- **Privacy-Preserving End-to-End Full-Duplex Speech Dialogue Models** (2026), [pdf](https://arxiv.org/html/2603.08179v1) - 全双工对话隐私泄露分析与流式匿名化.
+- **DuplexCascade** (2026), Yang et al. [pdf](https://arxiv.org/html/2603.09180v1) - VAD-free cascaded 全双工 S2S 对话（micro-turn 优化）。
+- **Privacy-Preserving End-to-End Full-Duplex Speech Dialogue Models** (2026), Kuzmin et al. [pdf](https://arxiv.org/html/2603.08179v1) - 全双工对话隐私泄露分析与流式匿名化.
 - **Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction** (2026), Li et al. [pdf](https://arxiv.org/abs/2602.24080) - 首个面向语音到语音系统的人类相似性图灵测试，并提供细粒度诊断维度。
 - **The ICASSP 2026 HumDial Challenge** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.05564) - 覆盖情感智能与全双工交互的类人语音对话基准。
 - **Speech-XL: Towards Long-Form Speech Understanding in Large Speech Language Models** (2026), Sun et al. [pdf](https://arxiv.org/abs/2602.05373) - 面向长语音理解的 Speech LLM 方法，引入语音摘要 token 以高比例压缩长时输入。
@@ -1462,7 +1462,7 @@
 - **VoiceBench** (2024), Yiming Chen et al. [pdf](https://arxiv.org/abs/2410.17196) [code](https://github.com/MatthewCYM/VoiceBench) - LLM 语音助手评测基准。
 - **Moshi** (2024), Kyutai [pdf](https://arxiv.org/abs/2410.00037) [code](https://github.com/kyutai-labs/moshi) - 实时全双工语音对话 Speech-Text 基础模型。
 - **Language Model Can Listen While Speaking** (2024), Ziyang Ma et al. [pdf](https://arxiv.org/abs/2408.02622) - 让 SpeechLM 支持“边说边听”的全双工建模。
-- **MSLM-S2ST** (2024), [pdf](https://arxiv.org/abs/2403.12408) - 多任务 decoder-only SpeechLM：无文本 S2ST 与说话人风格保持。
+- **MSLM-S2ST** (2024), Peng et al. [pdf](https://arxiv.org/abs/2403.12408) - 多任务 decoder-only SpeechLM：无文本 S2ST 与说话人风格保持。
 - **LTU** (2024), Gong et al. [pdf](https://arxiv.org/abs/2305.10790) [code](https://github.com/YuanGongND/ltu) - 具备感知与推理能力的音频/语音 LLM（ICLR 2024）。
 - **SALMONN** (2024), Bytedance [pdf](https://arxiv.org/abs/2310.13289) [code](https://github.com/bytedance/SALMONN) - 通用听觉能力的多模态LLM。
 - **AudioPaLM** (2023), Rubenstein et al. [pdf](https://arxiv.org/abs/2306.12925) - 融合 PaLM-2 与 AudioLM 的“能听能说”大模型.
@@ -1494,11 +1494,11 @@
 - **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** (2026), Choi et al. [pdf](https://arxiv.org/abs/2612.29415) [code](https://github.com/jungwon-choi/DuplexKV) - 分析全双工语音模型的 KV 缓存增长，并研究内容与角色感知的淘汰策略以降低持续双向音频中的内存增长；据 arXiv 注释被 ICLR 2027 接收。
 - **EMO-SUPERB: An In-depth Look at Speech Emotion Recognition** (2024), Wu et al. [pdf](https://arxiv.org/abs/2402.13018) - 可复现的语音情感识别基准，覆盖六个数据集与 15 个自监督语音模型，并提供标准化且避免数据泄漏的评测划分（IEEE SLT 2024）。
 - **DualSpeechLM: Towards Unified Speech Understanding and Generation via Dual Speech Token Modeling with Large Language Models** (2025), Wang et al. [pdf](https://arxiv.org/abs/2508.08961) - 基于文本大语言模型与双语音 token 建模的统一语音理解与生成模型（AAAI 2026）。
-- **ACR-Net: Mitigating Semantic Dominance via Contrastive Acoustic-Semantic Decoupling** (2026), Zhang 等 [pdf](https://arxiv.org/abs/2610.20114) - 通过对比式声学-语义解耦缓解多模态语音情感识别中的语义主导问题（Interspeech 2026）。
-- **SETEAB: Multiscale approach with Squeeze-and-Excitation Temporal Enhanced Aware Block for Speech Emotion Recognition** (2026), Vo 等 [pdf](https://arxiv.org/abs/2609.06101) - 面向语音情感识别的轻量级多尺度挤压激励时间增强块架构（Interspeech 2026）。
-- **SISER: Speaker-Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training** (2026), Choi 等 [pdf](https://arxiv.org/abs/2609.02941) - 采用基于熵的对抗训练实现说话人不变的语音情感识别（Interspeech 2026）。
-- **Learning from Annotation Uncertainty: Entropy-Aware Curriculum for Speech Emotion Recognition** (2026), Omidi 与 Hansen [pdf](https://arxiv.org/abs/2606.27536) - 通过熵感知课程学习建模标注者分歧以训练语音情感识别模型（Interspeech 2026）。
-- **SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models** (2026), Wu 等 [pdf](https://arxiv.org/abs/2606.25990) - 评测社会感知语音对话模型情感智商的基准。
+- **ACR-Net: Mitigating Semantic Dominance via Contrastive Acoustic-Semantic Decoupling** (2026), Zhang et al. [pdf](https://arxiv.org/abs/2610.20114) - 通过对比式声学-语义解耦缓解多模态语音情感识别中的语义主导问题（Interspeech 2026）。
+- **SETEAB: Multiscale approach with Squeeze-and-Excitation Temporal Enhanced Aware Block for Speech Emotion Recognition** (2026), Vo et al. [pdf](https://arxiv.org/abs/2609.06101) - 面向语音情感识别的轻量级多尺度挤压激励时间增强块架构（Interspeech 2026）。
+- **SISER: Speaker-Invariant Speech Emotion Recognition with Entropy-Based Adversarial Training** (2026), Choi et al. [pdf](https://arxiv.org/abs/2609.02941) - 采用基于熵的对抗训练实现说话人不变的语音情感识别（Interspeech 2026）。
+- **Learning from Annotation Uncertainty: Entropy-Aware Curriculum for Speech Emotion Recognition** (2026), Omidi and Hansen [pdf](https://arxiv.org/abs/2606.27536) - 通过熵感知课程学习建模标注者分歧以训练语音情感识别模型（Interspeech 2026）。
+- **SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models** (2026), Wu et al. [pdf](https://arxiv.org/abs/2606.25990) - 评测社会感知语音对话模型情感智商的基准。
 - **Qwen-Audio-Jev: A Unified Interface for Audio Decisions** (2026), Chen et al. [pdf](https://arxiv.org/abs/2610.21614) [code](https://github.com/QwenAudio/Qwen-Audio-Jev) - 统一音频决策接口，可在单次前向计算中对一段或两段录音回答结构化决策查询。
 - **Closing the Modality Reasoning Gap for Speech Large Language Models** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.05543) - 分析语音大模型的语音-文本模态推理差距，将其与 Transformer 层间表示漂移及长链推理行为联系起来；ACL 2026 Main。
 - **VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction** (2026), Xie et al. [pdf](https://arxiv.org/abs/2608.26005) [code](https://github.com/xzf-thu/VoiceMem) - 提出流式双脑记忆架构，包含信息型与情感型记忆组件，用于实时对话交互。
@@ -1553,13 +1553,13 @@
 
 - **A Survey of Full-Duplex Spoken Dialogue Systems: Architectural Hierarchy, Interaction Ontology, and Decision State Machine** (2026), Lu et al. [pdf](https://arxiv.org/abs/2606.19453) - 从架构层级、交互现象与决策状态机视角梳理全双工语音对话系统。
 
-- **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), [pdf](https://arxiv.org/abs/2510.12827) - 现代 ASR 的综述，覆盖架构、训练流程、评测实践与开放挑战。
-- **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), [pdf](https://arxiv.org/abs/2511.01299) - 大规模多模态听觉模型综述，覆盖 machine listening、speaking 与音视频理解。
-- **Voice Cloning: Comprehensive Survey** (2025), [pdf](https://arxiv.org/abs/2505.00579) - 语音克隆综述，覆盖术语体系、speaker adaptation、few-shot/zero-shot/multilingual 设定、评测指标与数据集。
-- **Recent Advances in Speech Language Models: A Survey (ACL 2025)** (2025), ACL, [pdf](https://aclanthology.org/2025.acl-long.682.pdf) - ACL 2025 SpeechLM 综述：架构、训练、评测与挑战。
-- **On The Landscape of Spoken Language Models: A Comprehensive Survey** (2025), TMLR, [pdf](https://openreview.net/forum?id=BvxaP3sVbA) - Spoken LM 综述：术语体系与评测视角梳理。
-- **Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey** (2025), EMNLP, [pdf](https://aclanthology.org/2025.emnlp-main.40.pdf) - 可控TTS综述（LLM/扩散/自然语言控制）。
-- **A Survey on Speech Large Language Models for Understanding** (2025), IEEE JSTSP, [pdf](https://doi.org/10.1109/JSTSP.2025.3640535) - Speech LLM（语音理解）综述与体系化分类。
+- **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), Nayeem et al. [pdf](https://arxiv.org/abs/2510.12827) - 现代 ASR 的综述，覆盖架构、训练流程、评测实践与开放挑战。
+- **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), Wang et al. [pdf](https://arxiv.org/abs/2511.01299) - 大规模多模态听觉模型综述，覆盖 machine listening、speaking 与音视频理解。
+- **Voice Cloning: Comprehensive Survey** (2025), Azzuni and Saddik [pdf](https://arxiv.org/abs/2505.00579) - 语音克隆综述，覆盖术语体系、speaker adaptation、few-shot/zero-shot/multilingual 设定、评测指标与数据集。
+- **Recent Advances in Speech Language Models: A Survey (ACL 2025)** (2025), ACL [pdf](https://aclanthology.org/2025.acl-long.682.pdf) - ACL 2025 SpeechLM 综述：架构、训练、评测与挑战。
+- **On The Landscape of Spoken Language Models: A Comprehensive Survey** (2025), TMLR [pdf](https://openreview.net/forum?id=BvxaP3sVbA) - Spoken LM 综述：术语体系与评测视角梳理。
+- **Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey** (2025), EMNLP [pdf](https://aclanthology.org/2025.emnlp-main.40.pdf) - 可控TTS综述（LLM/扩散/自然语言控制）。
+- **A Survey on Speech Large Language Models for Understanding** (2025), IEEE JSTSP [pdf](https://doi.org/10.1109/JSTSP.2025.3640535) - Speech LLM（语音理解）综述与体系化分类。
 
 </details>
 
