@@ -12,9 +12,19 @@ const checks = [
     args: ['scripts/check-readme-structure.mjs'],
   },
   {
+    label: 'README structure regression tests',
+    command: process.execPath,
+    args: ['--test', 'scripts/test-readme-structure.mjs'],
+  },
+  {
     label: 'README entries',
     command: process.execPath,
     args: ['scripts/check-readme-entries.mjs'],
+  },
+  {
+    label: 'README entries regression tests',
+    command: process.execPath,
+    args: ['--test', 'scripts/test-readme-entries.mjs'],
   },
   {
     label: 'paper index',
@@ -55,6 +65,16 @@ const checks = [
     label: 'public boundary',
     command: process.execPath,
     args: ['scripts/check-public-boundary.mjs'],
+  },
+  {
+    label: 'public boundary regression tests',
+    command: process.execPath,
+    args: ['--test', 'scripts/test-public-boundary.mjs'],
+  },
+  {
+    label: 'link check report regression tests',
+    command: process.execPath,
+    args: ['--test', 'scripts/test-link-check-report.mjs'],
   },
 ];
 

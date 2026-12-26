@@ -1,36 +1,56 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { findPaperProblems, parsePapers, arxivId, doiId } from './check-papers.mjs';
+import { findAuthorProblems, findPaperProblems, parsePapers, arxivId, doiId } from './check-papers.mjs';
 
 const en = [
   '- **Alpha** (2024), Kim et al. [pdf](https://arxiv.org/abs/2401.00001) [code](https://github.com/a/b) - First entry.',
-  '- **Beta** (2025), [pdf](https://aclanthology.org/2025.acl-long.1/) - Venue page without authors.',
+  '- **Beta** (2025), Garcia et al. [pdf](https://aclanthology.org/2025.acl-long.1/) - Venue page.',
 ];
 const zh = [
   '- **Alpha** (2024), Kim et al. [pdf](https://arxiv.org/abs/2401.00001) [code](https://github.com/a/b) - 第一条。',
-  '- **Beta** (2025), [pdf](https://aclanthology.org/2025.acl-long.1/) - 无作者的会议页面。',
+  '- **Beta** (2025), Garcia et al. [pdf](https://aclanthology.org/2025.acl-long.1/) - 会议页面。',
 ];
 
 test('aligned bilingual paper lists pass', () => {
   assert.deepEqual(findPaperProblems(en.join('\n'), zh.join('\n'), 2026), []);
 });
 
-test('parses entries with and without authors', () => {
+test('parses entries with and without secondary links', () => {
   const papers = parsePapers(en.join('\n'));
   assert.equal(papers.length, 2);
   assert.equal(papers[0].arxiv, '2401.00001');
-  assert.equal(papers[1].authors, '');
+  assert.equal(papers[0].authors, 'Kim et al.');
+  assert.equal(papers[1].authors, 'Garcia et al.');
   assert.equal(papers[1].secondary, '');
 });
 
-test('reports title, year, and link drift between languages', () => {
+test('reports title, author, year, and link drift between languages', () => {
   const broken = [
-    '- **Alpha renamed** (2024), Kim et al. [pdf](https://arxiv.org/abs/2401.00001) [code](https://github.com/a/b) - 第一条。',
-    '- **Beta** (2024), [pdf](https://aclanthology.org/2025.acl-long.1/) - 无作者的会议页面。',
+    '- **Alpha renamed** (2024), Kim 等 [pdf](https://arxiv.org/abs/2401.00001) [code](https://github.com/a/b) - 第一条。',
+    '- **Beta** (2024), Garcia et al. [pdf](https://aclanthology.org/2025.acl-long.1/) - 会议页面。',
   ];
   const problems = findPaperProblems(en.join('\n'), broken.join('\n'), 2026);
   assert.ok(problems.some((p) => p.includes('title differs')));
+  assert.ok(problems.some((p) => p.includes('authors differ')));
   assert.ok(problems.some((p) => p.includes('year differs')));
+});
+
+test('reports missing and malformed author fields', () => {
+  const missing = [
+    en[0],
+    '- **Beta** (2025), [pdf](https://aclanthology.org/2025.acl-long.1/) - No author.',
+  ];
+  const missingProblems = findPaperProblems(missing.join('\n'), missing.join('\n'), 2026);
+  assert.ok(missingProblems.some((p) => p.includes('missing authors')));
+
+  assert.deepEqual(findAuthorProblems('Kim et al.'), []);
+  assert.deepEqual(findAuthorProblems('Tal and Adi'), []);
+  assert.deepEqual(findAuthorProblems('Ant Group'), []);
+  assert.ok(findAuthorProblems('Kim et al').some((p) => p.includes('malformed')));
+  assert.ok(findAuthorProblems('Kim et al.,').some((p) => p.includes('trailing punctuation')));
+  assert.ok(findAuthorProblems('Kim  et al.').some((p) => p.includes('repeated whitespace')));
+  assert.ok(findAuthorProblems(' Kim et al.').some((p) => p.includes('whitespace')));
+  assert.ok(findAuthorProblems('Kim 等').some((p) => p.includes('Chinese characters')));
 });
 
 test('reports duplicate arXiv identifiers and titles', () => {

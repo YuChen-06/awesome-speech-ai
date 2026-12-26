@@ -36,6 +36,21 @@ export function doiId(url) {
   return match ? decodeURIComponent(match[1]).toLowerCase() : null;
 }
 
+export function findAuthorProblems(authors) {
+  const problems = [];
+  if (!authors || authors.trim() === '') return ['missing authors'];
+  if (authors !== authors.trim()) problems.push('leading or trailing whitespace in authors');
+  if (/\s{2,}/u.test(authors)) problems.push('repeated whitespace in authors');
+  if (/[,\s]$/u.test(authors)) problems.push('trailing punctuation in authors');
+  if (/\bet\s+al\b/u.test(authors) && !/(?:^|\s)et al\.$/u.test(authors)) {
+    problems.push('malformed "et al." in authors');
+  }
+  if (/[\u3400-\u9fff]/u.test(authors)) {
+    problems.push('Chinese characters in authors (use the same author field in both READMEs)');
+  }
+  return problems;
+}
+
 export function parsePapers(text) {
   const papers = [];
   for (const line of text.split(/\r?\n/u)) {
@@ -71,6 +86,9 @@ export function findPaperProblems(enText, zhText, currentYear = new Date().getUT
     const b = zh[index];
     const label = `paper ${index + 1} (${a.title.slice(0, 60)})`;
     if (a.title !== b.title) problems.push(`${label}: title differs in README.zh.md: ${b.title}`);
+    if (a.authors !== b.authors) {
+      problems.push(`${label}: authors differ in README.zh.md (${JSON.stringify(a.authors)} vs ${JSON.stringify(b.authors)})`);
+    }
     if (a.year !== b.year) problems.push(`${label}: year differs (${a.year} vs ${b.year})`);
     if (a.pdf !== b.pdf) problems.push(`${label}: pdf link differs (${a.pdf} vs ${b.pdf})`);
     if (a.secondary !== b.secondary) problems.push(`${label}: secondary links differ (${a.secondary} vs ${b.secondary})`);
@@ -93,6 +111,10 @@ export function findPaperProblems(enText, zhText, currentYear = new Date().getUT
     if (paper.doi) {
       if (seenDoi.has(paper.doi)) problems.push(`${label}: duplicate DOI ${paper.doi}`);
       else seenDoi.set(paper.doi, index);
+    }
+
+    for (const problem of findAuthorProblems(paper.authors)) {
+      problems.push(`${label}: ${problem}`);
     }
 
     if (!Number.isInteger(paper.year) || paper.year < 1980 || paper.year > currentYear + 1) {
