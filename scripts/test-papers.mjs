@@ -11,8 +11,19 @@ const zh = [
   '- **Beta** (2025), Garcia et al. [pdf](https://aclanthology.org/2025.acl-long.1/) - 会议页面。',
 ];
 
-test('aligned bilingual paper lists pass', () => {
-  assert.deepEqual(findPaperProblems(en.join('\n'), zh.join('\n'), 2026), []);
+const inDetails = (...lines) => ['<details>', '', ...lines, '', '</details>'].join('\n');
+test('aligned bilingual paper lists inside details pass', () => {
+  assert.deepEqual(
+    findPaperProblems(inDetails(...en), inDetails(...zh), 2026),
+    [],
+  );
+});
+test('requires paper entries to be inside details blocks', () => {
+  const problems = findPaperProblems(en.join('\n'), zh.join('\n'), 2026);
+  assert.equal(
+    problems.filter((problem) => problem.includes('outside a <details> block')).length,
+    4,
+  );
 });
 
 test('parses entries with and without secondary links', () => {
@@ -51,6 +62,8 @@ test('reports missing and malformed author fields', () => {
   assert.ok(findAuthorProblems('Kim  et al.').some((p) => p.includes('repeated whitespace')));
   assert.ok(findAuthorProblems(' Kim et al.').some((p) => p.includes('whitespace')));
   assert.ok(findAuthorProblems('Kim 等').some((p) => p.includes('Chinese characters')));
+  assert.ok(findAuthorProblems('ACL').some((p) => p.includes('venue or publication label')));
+  assert.ok(findAuthorProblems('IEEE JSTSP').some((p) => p.includes('venue or publication label')));
 });
 
 test('reports duplicate arXiv identifiers and titles', () => {
@@ -63,6 +76,17 @@ test('reports duplicate arXiv identifiers and titles', () => {
   assert.ok(problems.some((p) => p.includes('duplicate arXiv ID')));
 });
 
+test('detects duplicate identifiers in primary or secondary links', () => {
+  const lines = [
+    '- **Alpha** (2025), Kim et al. [pdf](https://arxiv.org/abs/2501.00001) - First.',
+    '- **Beta** (2025), Lee et al. [pdf](https://aclanthology.org/2025.acl-long.1/) [arxiv](https://arxiv.org/abs/2501.00001) - Second.',
+    '- **Gamma** (2025), Park et al. [pdf](https://doi.org/10.1234/abc) - Third.',
+    '- **Delta** (2025), Han et al. [pdf](https://aclanthology.org/2025.acl-long.2/) [doi](https://doi.org/10.1234/abc) - Fourth.',
+  ];
+  const problems = findPaperProblems(inDetails(...lines), inDetails(...lines), 2026);
+  assert.ok(problems.some((p) => p.includes('duplicate arXiv ID 2501.00001')));
+  assert.ok(problems.some((p) => p.includes('duplicate DOI 10.1234/abc')));
+});
 test('rejects unrecognized hosts and implausible years', () => {
   const bad = ['- **Gamma** (2035), Doe et al. [pdf](https://example.com/paper.pdf) - Odd entry.'];
   const problems = findPaperProblems(bad.join('\n'), bad.join('\n'), 2026);
