@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **906 entries**, with **1880** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **904 entries**, with **1876** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -25,7 +25,6 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) | Not reviewed | MIT | Not reviewed | — |
 | [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) | Not reviewed | Apache-2.0 | Not reviewed | — |
 | [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) | Not reviewed | Apache-2.0 | Not reviewed | Accept model conditions and share contact information † |
-| [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) | Not reviewed | MIT | LibriTTS (CC-BY-4.0) | — |
 | [AudioSphere](https://github.com/labhamlet/AudioSphere) | CC-BY-4.0 | MIT | Unclear | — |
 | [WavJEPA](https://github.com/labhamlet/wavjepa) | BSD-3-Clause | MIT (Hugging Face model cards) | CC-BY-4.0 (AudioSet dataset card); source clips remain subject to YouTube platform terms | — |
 | [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) | MIT | MIT | Not reviewed | — |
@@ -656,11 +655,10 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) | MIT | Not reviewed | CC BY 4.0 | — |
 | [WenetSpeech4TTS](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS) | Not reviewed | Not reviewed | CC-BY-4.0 | Non-commercial research and educational use only, subject to the HF Terms of Access † |
 | [MAGICDATA Mandarin Chinese Read Speech Corpus](https://www.openslr.org/68/) | Not reviewed | Not reviewed | CC-BY-NC-ND-4.0 † | — |
-| [KeSpeech](https://github.com/KeSpeech/KeSpeech) | Not reviewed | Not reviewed | Custom non-commercial licence; no redistribution or adaptation † | — |
+| [KeSpeech](https://github.com/tzyll/KeSpeech) | Not reviewed | Not reviewed | Custom non-commercial licence; no redistribution or adaptation † | — |
 | [Multilingual TEDx](https://www.openslr.org/100/) | Not reviewed | Not reviewed | CC-BY-NC-ND-4.0 † | — |
 | [VoxLingua107](https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/) | Not reviewed | Not reviewed | CC-BY-4.0 | — |
 | [VoxBlink2](https://voxblink2.github.io/) | Not reviewed | Not reviewed | Annotation-only release; source YouTube terms apply † | — |
-| [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) | CC-BY-4.0 | Not reviewed | CC-BY-4.0 | — |
 | [Europarl-ST](https://www.mllp.upv.es/europarl-st/) | Not reviewed | Not reviewed | CC-BY-NC-4.0 for the corpus-construction work; underlying data rights belong to the European Union and respective copyright holders † | Public tar.gz download from the MLLP page; no registration, gate or approval stated |
 | [The People's Speech](https://huggingface.co/datasets/MLCommons/peoples_speech) | Not reviewed | Not reviewed | Mixed CC-BY and CC-BY-SA variants (2.0 through 4.0) | — |
 | [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) | Not reviewed | Not reviewed | Kensho terms; non-commercial use † | — |
@@ -833,7 +831,7 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [Apriel Voice 27B Preview](https://huggingface.co/ServiceNow-AI/Apriel-Voice-27B-preview) | Not reviewed | MIT | Not reviewed | — |
 | [LFM3-Omni-2B](https://huggingface.co/LiquidAI/LFM3-Omni-2B) | Not reviewed | LFM Open License v1.0 † | Not reviewed | — |
 | [Baichuan-Omni-1.5](https://github.com/baichuan-inc/Baichuan-Omni-1.5) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
-| [VITA-1.5](https://github.com/VITA-MLLM/VITA) | Custom VITA1.5 terms: academic, research and education use only; no commercial or production use † | Custom VITA1.5 terms: academic, research and education use only † | Not reviewed | — |
+| [VITA-1.5](https://github.com/MiG-NJU/VITA) | Custom VITA1.5 terms: academic, research and education use only; no commercial or production use † | Custom VITA1.5 terms: academic, research and education use only † | Not reviewed | — |
 | [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) | Apache-2.0 | Apache-2.0 | Not reviewed | — |
 | [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) | Not reviewed | Gemma Terms of Use | Not reviewed | — |
 | [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) | MIT | MIT | Not reviewed | — |
