@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: Contribution guide
     url: https://github.com/YuChen-06/awesome-speech-ai/blob/main/CONTRIBUTING.md
-    about: Read the inclusion criteria and entry format before suggesting an entry.
+    about: Read the inclusion criteria, evidence rules, and entry format before suggesting a change.

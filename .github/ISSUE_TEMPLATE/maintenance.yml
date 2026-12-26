@@ -1,0 +1,44 @@
+name: Maintenance or CI
+description: Report a maintenance problem or propose a workflow, validation, test, or documentation improvement.
+title: "[Maintenance] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - README or catalog structure
+        - Validation scripts or tests
+        - GitHub Actions or link checking
+        - Dependencies or tooling
+        - Documentation or contribution workflow
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or gap
+      description: What is wrong or missing, and what maintenance burden does it cause?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change and validation
+      description: Describe the smallest useful fix and how it can be tested.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Relevant links or logs (no secrets)
+      description: Link a workflow run, upstream issue, or other public evidence. Do not paste tokens or private data.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I did not include tokens, private logs, or other sensitive data.
+          required: true
+        - label: This does not weaken existing validation or bypass PR checks for a content fix.
+          required: true

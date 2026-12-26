@@ -1,4 +1,4 @@
-name: Suggest an entry
+name: Add a resource or paper
 description: Propose a publicly released Speech AI project, model, dataset, or paper for the list.
 title: "[Entry] "
 labels: ["enhancement"]
@@ -6,7 +6,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please read [CONTRIBUTING.md](https://github.com/YuChen-06/awesome-speech-ai/blob/main/CONTRIBUTING.md) first. Commercial-only products, directories, and ads will be closed.
+        Please read [CONTRIBUTING.md](https://github.com/YuChen-06/awesome-speech-ai/blob/main/CONTRIBUTING.md) first. Commercial-only products, directories, and ads will be closed. Disclose any affiliation with the proposed entry.
+  - type: dropdown
+    id: entry-type
+    attributes:
+      label: Entry type
+      options:
+        - Resource (project, model, dataset, or tool)
+        - Paper
+    validations:
+      required: true
   - type: input
     id: name
     attributes:
@@ -18,7 +27,7 @@ body:
     id: url
     attributes:
       label: Canonical URL
-      description: Upstream repository, official model card, dataset page, or arXiv abstract.
+      description: Upstream repository, official model card, dataset page, arXiv abstract, or DOI.
     validations:
       required: true
   - type: input
@@ -36,17 +45,31 @@ body:
     validations:
       required: true
   - type: input
+    id: version
+    attributes:
+      label: Exact version, release, or publication status
+      description: e.g. v1.2.0 release, model revision, or arXiv preprint / conference paper.
+    validations:
+      required: true
+  - type: input
     id: license
     attributes:
-      label: License or access terms
-      placeholder: e.g. MIT, Apache-2.0, CC-BY-NC-4.0
+      label: License or access terms and artifact scope
+      description: e.g. code MIT; weights CC-BY-NC-4.0; data gated. Do not apply one license to all artifacts.
     validations:
       required: true
   - type: textarea
     id: description
     attributes:
       label: One-line description (English, and Chinese if you can)
-      description: Start with a capital letter. Explain what it adds over existing entries.
+      description: Start with a capital letter. Explain what it adds over existing entries. Avoid promotional claims.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Affiliation disclosure
+      description: State any author, maintainer, employer, or commercial relationship with this entry, or "none".
     validations:
       required: true
   - type: checkboxes
@@ -54,7 +77,9 @@ body:
     attributes:
       label: Checklist
       options:
-        - label: I searched README.md and confirmed this entry (repo, paper, or alias) is not already listed.
+        - label: I searched README.md, aliases, and paper identifiers and confirmed this entry is not already listed.
           required: true
         - label: This is publicly available and not a commercial-only product or advertisement.
+          required: true
+        - label: Any AI assistance was reviewed by a human against the linked upstream sources.
           required: true

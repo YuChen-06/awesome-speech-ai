@@ -1,4 +1,6 @@
 import { readFile } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
+import { normalizeEntryUrl } from './check-readme-entries.mjs';
 
 const headingPattern = /^(##|###)\s+(.*)$/;
 const zhToCanonical = new Map([
@@ -72,7 +74,27 @@ const zhToCanonical = new Map([
   ['贡献指南', 'Contributing'],
 ]);
 
-function extractHeadings(content, mapper) {
+const omittedContentsHeadings = new Set(['Contents', 'Contributing', 'Footnotes']);
+const resourceEntryPattern = /^- \[[^\]]+\]\((https?:\/\/[^)]+)\)/i;
+const paperEntryPattern = /^- \*\*(.+?)\*\* \(\d{4}\)/u;
+
+export function canonicalizeZh(text) {
+  if (zhToCanonical.has(text)) {
+    return zhToCanonical.get(text);
+  }
+
+  if (/[\u4e00-\u9fff]/.test(text)) {
+    throw new Error(`Unknown Chinese heading mapping: ${text}`);
+  }
+
+  return text;
+}
+
+export function canonicalizeEn(text) {
+  return text;
+}
+
+export function extractHeadings(content, mapper = canonicalizeEn) {
   return content
     .split(/\r?\n/)
     .map((line) => line.match(headingPattern))
@@ -84,43 +106,50 @@ function extractHeadings(content, mapper) {
     }));
 }
 
-function canonicalizeZh(text) {
-  if (zhToCanonical.has(text)) {
-    return zhToCanonical.get(text);
+export function normalizeUrl(value) {
+  return normalizeEntryUrl(value);
+}
+
+function extractEntries(content, mapper) {
+  const entries = [];
+  let h2 = '';
+  let h3 = '';
+  for (const [index, line] of content.split(/\r?\n/).entries()) {
+    const heading = line.match(headingPattern);
+    if (heading) {
+      const text = heading[2].trim();
+      const canonical = mapper(text);
+      if (heading[1].length === 2) {
+        h2 = canonical;
+        h3 = '';
+      } else {
+        h3 = canonical;
+      }
+      continue;
+    }
+
+    const resource = line.match(resourceEntryPattern);
+    if (resource) {
+      entries.push({
+        kind: 'resource',
+        line: index + 1,
+        url: normalizeUrl(resource[1]),
+        section: [h2, h3].filter(Boolean).join(' > '),
+      });
+      continue;
+    }
+
+    const paper = line.match(paperEntryPattern);
+    if (paper) {
+      entries.push({
+        kind: 'paper',
+        line: index + 1,
+        title: paper[1],
+        section: [h2, h3].filter(Boolean).join(' > '),
+      });
+    }
   }
-
-  const hasChineseCharacters = /[\u4e00-\u9fff]/.test(text);
-  if (hasChineseCharacters) {
-    throw new Error(`Unknown Chinese heading mapping: ${text}`);
-  }
-
-  return text;
-}
-
-function canonicalizeEn(text) {
-  return text;
-}
-
-function formatHeading(heading) {
-  return `${'#'.repeat(heading.level)} ${heading.text}`;
-}
-
-function normalizeUrl(value) {
-  const url = new URL(value);
-  url.hash = '';
-  url.hostname = url.hostname.toLowerCase().replace(/^www\./, '');
-  url.protocol = url.protocol.toLowerCase();
-  url.pathname = url.pathname.replace(/\/+$/, '') || '/';
-  url.searchParams.sort();
-  return url.toString();
-}
-
-function extractEntryUrls(content) {
-  return content
-    .split(/\r?\n/)
-    .map((line) => line.match(/^- \[[^\]]+\]\((https?:\/\/[^)]+)\)/i))
-    .filter(Boolean)
-    .map((match) => normalizeUrl(match[1]));
+  return entries;
 }
 
 export function githubSlug(heading) {
@@ -145,7 +174,7 @@ function contentsBlock(content) {
   return entries;
 }
 
-export function checkContents(content) {
+export function checkContents(content, mapper = canonicalizeEn) {
   const problems = [];
   const headings = content.split(/\r?\n/)
     .map((line) => line.match(/^(##|###)\s+(.*)$/u))
@@ -153,68 +182,128 @@ export function checkContents(content) {
     .map((match) => ({ level: match[1].length, text: match[2].trim() }));
   const levelTwo = headings.filter((heading) => heading.level === 2 && heading.text !== 'Contents');
   const anchors = new Map(levelTwo.map((heading) => [githubSlug(heading.text), heading.text]));
+  const listed = new Set();
 
   for (const entry of contentsBlock(content)) {
     if (!anchors.has(entry.anchor)) {
       problems.push(`Contents anchor "#${entry.anchor}" (${entry.title}) does not match a level-two heading`);
+      continue;
+    }
+    if (listed.has(entry.anchor)) {
+      problems.push(`Contents anchor "#${entry.anchor}" (${entry.title}) is listed more than once`);
+    }
+    listed.add(entry.anchor);
+  }
+
+  for (const heading of levelTwo) {
+    if (omittedContentsHeadings.has(mapper(heading.text))) continue;
+    const slug = githubSlug(heading.text);
+    if (!listed.has(slug)) {
+      problems.push(`Contents is missing section "#${slug}" (${heading.text})`);
     }
   }
 
   return problems;
 }
 
-const [readmeEn, readmeZh] = await Promise.all([
-  readFile('README.md', 'utf8'),
-  readFile('README.zh.md', 'utf8'),
-]);
+export function findStructureProblems(readmeEn, readmeZh) {
+  const problems = [];
+  const enHeadings = extractHeadings(readmeEn, canonicalizeEn);
+  const zhHeadings = extractHeadings(readmeZh, canonicalizeZh);
 
-const enHeadings = extractHeadings(readmeEn, canonicalizeEn);
-const zhHeadings = extractHeadings(readmeZh, canonicalizeZh);
+  if (enHeadings.length !== zhHeadings.length) {
+    problems.push(`Heading count mismatch: README.md=${enHeadings.length}, README.zh.md=${zhHeadings.length}`);
+  }
 
-if (enHeadings.length !== zhHeadings.length) {
-  console.error(`Heading count mismatch: README.md=${enHeadings.length}, README.zh.md=${zhHeadings.length}`);
-  process.exit(1);
+  for (let index = 0; index < Math.min(enHeadings.length, zhHeadings.length); index += 1) {
+    const en = enHeadings[index];
+    const zh = zhHeadings[index];
+    if (en.level !== zh.level || en.canonical !== zh.canonical) {
+      problems.push(
+        `Heading mismatch at position ${index + 1}: README.md="${'#'.repeat(en.level)} ${en.text}" (expected canonical: ${en.canonical}), README.zh.md="${'#'.repeat(zh.level)} ${zh.text}" (actual canonical: ${zh.canonical})`,
+      );
+    }
+  }
+
+  const enEntries = extractEntries(readmeEn, canonicalizeEn);
+  const zhEntries = extractEntries(readmeZh, canonicalizeZh);
+  const compareKind = (kind) => {
+    const enKind = enEntries.filter((entry) => entry.kind === kind);
+    const zhKind = zhEntries.filter((entry) => entry.kind === kind);
+    if (enKind.length !== zhKind.length) {
+      problems.push(
+        `README ${kind} entry count mismatch: README.md=${enKind.length}, README.zh.md=${zhKind.length}`,
+      );
+    }
+
+    const zhByTitle = new Map();
+    if (kind === 'paper') {
+      for (const entry of zhKind) {
+        const matches = zhByTitle.get(entry.title) ?? [];
+        matches.push(entry);
+        zhByTitle.set(entry.title, matches);
+      }
+    }
+
+    for (let index = 0; index < enKind.length; index += 1) {
+      const en = enKind[index];
+      const label = `${kind} ${index + 1}${en.url ? ` (${en.url})` : en.title ? ` (${en.title})` : ''}`;
+      const zh = kind === 'paper' ? zhByTitle.get(en.title)?.[0] : zhKind[index];
+      if (kind === 'resource' && index < zhKind.length) {
+        if (en.url !== zhKind[index].url) {
+          problems.push(
+            `README entry order mismatch at entry ${index + 1}: README.md=${en.url} (line ${en.line}), README.zh.md=${zhKind[index].url} (line ${zhKind[index].line})`,
+          );
+        }
+      }
+      if (kind === 'paper' && !zh) continue;
+
+      if (!en.section) {
+        problems.push(`${label}: entry is not inside a category section`);
+      } else if (zh && !zh.section) {
+        problems.push(`${label}: entry is not inside a category section in README.zh.md (line ${zh.line})`);
+      } else if (zh && en.section !== zh.section) {
+        problems.push(
+          `${label}: section differs (README.md="${en.section}" line ${en.line}, README.zh.md="${zh.section}" line ${zh.line})`,
+        );
+      }
+      if (kind === 'paper' && !en.section.startsWith('Papers')) {
+        problems.push(`${label}: paper entry is outside Papers categories (README.md="${en.section}" line ${en.line})`);
+      }
+      if (kind === 'resource' && (en.section.startsWith('Papers') || omittedContentsHeadings.has(en.section))) {
+        problems.push(`${label}: resource entry is in an invalid section (README.md="${en.section}" line ${en.line})`);
+      }
+    }
+  };
+  compareKind('resource');
+  compareKind('paper');
+
+  for (const [file, content, mapper] of [
+    ['README.md', readmeEn, canonicalizeEn],
+    ['README.zh.md', readmeZh, canonicalizeZh],
+  ]) {
+    for (const problem of checkContents(content, mapper)) {
+      problems.push(`${file}: ${problem}`);
+    }
+  }
+
+  return { problems, headings: enHeadings, entries: enEntries };
 }
 
-for (let index = 0; index < enHeadings.length; index += 1) {
-  const en = enHeadings[index];
-  const zh = zhHeadings[index];
-  if (en.level !== zh.level || en.canonical !== zh.canonical) {
-    console.error('README structure mismatch detected.');
-    console.error(`At position ${index + 1}:`);
-    console.error(`  README.md:    ${formatHeading(en)}`);
-    console.error(`  README.zh.md: ${formatHeading(zh)}`);
-    console.error(`  expected canonical: ${en.canonical}`);
-    console.error(`  actual canonical:   ${zh.canonical}`);
+async function main() {
+  const [readmeEn, readmeZh] = await Promise.all([
+    readFile('README.md', 'utf8'),
+    readFile('README.zh.md', 'utf8'),
+  ]);
+  const { problems, headings, entries } = findStructureProblems(readmeEn, readmeZh);
+  if (problems.length > 0) {
+    console.error('README structure check failed:');
+    for (const problem of problems) console.error(`- ${problem}`);
     process.exit(1);
   }
+  console.log(`README structure OK: ${headings.length} headings and ${entries.length} entries aligned.`);
 }
 
-const enEntryUrls = extractEntryUrls(readmeEn);
-const zhEntryUrls = extractEntryUrls(readmeZh);
-if (enEntryUrls.length !== zhEntryUrls.length) {
-  console.error(`README entry count mismatch: README.md=${enEntryUrls.length}, README.zh.md=${zhEntryUrls.length}`);
-  process.exit(1);
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  await main();
 }
-
-for (let index = 0; index < enEntryUrls.length; index += 1) {
-  if (enEntryUrls[index] !== zhEntryUrls[index]) {
-    console.error('README entry order mismatch detected.');
-    console.error(`At entry ${index + 1}:`);
-    console.error(`  README.md:    ${enEntryUrls[index]}`);
-    console.error(`  README.zh.md: ${zhEntryUrls[index]}`);
-    process.exit(1);
-  }
-}
-
-const contentsProblems = [
-  ...checkContents(readmeEn).map((problem) => `README.md: ${problem}`),
-  ...checkContents(readmeZh).map((problem) => `README.zh.md: ${problem}`),
-];
-if (contentsProblems.length > 0) {
-  console.error('Contents check failed:');
-  for (const problem of contentsProblems) console.error(`- ${problem}`);
-  process.exit(1);
-}
-
-console.log(`README structure OK: ${enHeadings.length} headings and ${enEntryUrls.length} entries aligned.`);

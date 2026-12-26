@@ -47,13 +47,19 @@ coverage/
 # Claude worktrees (ephemeral session artifacts)
 .claude/
 
-# Lychee link-check output (local runs)
+# Lychee link-check output and cache (local runs)
 lychee-report.json
 lychee-report.md
 lychee/
+.lycheecache
 
 # Local-only rules
 RULES.md
 
 # Local reference repositories
 .references/
+
+# Local agent scratch workspaces
+.opencode/
+.scratch/
+.tmp/
