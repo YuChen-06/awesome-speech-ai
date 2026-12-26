@@ -56,6 +56,7 @@
 - [AudioSphere](https://github.com/labhamlet/AudioSphere) - 用于空间音频表征学习的自监督多通道掩码自编码器，提供 Hugging Face 官方权重及 NeurIPS 2026 论文。
 - [WavJEPA](https://github.com/labhamlet/wavjepa) - 面向原始波形的自监督语音与音频表征学习框架，采用联合预测嵌入并发布 base 与 NAT 检查点。
 - [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) - 面向音频表征学习的联合嵌入预测架构，提供训练代码与预训练检查点。
+- [GSLM2](https://github.com/facebookresearch/gslm2) - Meta FAIR 的多流语音表征学习与生成式口语语言建模框架，包含 SpidR 2.0 编码器、六层对齐语音单元流、单流 SLM 及 90M-6.5B 多流 GSLM2 模型，并提供评测与合成流水线；代码和公开检查点为 CC-BY-NC-4.0，训练语料不再分发。
 
 ## 文本转语音 TTS
 
@@ -250,6 +251,9 @@
 - [Fun-ASR](https://github.com/QwenAudio/Fun-ASR) - 通义实验室端到端 ASR 系列，包含面向中英日及中文方言口音的 Fun-ASR-Nano-2512，以及覆盖 31 种语言的 800M 参数 Fun-ASR-MLT-Nano-2512 检查点，并集成 FunASR 服务。
 - [MedASR](https://github.com/Google-Health/medasr) - 面向医疗听写的医疗领域自动语音识别模型；仓库代码采用 Apache-2.0，受限访问的 `google/medasr` 权重适用 Health AI Developer Foundations License。
 - [GLM-ASR](https://github.com/zai-org/GLM-ASR) - GLM-ASR 官方仓库，提供 1.5B 参数的 GLM-ASR-Nano-2512 模型，支持中英文识别，并增强粤语、方言和低音量音频处理；仓库代码采用 Apache-2.0，Hugging Face 权重采用 MIT。
+- [CrisperWhisper 2.0](https://github.com/nyrahealth/CrisperWhisper) - 可控逐字稿与整理稿英语/德语 ASR，支持词级时间戳和 verbatimize 任务，发布 small、medium、large、turbo 权重；推理代码为 MIT，模型权重及生成结果受 nyra health Non-Commercial Research License 非商业限制。
+- [Omi Med STT v1](https://huggingface.co/omi-health/omi-med-stt-v1) - 基于 Parakeet TDT 0.6B v2 的 0.6B 级英语医疗 ASR 模型，面向本地临床听写与用药核对，提供 MIT 运行时（0.2.1）及 CUDA、CPU、Mac 可用的 NeMo、MLX、GGUF 权重；权重为 CC-BY-4.0，训练语料和封存评测集未公开发布。
+- [EkaCare Parrotlet-a-en-5b](https://huggingface.co/ekacare/parrotlet-a-en-5b) - 面向印度医疗场景的受限访问 MIT 英语医疗 ASR 模型，组合 Whisper-large-v3 编码器与 MedGemma-4B 解码器，支持 30 秒以内的 16 kHz 短音频；附带建模代码为 MIT，训练数据未发布，可与 Eka 的 MIT 评测数据集配合使用。
 
 ### ASR > 实时/流式
 
@@ -270,6 +274,7 @@
 - [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - 流式语音转写模型系列：1B 英法双语模型延迟 0.5 秒，另有 2.6B 英语模型，基于 Mimi 音频 token 与语义 VAD。
 - [Vexa](https://github.com/Vexa-ai/vexa) - Apache-2.0 的会议转写 API，机器人可加入 Google Meet、Microsoft Teams 与 Zoom，并通过 WebSocket 推送转写；ASR 与 LLM 模型均由部署方自备（v0.12.28，2026-10-09）。
 - [voxtral-mini-realtime-rs](https://github.com/TrevorS/voxtral-mini-realtime-rs) - Mistral Voxtral Mini 4B Realtime 模型的纯 Rust 实现，支持流式语音识别和文本转语音，提供原生与浏览器/WebAssembly 构建并使用转换后的 GGUF 权重；代码及提供的权重采用 Apache-2.0。
+- [Typhoon ASR Edge Streaming](https://huggingface.co/typhoon-ai/typhoon-asr-edge-streaming) - 33M 参数泰语 FastConformer 流式 ASR，采用混合 TDT/CTC 输出头，支持 0.48 秒、0.96 秒和全上下文注意力模式、解码时关键词增强及面向 CPU 的 Rust 流式推理引擎；权重为 CC-BY-SA-4.0 并受 OpenTyphoon 条款约束，配套代码为 Apache-2.0。
 
 ### ASR > 端侧优化
 
@@ -305,6 +310,7 @@
 - [speech-android](https://github.com/soniqo/speech-android) - 基于 ONNX Runtime 与 speech-core 的 Android 端侧语音 SDK，支持流式 ASR、可选 TDT 模型、TTS、VAD 与降噪，覆盖 25 种欧洲语言。
 - [Cactus](https://github.com/cactus-compute/cactus) - 本地文本、语音和视觉模型推理框架，支持工具调用、转写与微调，并包含支持七种语言、词级时间戳与语音嵌入的 Whistle 语音模型。
 - [parakeet-rs](https://github.com/altunenes/parakeet-rs) - 面向本地 NVIDIA Parakeet 语音识别和说话人分离的 Rust 工具包，支持 ONNX Runtime 或纯 Rust burn 后端；模型需从 NVIDIA 仓库单独下载，工具包代码采用 MIT OR Apache-2.0。
+- [VoxNexus-ASR-v1](https://github.com/VoxNexusAI/voxnexus-asr-bench) - 紧凑双语流式 ASR 模型家族，包含 24M 英语和 28M 普通话 Zipformer 转导模型，支持 0.96 秒因果流式与离线识别，并提供由 47 个公开测试集构建的 Open VN 可复现基准；仓库代码为 Apache-2.0，权重采用 VoxNexus ASR Community License 1.0 且 HF 访问需授权，Open VN 不再分发原始音频。
 
 ### ASR > 多语言
 
@@ -442,6 +448,7 @@
 - [whisper_streaming](https://github.com/ufal/whisper_streaming) - 基于 LocalAgreement 策略的实时 Whisper 流水线，可从麦克风或文件进行流式转写与语音翻译，附演示服务与命令行工具。
 - [Sokuji](https://github.com/kizuna-ai-lab/sokuji) - AGPL-3.0 的双向实时语音翻译应用，提供桌面端与 Chrome/Edge 扩展，可通过 WebAssembly 与 WebGPU 在本机完成 ASR、翻译和 TTS（v0.56.0，2026-12-12）。
 - [DuraS2ST](https://github.com/Mia11939/DuraS2ST) - 端到端语音到语音翻译框架，提供训练代码与 Hugging Face 权重，并配套 CC-BY-NC-4.0 许可的 DuraSet-440K 语料库。
+- [StreamUni](https://github.com/ictnlp/StreamUni) - 基于 Phi-4-Multimodal 的流式语音翻译统一语音语言模型，提供分块推理、训练代码、模型权重和 StreamUni 数据集；权重与数据集为 Apache-2.0，仓库未声明代码许可。
 
 ### ASR > 训练与配方
 
@@ -618,6 +625,7 @@
 - [EmoSphere-SER](https://github.com/Choddeok/EmoSphere-SER) - Interspeech 2025 球形情感表征方法的官方实现，使用监督对比学习与辅助情感分类（MIT）。
 - [Whisper Large-v3 SER (firdhokk)](https://huggingface.co/firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3) - 基于 Whisper large-v3 微调的语音情感识别模型，附 Transformers 推理示例（模型 Apache-2.0）。
 - [Aniemore Cross-Lingual SER](https://huggingface.co/Aniemore/wav2vec2-emotion-v1-crosslingual) - 跨语言 wav2vec2 语音情感识别模型，面向多语言音频推理（模型 Apache-2.0）。
+- [EmoNet-Voice](https://github.com/t1a5anu-anon/emonet-voice) - 合成多语种情感语音资源，包含覆盖 40 种细粒度情感、11 个声音与 4 种语言的 5,000 小时预训练语料，以及经专家验证的评测基准、Empathic-Insight-Voice 模型和 MIT 训练/推理代码；基准和 Large/Small 权重为 CC-BY-4.0，Plus 模型许可及关联基础语料来源条款仍需单独核对。
 
 ## 音频工程与开发工具
 
@@ -645,6 +653,8 @@
 - [Unified Audio（QuarkAudio / UniSE）](https://github.com/alibaba/unified-audio) - 无提示词、仅解码器自回归的 QuarkAudio 与 UniSE 研究仓库，覆盖语音增强、分离、目标说话人提取、编辑、语音转换及神经音频编解码组件。
 - [MOSS-Audio-Tokenizer](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - 面向音频基础模型的开放离散音频分词器，提供多种规模权重与 ONNX 变体。
 - [NeuCodec](https://github.com/neuphonic/neucodec) - 0.8 kbps 有限标量量化（FSQ）语音编解码器，以每 token 16 bit 生成每秒 50 个 token，并将 16 kHz 输入上采样至 24 kHz 输出；提供蒸馏模型和预编码 Emilia-YODAS 数据集，代码与权重采用 Apache-2.0，预编码数据集采用 CC-BY-4.0。
+- [NVIDIA NeMo NanoCodec](https://huggingface.co/nvidia/nemo-nano-codec-22khz-1.78kbps-12.5fps) - 62M 参数 22.05 kHz 神经语音编解码器系列，结合有限标量量化与语音语言模型对抗训练，提供 0.6-1.89 kbps、12.5 或 21.5 fps 变体；NeMo 推理代码为 Apache-2.0，权重采用 NVIDIA Open Model License Agreement，训练数据不再分发。
+- [LiquidCodec](https://huggingface.co/LiquidAI/Liquid-Codec) - 采用分组有限标量量化与并行码本预测的紧凑因果流式语音编解码器，面向低延迟端侧编解码，并作为 LFM3-Audio-2B 与 LFM3-Omni-2B 的音频分词器；自定义建模代码和权重采用带商业使用营收门槛的 LFM Open License v1.0，训练数据未披露。
 
 ### 音频工程 > I/O 与格式处理
 
@@ -752,6 +762,7 @@
 - [SafeEar](https://github.com/LetterLiGo/SafeEar) - ACM CCS 2024 内容隐私保护音频深度伪造检测官方实现，利用神经音频编解码器在不暴露语音内容的情况下检测合成语音；采用带第三方材料排除条款的 CC-BY-4.0 自定义条款。
 - [DeepFense](https://github.com/Yaselley/deepfense-framework) - Apache-2.0 模块化音频深度伪造检测训练与评测框架，可配置前端与后端模型，并在 Hugging Face 发布预训练模型与数据集。
 - [SpAnE](https://github.com/carlosfranzreb/spane) - MIT 说话人匿名化评测框架，提供语音内容与说话人隐私指标，并集成 VoicePrivacy Challenge 工作流。
+- [Deepfake-Eval-2024](https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024) - 人工标注的真实场景多模态深度伪造基准，包含来自 88 个网站、覆盖 52 种语言的 44 小时视频、56.5 小时音频和 1,975 张图像，用于评测对口型、换脸和扩散生成等真实世界操纵的检测；数据为 CC-BY-SA-4.0 且人工审核仅限评测（禁止训练），未发布评测代码或权重。
 
 ## 数据集与评测基准
 
@@ -846,6 +857,13 @@
 - [DongLaoAudio Vi-En 2000h](https://huggingface.co/datasets/DongLao/DongLaoAudio-Vi-En-2000h) - 约 2,009 小时的合成越南语-英语语码转换语音数据集，覆盖 4,690 个声音和 24 kHz FLAC 音频；采用 CC-BY-4.0。
 - [Kazakh Speech Dataset](https://huggingface.co/datasets/Flamme-VRM/kazakh-speech-dataset) - 约 726 小时众包哈萨克语 ASR 语料，采用 16 kHz FLAC，基于 KSC2 语料构建；数据集卡声明采用 CC-BY-4.0。
 - [Latin-Audio](https://huggingface.co/datasets/Ken-Z/Latin-Audio) - Vox Classica 古典拉丁语语音-文本数据集，包含约 73 小时音频与转写文本（Parquet 格式），音频来自 DCC、Nuntii Latini 与 LibriVox 拉丁语收藏；采用 CC-BY-4.0。
+- [Svarah](https://huggingface.co/datasets/ai4bharat/Svarah) - 9.6 小时印度口音英语转写基准，覆盖 19 个邦 65 个地区的 117 名说话人和朗读、自发对话场景；数据采用 CC BY 4.0 并需申请访问，AI4Bharat/Svarah 仓库提供评测脚本。
+- [MultiMed](https://huggingface.co/datasets/leduckhai/MultiMed) - 多语言医疗语音识别数据集，覆盖越南语、英语、德语、法语和普通话，包含口音与临床录音条件、基线和已发布检查点（数据与权重为 MIT；仓库代码未声明许可）。
+- [VietMed](https://huggingface.co/datasets/leduckhai/VietMed) - 越南语医疗 ASR 数据集与基准，提供标注语音、未标注医疗/通用语音、ICD-10 与说话人元数据，以及更新后的音频转写对齐；数据卡声明 MIT，代码和检查点条款未声明。
+- [Eka Medical ASR Evaluation Dataset](https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset) - 公开医疗 ASR 评测集，包含 3,619 条英语和 320 条印地语录音，共 3,939 条，覆盖药物与疾病名称、医疗句子口述及即兴对话，附带医学实体标注和公开排行榜结果；数据为 MIT。
+- [NE-MultiSpeech](https://huggingface.co/datasets/MWirelabs/northeastbench-speech) - 面向印度东北部语言的社区语音语料、八语言 ASR 基准和基于 Whisper-medium 微调的模型，覆盖卡西语、加罗语、米佐语、那加梅斯语、科克博罗克语、阿萨姆语、查克马语和万乔语；基准、受限访问语料与模型权重均为 CC-BY-4.0。
+- [VoxTubeS](https://huggingface.co/datasets/nii-yamagishilab/VoxTubeS) - 源自 129 万条 VoxTube 英语话语的七个说话人匿名化语音变体隐私基准，人工审核访问，用于研究不可关联性、会话级关联、说话人验证、语言一致性与公平性；数据为 CC-BY-NC-SA-4.0，匿名化代码与模型权重未发布。
+- [MGhana-ST](https://huggingface.co/datasets/adwumatech-ai/mghana-st) - CC-BY-4.0 低资源加纳语言语音到英语翻译数据集，将加语、契维语（阿夸皮姆与阿散蒂）、埃维语和芳蒂语语音与母语标注者直接从音频翻译的英文译文配对，并附带语音与非语音事件标注。
 
 ### 数据集与评测 > 分离/增强数据集
 
@@ -944,6 +962,10 @@
 - [Nanori](https://huggingface.co/datasets/fishaudio/nanori) - 面向日语 TTS 专有名词发音评测的基准，包含 777 个覆盖地名、药名和企业名的句子，评测代码采用 Apache-2.0，数据采用 CC-BY-4.0。
 - [Yomiwake](https://huggingface.co/datasets/fishaudio/yomiwake) - 面向日语 TTS 上下文读音评测的基准，包含 500 个评分句子，覆盖日语、西班牙语和英语，并标注 577 处数字与缩写片段；评测代码采用 Apache-2.0，数据采用 CC-BY-4.0。
 - [VoxSafeBench](https://github.com/AmphionTeam/VoxSafeBench) - 面向语音语言模型社会对齐的两层基准，从安全性、公平性和隐私三个维度评估内容相关风险与音频条件风险；仓库代码和受限访问的数据集采用 Apache-2.0。
+- [Codec-SUPERB](https://github.com/voidful/Codec-SUPERB) - 面向语音、音频和音乐任务的神经音频编码器评测基准与 Python 工具库，提供统一数据集和排行榜；README 声明 MIT 代码许可，但核对版本根目录没有 LICENSE 文件，集成编码器和数据集另受各自条款约束。
+- [SpeechJudge](https://github.com/AmphionTeam/SpeechJudge) - 语音自然度评测套件，包含 9.9 万条人类偏好对、评测基准与基于 Qwen2.5-Omni 的生成式奖励模型，用于比较零样本 TTS 输出；权重和数据为 CC BY-NC 4.0（数据需申请访问），未声明代码许可。
+- [MTR-DuplexBench](https://github.com/ZhangHe0918/MTR-DuplexBench) - 多轮全双工语音对话评测基准，覆盖对话质量、对话特征、指令遵循与安全性；代码为 Apache-2.0，非 CANDOR 基准数据为 CC BY 4.0，CANDOR 派生片段需按 CANDOR Corpus License 人工申请。
+- [RedVox](https://github.com/hlt-mt/redvox) - 多语种语音安全与公平性红队基准，包含英语、德语、西班牙语、法语和意大利语共 3,414 条真实人声测试样本，覆盖语音、静音和噪声条件；评测代码为 Apache-2.0，人工审核数据集未声明明确许可并禁止用于训练、声音克隆和身份识别，且未发布模型权重。
 
 ## 语音大模型与实时系统
 
@@ -1017,6 +1039,9 @@
 - [Realtime-Venus](https://github.com/inclusionAI/Realtime-Venus) - 全双工交互系统，包含分别训练的 9B Realtime-Venus-Omni（音视频）与 Realtime-Venus-Audio（语音）模型，并配有双循环运行时与 Harness，支持异步后台任务委托、原生流式语音生成和可处理打断的对话。代码与权重采用 Apache-2.0，第三方组件保留各自声明。
 - [caramel-1](https://github.com/naklecha/caramel) - 413M 参数的全双工语音到语音模型，以两条输入流分别接收模型自身与对方语音，仅使用口语对话音频训练，不使用文本或转写。模型直接从音频学习轮次时机、打断和反馈信号，无需 VAD 或外部轮次切换规则。代码与权重采用 Apache-2.0。
 - [MoshiRAG](https://github.com/kyutai-labs/moshi-rag) - 基于 Moshi 的全双工语音大模型，在响应延迟内异步检索外部知识以提升事实依据。
+- [TurnGuide](https://github.com/dreamtheater123/TurnGuide) - 基于 GLM-4-Voice 的全双工语音对话模型，采用动态回合级文本-语音交错生成，提供推理代码、演示和 2:1/3:1 两种损失权重检查点；代码为 Apache-2.0，检查点遵循上游 GLM-4-Voice 模型条款，不分发 Fisher/CANDOR 原始音频。
+- [Duplex-Qwen3-4B](https://huggingface.co/aradhye/duplex-qwen3-4b) - 基于冻结 Qwen3-4B 与 LoRA 适配器的 80 毫秒帧级全双工对话核心，通过共享用户/助手角色提示处理打断、回应和等待停顿；模型输出时间对齐文本 token，需要搭配外部流式 ASR 与 TTS。代码和权重为 Apache-2.0，公开的合成训练数据集为 CC-BY-4.0。
+- [Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD) - 原生端到端中英语全双工语音语言模型，将语义、声学与对话控制流解耦，提供训练代码、多流 vLLM 推理服务、Docker 演示和 Apache-2.0 权重；需搭配来自 Step-Audio-2-mini 的独立 Token2Wav 声码器，训练语料访问条款未说明。
 
 ### 语音大模型 > 实时处理框架
 
@@ -1513,6 +1538,16 @@
 - **Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models** (2026), Godiva et al. [pdf](https://arxiv.org/abs/2609.08390) [code](https://github.com/bellagodiva/av-ste) - 噪声自适应的流式语音 token 增强方法，利用视觉语音线索提升全双工对话模型在背景噪声和重叠语音下的鲁棒性（EMNLP 2026）。
 - **StreamAlign: Streaming Text-Aligned Speech Tokenization** (2026), Kim et al. [pdf](https://arxiv.org/abs/2609.09719) [project](https://ishlove77.github.io/StreamAlign/) - 流式文本对齐语音 tokenization 方法，去除对离线 ASR 的依赖，可在线生成与语言模型 token 空间对齐的语音 token（EMNLP 2026 Findings）。
 - **ChildVox: A Speech, Audio, and Large Audio-Language Model Benchmark in Understanding and Characterizing Sound across Childhood** (2026), Feng et al. [pdf](https://arxiv.org/abs/2605.29257) [code](https://github.com/tiantiaf0627/childvox-release) - 覆盖语音、音频与大型音频语言模型的基准，用于刻画儿童期从生理声音、非语言发声到口语的声学信号（EMNLP 2026 主会）。
+- **Generative Spoken Dialogue Language Modeling** (2023), Nguyen et al. [pdf](https://aclanthology.org/2023.tacl-1.15.pdf) [code](https://github.com/facebookresearch/fairseq/tree/main/examples/textless_nlp/dgslm) - TACL 2023；无需文本转写的生成式口语对话语言模型，以离散语音单元建模双声道语音。
+- **VioLA: Conditional Language Models for Speech Recognition, Synthesis, and Translation** (2024), Wang et al. [pdf](https://arxiv.org/abs/2305.16107) [doi](https://doi.org/10.1109/TASLP.2024.3434425) - TASLP 2024；条件自回归编解码语言模型，通过任务与语言条件将语音识别、合成和翻译统一为 token 序列任务。
+- **A Full-duplex Speech Dialogue Scheme Based On Large Language Models** (2024), Wang et al. [pdf](https://arxiv.org/abs/2405.19487) [doi](https://doi.org/10.52202/079017-0427) - NeurIPS 2024；大语言模型在下词预测中生成控制 token，在说话同时决定监听、等待、回应或打断。
+- **Beyond Turn-Based Interfaces: Synchronous LLMs as Full-Duplex Dialogue Agents** (2024), Veluri et al. [pdf](https://aclanthology.org/2024.emnlp-main.1192/) - EMNLP 2024；同步 LLM 全双工对话代理，在生成自身发言的同时处理输入语音。
+- **TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving** (2026), Cui et al. [pdf](https://arxiv.org/abs/2508.07375) [code](https://github.com/dreamtheater123/TurnGuide) - Interspeech 2026；通过动态回合级文本-语音交错提升全双工语音交互。
+- **MTR-DuplexBench: Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models** (2026), Zhang et al. [pdf](https://aclanthology.org/2026.findings-acl.263/) [code](https://github.com/ZhangHe0918/MTR-DuplexBench) - Findings of ACL 2026；多轮全双工语音语言模型评测基准，覆盖对话质量、对话特征、指令遵循与安全性。
+- **NTPP: Generative Speech Language Modeling for Dual-Channel Spoken Dialogue via Next-Token-Pair Prediction** (2025), Wang et al. [pdf](https://arxiv.org/abs/2506.00975) [code](https://github.com/Chaos96/NTPP) - ICML 2025；通过下一词对预测建模双声道语音对话，实现同时听与说。
+- **FD-Bench: A Full-Duplex Benchmarking Pipeline Designed for Full Duplex Spoken Dialogue Systems** (2025), Peng et al. [pdf](https://arxiv.org/abs/2507.19040) [code](https://github.com/pengyizhou/FD-Bench) - Interspeech 2025；端到端全双工对话评测流水线，评估响应时序、打断处理与鲁棒性。
+- **FLEXI: Benchmarking Full-duplex Human-LLM Speech Interaction** (2025), Ge et al. [pdf](https://arxiv.org/abs/2509.22243) [code](https://github.com/ChristineCHEN274/FLEXI) - 全双工人机语音交互基准，包含六类场景以及话轮转换、停顿、反馈、打断和查询完成度指标。
+- **Prompt-Guided Turn-Taking Prediction** (2025), Inoue et al. [pdf](https://aclanthology.org/2025.sigdial-1.9/) - SIGDIAL 2025；基于提示条件的对话轮次切换预测，利用合成提示数据调整预测交互时序。
 
 ### Papers > 水印与防伪
 
@@ -1564,6 +1599,8 @@
 </details>
 
 ---
+- **WavChat: A Survey of Spoken Dialogue Models** (2024), Ji et al. [pdf](https://arxiv.org/abs/2411.13577) [project](https://github.com/jishengpeng/WavChat) - 口语对话模型综述，梳理架构、训练、评测和开放问题。
+- **From Turn-Taking to Synchronous Dialogue: A Survey of Full-Duplex Spoken Language Models** (2025), Chen and Yu [pdf](https://arxiv.org/abs/2509.14515) [project](https://github.com/elpsykongloo/FD-SLMs) - 全双工口语语言模型综述，围绕话轮转换与同步对话组织研究脉络。
 
 ## 贡献指南
 

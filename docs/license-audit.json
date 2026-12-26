@@ -31953,6 +31953,922 @@
           "note": "Endpoint access and voice-use terms are separate from the MCP repository license."
         }
       ]
+    },
+    {
+      "url": "https://github.com/nyrahealth/CrisperWhisper",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Inference code repository",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/nyrahealth/CrisperWhisper"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "CrisperWhisper 2.0 checkpoints and generated outputs",
+          "terms": "nyra health Non-Commercial Research License",
+          "sources": [
+            "https://huggingface.co/nyralabs/CrisperWhisper2.0_large"
+          ],
+          "note": "Weights and generated outputs are restricted to non-commercial research under the named license."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/ai4bharat/Svarah",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Svarah dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/ai4bharat/Svarah"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face dataset access",
+          "terms": "Automatic approval gate after accepting dataset conditions",
+          "sources": [
+            "https://huggingface.co/datasets/ai4bharat/Svarah"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Evaluation scripts",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/voidful/Codec-SUPERB",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Codec-SUPERB repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/voidful/Codec-SUPERB"
+          ],
+          "note": "README declares MIT, but no root LICENSE file was present at the checked commit; bundled third-party codecs and datasets keep separate terms."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Bundled codec weights",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Evaluation datasets",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ictnlp/StreamUni",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "StreamUni repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/ictnlp/StreamUni"
+          ],
+          "note": "No code license was declared in the repository at the checked commit."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "StreamUni-Phi4 checkpoint",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/ICTNLP/StreamUni-Phi4"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "StreamUni dataset",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/datasets/ICTNLP/StreamUni"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/AmphionTeam/SpeechJudge",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "SpeechJudge repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/AmphionTeam/SpeechJudge"
+          ],
+          "note": "No repository license was declared at the checked commit."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "SpeechJudge-GRM model card",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/RMSnow/SpeechJudge-GRM"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "SpeechJudge-Data preference dataset",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/RMSnow/SpeechJudge-Data"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "SpeechJudge-Data access",
+          "terms": "Hugging Face automatic approval gate",
+          "sources": [
+            "https://huggingface.co/datasets/RMSnow/SpeechJudge-Data"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/leduckhai/MultiMed",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Code linked from dataset card",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/leduckhai/MultiMed"
+          ],
+          "note": "No separate repository code license was declared."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Released MultiMed checkpoints",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/leduckhai/MultiMed",
+            "https://huggingface.co/datasets/leduckhai/MultiMed"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MultiMed dataset",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/leduckhai/MultiMed"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/leduckhai/VietMed",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "VietMed dataset",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/leduckhai/VietMed"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Checkpoints",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/dreamtheater123/TurnGuide",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "TurnGuide inference code (including GLM-4-Voice portions)",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/dreamtheater123/TurnGuide/blob/main/LICENSE",
+            "https://github.com/dreamtheater123/TurnGuide"
+          ],
+          "note": "Bundled third_party/Matcha-TTS is separately MIT."
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "turnguide_loss_2_1 and turnguide_loss_3_1 checkpoints",
+          "terms": "GLM-4-Voice License (academic research free; commercial registration and notice conditions)",
+          "sources": [
+            "https://huggingface.co/qqjz/turnguide_loss_2_1",
+            "https://huggingface.co/qqjz/turnguide_loss_3_1",
+            "https://huggingface.co/zai-org/glm-4-voice-9b/blob/main/LICENSE"
+          ],
+          "note": "Model cards declare no standalone license and defer to the original GLM-4-Voice assets; for research use with the TurnGuide pipeline."
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Test manifests and example Fisher audio; source audio not redistributed",
+          "terms": "Fisher LDC2004S13 and CANDOR upstream data terms; no separate license for manifests or example audio",
+          "sources": [
+            "https://github.com/dreamtheater123/TurnGuide"
+          ],
+          "note": "Repository hosts test filename manifests and one example Fisher WAV; Fisher and CANDOR audio must be obtained under upstream terms."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZhangHe0918/MTR-DuplexBench",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Original evaluation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/ZhangHe0918/MTR-DuplexBench/blob/main/LICENSE",
+            "https://github.com/ZhangHe0918/MTR-DuplexBench/blob/main/LICENSE_SCOPE.md"
+          ],
+          "note": "LICENSE_SCOPE excludes the CANDOR corpus and its derivatives."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Benchmark annotations and CANDOR-derived evaluation material",
+          "terms": "Mixed terms: benchmark annotations CC-BY-4.0; CANDOR corpus and derivatives under CANDOR Corpus License v2.2",
+          "sources": [
+            "https://huggingface.co/datasets/Jeff0918/MTR-DuplexBench/blob/main/LICENSE.md",
+            "https://github.com/ZhangHe0918/MTR-DuplexBench/blob/main/LICENSE_SCOPE.md",
+            "https://huggingface.co/datasets/betterup/candor-mtr-duplexbench"
+          ],
+          "note": "Public dataset retains pointer/timing files for CANDOR; clips and transcripts require manual approval and may not be redistributed."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "CANDOR-derived clips and transcripts",
+          "terms": "Manual approval under CANDOR Corpus License v2.2 via BetterUp dataset",
+          "sources": [
+            "https://huggingface.co/datasets/betterup/candor-mtr-duplexbench",
+            "https://github.com/ZhangHe0918/MTR-DuplexBench/blob/main/LICENSE_SCOPE.md"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/VoxNexusAI/voxnexus-asr-bench",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "VoxNexus ASR benchmark repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/VoxNexusAI/voxnexus-asr-bench"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "VoxNexus-ASR en-24M and zh-28M models",
+          "terms": "VoxNexus ASR Community License 1.0 (free evaluation, research, and non-commercial use; commercial registration under Section 3)",
+          "sources": [
+            "https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1",
+            "https://huggingface.co/voxnexusai/VoxNexus-ASR-zh-28M-v1"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Open VN benchmark",
+          "terms": "No dataset-wide license; 47 upstream public test sets retain separate licenses and access terms",
+          "sources": [
+            "https://github.com/VoxNexusAI/voxnexus-asr-bench/blob/main/docs/open-vn.md"
+          ],
+          "note": "Open VN does not redistribute source audio; per-corpus terms are documented."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face model access",
+          "terms": "Automatic approval gate; commercial selection registers under the model license",
+          "sources": [
+            "https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1",
+            "https://huggingface.co/voxnexusai/VoxNexus-ASR-zh-28M-v1"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/typhoon-ai/typhoon-asr-edge-streaming",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Companion Typhoon ASR Edge repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/warit-s/typhoon-asr-edge"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "Typhoon ASR Edge Streaming model",
+          "terms": "CC-BY-SA-4.0 subject to OpenTyphoon Terms and Conditions and Privacy Notice",
+          "sources": [
+            "https://huggingface.co/typhoon-ai/typhoon-asr-edge-streaming",
+            "https://opentyphoon.ai/tac"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/omi-health/omi-med-stt-v1",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Omi medical STT runtime code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/Omi-Health/omi-med-stt-runtime"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Omi Med STT v1 NeMo, MLX, and GGUF weights",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/omi-health/omi-med-stt-v1"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training corpus and internal sealed evaluation set",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/omi-health/omi-med-stt-v1",
+            "https://omi.health/research/omi-med-stt"
+          ],
+          "note": "Training corpus is not published and the evaluation benchmark is internal and unreleased."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/ekacare/parrotlet-a-en-5b",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Bundled custom modeling code in the model repository",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ekacare/parrotlet-a-en-5b"
+          ],
+          "note": "No standalone official repository was verified."
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Parrotlet-a-en-5b model weights",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/ekacare/parrotlet-a-en-5b"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training data",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/ekacare/parrotlet-a-en-5b"
+          ],
+          "note": "Training data is not released and its terms are not stated; the separate Eka evaluation dataset is MIT."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face model access",
+          "terms": "Automatic approval gate requiring acceptance of access conditions",
+          "sources": [
+            "https://huggingface.co/ekacare/parrotlet-a-en-5b"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "Eka Medical ASR Evaluation Dataset",
+          "terms": "MIT",
+          "sources": [
+            "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Evaluation code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/aradhye/duplex-qwen3-4b",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Inference code in model repository",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/aradhye/duplex-qwen3-4b"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Duplex-Qwen3-4B adapters and tokenizer assets",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/aradhye/duplex-qwen3-4b"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "duplex-conversations and duplex-frames synthetic datasets",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/aradhye/duplex-conversations",
+            "https://huggingface.co/datasets/aradhye/duplex-frames"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/HITsz-TMG/Lychee-FD",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "Lychee-FD repository code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/HITsz-TMG/Lychee-FD"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Lychee-FD checkpoint and required Token2Wav assets",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://huggingface.co/HIT-TMG/Lychee-FD",
+            "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+          ],
+          "note": "Serving requires the separate Token2Wav vocoder distributed with Step-Audio-2-mini under Apache-2.0."
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training corpus",
+          "terms": null,
+          "sources": [
+            "https://github.com/HITsz-TMG/Lychee-FD",
+            "https://huggingface.co/HIT-TMG/Lychee-FD"
+          ],
+          "note": "No training corpus is distributed and access terms are not specified."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/MWirelabs/northeastbench-speech",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "northeastbench-speech and northeast-india-voices datasets",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/MWirelabs/northeastbench-speech",
+            "https://huggingface.co/datasets/MWirelabs/northeast-india-voices"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "northeast-india-voices corpus access",
+          "terms": "Hugging Face automatic approval gate requiring agreement to share account information",
+          "sources": [
+            "https://huggingface.co/datasets/MWirelabs/northeast-india-voices"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "MWirelabs/ne-asr model",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/MWirelabs/ne-asr"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Training and inference code",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/t1a5anu-anon/emonet-voice",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "EmoNet-Voice repository code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/t1a5anu-anon/emonet-voice"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "declared",
+          "scope": "Empathic-Insight-Voice-Large and Small model cards",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/laion/Empathic-Insight-Voice-Large",
+            "https://huggingface.co/laion/Empathic-Insight-Voice-Small"
+          ],
+          "note": "Empathic-Insight-Voice-Plus has no license metadata and is not covered by this statement."
+        },
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "EmoNet-Voice Bench dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/t1a5anu-anon/emonet-voice-bench"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "EmoNet-Voice Foundation/Big corpus",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/datasets/t1a5anu-anon/emonet-voice-foundation",
+            "https://huggingface.co/datasets/laion/laions_got_talent_enhanced_flash_annotations_and_long_captions"
+          ],
+          "note": "Pointer card declares CC-BY-4.0, but the linked source repository has no Hugging Face license metadata."
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/nemo-nano-codec-22khz-1.78kbps-12.5fps",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "NVIDIA NeMo AudioCodecModel inference code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/NVIDIA/NeMo"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "NanoCodec 22.05 kHz checkpoint variants",
+          "terms": "NVIDIA Open Model License Agreement (June 2024)",
+          "sources": [
+            "https://huggingface.co/nvidia/nemo-nano-codec-22khz-1.78kbps-12.5fps"
+          ],
+          "note": "Family includes 0.6 kbps, 1.78 kbps, and 1.89 kbps cards; verify each model card and license link."
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/LiquidAI/Liquid-Codec",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "Custom modeling code in the model repository",
+          "terms": "LFM Open License v1.0 (commercial use limited to entities below the US$10M annual revenue threshold)",
+          "sources": [
+            "https://huggingface.co/LiquidAI/Liquid-Codec/blob/main/LICENSE"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "LiquidCodec checkpoint",
+          "terms": "LFM Open License v1.0 (commercial use limited to entities below the US$10M annual revenue threshold)",
+          "sources": [
+            "https://huggingface.co/LiquidAI/Liquid-Codec"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "unclear",
+          "scope": "Training data",
+          "terms": null,
+          "sources": [
+            "https://huggingface.co/LiquidAI/Liquid-Codec"
+          ],
+          "note": "Training data is not disclosed or released."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/gslm2",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "restricted",
+          "scope": "GSLM2 repository code",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://github.com/facebookresearch/gslm2"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "restricted",
+          "scope": "SpidR 2.0 encoder and GSLM2 model checkpoints",
+          "terms": "CC-BY-NC-4.0",
+          "sources": [
+            "https://huggingface.co/collections/facebook/gslm2",
+            "https://huggingface.co/facebook/spidr-2.0"
+          ]
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training corpora",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/hlt-mt/redvox",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "RedVox evaluation code",
+          "terms": "Apache-2.0",
+          "sources": [
+            "https://github.com/hlt-mt/redvox"
+          ]
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights released",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "RedVox benchmark dataset",
+          "terms": "No explicit dataset license; manual-gated research/education terms prohibit training, voice cloning, and identification",
+          "sources": [
+            "https://huggingface.co/datasets/FBK-MT/redvox"
+          ],
+          "note": "Paper CC-BY-4.0 does not establish dataset licensing."
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face dataset access",
+          "terms": "Manual approval gate with acceptable-use terms",
+          "sources": [
+            "https://huggingface.co/datasets/FBK-MT/redvox"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/nii-yamagishilab/VoxTubeS",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "VoxTubeS anonymized speech dataset variants",
+          "terms": "CC-BY-NC-SA-4.0 with non-commercial research terms; attribution, share-alike, and no re-identification or impersonation",
+          "sources": [
+            "https://huggingface.co/datasets/nii-yamagishilab/VoxTubeS"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face dataset access",
+          "terms": "Manual approval gate",
+          "sources": [
+            "https://huggingface.co/datasets/nii-yamagishilab/VoxTubeS"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Anonymization code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/adwumatech-ai/mghana-st",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "declared",
+          "scope": "MGhana-ST dataset",
+          "terms": "CC-BY-4.0",
+          "sources": [
+            "https://huggingface.co/datasets/adwumatech-ai/mghana-st"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "not-reviewed",
+          "scope": "Code",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024",
+      "checkedOn": "2026-12-26",
+      "artifacts": [
+        {
+          "kind": "data",
+          "status": "restricted",
+          "scope": "Deepfake-Eval-2024 benchmark dataset",
+          "terms": "CC-BY-SA-4.0 with manual-gated evaluation-only terms; training prohibited and harmful use restricted",
+          "sources": [
+            "https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024"
+          ]
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "Hugging Face dataset access",
+          "terms": "Manual approval requiring identity, affiliation, intended use, and prior research evidence",
+          "sources": [
+            "https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024"
+          ]
+        },
+        {
+          "kind": "code",
+          "status": "unclear",
+          "scope": "Companion GitHub repository",
+          "terms": null,
+          "sources": [
+            "https://github.com/nuriachandra/Deepfake-Eval-2024"
+          ],
+          "note": "No LICENSE file; repository contains README, assets, and labeling examples only, with no evaluation code."
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "Model weights",
+          "terms": null,
+          "sources": []
+        }
+      ]
     }
   ]
 }
