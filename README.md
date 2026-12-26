@@ -56,6 +56,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [AudioSphere](https://github.com/labhamlet/AudioSphere) - Self-supervised multi-channel masked autoencoder for spatial audio representation learning, with official checkpoints on Hugging Face (NeurIPS 2026).
 - [WavJEPA](https://github.com/labhamlet/wavjepa) - Joint predictive embedding framework for self-supervised speech and audio representation learning from raw waveforms; releases base and NAT checkpoints.
 - [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) - Joint-embedding predictive architecture for audio representation learning, with training code and a released checkpoint.
+- [GSLM2](https://github.com/facebookresearch/gslm2) - Meta FAIR framework for multi-stream speech representation learning and generative spoken language modeling, including the SpidR 2.0 encoder, six aligned speech-unit streams, single-stream SLMs, and 90M-6.5B multi-stream GSLM2 models with evaluation and synthesis pipelines; code and released checkpoints are CC-BY-NC-4.0, and training corpora are not redistributed.
 
 ## Text-to-Speech (TTS)
 
@@ -250,6 +251,9 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Fun-ASR](https://github.com/QwenAudio/Fun-ASR) - Tongyi Lab end-to-end ASR family with Fun-ASR-Nano-2512 for Chinese, English, Japanese, and Chinese dialects/accents and an 800M-parameter Fun-ASR-MLT-Nano-2512 checkpoint covering 31 languages; integrates with FunASR serving.
 - [MedASR](https://github.com/Google-Health/medasr) - Healthcare-domain automatic speech recognition model for medical dictation; repository code is Apache-2.0, while the gated `google/medasr` weights are governed by the Health AI Developer Foundations License.
 - [GLM-ASR](https://github.com/zai-org/GLM-ASR) - Official GLM-ASR repository with the 1.5B GLM-ASR-Nano-2512 model for Chinese and English recognition, with additional Cantonese, dialect, and low-volume audio support; repository code is Apache-2.0 and Hugging Face weights are MIT-licensed.
+- [CrisperWhisper 2.0](https://github.com/nyrahealth/CrisperWhisper) - Controllable verbatim and intended English/German ASR with word-level timestamps and a verbatimize task; releases small, medium, large, and turbo checkpoints. Inference code is MIT; model weights and outputs use the nyra health Non-Commercial Research License.
+- [Omi Med STT v1](https://huggingface.co/omi-health/omi-med-stt-v1) - 0.6B-class English medical ASR model derived from Parakeet TDT 0.6B v2 for local clinical dictation and medication review, released as NeMo, MLX, and GGUF weights with an MIT runtime (0.2.1) for CUDA, CPU, and Mac; weights are CC-BY-4.0, while the training corpus and sealed evaluation set are not publicly released.
+- [EkaCare Parrotlet-a-en-5b](https://huggingface.co/ekacare/parrotlet-a-en-5b) - Gated MIT-licensed English medical ASR model for Indian healthcare, combining a Whisper-large-v3 encoder with a MedGemma-4B decoder and supporting short 16 kHz audio chunks under 30 seconds; bundled modeling code is MIT, training data is not released, and the model pairs with Eka's MIT evaluation dataset.
 
 ### ASR > Real-time / Streaming
 
@@ -270,6 +274,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [Kyutai STT](https://huggingface.co/kyutai/stt-1b-en_fr) - Streaming speech-to-text family with a 1B English-French model at 0.5 s delay and a 2.6B English model, built on Mimi audio tokens and semantic VAD.
 - [Vexa](https://github.com/Vexa-ai/vexa) - Apache-2.0 meeting transcription API whose bots join Google Meet, Microsoft Teams and Zoom and stream transcripts over WebSocket, while ASR and LLM models are supplied by the operator (v0.12.28, 2026-10-09).
 - [voxtral-mini-realtime-rs](https://github.com/TrevorS/voxtral-mini-realtime-rs) - Pure Rust implementation of Mistral's Voxtral Mini 4B Realtime model for streaming speech recognition and text-to-speech, with native and browser/WebAssembly builds using converted GGUF weights; code and provided weights are Apache-2.0.
+- [Typhoon ASR Edge Streaming](https://huggingface.co/typhoon-ai/typhoon-asr-edge-streaming) - 33M-parameter Thai FastConformer streaming ASR with hybrid TDT/CTC heads, selectable 0.48 s, 0.96 s, and full-context attention modes, decode-time keyword boosting, and a CPU-oriented Rust streaming engine; weights are CC-BY-SA-4.0 subject to OpenTyphoon Terms and Conditions, and companion code is Apache-2.0.
 
 ### ASR > On-Device / Edge
 
@@ -305,6 +310,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [speech-android](https://github.com/soniqo/speech-android) - On-device Android speech SDK built on ONNX Runtime and speech-core, with streaming ASR, an optional TDT model, TTS, VAD, and noise cancellation across 25 European languages.
 - [Cactus](https://github.com/cactus-compute/cactus) - Local inference framework for text, speech, and vision models with tool calling, transcription, and fine-tuning; includes the Whistle multilingual speech model with word timestamps and speech embeddings.
 - [parakeet-rs](https://github.com/altunenes/parakeet-rs) - Rust toolkit for local NVIDIA Parakeet speech recognition and speaker diarization with ONNX Runtime or pure-Rust burn backends; models are downloaded separately from NVIDIA repositories, and toolkit code is MIT OR Apache-2.0.
+- [VoxNexus-ASR-v1](https://github.com/VoxNexusAI/voxnexus-asr-bench) - Compact bilingual streaming ASR family with 24M English and 28M Mandarin Zipformer transducers supporting 0.96 s causal streaming and offline recognition, plus Open VN, a reproducible benchmark assembled from 47 public test sets; repository code is Apache-2.0, weights use the VoxNexus ASR Community License 1.0 with gated Hugging Face access, and Open VN does not redistribute source audio.
 
 ### ASR > Multilingual
 
@@ -441,6 +447,7 @@ The list includes public code, released weights, and research artifacts. Some en
 - [whisper_streaming](https://github.com/ufal/whisper_streaming) - Real-time Whisper pipeline using LocalAgreement policy for streaming transcription and speech translation from microphone or files, with a demo server and CLI.
 - [Sokuji](https://github.com/kizuna-ai-lab/sokuji) - AGPL-3.0 two-way speech translation app for desktop and Chrome/Edge that can run ASR, translation and TTS fully on-device through WebAssembly and WebGPU (v0.56.0, 2026-12-12).
 - [DuraS2ST](https://github.com/Mia11939/DuraS2ST) - End-to-end speech-to-speech translation framework with training code and Hugging Face checkpoints, released alongside the CC-BY-NC-4.0 DuraSet-440K corpus.
+- [StreamUni](https://github.com/ictnlp/StreamUni) - Unified speech-language model for streaming speech translation built on Phi-4-Multimodal, with chunked inference, training code, released weights, and the StreamUni dataset; weights and dataset are Apache-2.0 while the repository declares no code license.
 
 ### ASR > Training / Recipes
 
@@ -617,6 +624,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [EmoSphere-SER](https://github.com/Choddeok/EmoSphere-SER) - Official Interspeech 2025 implementation of spherical emotion representations with supervised contrastive learning and auxiliary emotion classification (MIT).
 - [Whisper Large-v3 SER (firdhokk)](https://huggingface.co/firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3) - Fine-tuned Whisper large-v3 model for speech emotion recognition with Transformers inference examples (model: Apache-2.0).
 - [Aniemore Cross-Lingual SER](https://huggingface.co/Aniemore/wav2vec2-emotion-v1-crosslingual) - Cross-lingual wav2vec2 speech emotion recognition model for multilingual audio inference (model: Apache-2.0).
+- [EmoNet-Voice](https://github.com/t1a5anu-anon/emonet-voice) - Synthetic multilingual emotional-speech resource with a 5,000-hour pretraining corpus spanning 40 fine-grained emotions, 11 voices, and four languages, plus an expert-validated benchmark, Empathic-Insight-Voice models, and MIT training/inference code; benchmark and Large/Small weights are CC-BY-4.0, while the plus model license and linked foundation source terms need separate review.
 
 ## Audio Engineering Tools
 
@@ -644,6 +652,8 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Unified Audio (QuarkAudio / UniSE)](https://github.com/alibaba/unified-audio) - Research repository for the prompt-free, decoder-only autoregressive QuarkAudio and UniSE family covering speech enhancement, separation, target speaker extraction, editing, voice conversion, and neural audio codec components.
 - [MOSS-Audio-Tokenizer](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - Open discrete audio tokenizer for audio foundation models, with model weights in multiple sizes and ONNX variants.
 - [NeuCodec](https://github.com/neuphonic/neucodec) - 0.8 kbps finite scalar quantization (FSQ) speech codec producing 50 tokens/s at 16 bits per token and upsampling 16 kHz input to 24 kHz output, with a distilled model and pre-encoded Emilia-YODAS dataset; code and weights are Apache-2.0 and the pre-encoded dataset is CC-BY-4.0.
+- [NVIDIA NeMo NanoCodec](https://huggingface.co/nvidia/nemo-nano-codec-22khz-1.78kbps-12.5fps) - 62M-parameter 22.05 kHz neural speech codec family using finite scalar quantization and speech-LM adversarial training across 0.6-1.89 kbps and 12.5 or 21.5 fps; NeMo inference code is Apache-2.0, weights use the NVIDIA Open Model License Agreement, and training data is not redistributed.
+- [LiquidCodec](https://huggingface.co/LiquidAI/Liquid-Codec) - Compact causal streaming speech codec based on grouped finite scalar quantization with parallel codebook prediction, designed for low-latency edge encoding/decoding and used as the audio tokenizer for LFM3-Audio-2B and LFM3-Omni-2B; custom modeling code and weights are under the LFM Open License v1.0 with a commercial-use revenue threshold, and training data is undisclosed.
 
 ### Audio Engineering > I/O & Format Processing
 
@@ -751,6 +761,7 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [SafeEar](https://github.com/LetterLiGo/SafeEar) - ACM CCS 2024 official implementation of content privacy-preserving audio deepfake detection, using neural audio codecs to detect synthetic speech without exposing content; custom CC-BY-4.0 terms exclude third-party materials.
 - [DeepFense](https://github.com/Yaselley/deepfense-framework) - Apache-2.0 modular framework for training and evaluating audio deepfake detection systems with configurable front ends, back ends, and pretrained models and datasets published on Hugging Face.
 - [SpAnE](https://github.com/carlosfranzreb/spane) - MIT evaluation framework for speaker-anonymization systems with spoken-content and speaker-privacy metrics, integrated with VoicePrivacy Challenge workflows.
+- [Deepfake-Eval-2024](https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024) - Manually labeled in-the-wild multimodal deepfake benchmark with 44 hours of video, 56.5 hours of audio, and 1,975 images from 88 websites in 52 languages to evaluate real-world detection across lipsync, faceswap, and diffusion manipulations; dataset is CC-BY-SA-4.0 with manual gating restricted to evaluation only (training prohibited), and no evaluation code or weights are released.
 
 ## Datasets & Benchmarks
 
@@ -845,6 +856,13 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [DongLaoAudio Vi-En 2000h](https://huggingface.co/datasets/DongLao/DongLaoAudio-Vi-En-2000h) - Approximately 2,009-hour synthetic Vietnamese-English code-switching speech dataset covering 4,690 voices and 24 kHz FLAC audio; released under CC-BY-4.0.
 - [Kazakh Speech Dataset](https://huggingface.co/datasets/Flamme-VRM/kazakh-speech-dataset) - Crowdsourced Kazakh ASR corpus of roughly 726 hours in 16 kHz FLAC, derived from the KSC2 corpus; dataset card declares CC-BY-4.0.
 - [Latin-Audio](https://huggingface.co/datasets/Ken-Z/Latin-Audio) - Vox Classica Classical Latin speech-text dataset containing roughly 73 hours of audio and transcriptions in Parquet format, sourced from DCC, Nuntii Latini, and LibriVox Latin audio collections; licensed CC-BY-4.0.
+- [Svarah](https://huggingface.co/datasets/ai4bharat/Svarah) - 9.6-hour transcribed Indian-accented English benchmark with 117 speakers across 65 districts in 19 states, covering read and spontaneous conversational speech; dataset is CC BY 4.0 with gated access, and the AI4Bharat/Svarah repository provides evaluation scripts.
+- [MultiMed](https://huggingface.co/datasets/leduckhai/MultiMed) - Multilingual medical speech-recognition dataset covering Vietnamese, English, German, French, and Mandarin Chinese across accents and clinical recording conditions, with baselines and released checkpoints (MIT data and weights; repository code has no declared license).
+- [VietMed](https://huggingface.co/datasets/leduckhai/VietMed) - Vietnamese medical ASR dataset and benchmark with labeled speech, unlabeled medical and general-domain speech, ICD-10 and speaker metadata, and updated audio-transcript alignments; the dataset card declares MIT, while code and checkpoint terms are not declared.
+- [Eka Medical ASR Evaluation Dataset](https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset) - Public 3,939-clip medical ASR evaluation set with 3,619 English and 320 Hindi recordings covering isolated medication and condition names, dictated medical sentences, and unscripted conversations, with medical entity annotations and public leaderboard comparisons; data is MIT.
+- [NE-MultiSpeech](https://huggingface.co/datasets/MWirelabs/northeastbench-speech) - Community-sourced speech corpus, eight-language ASR benchmark, and Whisper-medium-derived model for Northeast Indian languages including Khasi, Garo, Mizo, Nagamese, Kokborok, Assamese, Chakma, and Wancho; benchmark, gated corpus, and model weights are CC-BY-4.0.
+- [VoxTubeS](https://huggingface.co/datasets/nii-yamagishilab/VoxTubeS) - Manually gated privacy benchmark of seven speaker-anonymized English speech variants derived from 1.29 million VoxTube utterances, with resources for studying unlinkability, conversation-level linkage, speaker verification, linguistic consistency, and fairness; dataset is CC-BY-NC-SA-4.0, and anonymization code and model weights are not released.
+- [MGhana-ST](https://huggingface.co/datasets/adwumatech-ai/mghana-st) - CC-BY-4.0 low-resource Ghanaian speech-to-English translation dataset pairing audio in Ga, Twi (Akuapem and Asante), Ewe, and Fante with native-speaker translations made directly from audio, plus verbal and non-verbal event annotations.
 
 ### Datasets & Benchmarks > Separation/Enhancement Datasets
 
@@ -943,6 +961,10 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Nanori](https://huggingface.co/datasets/fishaudio/nanori) - Japanese TTS evaluation benchmark of 777 sentences targeting proper-noun pronunciation across place names, drug names, and company names, with Apache-2.0 evaluation code and CC-BY-4.0 data.
 - [Yomiwake](https://huggingface.co/datasets/fishaudio/yomiwake) - Contextual Japanese TTS reading benchmark with 500 scored sentences across Japanese, Spanish, and English, containing 577 number and abbreviation spans; evaluation code is Apache-2.0 and data is CC-BY-4.0.
 - [VoxSafeBench](https://github.com/AmphionTeam/VoxSafeBench) - Two-tier benchmark evaluating social alignment of speech language models across safety, fairness, and privacy, covering content-centric and audio-conditioned risks; repository code and gated dataset are Apache-2.0.
+- [Codec-SUPERB](https://github.com/voidful/Codec-SUPERB) - Benchmark and Python toolkit for evaluating neural sound codecs across speech, audio, and music tasks with standardized datasets and leaderboards; the README declares MIT code, but no root LICENSE file is present at the checked commit, and bundled codecs and datasets keep separate terms.
+- [SpeechJudge](https://github.com/AmphionTeam/SpeechJudge) - Speech naturalness evaluation suite with 99K human preference pairs, a benchmark, and Qwen2.5-Omni-based generative reward models for comparing zero-shot TTS outputs; weights and data are CC BY-NC 4.0 (data gated), with no declared code license.
+- [MTR-DuplexBench](https://github.com/ZhangHe0918/MTR-DuplexBench) - Multi-round full-duplex spoken dialogue benchmark covering dialogue quality, conversational features, instruction following, and safety; code is Apache-2.0, non-CANDOR benchmark data is CC BY 4.0, and CANDOR-derived clips require manual approval under the CANDOR Corpus License.
+- [RedVox](https://github.com/hlt-mt/redvox) - Multilingual speech safety and fairness red-teaming benchmark with 3,414 real human speech test samples in English, German, Spanish, French, and Italian across speech, silence, and noise conditions; evaluation code is Apache-2.0, the manually gated dataset has no explicit license field and prohibits training, voice cloning, and identification, and no model weights are released.
 
 ## Speech LLM & Real-time Systems
 
@@ -1016,6 +1038,9 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Realtime-Venus](https://github.com/inclusionAI/Realtime-Venus) - Full-duplex interaction system with separately trained 9B Realtime-Venus-Omni (audio-visual) and Realtime-Venus-Audio (spoken) models plus a dual-loop runtime and Harness for asynchronous background task delegation, native streaming speech generation and interruption-aware conversation. Code and weights are Apache-2.0, with third-party components retaining separate notices.
 - [caramel-1](https://github.com/naklecha/caramel) - 413M-parameter full-duplex speech-to-speech model with two input streams for the model voice and the other speaker, trained only on spoken conversations without text or transcripts. It learns turn timing, interruptions and backchannels directly from audio without a VAD or external turn-taking rule. Code and weights are Apache-2.0.
 - [MoshiRAG](https://github.com/kyutai-labs/moshi-rag) - Full-duplex speech LLM built on Moshi that asynchronously retrieves external knowledge within the response delay to improve factual grounding.
+- [TurnGuide](https://github.com/dreamtheater123/TurnGuide) - GLM-4-Voice-based full-duplex speech dialogue model using dynamic turn-level text-speech interleaving, with inference code, demo, and two released 2:1/3:1 loss checkpoints; code is Apache-2.0, checkpoints defer to upstream GLM-4-Voice model terms, and Fisher/CANDOR audio is not redistributed.
+- [Duplex-Qwen3-4B](https://huggingface.co/aradhye/duplex-qwen3-4b) - 80 ms-frame full-duplex conversational core adapted from a frozen Qwen3-4B with LoRA adapters and a shared user/assistant role prompt for interruptions, backchannels, and wait-through-pause timing; it emits time-aligned text tokens and requires external streaming ASR and TTS. Code and weights are Apache-2.0, and released synthetic training datasets are CC-BY-4.0.
+- [Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD) - Native end-to-end Chinese/English full-duplex spoken language model that decouples semantic, acoustic, and dialogue-control streams, with training code, a multi-stream vLLM serving pipeline, Docker demo, and Apache-2.0 weights; it requires a separate Token2Wav vocoder from Step-Audio-2-mini, and training corpus access is not specified.
 
 ### Speech LLM > Real-time Processing Frameworks
 
@@ -1511,6 +1536,16 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models** (2026), Godiva et al. [pdf](https://arxiv.org/abs/2609.08390) [code](https://github.com/bellagodiva/av-ste) - Noise-adaptive streaming token enhancement that uses visual speech cues to improve robustness of full-duplex spoken dialogue models under background noise and overlapping speech (EMNLP 2026).
 - **StreamAlign: Streaming Text-Aligned Speech Tokenization** (2026), Kim et al. [pdf](https://arxiv.org/abs/2609.09719) [project](https://ishlove77.github.io/StreamAlign/) - Streaming text-aligned speech tokenization that removes offline ASR dependence, enabling online speech token generation aligned with language-model token spaces (EMNLP 2026 Findings).
 - **ChildVox: A Speech, Audio, and Large Audio-Language Model Benchmark in Understanding and Characterizing Sound across Childhood** (2026), Feng et al. [pdf](https://arxiv.org/abs/2605.29257) [code](https://github.com/tiantiaf0627/childvox-release) - Benchmark spanning speech, audio, and large audio-language models for characterizing sounds across childhood, from physiological sounds and vocalizations to spoken language (EMNLP 2026 Main).
+- **Generative Spoken Dialogue Language Modeling** (2023), Nguyen et al. [pdf](https://aclanthology.org/2023.tacl-1.15.pdf) [code](https://github.com/facebookresearch/fairseq/tree/main/examples/textless_nlp/dgslm) - TACL 2023; generative spoken dialogue language model that models two-channel speech with discrete units and no text transcription.
+- **VioLA: Conditional Language Models for Speech Recognition, Synthesis, and Translation** (2024), Wang et al. [pdf](https://arxiv.org/abs/2305.16107) [doi](https://doi.org/10.1109/TASLP.2024.3434425) - TASLP 2024; conditional autoregressive codec language model that treats speech recognition, synthesis, and translation as token-sequence tasks with task and language conditioning.
+- **A Full-duplex Speech Dialogue Scheme Based On Large Language Models** (2024), Wang et al. [pdf](https://arxiv.org/abs/2405.19487) [doi](https://doi.org/10.52202/079017-0427) - NeurIPS 2024; duplex dialogue scheme in which an LLM emits control tokens during next-token prediction to decide when to listen, wait, respond, or interrupt while speaking.
+- **Beyond Turn-Based Interfaces: Synchronous LLMs as Full-Duplex Dialogue Agents** (2024), Veluri et al. [pdf](https://aclanthology.org/2024.emnlp-main.1192/) - EMNLP 2024; synchronous LLM-based full-duplex dialogue agent that processes incoming speech while generating its own turn.
+- **TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving** (2026), Cui et al. [pdf](https://arxiv.org/abs/2508.07375) [code](https://github.com/dreamtheater123/TurnGuide) - Interspeech 2026; dynamic turn-level text-speech interleaving for meaningful full-duplex spoken interaction.
+- **MTR-DuplexBench: Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models** (2026), Zhang et al. [pdf](https://aclanthology.org/2026.findings-acl.263/) [code](https://github.com/ZhangHe0918/MTR-DuplexBench) - Findings of ACL 2026; multi-round full-duplex dialogue benchmark with dialogue quality, conversational features, instruction following, and safety evaluation.
+- **NTPP: Generative Speech Language Modeling for Dual-Channel Spoken Dialogue via Next-Token-Pair Prediction** (2025), Wang et al. [pdf](https://arxiv.org/abs/2506.00975) [code](https://github.com/Chaos96/NTPP) - ICML 2025; dual-channel speech language modeling via next-token-pair prediction for simultaneous listening and speaking.
+- **FD-Bench: A Full-Duplex Benchmarking Pipeline Designed for Full Duplex Spoken Dialogue Systems** (2025), Peng et al. [pdf](https://arxiv.org/abs/2507.19040) [code](https://github.com/pengyizhou/FD-Bench) - Interspeech 2025; end-to-end full-duplex dialogue benchmarking pipeline for response timing, interruption handling, and robustness.
+- **FLEXI: Benchmarking Full-duplex Human-LLM Speech Interaction** (2025), Ge et al. [pdf](https://arxiv.org/abs/2509.22243) [code](https://github.com/ChristineCHEN274/FLEXI) - Full-duplex human-LLM speech interaction benchmark with six scenarios and metrics for turn-taking, pauses, backchannels, interruptions, and query completion.
+- **Prompt-Guided Turn-Taking Prediction** (2025), Inoue et al. [pdf](https://aclanthology.org/2025.sigdial-1.9/) - SIGDIAL 2025; prompt-conditioned turn-taking prediction using synthetic prompt data to adapt predicted interaction timing.
 
 ### Papers > Watermarking & Anti-Spoofing
 
@@ -1563,6 +1598,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 </details>
 
 ---
+- **WavChat: A Survey of Spoken Dialogue Models** (2024), Ji et al. [pdf](https://arxiv.org/abs/2411.13577) [project](https://github.com/jishengpeng/WavChat) - Survey of spoken dialogue models covering architectures, training, evaluation, and open challenges.
+- **From Turn-Taking to Synchronous Dialogue: A Survey of Full-Duplex Spoken Language Models** (2025), Chen and Yu [pdf](https://arxiv.org/abs/2509.14515) [project](https://github.com/elpsykongloo/FD-SLMs) - Survey of full-duplex spoken language models structured around turn-taking and synchronous dialogue.
 
 ## Contributing
 
