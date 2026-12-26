@@ -35,7 +35,7 @@ Keep catalog entries text-only; do not add per-entry star or download badges. St
 
 Make additions, removals, and moves in both READMEs together. Keep their section order and primary URLs aligned. Discuss a new section in an issue first; then update both headings, the Contents lists for level-two sections, and `zhToCanonical` in [the structure check](scripts/check-readme-structure.mjs).
 
-Paper entries keep the English title, year, authors, and `pdf`/`code` links in both files; only the description is translated. Run `npm run check:papers` after editing a paper list.
+Paper entries keep the English title, year, authors, and `pdf`/`code` links in both files; only the description is translated. Keep every paper entry inside its section's `<details>` block, in the same order in both READMEs. Run `npm run check:papers` after editing a paper list.
 
 ## Check the PR
 

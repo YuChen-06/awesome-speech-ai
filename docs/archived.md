@@ -11,6 +11,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 - [fairseq](https://github.com/facebookresearch/fairseq) - Sequence modeling toolkit that includes common speech SSL implementations (e.g., wav2vec 2.0 / HuBERT).
 - [UniSpeech](https://github.com/microsoft/UniSpeech) - Microsoft speech SSL research codebase (UniSpeech / UniSpeech-SAT); archived upstream in 2024.
 - [SpeechT5](https://github.com/microsoft/SpeechT5) - Unified speech-text pretraining codebase; the repository was archived in 2024, while the paper and published checkpoints remain available.
+- [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - Official SpeechT5 TTS, ASR, and voice-conversion checkpoints on Hugging Face (MIT); the original training code repository is archived.
 
 ### Text-to-Speech (TTS)
 
@@ -41,6 +42,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 - [Libri-Light](https://github.com/facebookresearch/libri-light) - Large-scale unlabeled English speech dataset for self-supervised learning.
 - [VoxPopuli](https://github.com/facebookresearch/voxpopuli) - Multilingual speech corpus from European Parliament recordings for ASR/ST research.
 - [SCTK](https://github.com/usnistgov/SCTK) - NIST scoring toolkit (`sclite`, `asclite`, `rover`) for ASR hypothesis scoring; archived upstream.
+- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) - Speech-to-speech translation corpus covering 21 languages to English, built from Common Voice and CoVoST 2 (repository archived; corpus remains available), with canonical-voice (CVSS-C) and voice-transferred (CVSS-T) targets of about 1,900 hours each, released under CC BY 4.0.
 
 ## 简体中文
 
@@ -51,6 +53,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 - [fairseq](https://github.com/facebookresearch/fairseq) - 序列建模工具箱，包含常用语音 SSL 实现（如 wav2vec 2.0 / HuBERT）。
 - [UniSpeech](https://github.com/microsoft/UniSpeech) - 微软语音自监督研究代码库（UniSpeech / UniSpeech-SAT）；上游已于 2024 年归档。
 - [SpeechT5](https://github.com/microsoft/SpeechT5) - 统一的语音-文本预训练代码库；仓库已于 2024 年归档，论文与已发布检查点仍可用。
+- [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - 微软在 Hugging Face 发布的 SpeechT5 TTS、ASR 与声音转换检查点（MIT）；原训练代码仓库已归档。
 
 ### 文本转语音 TTS
 
@@ -81,3 +84,4 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 - [Libri-Light](https://github.com/facebookresearch/libri-light) - 大规模未标注英语语音数据集，常用于自监督预训练。
 - [VoxPopuli](https://github.com/facebookresearch/voxpopuli) - 多语种语音语料（欧盟议会录音），常用于 ASR/语音翻译研究。
 - [SCTK](https://github.com/usnistgov/SCTK) - NIST 评分工具集（`sclite`、`asclite`、`rover`），用于 ASR 假设转写评分；上游已归档。
+- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) - 基于 Common Voice 与 CoVoST 2 的 21 语种到英语语音翻译语料（仓库已归档，语料仍可用），提供统一音色（CVSS-C）与音色迁移（CVSS-T）两种目标语音，各约 1,900 小时，采用 CC BY 4.0 许可。

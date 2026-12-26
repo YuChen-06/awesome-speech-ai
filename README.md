@@ -1,10 +1,10 @@
-# Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![quality](https://github.com/YuChen-06/awesome-speech-ai/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/YuChen-06/awesome-speech-ai/actions/workflows/quality.yml)
+# Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [简体中文](./README.zh.md) | **English**
 
-> A maintained catalog of Speech AI tools, models, frameworks, datasets, and papers, covering local inference, research reproduction, and real-time voice systems.
+> Tools, models, frameworks, datasets, and research papers for text-to-speech, automatic speech recognition, voice conversion, speech enhancement, and real-time voice systems.
 
-The list includes public code, released weights, and research artifacts. Some entries carry non-commercial, research-only, or gated terms. The catalog itself is CC0-1.0; third-party code, weights, data, and access conditions are separate and recorded in the [license ledger](docs/license-audit.md).
+Entries include public code, released weights, and research artifacts; some carry non-commercial, research-only, or gated terms recorded per artifact in the [license ledger](docs/license-audit.md).
 
 | Need                                                 | Start here                                               |
 | ---------------------------------------------------- | -------------------------------------------------------- |
@@ -52,7 +52,6 @@ The list includes public code, released weights, and research artifacts. Some en
 - [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) - Conformer-based multilingual speech encoder that combines contrastive and masked-prediction pre-training and serves as a feature extractor or fine-tuning base.
 - [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - data2vec audio model fine-tuned on LibriSpeech 960 h for English ASR, using self-supervised representations of masked latent targets.
 - [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - Japanese HuBERT base speech-representation model distributed on Hugging Face with Apache-2.0 weights and gated access.
-- [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - Official SpeechT5 TTS, ASR, and voice-conversion checkpoints on Hugging Face (MIT); the original training code repository is archived.
 - [AudioSphere](https://github.com/labhamlet/AudioSphere) - Self-supervised multi-channel masked autoencoder for spatial audio representation learning, with official checkpoints on Hugging Face (NeurIPS 2026).
 - [WavJEPA](https://github.com/labhamlet/wavjepa) - Joint predictive embedding framework for self-supervised speech and audio representation learning from raw waveforms; releases base and NAT checkpoints.
 - [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) - Joint-embedding predictive architecture for audio representation learning, with training code and a released checkpoint.
@@ -822,7 +821,6 @@ See also [OpenVoice](#voice-cloning--zero-shot) and [GPT-SoVITS](#voice-cloning-
 - [Multilingual TEDx](https://www.openslr.org/100/) - TEDx talks in eight source languages aligned at sentence level to transcripts and target-language translations, with multi-way parallel dev/test sets for ASR and speech translation (CC BY-NC-ND 4.0).
 - [VoxLingua107](https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/) - 6,628 hours of automatically mined YouTube speech covering 107 languages for spoken language identification, with a separate 1,609-utterance dev set over 33 languages verified by volunteers.
 - [VoxBlink2](https://voxblink2.github.io/) - About 10M annotated utterances from 110K+ in-the-wild speakers (project page reports roughly 16K hours) with an open-set speaker-identification benchmark; only YouTube links, timestamps and labels are redistributed.
-- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) - Speech-to-speech translation corpus covering 21 languages to English, built from Common Voice and CoVoST 2 (repository archived; corpus remains available), with canonical-voice (CVSS-C) and voice-transferred (CVSS-T) targets of about 1,900 hours each, released under CC BY 4.0.
 - [Europarl-ST](https://www.mllp.upv.es/europarl-st/) - European Parliament debates from 2008-2012 aligned across nine languages in 72 speech-translation directions, with a v1.1 release that adds Romanian, Polish, Dutch and a train-noisy set.
 - [The People's Speech](https://huggingface.co/datasets/MLCommons/peoples_speech) - 30,000-hour English conversational speech corpus with existing transcripts, licensed for academic and commercial use under CC BY-SA with a CC BY subset.
 - [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) - 5,000 hours of professionally transcribed English earnings calls with fully formatted (cased and punctuated) transcripts, gated behind Kensho terms and free for non-commercial use.
@@ -1132,11 +1130,11 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **UniTok-Audio: A Unified Audio Generation Framework via Generative Modeling on Discrete Codec Tokens** (2025), Liu et al. [pdf](https://arxiv.org/abs/2510.26372) - Unified audio generation framework built on discrete codec tokens, targeting improved audio quality and cross-task generalization.
 - **Unifying Speech Recognition, Synthesis and Conversion with Autoregressive Transformers** (2026), Cai et al. [pdf](https://arxiv.org/abs/2601.10770) [code](https://github.com/AutoArk/GPA) - Presents GPA, a unified autoregressive transformer for speech recognition, synthesis, and voice conversion.
 - **Massive Sound Embedding Benchmark (MSEB)** (2026), Heigold et al. [pdf](https://arxiv.org/abs/2602.07143) - Introduces a benchmark spanning transcription, classification, retrieval, reasoning, segmentation, clustering, reranking, and reconstruction to evaluate audio embeddings.
-
-</details>
 - **WavJEPA: Semantic learning unlocks robust audio foundation models for raw waveforms** (2025), Goksenin Yuksel et al. [pdf](https://arxiv.org/abs/2509.23238) [code](https://github.com/labhamlet/wavjepa) - Joint predictive embedding framework for learning robust speech and audio representations directly from raw waveforms.
 - **MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models** (2026), Yitian Gong et al. [pdf](https://arxiv.org/abs/2602.10934) [code](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer) - Discrete audio tokenizer and model family for native audio processing and generation in audio foundation models.
 - **Difference in Task Performance on Sparse Speech Representations** (2026), Peng et al. [pdf](https://arxiv.org/abs/2612.18817) - Analyzes how sparsity shapes task performance in self-supervised speech representations, using an Information Bottleneck framework to interpret trade-offs across downstream tasks (ACL 2026 Main, oral).
+
+</details>
 
 ### Papers > TTS
 
@@ -1150,8 +1148,6 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech** (2025), Wang et al. [pdf](https://arxiv.org/abs/2506.02863) [code](https://github.com/WangHelin1997/CapSpeech) - Style-captioned TTS benchmark/data suite; the repository states CC BY-NC 4.0 for released artifacts.
 - **ParaStyleTTS** (2025), Lou et al. [pdf](https://arxiv.org/abs/2510.18308) [code](https://github.com/haoweilou/ParaStyleTTS) - TTS style control for paralinguistic information such as laughter, breath, and speaking manner.
 - **A-DMA: Accelerating Diffusion TTS via Dual-Modality Alignment** (2025), Choi et al. [pdf](https://arxiv.org/abs/2505.19595) [code](https://github.com/ZhikangNiu/A-DMA) - Diffusion-TTS acceleration through dual-modality alignment; code is MIT, while model and data terms remain separate.
-
-
 - **LEMAS** (2026), Zhao et al. [pdf](https://arxiv.org/abs/2601.04233) - 150K-hour multilingual audio suite with word-level timestamps and benchmark generative speech models for zero-shot TTS and speech editing.
 - **NV-Bench** (2026), Ni et al. [pdf](https://arxiv.org/abs/2603.15352) - First benchmark for evaluating nonverbal vocalization synthesis in expressive TTS with paired reference audio and dual controllability/fidelity metrics.
 - **MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech** (2026), Chen et al. [pdf](https://arxiv.org/abs/2604.17958) - Multilingual instruction-following TTS benchmark spanning 10 languages with hierarchical taxonomy and hybrid evaluation of content, control, and perceptual quality.
@@ -1213,8 +1209,6 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Scaling Rich Style-Prompted Text-to-Speech Datasets** (2025), Diwan et al. [pdf](https://arxiv.org/abs/2503.04713) [code](https://github.com/ajd12342/paraspeechcaps) - Introduces ParaSpeechCaps, a large-scale dataset with 59 intrinsic and situational style tags for style-prompted TTS; EMNLP 2025.
 - **Accelerating Autoregressive Speech Synthesis Inference With Speech Speculative Decoding** (2025), Lin et al. [pdf](https://arxiv.org/abs/2505.15380) - Proposes Speech Speculative Decoding with a lightweight draft model to accelerate autoregressive speech synthesis; INTERSPEECH 2025.
 - **Principled Coarse-Grained Acceptance for Speculative Decoding in Speech** (2025), Yanuka et al. [pdf](https://arxiv.org/abs/2511.13732) - Introduces Principled Coarse-Graining, verifying speculative tokens via acoustic similarity groups to improve acceptance rates for speech LLMs; ICASSP 2026.
-
-</details>
 - **Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis** (2026), Yushen Chen et al. [pdf](https://arxiv.org/abs/2601.13802) [code](https://github.com/SWivid/Habibi-TTS) - Open unified-dialectal Arabic TTS foundation covering MSA and 11 dialects with data curation and a multi-dialect benchmark.
 - **FreyaTTS: A Compact Tokenizer-Free Flow-Matching Transformer for Turkish-First Speech Synthesis** (2026), Ahmet Erdem Pamuk et al. [pdf](https://arxiv.org/abs/2607.09530) [code](https://github.com/freyavoiceai/FreyaTTS) - Compact 183.2M-parameter tokenizer-free flow-matching Diffusion Transformer for Turkish-first conversational TTS.
 - **Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech** (2026), Dong Yang et al. [pdf](https://arxiv.org/abs/2605.09386) [code](https://github.com/ydqmkkx/GibbsTTS) - Kinetic-optimal scheduling and moment correction for metric-induced discrete flow matching, applied to zero-shot TTS.
@@ -1224,6 +1218,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **SEAM: Spectral Embedding Alignment and Merging for Low-Resource TTS** (2026), Othman et al. [pdf](https://arxiv.org/abs/2610.26252) - Zero-audio initialization method that builds embeddings for unseen text tokens via spectral embedding alignment and merging, enabling low-resource and cross-lingual TTS adaptation without paired audio fine-tuning (EMNLP 2026 Findings).
 - **No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices** (2026), Francis et al. [pdf](https://arxiv.org/abs/2611.20822) - Evaluates six zero-shot TTS models on gender-expansive and non-gender-expansive voices, showing limitations in voice similarity and automated evaluation methods (Interspeech 2026).
 
+</details>
+
 ### Papers > ASR
 
 <details>
@@ -1231,7 +1227,6 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 <summary>Show ASR papers</summary>
 
 - **TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use** (2026), Liu et al. [pdf](https://arxiv.org/abs/2612.01891) [code](https://github.com/tether-ai-research/qvac-transcribepsy) - Compact multilingual on-device ASR with GGUF/Core ML builds; the paper states the released models use Apache-2.0.
-
 - **Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription** (2026), Huang et al. [pdf](https://arxiv.org/abs/2611.06043) [code](https://github.com/netease-youdao/Confucius4-R2T2) - Qwen3-ASR-based streaming recognizer that leaves committed transcript prefixes unchanged (code: Apache-2.0; weights: separate custom terms).
 - **Beyond Word Error Rate: A Failure Taxonomy of Streaming Dictation ASR** (2026), Mansoor et al. [pdf](https://arxiv.org/abs/2611.16919) [code](https://github.com/heylemon-ai/streaming-dictation-asr) - Separates recognition, formatting, language handling, and dropped audio in streaming dictation, including whispered and bilingual test inputs.
 - **FormalASR: End-to-End Spoken Chinese to Formal Text** (2026), Ning et al. [pdf](https://arxiv.org/abs/2605.19266v4) - Fine-tunes 0.6B and 1.7B Qwen3-ASR models to turn spoken Chinese into formal written text without a separate inference-time LLM.
@@ -1321,11 +1316,11 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **MM-KWS: Multi-modal Prompts for Multilingual User-defined Keyword Spotting** (2024), Ai et al. [pdf](https://www.isca-archive.org/interspeech_2024/ai24_interspeech.html) [code](https://github.com/aizhiqi-work/MM-KWS) - Multi-modal text and speech prompts for multilingual user-defined keyword spotting (Interspeech 2024).
 - **WorldSpeech: A Multilingual Speech Corpus from Around the World** (2026), Asonitis et al. [pdf](https://arxiv.org/abs/2605.09167) - Introduces a 65,072-hour multilingual speech corpus spanning 88 languages and 127 language-region variants for ASR.
 - **GigaSpeech 3: Scaling Multi-Dialect Arabic Speech Recognition with Weakly Labeled Data** (2026), Liu et al. [pdf](https://arxiv.org/abs/2611.02476) - Builds a 39,000-hour weakly labeled Arabic corpus and benchmarks five dialect groups for dialectal Arabic ASR.
-
-</details>
 - **A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels** (2026), Naske et al. [pdf](https://arxiv.org/abs/2612.13859) - Systematic evaluation of dysarthric speech recognition across etiologies and severity levels, highlighting performance gaps that limit assistive and downstream applications (SLT 2026).
 - **VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings** (2026), Kumar et al. [pdf](https://arxiv.org/abs/2612.13852) - Human-AI collaborative framework for scalable conversational speech corpus creation in low-resource languages, demonstrated by the KrishiVani Hindi agricultural speech dataset (Interspeech 2026).
 - **Exploring Text-to-Speech as a Data Source for Speaker Diarization** (2026), Kostandian et al. [pdf](https://arxiv.org/abs/2612.01804) - Investigates text-to-speech audio as a complementary data source for training speaker diarization systems (SLT 2026).
+
+</details>
 
 ### Papers > Speech Translation
 
@@ -1337,6 +1332,7 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation** (2026), Deng et al. [pdf](https://arxiv.org/abs/2609.33742) - EMNLP 2026 duration-aligned S2ST that plans timing with chain-of-thought and reinforcement learning for uses such as video dubbing.
 - **Kraken: LLM-based Speech-to-Speech Translation via Low-bitrate VQ and Dual-path Source Conditioning** (2026), Futami et al. [pdf](https://arxiv.org/abs/2609.13045) - LLM-based S2ST using low-bitrate single-layer VQ speech tokens and dual-path source conditioning.
 - **CVSS-X: A Multilingual Speech-to-Speech Translation Corpus for 28 Languages** (2026), Gris et al. [pdf](https://arxiv.org/abs/2609.13413) - Synthetic S2ST corpus of over 16,000 hours extending CVSS from English into 28 target languages.
+- **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - Releases the CVSS speech-to-speech translation corpus with canonical and voice-transferred target speech, and reports multilingual direct and cascade S2ST baselines for 21 languages into English.
 - **SimulS2ST-Omni: Data-Efficient Streaming Speech-to-Speech Translation via Explicit Trajectory Supervision** (2026), He et al. [pdf](https://arxiv.org/abs/2607.19810) - Data-efficient recipe for sentence-level and long-form streaming S2ST with a speech LM using about 2k hours of paired data.
 - **STEB: A Speech-to-Speech Translation Expressiveness Benchmark for Evaluating Beyond Translation Fidelity** (2026), Cheng et al. [pdf](https://arxiv.org/abs/2606.25529) - 32.6-hour Chinese-English benchmark for emotion, style, and nonverbal vocalization preservation in S2ST.
 - **High-Fidelity Simultaneous Speech-To-Speech Translation** (2025), Labiausse et al. [pdf](https://arxiv.org/abs/2502.03382) [code](https://github.com/kyutai-labs/hibiki) - Hibiki, a decoder-only multistream LM for simultaneous speech-to-text and speech-to-speech translation.
@@ -1344,7 +1340,6 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Seamless: Multilingual Expressive and Streaming Speech Translation** (2023), Meta AI [pdf](https://arxiv.org/abs/2312.05187) [code](https://github.com/facebookresearch/seamless_communication) - SeamlessM4T v2 plus expressive and streaming translation models for multilingual speech translation.
 - **CoVoST 2 and Massively Multilingual Speech-to-Text Translation** (2020), Wang et al. [pdf](https://arxiv.org/abs/2007.10310) [code](https://github.com/facebookresearch/covost) - Releases CoVoST 2, a large-scale multilingual speech translation corpus on Common Voice covering 21 languages into English and English into 15 languages, and reports multilingual ST baselines.
 - **Quality-Aware Self-Correcting Speech Translation on an Edge Device** (2026), Farooq et al. [pdf](https://arxiv.org/abs/2610.07545) [code](https://github.com/surrey-nlp/speech-translation_edge_device) - Fully offline speech-to-speech translation pipeline on a Jetson Nano where a quality-estimation gate triggers second-pass decoding (QE reranking, MBR or constrained beam search) to correct weak translations without retraining.
-- **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - Releases the CVSS speech-to-speech translation corpus with canonical and voice-transferred target speech, and reports multilingual direct and cascade S2ST baselines for 21 languages into English.
 - **Europarl-ST: A Multilingual Corpus for Speech Translation of Parliamentary Debates** (2020), Iranzo-Sánchez et al. [pdf](https://arxiv.org/abs/1911.03167) - Derives a nine-language, 72-direction speech translation corpus from European Parliament debates and reports cascade and end-to-end baselines.
 - **MuST-C: A Multilingual Speech Translation Corpus** (2019), Di Gangi et al. [pdf](https://aclanthology.org/N19-1202/) - Multilingual English-to-eight-language speech translation corpus built from TED talks with sentence-aligned audio and transcripts.
 - **StreamAtt: Direct Streaming Speech-to-Text Translation with Attention-based Audio History Selection** (2024), Papi et al. [pdf](https://arxiv.org/abs/2406.06097) - Defines the streaming speech translation task over unbounded audio, contributes the StreamAtt policy that selects which audio history to keep, and proposes StreamLAAL, a latency metric aligned with simultaneous-ST metrics.
@@ -1353,7 +1348,6 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Simulstream: Open-Source Toolkit for Evaluation and Demonstration of Streaming Speech-to-Text Translation Systems** (2026), Gaido et al. [pdf](https://arxiv.org/abs/2512.17648) [code](https://github.com/hlt-mt/simulstream) - Open-source framework for streaming speech translation that scores long-form audio with incremental or re-translation decoding, logs quality and latency, and ships a live browser demo.
 - **Ouvia: A User-centered Framework for Measuring Usability of Speech Translation in Real-World Communication Scenarios** (2026), Attanasio et al. [pdf](https://aclanthology.org/2026.emnlp-main.2667.pdf) [code](https://github.com/g8a9/ouvia) - User-centered evaluation framework for real-world speech translation usability, built on more than 1,750 English-to-Portuguese healthcare and everyday interactions across four speech translation systems; published at EMNLP 2026 (Main).
 - **S2SCORE: A Textless Unified Evaluation Metric for Speech-to-Speech Translation Systems** (2026), Arya et al. [pdf](https://arxiv.org/abs/2611.29557) - Text-free multi-task evaluation metric that jointly assesses semantic adequacy, speaker similarity, and acoustic naturalness in a human-calibrated framework (SLT 2026).
-
 
 </details>
 
@@ -1378,10 +1372,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **FreeVC: Towards High-Quality Text-Free One-Shot Voice Conversion** (2023), Li et al. [pdf](https://arxiv.org/abs/2210.15418) [code](https://github.com/OlaWod/FreeVC) - One-shot voice conversion without text annotations, combining WavLM content features with a VITS-based decoder and a data augmentation strategy.
 - **kNN-SVC: Robust Zero-Shot Singing Voice Conversion with Additive Synthesis and Concatenation Smoothness Optimization** (2025), Shao et al. [pdf](https://arxiv.org/abs/2504.05686) [code](https://github.com/SmoothKen/knn-svc) - Zero-shot singing voice conversion with additive synthesis and concatenation smoothness optimization (ICASSP 2025).
 - **VibE-SVC: Vibrato Extraction with High-frequency F0 Contour for Singing Voice Conversion** (2025), Choi et al. [pdf](https://arxiv.org/abs/2505.20794) - Vibrato extraction from high-frequency F0 contours for expressive singing voice conversion (Interspeech 2025).
-
-</details>
 - **FreeSVC: Towards Zero-shot Multilingual Singing Voice Conversion** (2025), Alef Iury Siqueira Ferreira et al. [pdf](https://arxiv.org/abs/2501.05586) [code](https://github.com/freds0/free-svc) - Zero-shot multilingual singing voice conversion with SPIN content representations, ECAPA2 speaker embeddings and trainable language embeddings.
 - **VIPBench: A Human-Aligned Benchmark for Voice Identity Perception in the Age of Voice Cloning** (2026), Tang and Groh [pdf](https://arxiv.org/abs/2611.05638) [dataset](https://huggingface.co/datasets/sendfuze/vipbench) - Introduces VIPBench, a human-aligned benchmark for evaluating voice identity perception as voice cloning makes speaker similarity judgments increasingly important (NeurIPS 2026 Evaluations & Datasets).
+
+</details>
 
 ### Papers > Audio Enhancement
 
@@ -1417,13 +1411,10 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **LMPAN: A Lightweight Multi-Path Alignment Network for Joint Full-Duplex Acoustic Echo Cancellation and Noise Suppression** (2026), Liu et al. [pdf](https://arxiv.org/abs/2607.02062) - Lightweight on-device network for joint acoustic echo cancellation and noise suppression, aligning reference, linear-AEC, and microphone signals through attention fusion (Interspeech 2026).
 - **E2E-AEC: Implementing an end-to-end neural network learning approach for acoustic echo cancellation** (2026), Jiang et al. [pdf](https://arxiv.org/abs/2601.16774) - End-to-end streaming neural acoustic echo cancellation without a separate linear AEC or time-delay estimation stage, using progressive learning and initialization from a pretrained linear-AEC model (ICASSP 2026).
 - **IIANet: An Intra- and Inter-Modality Attention Network for Audio-Visual Speech Separation** (2024), Li et al. [pdf](https://arxiv.org/abs/2308.08143) [code](https://github.com/JusperLee/IIANet) - ICML 2024 intra- and inter-modality attention network for audio-visual speech separation.
-
 - **DeFormer: Latent-Based Music Source Separation Beyond Four Stems** (2026), Tal and Adi [pdf](https://arxiv.org/abs/2612.27220) [code](https://github.com/facebookresearch/DeFormer) - Latent-based music source separation extending beyond four-stem targets.
 - **SubRoformer: Subband Time-Domain Representation for Music Source Separation** (2026), Wu et al. [pdf](https://arxiv.org/abs/2611.08130) [code](https://github.com/ArchiMickey/SubRoformer) - Subband time-domain Transformer representation for music source separation (submitted to IEEE/ACM TASLP).
 - **Your U-Net Dereverberation Model is Secretly an RIR Encoder** (2026), Khanagha and Gerkmann [pdf](https://arxiv.org/abs/2606.09557) - Shows NCSN++ U-Net dereverberation models encode room impulse response information usable for blind RIR estimation (Interspeech 2026).
 - **A Hybrid Discriminative and Generative System for Universal Speech Enhancement** (2026), Liu et al. [pdf](https://arxiv.org/abs/2601.19113) - Combines discriminative signal fidelity with generative reconstruction for universal speech enhancement across diverse distortions; ICASSP 2026.
-
-</details>
 - **DAVE: A Decoupled Audio-Visual Enhancement Framework for Real-World Speech Separation** (2026), Wei Zhou et al. [pdf](https://arxiv.org/abs/2608.09288) [code](https://github.com/TaurenMountain/DAVE) - Decoupled audio-visual enhancement framework that separates enhancement and visual conditioning for real-world speech separation.
 - **Real-Time Streamable Generative Speech Restoration with Flow Matching** (2025), Simon Welker et al. [pdf](https://arxiv.org/abs/2512.19442) [code](https://github.com/sp-uhh/streamfm) - Real-time streamable flow-matching generative speech restoration model.
 - **Real-Time Streaming Mel Vocoding with Generative Flow Matching** (2025), Simon Welker et al. [pdf](https://arxiv.org/abs/2509.15085) [code](https://github.com/sp-uhh/streamfm) - Streaming generative flow-matching mel vocoder for low-latency waveform synthesis from mel spectrograms.
@@ -1431,6 +1422,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **The T05 System for The VoiceMOS Challenge 2024: Transfer Learning from Deep Image Classifier to Naturalness MOS Prediction of High-Quality Synthetic Speech** (2024), Kaito Baba et al. [pdf](https://arxiv.org/abs/2409.09305) [code](https://github.com/sarulab-speech/UTMOSv2) - VoiceMOS Challenge 2024 T05 system for naturalness MOS prediction of high-quality synthetic speech using transfer learning from deep image classifiers.
 - **MAPSS: Manifold-based Assessment of Perceptual Source Separation** (2025), Amir Ivry et al. [pdf](https://arxiv.org/abs/2509.09212) - Manifold-based perceptual separation and match metrics for objective evaluation of audio source separation.
 - **Speaker Separation via Audio Language Modeling** (2026), Lanzendörfer et al. [pdf](https://arxiv.org/abs/2612.01470) - LlaSep formulates speaker separation as autoregressive audio language modeling over discrete audio tokens, separating mixed speech generatively without task-specific spectral components (Interspeech 2026).
+
+</details>
 
 ### Papers > Speech LLM
 
@@ -1457,8 +1450,6 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Enabling Streaming User Transcription in Full-Duplex S2S** (2026), Hu et al. [pdf](https://arxiv.org/abs/2609.15759) - Adds a parallel ASR head for user transcription in full-duplex speech-to-speech; no code release is asserted.
 - **A frontend-backend architecture for tool calls in full-duplex speech models** (2026), Hu et al. [pdf](https://arxiv.org/abs/2609.19334) - Separates tool-call handling into a text backend; listed as a paper reference only.
 - **HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding** (2026), Lee et al. [pdf](https://arxiv.org/abs/2608.29120) [code](https://github.com/dwsmart32/HEAR) - Speaker-attributed reasoning benchmark and A2R model; code is MIT, while HEAR/CASH-60K are CC BY-NC 4.0 and source corpora retain their terms.
-
-
 - **HumDial-EIBench** (2026), Wang et al. [pdf](https://arxiv.org/abs/2604.11594) - Human-recorded multi-turn emotional intelligence benchmark for audio language models.
 - **Full-Duplex-Bench-v3** (2026), Lin et al. [pdf](https://arxiv.org/abs/2604.04847) - Benchmark for tool use, latency, and turn-taking in full-duplex voice agents under real-world disfluency.
 - **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** (2026), Sungguk Cha [pdf](https://arxiv.org/abs/2612.30293) [code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) - Tests whether a full-duplex assistant needs another search given earlier results and whether the caller hears a correct answer before speaking again.
@@ -1525,8 +1516,6 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **Qwen-Audio-Jev: A Unified Interface for Audio Decisions** (2026), Chen et al. [pdf](https://arxiv.org/abs/2610.21614) [code](https://github.com/QwenAudio/Qwen-Audio-Jev) - Unified interface that answers structured audio-decision queries over one or two recordings in a single forward pass.
 - **Closing the Modality Reasoning Gap for Speech Large Language Models** (2026), Wang et al. [pdf](https://arxiv.org/abs/2601.05543) - Analyzes the speech-text modality reasoning gap in speech LLMs, linking it to representational drift across Transformer layers and long-chain reasoning behavior; ACL 2026 Main.
 - **VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction** (2026), Xie et al. [pdf](https://arxiv.org/abs/2608.26005) [code](https://github.com/xzf-thu/VoiceMem) - Introduces a streaming dual-brain memory architecture with informational and emotional memory components for real-time conversational interaction.
-
-</details>
 - **AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AUdio-LLMs** (2025), Hoang Nguyen et al. [pdf](https://arxiv.org/abs/2509.08031) [code](https://github.com/ServiceNow/AU-Harness) - Open-source toolkit for efficient, unified evaluation of audio LLMs across tasks and inference backends.
 - **AudioTrust: Benchmarking the Multifaceted Trustworthiness of Audio Large Language Models** (2025), Kai Li et al. [pdf](https://arxiv.org/abs/2505.16211) - Benchmark evaluating the multifaceted trustworthiness of audio large language models across safety and reliability dimensions.
 - **SoundMind: RL-Incentivized Logic Reasoning for Audio-Language Models** (2025), Xingjian Diao et al. [pdf](https://arxiv.org/abs/2506.12935) - RL-incentivized logic reasoning benchmark and training framework for audio-language models.
@@ -1546,6 +1535,8 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 - **FD-Bench: A Full-Duplex Benchmarking Pipeline Designed for Full Duplex Spoken Dialogue Systems** (2025), Peng et al. [pdf](https://arxiv.org/abs/2507.19040) [code](https://github.com/pengyizhou/FD-Bench) - Interspeech 2025; end-to-end full-duplex dialogue benchmarking pipeline for response timing, interruption handling, and robustness.
 - **FLEXI: Benchmarking Full-duplex Human-LLM Speech Interaction** (2025), Ge et al. [pdf](https://arxiv.org/abs/2509.22243) [code](https://github.com/ChristineCHEN274/FLEXI) - Full-duplex human-LLM speech interaction benchmark with six scenarios and metrics for turn-taking, pauses, backchannels, interruptions, and query completion.
 - **Prompt-Guided Turn-Taking Prediction** (2025), Inoue et al. [pdf](https://aclanthology.org/2025.sigdial-1.9/) - SIGDIAL 2025; prompt-conditioned turn-taking prediction using synthetic prompt data to adapt predicted interaction timing.
+
+</details>
 
 ### Papers > Watermarking & Anti-Spoofing
 
@@ -1585,21 +1576,17 @@ Expand a topic to see its papers. Open the relevant list before searching for a 
 <summary>Show surveys</summary>
 
 - **A Survey of Full-Duplex Spoken Dialogue Systems: Architectural Hierarchy, Interaction Ontology, and Decision State Machine** (2026), Lu et al. [pdf](https://arxiv.org/abs/2606.19453) - Survey of full-duplex spoken-dialogue architectures, interaction phenomena, and decision-state modeling.
-
-
 - **Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation** (2025), Nayeem et al. [pdf](https://arxiv.org/abs/2510.12827) - Survey of modern ASR architectures, training pipelines, evaluation practices, and open challenges.
 - **Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking** (2025), Wang et al. [pdf](https://arxiv.org/abs/2511.01299) - Survey of large multimodal auditory models spanning machine listening, speaking, and audio-visual understanding.
 - **Voice Cloning: Comprehensive Survey** (2025), Azzuni and Saddik [pdf](https://arxiv.org/abs/2505.00579) - Survey of voice cloning terminology, speaker adaptation, few-shot/zero-shot/multilingual settings, evaluation metrics, and datasets.
-- **Recent Advances in Speech Language Models: A Survey (ACL 2025)** (2025), ACL [pdf](https://aclanthology.org/2025.acl-long.682.pdf) - ACL 2025 SpeechLM survey on architectures, training, evaluation and challenges.
-- **On The Landscape of Spoken Language Models: A Comprehensive Survey** (2025), TMLR [pdf](https://openreview.net/forum?id=BvxaP3sVbA) - SLM survey unifying terminology and evaluation perspectives across pure-speech LM, speech-text hybrid, and end-to-end dialogue.
-- **Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey** (2025), EMNLP [pdf](https://aclanthology.org/2025.emnlp-main.40.pdf) - Survey on controllable TTS with LLM/diffusion/natural language control.
-- **A Survey on Speech Large Language Models for Understanding** (2025), IEEE JSTSP [pdf](https://doi.org/10.1109/JSTSP.2025.3640535) - Survey and taxonomy of Speech LLM for understanding.
-
-</details>
-
----
+- **Recent Advances in Speech Language Models: A Survey** (2025), Cui et al. [pdf](https://aclanthology.org/2025.acl-long.682.pdf) - ACL 2025 SpeechLM survey on architectures, training, evaluation and challenges.
+- **On The Landscape of Spoken Language Models: A Comprehensive Survey** (2025), Arora et al. [pdf](https://openreview.net/forum?id=BvxaP3sVbA) - TMLR 2025 survey unifying terminology and evaluation perspectives across pure-speech LM, speech-text hybrid, and end-to-end dialogue.
+- **Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey** (2025), Xie et al. [pdf](https://aclanthology.org/2025.emnlp-main.40.pdf) - EMNLP 2025 survey of controllable TTS with LLM, diffusion, and natural-language control.
+- **A Survey on Speech Large Language Models for Understanding** (2025), Peng et al. [pdf](https://doi.org/10.1109/JSTSP.2025.3640535) - IEEE JSTSP 2025 survey and taxonomy of Speech LLM for understanding.
 - **WavChat: A Survey of Spoken Dialogue Models** (2024), Ji et al. [pdf](https://arxiv.org/abs/2411.13577) [project](https://github.com/jishengpeng/WavChat) - Survey of spoken dialogue models covering architectures, training, evaluation, and open challenges.
 - **From Turn-Taking to Synchronous Dialogue: A Survey of Full-Duplex Spoken Language Models** (2025), Chen and Yu [pdf](https://arxiv.org/abs/2509.14515) [project](https://github.com/elpsykongloo/FD-SLMs) - Survey of full-duplex spoken language models structured around turn-taking and synchronous dialogue.
+
+</details>
 
 ## Contributing
 
