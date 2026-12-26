@@ -17093,7 +17093,7 @@
           "scope": "Moore Threads first-party MooER GitHub software",
           "terms": "MIT",
           "sources": [
-            "https://github.com/MooreThreads/MooER/blob/main/LICENSE.md"
+            "https://github.com/MooreThreads/MooER/blob/master/LICENSE.md"
           ],
           "note": "The file separately lists software/model components under their own terms; MIT is not blanket coverage.",
           "sourceBlob": "9fbaa219f0267a3b5f0b173e07bd1967f8356fd5"
@@ -17106,7 +17106,7 @@
           "sources": [
             "https://huggingface.co/mtspeech/MooER-MTL-5K/blob/main/LICENSE",
             "https://huggingface.co/mtspeech/MooER-MTL-80K/raw/main/README.md",
-            "https://github.com/MooreThreads/MooER/blob/main/README.md"
+            "https://github.com/MooreThreads/MooER/blob/master/README.md"
           ],
           "note": "5K file checked. For 80K this records the publisher card declaration; the separately linked full 80K text was not independently retrieved."
         },
@@ -17119,7 +17119,7 @@
             "https://modelscope.cn/models/MooreThreadsSpeech/MooER-omni-v1",
             "https://modelscope.cn/models/MooreThreadsSpeech/MooER-S2ST-v1",
             "https://modelscope.cn/models/MooreThreadsSpeech/MooER-MTL-5K-1.5B",
-            "https://github.com/MooreThreads/MooER/blob/main/README.md"
+            "https://github.com/MooreThreads/MooER/blob/master/README.md"
           ],
           "note": "ModelScope pages for the three named variants list Apache-2.0 for MooER-omni-v1 and MooER-S2ST-v1, and MIT for MooER-MTL-5K-1.5B. No blanket conclusion is drawn for other deposits."
         },
@@ -17129,7 +17129,7 @@
           "scope": "MooER combined training data and pseudo-labels",
           "terms": null,
           "sources": [
-            "https://github.com/MooreThreads/MooER/blob/main/README.md",
+            "https://github.com/MooreThreads/MooER/blob/master/README.md",
             "https://arxiv.org/abs/2408.05101"
           ],
           "note": "The README distinguishes sampled public corpora, in-house speech and third-party ASR/translation services, not a uniform redistribution grant."
