@@ -20,6 +20,6 @@
     "check:license-summary": "node scripts/render-license-summary.mjs --check"
   },
   "devDependencies": {
-    "awesome-lint": "^2.2.3"
+    "awesome-lint": "^2.3.0"
   }
 }
