@@ -818,7 +818,7 @@
 - [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) - CHiME-8 NOTSOFAR-1 远场会议语料：315 场约 6 分钟的会议、覆盖 30 个会议室，按 CC BY 4.0 提供多通道与单通道开发集，并配套 MIT 基线系统。
 - [WenetSpeech4TTS](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS) - 由 WenetSpeech 重新切分、重新转写并按质量过滤得到的 12,800 小时普通话 TTS 语料，按质量分档发布，附 VALL-E 与 NaturalSpeech 2 基线；数据集卡的 CC BY 4.0 元数据与“仅限非商业研究”的使用条款并存。
 - [MAGICDATA Mandarin Chinese Read Speech Corpus](https://www.openslr.org/68/) - 1,080 位母语者录制的 755 小时普通话朗读语音，转写准确率高于 98%，含训练/开发/测试集与说话人元数据，许可为 CC BY-NC-ND 4.0。
-- [KeSpeech](https://github.com/KeSpeech/KeSpeech) - 覆盖普通话及八种官话次方言，27,237 位说话人、约 1,542 小时；采用自定义许可，仅限非商业使用、禁止再分发且不允许演绎。
+- [KeSpeech](https://github.com/tzyll/KeSpeech) - 覆盖普通话及八种官话次方言，27,237 位说话人、约 1,542 小时；采用自定义许可，仅限非商业使用、禁止再分发且不允许演绎。
 - [Multilingual TEDx](https://www.openslr.org/100/) - 八种源语言的 TEDx 演讲，句子级对齐转写与目标语言译文，提供多向平行开发/测试集用于 ASR 与语音翻译（CC BY-NC-ND 4.0）。
 - [VoxLingua107](https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/) - 覆盖 107 种语言、共 6,628 小时的 YouTube 自动采集语音，用于语种识别，另含 33 种语言、1,609 条经志愿者核验的开发集。
 - [VoxBlink2](https://voxblink2.github.io/) - 约 1,000 万条标注语音、11 万余名真实场景说话人（项目页称约 1.6 万小时），并提供开集说话人识别基准；仅发布 YouTube 链接、时间戳与标签。
@@ -1005,7 +1005,7 @@
 - [Apriel Voice 27B Preview](https://huggingface.co/ServiceNow-AI/Apriel-Voice-27B-preview) - ServiceNow 基于 Gemma 4 主干的 27B 语音接口模型：音频输入，输出文本与工具调用，支持多语种 ASR、语音翻译和语音函数调用；它不是原生全双工语音生成模型，需要外接 TTS。
 - [LFM3-Omni-2B](https://huggingface.co/LiquidAI/LFM3-Omni-2B) - Liquid AI 的 2B 端侧全模态模型，接收文本、图像、视频和音频，以文本或 24 kHz 语音作答，用单模型替代独立的 ASR、VLM、LLM 与 TTS；权重采用 LFM Open License v1.0。
 - [Baichuan-Omni-1.5](https://github.com/baichuan-inc/Baichuan-Omni-1.5) - 百川 7B 全模态模型，基于 Qwen2.5-7B 主干，音频侧使用 12.5 Hz、8 层 RVQ tokenizer：输入文本、图像、视频与音频，输出文本与语音；代码与权重均为 Apache-2.0。
-- [VITA-1.5](https://github.com/VITA-MLLM/VITA) - 腾讯 VITA-1.5 面向实时视觉与语音交互的全模态模型：音频与图像/视频输入，输出文本与语音，语音由接收 LLM embedding 的端到端 TTS 模块生成。代码与权重采用 VITA1.5 自定义条款，仅限学术、科研与教育用途。
+- [VITA-1.5](https://github.com/MiG-NJU/VITA) - 腾讯 VITA-1.5 面向实时视觉与语音交互的全模态模型：音频与图像/视频输入，输出文本与语音，语音由接收 LLM embedding 的端到端 TTS 模块生成。代码与权重采用 VITA1.5 自定义条款，仅限学术、科研与教育用途。
 - [Voxtral Small 24B](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) - Mistral 基于 Mistral Small 3 的 24B 音频-文本模型：32k 上下文可处理最长 30 分钟音频，支持多语种转写/翻译、音频问答与语音触发 function calling；仅音频输入、文本输出，权重为 Apache-2.0。
 - [Gemma 3n E4B](https://huggingface.co/google/gemma-3n-E4B-it) - Google Gemma 3n E4B 全模态模型，接受音频、图像、视频与文本输入，仅输出文本，覆盖多语种 ASR 与语音翻译；权重需申请访问，采用 Gemma Terms of Use。
 - [LongCat-Flash-Omni](https://github.com/meituan-longcat/LongCat-Flash-Omni) - 全模态模型，560B 参数（27B 激活），支持流式语音生成与低延迟音视频交互（代码与权重均为 MIT）。
@@ -1190,8 +1190,8 @@
 - **BigVGAN: A Universal Neural Vocoder with Large-Scale Training** (2022), Lee et al. [pdf](https://arxiv.org/abs/2206.04658) [code](https://github.com/NVIDIA/BigVGAN) - 采用周期激活与抗混叠表示的大规模训练 GAN 声码器，可零样本泛化。
 - **Neural Source-Filter Waveform Models for Statistical Parametric Speech Synthesis** (2019), Wang et al. [pdf](https://arxiv.org/abs/1904.12088) [code](https://github.com/nii-yamagishilab/project-NN-Pytorch-scripts) - 把正弦激励源与滤波网络分离的源-滤波神经声码器，可对基频与谱包络做可解释的控制。
 - **AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing** (2026), Ma et al. [pdf](https://arxiv.org/abs/2609.08936) [code](https://github.com/Tencent-Hunyuan/AuK) - 以自然语言指令统一零样本语音生成与内容、副语言、声学编辑，在多模态大模型条件下训练整流流模型，使用约 195 万小时监督数据。
-- **JSUT Corpus: Free Large-Scale Japanese Speech Corpus for End-to-End Speech Synthesis** (2017), Sonobe et al. [pdf](https://arxiv.org/abs/1711.00354) [code](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - 提出 JSUT：约 10 小时的日语单说话人语料，面向端到端语音合成。
-- **JVS Corpus: Free Japanese Multi-Speaker Voice Corpus** (2019), Takamichi et al. [pdf](https://arxiv.org/abs/1908.06248) [code](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 提出 JVS：含 100 名说话人的日语语料，提供普通、耳语与假声的平行风格，面向多说话人语音合成。
+- **JSUT Corpus: Free Large-Scale Japanese Speech Corpus for End-to-End Speech Synthesis** (2017), Sonobe et al. [pdf](https://arxiv.org/abs/1711.00354) [dataset](https://sites.google.com/site/shinnosuketakamichi/publication/jsut) - 提出 JSUT：约 10 小时的日语单说话人语料，面向端到端语音合成。
+- **JVS Corpus: Free Japanese Multi-Speaker Voice Corpus** (2019), Takamichi et al. [pdf](https://arxiv.org/abs/1908.06248) [dataset](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvs_corpus) - 提出 JVS：含 100 名说话人的日语语料，提供普通、耳语与假声的平行风格，面向多说话人语音合成。
 - **UnivNet: A Neural Vocoder with Multi-Resolution Spectrogram Discriminators for High-Fidelity Waveform Generation** (2021), Jang et al. [pdf](https://arxiv.org/abs/2106.07889) [code](https://github.com/maum-ai/univnet) - 提出多分辨率频谱判别器，缓解全频带梅尔声码器的过度平滑问题并提升实时波形保真度。
 - **iSTFTNet: Fast and Lightweight Mel-Spectrogram Vocoder Incorporating Inverse Short-Time Fourier Transform** (2022), Kaneko et al. [pdf](https://arxiv.org/abs/2203.02395) [code](https://github.com/rishikksh20/iSTFTNet-pytorch) - 将精简的神经网络上采样与短时傅里叶逆变换结合，得到更快更小的梅尔声码器；发表于 ICASSP 2022。
 - **ZONOS3-Mini Technical Report** (2026), Clark et al. [pdf](https://arxiv.org/abs/2611.16525) [code](https://github.com/Zyphra/ZONOS3-Mini) - 介绍超紧凑零样本声音克隆 TTS 模型：采用 886M 参数、每 token 激活 100M 参数的潜在 MoE 主干，以及以 15 Hz 帧率表示 44.1 kHz 音频的 ZAC-1 编解码器，实现端侧实时合成。
@@ -1292,7 +1292,7 @@
 - **Bayesian HMM clustering of x-vector sequences (VBx) in speaker diarization: theory, implementation and analysis on standard tasks** (2022), Landini et al. [pdf](https://arxiv.org/abs/2012.14952) [code](https://github.com/BUTSpeechFIT/VBx) - 完整给出 VBx 的推导、实现与基准分析：对 x-vector 序列做贝叶斯 HMM 聚类，至今仍是 diarization 的常用后端。
 - **3D-Speaker-Toolkit: An Open-Source Toolkit for Multimodal Speaker Verification and Diarization** (2025), Chen et al. [pdf](https://arxiv.org/abs/2403.19971) [code](https://github.com/modelscope/3D-Speaker) - 介绍 3D-Speaker 多模态说话人确认与 diarization 工具包，包括训练配方、CAM++ 与 ERes2Net 预训练模型以及可复现的评测设置。
 - **PixIT: Joint Training of Speaker Diarization and Speech Separation from Real-world Multi-speaker Recordings** (2024), Kalda et al. [pdf](https://arxiv.org/abs/2403.02288) [code](https://github.com/joonaskalda/PixIT) - 把 diarization 的排列不变训练与 MixIT 分离联合起来，用真实会议录音替代合成混合数据，无需微调即可改善带说话人归属的 ASR。
-- **THCHS-30: A Free Chinese Speech Corpus** (2015), Wang et al. [pdf](https://arxiv.org/abs/1512.01882) [code](https://www.openslr.org/18) - 发布 THCHS-30：清华大学 CSLT 的约 30 小时普通话朗读语料，含转写与识别基线。
+- **THCHS-30: A Free Chinese Speech Corpus** (2015), Wang et al. [pdf](https://arxiv.org/abs/1512.01882) [dataset](https://www.openslr.org/18) - 发布 THCHS-30：清华大学 CSLT 的约 30 小时普通话朗读语料，含转写与识别基线。
 - **Keyword Transformer: A Self-Attention Model for Keyword Spotting** (2021), Berg et al. [pdf](https://arxiv.org/abs/2104.00769) [code](https://github.com/ARM-software/keyword-transformer) - 将自注意力 Transformer 编码器用于关键词检测，并在 Speech Commands 基准上与卷积模型比较。
 - **Design of the IBM Granite 5.0 TurboCTC ASR Model** (2026), Kingsbury et al. [pdf](https://arxiv.org/abs/2609.20104) [code](https://github.com/ibm-granite/granite-speech-models) - 介绍 470M 参数纯编码器 CTC 识别器，采用金字塔下采样、块对角注意力和中间层预测条件化以实现快速语音识别。
 - **Streaming Keyword Spotting on Mobile Devices** (2020), Rybakov et al. [pdf](https://arxiv.org/abs/2005.06720) [code](https://github.com/google-research/google-research/tree/master/kws_streaming) - 研究手机端流式关键词唤醒的延迟与准确率权衡，并提出将非流式模型转换为流式推理图的 TensorFlow/Keras 库。
