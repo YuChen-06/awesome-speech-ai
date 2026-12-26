@@ -22400,7 +22400,7 @@
       ]
     },
     {
-      "url": "https://github.com/VITA-MLLM/VITA",
+      "url": "https://github.com/MiG-NJU/VITA",
       "checkedOn": "2026-12-13",
       "artifacts": [
         {
@@ -22409,7 +22409,7 @@
           "scope": "VITA-1.5 inference and training code",
           "terms": "Custom VITA1.5 terms: academic, research and education use only; no commercial or production use",
           "sources": [
-            "https://github.com/VITA-MLLM/VITA/blob/main/License.txt"
+            "https://github.com/MiG-NJU/VITA/blob/main/License.txt"
           ]
         },
         {
@@ -22418,7 +22418,7 @@
           "scope": "VITA-1.5 and VITA-1.5-Text checkpoints",
           "terms": "Custom VITA1.5 terms: academic, research and education use only",
           "sources": [
-            "https://github.com/VITA-MLLM/VITA/blob/main/License.txt",
+            "https://github.com/MiG-NJU/VITA/blob/main/License.txt",
             "https://huggingface.co/VITA-MLLM/VITA-1.5"
           ]
         },
@@ -24929,7 +24929,7 @@
       ]
     },
     {
-      "url": "https://github.com/KeSpeech/KeSpeech",
+      "url": "https://github.com/tzyll/KeSpeech",
       "checkedOn": "2026-12-13",
       "artifacts": [
         {
@@ -24952,7 +24952,7 @@
           "scope": "KeSpeech audio and annotations",
           "terms": "Custom non-commercial licence; no redistribution or adaptation",
           "sources": [
-            "https://github.com/KeSpeech/KeSpeech"
+            "https://github.com/tzyll/KeSpeech"
           ]
         }
       ]
