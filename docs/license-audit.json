@@ -25046,41 +25046,6 @@
       ]
     },
     {
-      "url": "https://github.com/google-research-datasets/cvss",
-      "checkedOn": "2026-12-13",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "declared",
-          "scope": "Corpus preparation code and baselines",
-          "terms": "CC-BY-4.0",
-          "sources": [
-            "https://github.com/google-research-datasets/cvss"
-          ],
-          "note": "Repository licence recorded for the preparation code and manifests. Upstream repository is archived; the published corpus and manifests remain available."
-        },
-        {
-          "kind": "weights",
-          "status": "not-reviewed",
-          "scope": "No corpus-specific model weights",
-          "terms": null,
-          "sources": [],
-          "note": "Upstream repository is archived; the published corpus and manifests remain available."
-        },
-        {
-          "kind": "data",
-          "status": "declared",
-          "scope": "CVSS (Massively Multilingual Speech-to-Speech Translation Corpus) audio and annotations",
-          "terms": "CC-BY-4.0",
-          "sources": [
-            "https://github.com/google-research-datasets/cvss",
-            "https://arxiv.org/abs/2201.03713"
-          ],
-          "note": "Upstream repository is archived; the published corpus and manifests remain available."
-        }
-      ]
-    },
-    {
       "url": "https://www.mllp.upv.es/europarl-st/",
       "checkedOn": "2026-12-13",
       "artifacts": [
@@ -26151,41 +26116,6 @@
           "sources": [
             "https://huggingface.co/imprt/kushinada-hubert-base"
           ]
-        }
-      ]
-    },
-    {
-      "url": "https://huggingface.co/microsoft/speecht5_tts",
-      "checkedOn": "2026-12-21",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "not-reviewed",
-          "scope": "Training code is archived upstream",
-          "terms": null,
-          "sources": []
-        },
-        {
-          "kind": "weights",
-          "status": "declared",
-          "scope": "microsoft/speecht5_tts, speecht5_asr, and speecht5_vc checkpoints",
-          "terms": "MIT",
-          "sources": [
-            "https://huggingface.co/microsoft/speecht5_tts",
-            "https://huggingface.co/microsoft/speecht5_asr",
-            "https://huggingface.co/microsoft/speecht5_vc"
-          ]
-        },
-        {
-          "kind": "data",
-          "status": "declared",
-          "scope": "Training data",
-          "terms": "LibriTTS (CC-BY-4.0)",
-          "sources": [
-            "https://huggingface.co/microsoft/speecht5_tts/blob/30fcde30f19b87502b8435427b5f5068e401d5f6/README.md",
-            "https://www.openslr.org/60"
-          ],
-          "note": "The card identifies LibriTTS as the TTS fine-tuning corpus and OpenSLR 60 license page declares CC-BY-4.0 for LibriTTS; this does not cover unrelated pre-training data."
         }
       ]
     },

@@ -1,10 +1,10 @@
-# Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![quality](https://github.com/YuChen-06/awesome-speech-ai/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/YuChen-06/awesome-speech-ai/actions/workflows/quality.yml)
+# Awesome Speech AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 简体中文 | [English](./README.md)
 
-> 面向本地推理、研究复现与实时语音系统的 Speech AI 工具、模型、框架、数据集与论文目录。
+> 面向语音合成、自动语音识别、声音转换、语音增强与实时语音系统的工具、模型、框架、数据集和研究论文。
 
-目录同时收录公开代码、已发布权重与研究发布物；部分条目带非商业、仅限研究或需申请访问等条款。目录本身为 CC0-1.0，第三方代码、权重、数据与访问条件各自独立，统一记录在[许可台账](docs/license-audit.md)。
+条目涵盖公开代码、已发布权重与研究发布物；部分条目带非商业、仅限研究或需申请访问等条款，并按制品范围记录在[许可台账](docs/license-audit.md)。
 
 | 想做什么           | 从这里开始                                       |
 | -------------- | ------------------------------------------- |
@@ -52,7 +52,6 @@
 - [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) - 基于 Conformer 的多语种语音编码器，结合对比学习与掩码预测预训练，可用作特征提取器或微调底座。
 - [data2vec-audio](https://huggingface.co/facebook/data2vec-audio-large-960h) - 在 LibriSpeech 960 小时上微调为英语 ASR 的 data2vec 音频模型，自监督目标为掩码隐层表征。
 - [Kushinada HuBERT](https://huggingface.co/imprt/kushinada-hubert-base) - 在 Hugging Face 发布的日语 HuBERT base 语音表征模型，权重为 Apache-2.0，需要接受访问条件。
-- [SpeechT5 checkpoints](https://huggingface.co/microsoft/speecht5_tts) - 微软在 Hugging Face 发布的 SpeechT5 TTS、ASR 与声音转换检查点（MIT）；原训练代码仓库已归档。
 - [AudioSphere](https://github.com/labhamlet/AudioSphere) - 用于空间音频表征学习的自监督多通道掩码自编码器，提供 Hugging Face 官方权重及 NeurIPS 2026 论文。
 - [WavJEPA](https://github.com/labhamlet/wavjepa) - 面向原始波形的自监督语音与音频表征学习框架，采用联合预测嵌入并发布 base 与 NAT 检查点。
 - [Audio-JEPA](https://github.com/LudovicTuncay/Audio-JEPA) - 面向音频表征学习的联合嵌入预测架构，提供训练代码与预训练检查点。
@@ -823,7 +822,6 @@
 - [Multilingual TEDx](https://www.openslr.org/100/) - 八种源语言的 TEDx 演讲，句子级对齐转写与目标语言译文，提供多向平行开发/测试集用于 ASR 与语音翻译（CC BY-NC-ND 4.0）。
 - [VoxLingua107](https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/) - 覆盖 107 种语言、共 6,628 小时的 YouTube 自动采集语音，用于语种识别，另含 33 种语言、1,609 条经志愿者核验的开发集。
 - [VoxBlink2](https://voxblink2.github.io/) - 约 1,000 万条标注语音、11 万余名真实场景说话人（项目页称约 1.6 万小时），并提供开集说话人识别基准；仅发布 YouTube 链接、时间戳与标签。
-- [CVSS (Massively Multilingual Speech-to-Speech Translation Corpus)](https://github.com/google-research-datasets/cvss) - 基于 Common Voice 与 CoVoST 2 的 21 语种到英语语音翻译语料（仓库已归档，语料仍可用），提供统一音色（CVSS-C）与音色迁移（CVSS-T）两种目标语音，各约 1,900 小时，采用 CC BY 4.0 许可。
 - [Europarl-ST](https://www.mllp.upv.es/europarl-st/) - 2008–2012 年欧洲议会辩论，覆盖九种语言、72 个语音翻译方向；v1.1 新增罗马尼亚语、波兰语、荷兰语以及 train-noisy 数据集。
 - [The People's Speech](https://huggingface.co/datasets/MLCommons/peoples_speech) - 三万小时英文对话语音语料，自带转写文本，以 CC BY-SA（含 CC BY 子集）许可允许学术与商业使用。
 - [SPGISpeech](https://huggingface.co/datasets/kensho/spgispeech) - 5,000 小时专业转写的英文财报电话会议语音，转写为完整格式化文本（含大小写与标点），需接受 Kensho 条款、限非商业使用。
@@ -1335,6 +1333,7 @@
 - **DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation** (2026), Deng et al. [pdf](https://arxiv.org/abs/2609.33742) - EMNLP 2026，时长对齐的语音到语音翻译，借助思维链与强化学习进行时长规划，适用于视频配音等场景。
 - **Kraken: LLM-based Speech-to-Speech Translation via Low-bitrate VQ and Dual-path Source Conditioning** (2026), Futami et al. [pdf](https://arxiv.org/abs/2609.13045) - 基于 LLM 的语音到语音翻译，使用低码率单层 VQ 语音 token 与双路径源条件。
 - **CVSS-X: A Multilingual Speech-to-Speech Translation Corpus for 28 Languages** (2026), Gris et al. [pdf](https://arxiv.org/abs/2609.13413) - 超过 16,000 小时的合成语音到语音翻译语料，将 CVSS 扩展为英语到 28 种目标语言。
+- **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - 发布 CVSS 语音到语音翻译语料，提供统一音色与音色迁移两种目标语音，并给出 21 种语言到英语的多语种直接式与级联式 S2ST 基线。
 - **SimulS2ST-Omni: Data-Efficient Streaming Speech-to-Speech Translation via Explicit Trajectory Supervision** (2026), He et al. [pdf](https://arxiv.org/abs/2607.19810) - 数据高效的流式语音到语音翻译训练配方，仅用约 2k 小时配对数据支持句级与长音频流式翻译。
 - **STEB: A Speech-to-Speech Translation Expressiveness Benchmark for Evaluating Beyond Translation Fidelity** (2026), Cheng et al. [pdf](https://arxiv.org/abs/2606.25529) - 32.6 小时中英基准，评测语音到语音翻译对情感、风格与非语言发声的保留。
 - **High-Fidelity Simultaneous Speech-To-Speech Translation** (2025), Labiausse et al. [pdf](https://arxiv.org/abs/2502.03382) [code](https://github.com/kyutai-labs/hibiki) - Hibiki：仅解码器的多流语言模型，支持同传语音到文本与语音到语音翻译。
@@ -1342,7 +1341,6 @@
 - **Seamless: Multilingual Expressive and Streaming Speech Translation** (2023), Meta AI [pdf](https://arxiv.org/abs/2312.05187) [code](https://github.com/facebookresearch/seamless_communication) - SeamlessM4T v2 以及富表现力和流式翻译模型，面向多语言语音翻译。
 - **CoVoST 2 and Massively Multilingual Speech-to-Text Translation** (2020), Wang et al. [pdf](https://arxiv.org/abs/2007.10310) [code](https://github.com/facebookresearch/covost) - 发布 CoVoST 2：基于 Common Voice 的大规模多语种语音翻译语料，覆盖 21 种语言到英语、英语到 15 种语言，并给出多语种语音翻译基线。
 - **Quality-Aware Self-Correcting Speech Translation on an Edge Device** (2026), Farooq et al. [pdf](https://arxiv.org/abs/2610.07545) [code](https://github.com/surrey-nlp/speech-translation_edge_device) - 在 Jetson Nano 上完全离线的语音到语音翻译流程：用质量估计门控触发第二轮解码（QE 重排、MBR 或约束束搜索），无需重训练即可纠正低质量译文。
-- **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - 发布 CVSS 语音到语音翻译语料，提供统一音色与音色迁移两种目标语音，并给出 21 种语言到英语的多语种直接式与级联式 S2ST 基线。
 - **Europarl-ST: A Multilingual Corpus for Speech Translation of Parliamentary Debates** (2020), Iranzo-Sánchez et al. [pdf](https://arxiv.org/abs/1911.03167) - 从欧洲议会辩论构建覆盖九种语言、72 个方向的语音翻译语料，并给出级联与端到端基线。
 - **MuST-C: A Multilingual Speech Translation Corpus** (2019), Di Gangi et al. [pdf](https://aclanthology.org/N19-1202/) - 基于 TED 演讲构建的英语到八种语言语音翻译语料，提供句级对齐音频与转写。
 - **StreamAtt: Direct Streaming Speech-to-Text Translation with Attention-based Audio History Selection** (2024), Papi et al. [pdf](https://arxiv.org/abs/2406.06097) - 把流式语音翻译定义为对无界音频的持续翻译，提出用注意力挑选保留音频历史的 StreamAtt 策略，并给出与同传指标可比的 StreamLAAL 时延指标。
