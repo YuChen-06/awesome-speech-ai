@@ -205,6 +205,7 @@
 - [phoonnx](https://github.com/TigreGotico/phoonnx) - Python 端 ONNX TTS 语音运行时，可加载多个生态的语音模型，并提供构建和训练自定义语音包的配套工具。
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - 本地优先的语音工作室应用，通过可下载模型包提供声音克隆、音色设计、配音、听写、转写和有声书生成；仓库代码采用 AGPL-3.0，第三方模型仍适用各自条款。
 - [Fish MCP](https://github.com/AceDataCloud/FishMCP) - 采用 MIT 许可的 Python MCP 服务端，可查询 Fish 音色、提交语音合成并回查任务结果，需调用 Ace Data Cloud 按量计费接口。
+- [60db MCP](https://github.com/60db-ai/mcp) - 采用 MIT 许可的 TypeScript MCP 服务端，提供语音合成、语音识别与音色工具，需调用 60db 按量计费接口。
 
 ### TTS > 文本前端（G2P/文本归一化）
 
