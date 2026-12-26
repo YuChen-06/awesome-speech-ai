@@ -46,7 +46,6 @@ jobs:
             --cache
             --max-cache-age 2d
             --cache-exclude-status '429,500..'
-            --exclude-mail
             --max-retries 3
             --max-concurrency 4
             --timeout 30
