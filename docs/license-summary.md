@@ -2,7 +2,7 @@
 
 Generated from `README.md` and `docs/license-audit.json`. Do not edit by hand; run `npm run render:license-summary`.
 
-The catalog has **905 entries**, with **1878** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
+The catalog has **904 entries**, with **1876** artifact statements backed by upstream evidence. A recorded term is not legal clearance: read the [audit method](license-audit.md) and the evidence in [license-audit.json](license-audit.json) before use or redistribution.
 
 Cells show the recorded terms. `†` marks terms with notable use, access, or distribution conditions (the ledger status `restricted`); read the ledger record before use. `Unclear` means sources conflict or do not settle the terms. `Unknown upstream` means the publisher says the terms are unknown. `Not reviewed` means this audit has not checked that artifact; it does not mean unrestricted. A download gate is an access condition, not a license.
 
@@ -400,7 +400,6 @@ Cells show the recorded terms. `†` marks terms with notable use, access, or di
 | [kNN-SVC](https://github.com/SmoothKen/knn-svc) | MIT | Unclear | Not reviewed | — |
 | [LeapSVC](https://github.com/ayutaz/LeapSVC) | MIT | Not reviewed | Not reviewed | — |
 | [FreeSVC](https://github.com/freds0/free-svc) | MIT | CC-BY-NC-SA-4.0 † | Not reviewed | — |
-| [Diff-SVC](https://github.com/prophesier/diff-svc) | AGPL-3.0 † | Unclear | Not reviewed | — |
 | [RNNoise](https://github.com/xiph/rnnoise) | BSD-3-Clause | Unclear | Not reviewed | — |
 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Apache-2.0 OR MIT | Apache-2.0 OR MIT | Not reviewed | — |
 | [DCCRN](https://github.com/wangtianrui/DCCRN) | Unclear | Not reviewed | Not reviewed | — |

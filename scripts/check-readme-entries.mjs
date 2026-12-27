@@ -3,6 +3,7 @@ import { pathToFileURL } from 'node:url';
 
 const files = ['README.md', 'README.zh.md'];
 const entryPattern = /^- \[([^\]]+)\]\((https?:\/\/[^)]+)\)/;
+const markdownLinkPattern = /\[[^\]]*\]\((https?:\/\/[^)\s]+)\)/gu;
 
 export function normalizeEntryUrl(value) {
   const trimmed = value.trim();
@@ -49,24 +50,56 @@ export function normalizeEntryTitle(value) {
   return value.trim().replace(/\s+/gu, ' ').toLowerCase();
 }
 
+function archiveComparableUrl(value) {
+  try {
+    const url = new URL(normalizeEntryUrl(value));
+    url.search = '';
+    url.hash = '';
+    return url.toString().replace(/\/+$/u, '');
+  } catch {
+    return value.trim().replace(/\/+$/u, '');
+  }
+}
+
+function findArchivedUrl(value, archivedUrls) {
+  const normalized = normalizeEntryUrl(value);
+  if (archivedUrls.has(normalized)) return normalized;
+  const comparable = archiveComparableUrl(normalized);
+  for (const archived of archivedUrls) {
+    const base = archiveComparableUrl(archived);
+    if (comparable === base || comparable.startsWith(`${base}/`)) return archived;
+  }
+  return null;
+}
+
 export function findEntryProblems(file, text, archivedUrls) {
   const problems = [];
   const byTitle = new Map();
   const byUrl = new Map();
 
   for (const [index, line] of text.split(/\r?\n/u).entries()) {
-    const match = line.match(entryPattern);
-    if (!match) continue;
-
-    const title = normalizeEntryTitle(match[1]);
-    const url = normalizeEntryUrl(match[2]);
     const lineNumber = index + 1;
+    const match = line.match(entryPattern);
+    let primaryUrl = null;
+    if (match) {
+      const title = normalizeEntryTitle(match[1]);
+      const url = normalizeEntryUrl(match[2]);
+      primaryUrl = url;
 
-    byTitle.set(title, [...(byTitle.get(title) ?? []), lineNumber]);
-    byUrl.set(url, [...(byUrl.get(url) ?? []), lineNumber]);
+      byTitle.set(title, [...(byTitle.get(title) ?? []), lineNumber]);
+      byUrl.set(url, [...(byUrl.get(url) ?? []), lineNumber]);
 
-    if (archivedUrls.has(url)) {
-      problems.push(`Archived resource is listed again in ${file}:${lineNumber}: ${url}`);
+      if (findArchivedUrl(match[2], archivedUrls)) {
+        problems.push(`Archived resource is listed again in ${file}:${lineNumber}: ${match[2]}`);
+      }
+    }
+
+    for (const link of line.matchAll(markdownLinkPattern)) {
+      const url = normalizeEntryUrl(link[1]);
+      if (primaryUrl && url === primaryUrl) continue;
+      if (findArchivedUrl(link[1], archivedUrls)) {
+        problems.push(`Archived URL is linked in ${file}:${lineNumber}: ${link[1]}`);
+      }
     }
   }
 

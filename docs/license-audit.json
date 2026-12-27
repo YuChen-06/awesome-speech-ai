@@ -30638,40 +30638,6 @@
       ]
     },
     {
-      "url": "https://github.com/prophesier/diff-svc",
-      "checkedOn": "2026-12-21",
-      "artifacts": [
-        {
-          "kind": "code",
-          "status": "restricted",
-          "scope": "Repository source code and derivatives",
-          "terms": "AGPL-3.0",
-          "sources": [
-            "https://github.com/prophesier/diff-svc/blob/main/LICENSE.md"
-          ],
-          "note": "Does not establish licenses of model weights, datasets, or dependencies.",
-          "sourceBlob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52"
-        },
-        {
-          "kind": "weights",
-          "status": "unclear",
-          "scope": "Community checkpoints distributed through a QQ channel",
-          "terms": null,
-          "sources": [
-            "https://github.com/prophesier/diff-svc/blob/main/README.md"
-          ],
-          "note": "README directs users to a QQ channel for checkpoints without a separate license statement; AGPL-3.0 does not establish weight terms."
-        },
-        {
-          "kind": "data",
-          "status": "not-reviewed",
-          "scope": "Singing voice training datasets",
-          "terms": null,
-          "sources": []
-        }
-      ]
-    },
-    {
       "url": "https://github.com/IAHispano/Applio",
       "checkedOn": "2026-12-21",
       "artifacts": [

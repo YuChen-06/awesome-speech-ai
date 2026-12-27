@@ -506,7 +506,6 @@
 - [kNN-SVC](https://github.com/SmoothKen/knn-svc) - 结合加法合成与拼接平滑优化的零样本歌声转换，ICASSP 2025 官方实现（代码 MIT；Release checkpoint 未单独声明许可）。
 - [LeapSVC](https://github.com/ayutaz/LeapSVC) - 基于 LeapSinger 谐波激励与 rectified-flow 建模的歌声转换，提供训练/推理流程及第三方声明（代码 MIT；第三方声码器资产另有限制）。
 - [FreeSVC](https://github.com/freds0/free-svc) - 基于增强 VITS 主干、SPIN 内容表征与 ECAPA2 说话人嵌入的零样本多语言歌声转换。
-- [Diff-SVC](https://github.com/prophesier/diff-svc) - 早期基于扩散模型的歌声转换实现，包含预处理、训练与推理脚本；目前不再活跃维护。
 
 ## 音频增强
 
@@ -1114,13 +1113,13 @@
 - **FAMA: The First Large-Scale Open-Science Speech Foundation Model for English and Italian** (2025), Papi et al. [pdf](https://arxiv.org/abs/2505.22759) - 首个面向英语和意大利语的大规模 open-science 语音基础模型家族，基于 15 万+ 小时开放语音数据训练，并完整发布数据、代码与模型。
 - **Metis: A Foundation Speech Generation Model with Masked Generative Pre-training** (2025), Wang et al. [pdf](https://arxiv.org/abs/2502.03128) - 基于 masked generative pre-training 的统一语音生成基础模型，可高效适配零样本 TTS、语音转换、目标说话人提取、语音增强与唇语到语音。
 - **OWSM-CTC: An Open Encoder-Only Speech Foundation Model for Speech Recognition, Translation, and Language Identification** (2024), Peng et al. [pdf](https://arxiv.org/abs/2402.12654) - 开源 encoder-only 语音基础模型，基于 18 万小时公开音频统一支持多语种 ASR、语音翻译与语种识别，并具备更快推理速度。
-- **MMS: Scaling Speech Technology to 1,000+ Languages** (2023), Pratap et al. [pdf](https://arxiv.org/pdf/2305.13516) [code](https://github.com/facebookresearch/fairseq) - 超大规模多语种语音模型与 recipes（ASR/TTS/LID）。
+- **MMS: Scaling Speech Technology to 1,000+ Languages** (2023), Pratap et al. [pdf](https://arxiv.org/pdf/2305.13516) - 超大规模多语种语音模型与 recipes（ASR/TTS/LID）。
 - **SeamlessM4T** (2023), Meta AI [pdf](https://arxiv.org/abs/2308.11596) [code](https://github.com/facebookresearch/seamless_communication) - 语音-文本多任务翻译/转写基础模型.
 - **Whisper** (2022), Radford et al. [pdf](https://arxiv.org/abs/2212.04356) [code](https://github.com/openai/whisper) - 大规模弱监督多语种ASR/翻译基础模型.
-- **XLS-R** (2021), Babu et al. [pdf](https://arxiv.org/abs/2111.09296) [code](https://github.com/facebookresearch/fairseq) - 大规模跨语种语音表征学习（wav2vec 2.0 系列）。
-- **WavLM** (2021), Chen et al. [pdf](https://arxiv.org/abs/2110.13900) [code](https://github.com/microsoft/unispeech) - 鲁棒语音预训练，强调噪声/说话人鲁棒性.
-- **HuBERT** (2021), Hsu et al. [pdf](https://arxiv.org/abs/2106.07447) [code](https://github.com/facebookresearch/fairseq) - 自监督语音预训练（离散伪标签）经典方法.
-- **wav2vec 2.0** (2020), Baevski et al. [pdf](https://arxiv.org/abs/2006.11477) [code](https://github.com/facebookresearch/fairseq) - 自监督语音预训练基线，用于表征学习.
+- **XLS-R** (2021), Babu et al. [pdf](https://arxiv.org/abs/2111.09296) - 大规模跨语种语音表征学习（wav2vec 2.0 系列）。
+- **WavLM** (2021), Chen et al. [pdf](https://arxiv.org/abs/2110.13900) - 鲁棒语音预训练，强调噪声/说话人鲁棒性.
+- **HuBERT** (2021), Hsu et al. [pdf](https://arxiv.org/abs/2106.07447) - 自监督语音预训练（离散伪标签）经典方法.
+- **wav2vec 2.0** (2020), Baevski et al. [pdf](https://arxiv.org/abs/2006.11477) - 自监督语音预训练基线，用于表征学习.
 - **data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language** (2022), Baevski et al. [pdf](https://arxiv.org/abs/2202.03555) - 自监督框架，在语音、视觉与文本上用同一目标预测被掩码输入的隐层表征。
 - **W2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Speech Pre-Training** (2021), Chung et al. [pdf](https://arxiv.org/abs/2108.06209) - 将对比学习与掩码语言建模结合，预训练用于 ASR 的语音表征。
 - **wav2vec: Unsupervised Pre-training for Speech Recognition** (2019), Schneider et al. [pdf](https://arxiv.org/abs/1904.05862) - 最早的 wav2vec 论文，通过对比预测未来音频采样学习语音表示并微调用于 ASR，奠定了后续 wav2vec 2.0 的自监督路线。
@@ -1334,7 +1333,7 @@
 - **DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation** (2026), Deng et al. [pdf](https://arxiv.org/abs/2609.33742) - EMNLP 2026，时长对齐的语音到语音翻译，借助思维链与强化学习进行时长规划，适用于视频配音等场景。
 - **Kraken: LLM-based Speech-to-Speech Translation via Low-bitrate VQ and Dual-path Source Conditioning** (2026), Futami et al. [pdf](https://arxiv.org/abs/2609.13045) - 基于 LLM 的语音到语音翻译，使用低码率单层 VQ 语音 token 与双路径源条件。
 - **CVSS-X: A Multilingual Speech-to-Speech Translation Corpus for 28 Languages** (2026), Gris et al. [pdf](https://arxiv.org/abs/2609.13413) - 超过 16,000 小时的合成语音到语音翻译语料，将 CVSS 扩展为英语到 28 种目标语言。
-- **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) [code](https://github.com/google-research-datasets/cvss) - 发布 CVSS 语音到语音翻译语料，提供统一音色与音色迁移两种目标语音，并给出 21 种语言到英语的多语种直接式与级联式 S2ST 基线。
+- **CVSS Corpus and Massively Multilingual Speech-to-Speech Translation** (2022), Jia et al. [pdf](https://arxiv.org/abs/2201.03713) - 发布 CVSS 语音到语音翻译语料，提供统一音色与音色迁移两种目标语音，并给出 21 种语言到英语的多语种直接式与级联式 S2ST 基线。
 - **SimulS2ST-Omni: Data-Efficient Streaming Speech-to-Speech Translation via Explicit Trajectory Supervision** (2026), He et al. [pdf](https://arxiv.org/abs/2607.19810) - 数据高效的流式语音到语音翻译训练配方，仅用约 2k 小时配对数据支持句级与长音频流式翻译。
 - **STEB: A Speech-to-Speech Translation Expressiveness Benchmark for Evaluating Beyond Translation Fidelity** (2026), Cheng et al. [pdf](https://arxiv.org/abs/2606.25529) - 32.6 小时中英基准，评测语音到语音翻译对情感、风格与非语言发声的保留。
 - **High-Fidelity Simultaneous Speech-To-Speech Translation** (2025), Labiausse et al. [pdf](https://arxiv.org/abs/2502.03382) [code](https://github.com/kyutai-labs/hibiki) - Hibiki：仅解码器的多流语言模型，支持同传语音到文本与语音到语音翻译。
@@ -1484,7 +1483,7 @@
 - **AudioPaLM** (2023), Rubenstein et al. [pdf](https://arxiv.org/abs/2306.12925) - 融合 PaLM-2 与 AudioLM 的“能听能说”大模型.
 - **SpeechGPT** (2023), Zhang et al. [pdf](https://arxiv.org/abs/2305.11000) [code](https://github.com/0nutation/SpeechGPT) - 跨模态对话能力的 SpeechLM.
 - **AudioLM** (2022), Borsos et al. [pdf](https://arxiv.org/abs/2209.03143) - 音频 token + LM 生成式音频框架（无文本语音生成）。
-- **SpeechT5** (2022), Ao et al. [pdf](https://arxiv.org/abs/2110.07205) [code](https://github.com/microsoft/SpeechT5) - 统一语音/文本多任务预训练.
+- **SpeechT5** (2022), Ao et al. [pdf](https://arxiv.org/abs/2110.07205) - 统一语音/文本多任务预训练.
 - **SoundStream: An End-to-End Neural Audio Codec** (2021), Zeghidour et al. [pdf](https://arxiv.org/abs/2107.03312) - 端到端神经音频编解码器：全卷积编解码器加残差矢量量化，单个模型通过量化器 dropout 可在 3-18 kbps 工作，其离散 token 是后续语音语言模型分词器的基础。
 - **D2: High-Capability Full-Duplex Spoken Language Models from Half-Duplex Backbones** (2026), Chang et al. [pdf](https://arxiv.org/abs/2610.17124) [code](https://d2-duplex-demo.github.io/) - Dialogue-to-Duplex 通过流式表示蒸馏与监督微调，把预训练半双工语音语言模型改造成全双工模型，并在 Qwen3-Omni 与 LLaMA-Omni 2 上研究分块大小的影响。
 - **Beyond Voice Activity: Robust Turn-Taking Prediction for Full-Duplex Speech Interaction with Real User Conversations** (2026), Liu et al. [pdf](https://arxiv.org/abs/2612.10891) - RoCS-Turn 以 160 毫秒步长结合用户对话上下文与声学特征预测“继续听”或“接管”状态，训练数据来自真实用户对话的因果感知标注。
@@ -1527,7 +1526,7 @@
 - **Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models** (2026), Godiva et al. [pdf](https://arxiv.org/abs/2609.08390) [code](https://github.com/bellagodiva/av-ste) - 噪声自适应的流式语音 token 增强方法，利用视觉语音线索提升全双工对话模型在背景噪声和重叠语音下的鲁棒性（EMNLP 2026）。
 - **StreamAlign: Streaming Text-Aligned Speech Tokenization** (2026), Kim et al. [pdf](https://arxiv.org/abs/2609.09719) [project](https://ishlove77.github.io/StreamAlign/) - 流式文本对齐语音 tokenization 方法，去除对离线 ASR 的依赖，可在线生成与语言模型 token 空间对齐的语音 token（EMNLP 2026 Findings）。
 - **ChildVox: A Speech, Audio, and Large Audio-Language Model Benchmark in Understanding and Characterizing Sound across Childhood** (2026), Feng et al. [pdf](https://arxiv.org/abs/2605.29257) [code](https://github.com/tiantiaf0627/childvox-release) - 覆盖语音、音频与大型音频语言模型的基准，用于刻画儿童期从生理声音、非语言发声到口语的声学信号（EMNLP 2026 主会）。
-- **Generative Spoken Dialogue Language Modeling** (2023), Nguyen et al. [pdf](https://aclanthology.org/2023.tacl-1.15.pdf) [code](https://github.com/facebookresearch/fairseq/tree/main/examples/textless_nlp/dgslm) - TACL 2023；无需文本转写的生成式口语对话语言模型，以离散语音单元建模双声道语音。
+- **Generative Spoken Dialogue Language Modeling** (2023), Nguyen et al. [pdf](https://aclanthology.org/2023.tacl-1.15.pdf) - TACL 2023；无需文本转写的生成式口语对话语言模型，以离散语音单元建模双声道语音。
 - **VioLA: Conditional Language Models for Speech Recognition, Synthesis, and Translation** (2024), Wang et al. [pdf](https://arxiv.org/abs/2305.16107) [doi](https://doi.org/10.1109/TASLP.2024.3434425) - TASLP 2024；条件自回归编解码语言模型，通过任务与语言条件将语音识别、合成和翻译统一为 token 序列任务。
 - **A Full-duplex Speech Dialogue Scheme Based On Large Language Models** (2024), Wang et al. [pdf](https://arxiv.org/abs/2405.19487) [doi](https://doi.org/10.52202/079017-0427) - NeurIPS 2024；大语言模型在下词预测中生成控制 token，在说话同时决定监听、等待、回应或打断。
 - **Beyond Turn-Based Interfaces: Synchronous LLMs as Full-Duplex Dialogue Agents** (2024), Veluri et al. [pdf](https://aclanthology.org/2024.emnlp-main.1192/) - EMNLP 2024；同步 LLM 全双工对话代理，在生成自身发言的同时处理输入语音。
