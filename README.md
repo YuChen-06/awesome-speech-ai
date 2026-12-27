@@ -205,6 +205,7 @@ Entries include public code, released weights, and research artifacts; some carr
 - [phoonnx](https://github.com/TigreGotico/phoonnx) - Python runtime for ONNX text-to-speech voices that loads voices from multiple ecosystems and includes tooling to build and train custom voice packages.
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - Local-first voice studio application for voice cloning, voice design, dubbing, dictation, transcription, and audiobook generation through downloadable model packs; repository code is AGPL-3.0 and third-party model terms remain separate.
 - [Fish MCP](https://github.com/AceDataCloud/FishMCP) - MIT-licensed Python MCP server that lists Fish voices, submits speech synthesis, and retrieves task results through a metered Ace Data Cloud API.
+- [60db MCP](https://github.com/60db-ai/mcp) - MIT-licensed TypeScript MCP server for text to speech, speech to text and voice tools through the metered 60db API.
 
 ### TTS > Text Frontend (G2P / Text Normalization)
 

@@ -32799,6 +32799,48 @@
           "sources": []
         }
       ]
+    },
+    {
+      "url": "https://github.com/60db-ai/mcp",
+      "checkedOn": "2026-12-27",
+      "artifacts": [
+        {
+          "kind": "code",
+          "status": "declared",
+          "scope": "60db MCP server source code",
+          "terms": "MIT",
+          "sources": [
+            "https://github.com/60db-ai/mcp/blob/6bcd871346abfacfa1981a3648641bc8c7255f6d/LICENSE"
+          ],
+          "note": "Covers the TypeScript MCP server code. Hosted 60db API and voice assets have separate terms.",
+          "sourceBlob": "c69ad8c318d624944adaf50630af6c1706f63378"
+        },
+        {
+          "kind": "weights",
+          "status": "not-reviewed",
+          "scope": "No model weights are included in the 60db MCP server package",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "data",
+          "status": "not-reviewed",
+          "scope": "Training data and recordings used for voice assets",
+          "terms": null,
+          "sources": []
+        },
+        {
+          "kind": "access",
+          "status": "restricted",
+          "scope": "60db hosted text to speech, speech to text and voice API",
+          "terms": "Account and 60db API key required. API usage is metered.",
+          "sources": [
+            "https://docs.60db.ai/mcp-server/introduction",
+            "https://github.com/60db-ai/mcp/blob/6bcd871346abfacfa1981a3648641bc8c7255f6d/README.md"
+          ],
+          "note": "Endpoint access and voice-use terms are separate from the MCP repository license."
+        }
+      ]
     }
   ]
 }
