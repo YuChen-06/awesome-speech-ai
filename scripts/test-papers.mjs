@@ -26,6 +26,24 @@ test('requires paper entries to be inside details blocks', () => {
   );
 });
 
+test('flags unbalanced, inline, and indented details placement', () => {
+  const inline = `<details><summary>Topic</summary>\n\n${en[0]}\n\n</details>`;
+  assert.deepEqual(findPaperProblems(inline, inline, 2026), []);
+
+  const unclosed = `<details>\n\n${en[0]}`;
+  const unclosedProblems = findPaperProblems(unclosed, unclosed, 2026);
+  assert.ok(unclosedProblems.some((problem) => problem.includes('unclosed <details> block')));
+
+  const extraClose = `${inDetails(en[0])}\n</details>`;
+  const extraProblems = findPaperProblems(extraClose, extraClose, 2026);
+  assert.ok(extraProblems.some((problem) => problem.includes('unexpected closing </details>')));
+
+  const indentedLine = en[0].replace(/^- /u, '  - ');
+  const indented = inDetails(indentedLine);
+  const indentedProblems = findPaperProblems(indented, indented, 2026);
+  assert.ok(indentedProblems.some((problem) => problem.includes('must not be indented')));
+});
+
 test('parses entries with and without secondary links', () => {
   const papers = parsePapers(en.join('\n'));
   assert.equal(papers.length, 2);
@@ -64,6 +82,23 @@ test('reports missing and malformed author fields', () => {
   assert.ok(findAuthorProblems('Kim 等').some((p) => p.includes('Chinese characters')));
   assert.ok(findAuthorProblems('ACL').some((p) => p.includes('venue or publication label')));
   assert.ok(findAuthorProblems('IEEE JSTSP').some((p) => p.includes('venue or publication label')));
+  for (const label of [
+    'arXiv',
+    'TASLP',
+    'ASRU',
+    'Odyssey',
+    'ISMIR',
+    'WASPAA',
+    'Workshop',
+    'Symposium',
+    'Preprint',
+    'Technical Report',
+  ]) {
+    assert.ok(
+      findAuthorProblems(label).some((p) => p.includes('venue or publication label')),
+      `expected venue label rejection for ${label}`,
+    );
+  }
 });
 
 test('reports duplicate arXiv identifiers and titles', () => {
@@ -94,10 +129,31 @@ test('rejects unrecognized hosts and implausible years', () => {
   assert.ok(problems.some((p) => p.includes('implausible year')));
 });
 
-test('extracts arXiv and DOI identifiers', () => {
+test('extracts and rejects malformed arXiv and DOI identifiers', () => {
   assert.equal(arxivId('https://arxiv.org/pdf/2501.12345v2'), '2501.12345');
+  assert.equal(arxivId('https://EXPORT.ARXIV.ORG/pdf/2501.12345v2.pdf?download=1#page=2'), '2501.12345');
+  assert.equal(arxivId('https://notarxiv.org/abs/2501.12345'), null);
+  assert.equal(arxivId('https://arxiv.org/list/2501.12345'), null);
   assert.equal(arxivId('https://aclanthology.org/2025.acl-long.1/'), null);
   assert.equal(doiId('https://doi.org/10.1109/ICASSP.2024.123'), '10.1109/icassp.2024.123');
+  assert.equal(doiId('https://dx.doi.org/10.1109/ICASSP.2024.123/?x=1#frag'), '10.1109/icassp.2024.123');
+  assert.equal(doiId('https://example.com/10.1234/abc'), null);
+  assert.equal(doiId('https://doi.org/10.1234/%E0%A4%A'), null);
+});
+
+test('reports malformed DOI URLs without throwing', () => {
+  const bad = '- **Gamma** (2026), Doe et al. [pdf](https://doi.org/10.1234/%E0%A4%A) - Malformed DOI.';
+  const problems = findPaperProblems(inDetails(bad), inDetails(bad), 2026);
+  assert.ok(problems.some((p) => p.includes('malformed DOI URL')));
+});
+
+test('normalizes DOI host, path case, query, and fragment for duplicates', () => {
+  const lines = [
+    '- **Alpha** (2025), Kim et al. [pdf](https://doi.org/10.1109/ICASSP.2024.123) - First.',
+    '- **Beta** (2025), Lee et al. [pdf](https://DX.DOI.ORG/10.1109/icassp.2024.123/?x=1#frag) - Second.',
+  ];
+  const problems = findPaperProblems(inDetails(...lines), inDetails(...lines), 2026);
+  assert.ok(problems.some((p) => p.includes('duplicate DOI 10.1109/icassp.2024.123')));
 });
 
 test('throws on a malformed paper line', () => {

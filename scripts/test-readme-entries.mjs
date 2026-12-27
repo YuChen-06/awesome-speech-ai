@@ -62,3 +62,12 @@ test('reports archived resources matched through URL variants', () => {
   const problems = findEntryProblems('README.zh.md', text, archived);
   assert.ok(problems.some((problem) => problem.includes('Archived resource is listed again')));
 });
+
+test('reports archived URLs in paper secondary links and repository subpaths', () => {
+  const archived = archivedUrlSet('- [Old](https://github.com/facebookresearch/fairseq)\n');
+  const text = [
+    '- **Paper** (2021), Doe et al. [pdf](https://arxiv.org/abs/2101.00001) [code](https://github.com/facebookresearch/fairseq/tree/main/examples/foo) - Description.',
+  ].join('\n');
+  const problems = findEntryProblems('README.md', text, archived);
+  assert.ok(problems.some((problem) => problem.includes('Archived URL is linked')));
+});

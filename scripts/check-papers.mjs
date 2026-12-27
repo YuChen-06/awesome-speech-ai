@@ -20,22 +20,65 @@ const allowedHosts = new Set([
   'ojs.aaai.org',
 ]);
 
+const arxivHosts = new Set(['arxiv.org', 'www.arxiv.org', 'export.arxiv.org']);
+const doiHosts = new Set(['doi.org', 'www.doi.org', 'dx.doi.org']);
 const paperPattern = /^- \*\*(.+?)\*\* \((\d{4})\),?\s*(.*?)\s*\[pdf\]\((https?:\/\/[^)]+)\)((?:\s*\[[a-z-]+\]\(https?:\/\/[^)]+\))*) - (.+)$/u;
-const venueAuthorPattern = /\b(?:ACL|EMNLP|NAACL|EACL|COLING|TACL|TMLR|JSTSP|IEEE|Interspeech|ICASSP|ICLR|NeurIPS|ICML|AAAI|SLT|SIGDIAL|Findings|Proceedings|Conference|Transactions|Journal)\b/iu;
+const venueAuthorPattern = /\b(?:ACL|EMNLP|NAACL|EACL|COLING|TACL|TMLR|JSTSP|TASLP|IEEE|Interspeech|ICASSP|ICLR|NeurIPS|ICML|AAAI|SLT|SIGDIAL|ASRU|Odyssey|ISMIR|WASPAA|arXiv|Workshop|Symposium|Preprint|Technical Report|Findings|Proceedings|Conference|Transactions|Journal)\b/iu;
 const secondaryUrlPattern = /https?:\/\/[^)\s]+/gu;
+const detailsTagPattern = /<\s*(\/?)\s*details\b[^>]*>/giu;
+const paperStartPattern = /^\s*-\s+\*\*/u;
+const topLevelPaperPattern = /^- \*\*/u;
+
+function parseUrl(url) {
+  try {
+    return new URL(url);
+  } catch {
+    return null;
+  }
+}
+
+function normalizeHost(hostname) {
+  return hostname.toLowerCase().replace(/\.$/u, '');
+}
 
 export function normalizeTitle(title) {
   return title.toLowerCase().replace(/[^a-z0-9]+/gu, '');
 }
 
+function arxivIdentifier(url) {
+  const parsed = parseUrl(url);
+  if (!parsed || !arxivHosts.has(normalizeHost(parsed.hostname))) {
+    return { id: null, malformed: false };
+  }
+  const match = parsed.pathname.match(/^\/(?:abs|pdf|html)\/([0-9]{4}\.[0-9]{4,5})(?:v\d+)?(?:\.pdf)?\/?$/iu);
+  if (!match) return { id: null, malformed: true };
+  return { id: match[1], malformed: false };
+}
+
 export function arxivId(url) {
-  const match = url.match(/arxiv\.org\/(?:abs|pdf|html)\/([0-9]{4}\.[0-9]{4,5})/u);
-  return match ? match[1] : null;
+  return arxivIdentifier(url).id;
+}
+
+function doiIdentifier(url) {
+  const parsed = parseUrl(url);
+  if (!parsed || !doiHosts.has(normalizeHost(parsed.hostname))) {
+    return { id: null, malformed: false };
+  }
+  let decoded;
+  try {
+    decoded = decodeURIComponent(parsed.pathname);
+  } catch {
+    return { id: null, malformed: true };
+  }
+  const identifier = decoded.replace(/^\/+|\/+$/gu, '');
+  if (!/^10\.\d{4,9}\/\S+$/u.test(identifier)) {
+    return { id: null, malformed: true };
+  }
+  return { id: identifier.toLowerCase(), malformed: false };
 }
 
 export function doiId(url) {
-  const match = url.match(/doi\.org\/(10\.[^\s]+)$/u);
-  return match ? decodeURIComponent(match[1]).toLowerCase() : null;
+  return doiIdentifier(url).id;
 }
 
 export function findAuthorProblems(authors) {
@@ -55,22 +98,37 @@ export function findAuthorProblems(authors) {
   }
   return problems;
 }
+
 function findPaperDetailsProblems(text, source) {
   const problems = [];
   let depth = 0;
   for (const [index, line] of text.split(/\r?\n/u).entries()) {
-    const trimmed = line.trim();
-    if (/^<details(?:\s[^>]*)?>$/iu.test(trimmed)) {
-      depth += 1;
-    } else if (/^<\/details>$/iu.test(trimmed)) {
-      depth = Math.max(0, depth - 1);
+    const lineNumber = index + 1;
+    for (const match of line.matchAll(detailsTagPattern)) {
+      if (match[1] === '/') {
+        if (depth === 0) {
+          problems.push(`${source} line ${lineNumber}: unexpected closing </details> tag`);
+        } else {
+          depth -= 1;
+        }
+      } else {
+        depth += 1;
+      }
     }
-    if (/^- \*\*/u.test(line) && depth === 0) {
-      problems.push(`${source} line ${index + 1}: paper entry is outside a <details> block`);
+    if (paperStartPattern.test(line)) {
+      if (!topLevelPaperPattern.test(line)) {
+        problems.push(`${source} line ${lineNumber}: paper entry must not be indented`);
+      } else if (depth === 0) {
+        problems.push(`${source} line ${lineNumber}: paper entry is outside a <details> block`);
+      }
     }
+  }
+  if (depth > 0) {
+    problems.push(`${source}: unclosed <details> block (${depth} open)`);
   }
   return problems;
 }
+
 function allPaperUrls(paper) {
   return [paper.pdf, ...[...paper.secondary.matchAll(secondaryUrlPattern)].map((match) => match[0])];
 }
@@ -133,24 +191,27 @@ export function findPaperProblems(enText, zhText, currentYear = new Date().getUT
 
     const urls = allPaperUrls(paper);
     for (const url of urls) {
-      try {
-        new URL(url);
-      } catch {
+      if (!parseUrl(url)) {
         problems.push(`${label}: invalid paper URL ${url}`);
+        continue;
       }
-    }
-    for (const id of new Set(urls.map(arxivId).filter(Boolean))) {
-      if (seenArxiv.has(id) && seenArxiv.get(id) !== index) {
-        problems.push(`${label}: duplicate arXiv ID ${id}`);
-      } else {
-        seenArxiv.set(id, index);
+      const arxiv = arxivIdentifier(url);
+      if (arxiv.malformed) problems.push(`${label}: malformed arXiv URL ${url}`);
+      if (arxiv.id) {
+        if (seenArxiv.has(arxiv.id) && seenArxiv.get(arxiv.id) !== index) {
+          problems.push(`${label}: duplicate arXiv ID ${arxiv.id}`);
+        } else {
+          seenArxiv.set(arxiv.id, index);
+        }
       }
-    }
-    for (const id of new Set(urls.map(doiId).filter(Boolean))) {
-      if (seenDoi.has(id) && seenDoi.get(id) !== index) {
-        problems.push(`${label}: duplicate DOI ${id}`);
-      } else {
-        seenDoi.set(id, index);
+      const doi = doiIdentifier(url);
+      if (doi.malformed) problems.push(`${label}: malformed DOI URL ${url}`);
+      if (doi.id) {
+        if (seenDoi.has(doi.id) && seenDoi.get(doi.id) !== index) {
+          problems.push(`${label}: duplicate DOI ${doi.id}`);
+        } else {
+          seenDoi.set(doi.id, index);
+        }
       }
     }
 
