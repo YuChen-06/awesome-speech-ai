@@ -23,6 +23,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [so-vits-svc](https://github.com/svc-develop-team/so-vits-svc) - SoftVC VITS singing voice conversion system.
 - [Seed-VC](https://github.com/Plachtaa/seed-vc) - Zero-shot voice conversion and singing voice conversion with real-time support.
+- [Diff-SVC](https://github.com/prophesier/diff-svc) - Early diffusion-based singing voice conversion implementation with preprocessing, training and inference scripts; no longer actively maintained.
 
 ### Audio Enhancement
 
@@ -65,6 +66,7 @@ Archived or unmaintained resources. [Back to the English list](../README.md).
 
 - [so-vits-svc](https://github.com/svc-develop-team/so-vits-svc) - 基于 SoftVC VITS 的歌声转换系统。
 - [Seed-VC](https://github.com/Plachtaa/seed-vc) - 零样本语音转换与歌声转换，支持实时。
+- [Diff-SVC](https://github.com/prophesier/diff-svc) - 早期基于扩散模型的歌声转换实现，包含预处理、训练与推理脚本；目前不再活跃维护。
 
 ### 音频增强
 
